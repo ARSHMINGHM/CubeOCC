@@ -1,0 +1,203 @@
+[
+  {
+    "path": ".gitignore",
+    "lines": 66,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# Vivado generated simulation & IP artifacts",
+      "vivado/CubeOCC/CubeOCC.sim/",
+      "vivado/CubeOCC/CubeOCC.ip_user_files/ipstatic/",
+      "vivado/CubeOCC/CubeOCC.cache/",
+      "vivado/CubeOCC/CubeOCC.runs/.jobs/",
+      "vivado/CubeOCC/CubeOCC.runs/impl_1/",
+      "vivado/CubeOCC/CubeOCC.runs/synth_1/*.dcp",
+      "vivado/CubeOCC/CubeOCC.runs/synth_1/*.pb"
+    ]
+  },
+  {
+    "path": "AGENTS.md",
+    "lines": 33,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# Persistent project knowledge"
+    ],
+    "open_tasks": [],
+    "links": []
+  },
+  {
+    "path": "LICENSE",
+    "lines": 21,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "MIT License",
+      "Copyright (c) 2026 Armin Mashhadi Ebrahim",
+      "Permission is hereby granted, free of charge, to any person obtaining a copy",
+      "of this software and associated documentation files (the \"Software\"), to deal",
+      "in the Software without restriction, including without limitation the rights",
+      "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+      "copies of the Software, and to permit persons to whom the Software is",
+      "furnished to do so, subject to the following conditions:"
+    ]
+  },
+  {
+    "path": "README.md",
+    "lines": 121,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# CubeOCC",
+      "## Overview",
+      "## Frame Structure",
+      "## Transfer Sequence",
+      "### Start Frame",
+      "### Data Frames",
+      "### End Frame",
+      "## FPGA Simulation",
+      "## Project Goals",
+      "## Repository Structure",
+      "## Status",
+      "## Team"
+    ],
+    "open_tasks": [],
+    "links": []
+  },
+  {
+    "path": "cleanup_sim.sh",
+    "lines": 45,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "evidence.txt",
+    "lines": 185,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "\u001b]633;E;{ echo \"### git log\"\\x3b git log --oneline -40\\x3b   echo \"### exclude/skip in dataset scripts\"\\x3b grep -n -i \"exclude\\\\|MLCAP_048\\\\|skip\\\\|drop\" dataset/*.py | head -80\\x3b   echo \"### summaries\"\\x3b for d in cell_errors cell_erro",
+      "78c0785 rtl: flag DATA frames with >= 3 uncertain cells as tuser=5",
+      "20818a7 rtl: per-cell START white map in linear_rule_sampler (all-cell error 0.63 percent)",
+      "7839f4f docs: record linear rule RTL result and frame-kind findings",
+      "e3deac6 dataset: add RTL-vs-integer-model checker and division-free rule exporter",
+      "f1b3ce1 top/tb/runner: use linear_rule_sampler, wire guard flags, log symbols_kind, natural frame sort",
+      "43a35b9 rtl: add linear_rule_sampler (frame white reference + neighbour sums, no divider)",
+      "b845371 docs: add neighbor-feature ablation and paired bootstrap to V2 findings"
+    ]
+  },
+  {
+    "path": "fix_hls_export.bat",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "fix_hls_export.ps1",
+    "lines": 25,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:\\xilinx\\Vivado\\2019.1\\bin\\vivado.bat"
+    ]
+  },
+  {
+    "path": "hls_create_project.tcl",
+    "lines": 27,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "C:/Users/arshm/Desktop/CubeOCC"
+    ]
+  },
+  {
+    "path": "hs_err_pid17072.dmp",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4d444d5093a761a00d00000020000000"
+  },
+  {
+    "path": "repomix-output.xml",
+    "lines": 3106,
+    "inspection": "full text decoded; structural extraction only",
+    "parse_error": "syntax error: line 1, column 0"
+  },
+  {
+    "path": "roi_start_detector_tb_box_local.wdb",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "58696c696e7820574156452044415441"
+  },
+  {
+    "path": "roi_start_detector_tb_inside_out_local.wdb",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "58696c696e7820574156452044415441"
+  },
+  {
+    "path": "roi_start_detector_tb_local.wdb",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "58696c696e7820574156452044415441"
+  },
+  {
+    "path": "run_uart_image_chain_sim.bat",
+    "lines": 24,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:\\xilinx\\Vivado\\2019.1\\bin"
+    ]
+  },
+  {
+    "path": "run_uart_stream_sim.bat",
+    "lines": 13,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:\\xilinx\\Vivado\\2019.1\\bin"
+    ]
+  },
+  {
+    "path": "svm_test_errors.csv",
+    "lines": 139,
+    "inspection": "full text decoded; structural extraction only",
+    "header": [
+      "capture_set",
+      "frame_key",
+      "cell_idx",
+      "true_label",
+      "predicted_label",
+      "mean_val",
+      "neighbor_mean"
+    ],
+    "data_rows": 138
+  },
+  {
+    "path": "vivado_create_project.tcl",
+    "lines": 67,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "C:/Users/arshm/Desktop/CubeOCC"
+    ]
+  },
+  {
+    "path": "xvlog.log",
+    "lines": 6,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "INFO: [VRFC 10-2263] Analyzing SystemVerilog file \"D:/occ_project/CubeOCC/rtl/rgb_svm_classifier.sv\" into library work",
+      "INFO: [VRFC 10-311] analyzing module rgb_svm_classifier",
+      "INFO: [VRFC 10-2263] Analyzing SystemVerilog file \"D:/occ_project/CubeOCC/rtl/rgb_frame_sampler.sv\" into library work",
+      "INFO: [VRFC 10-311] analyzing module rgb_frame_sampler",
+      "INFO: [VRFC 10-2263] Analyzing SystemVerilog file \"D:/occ_project/CubeOCC/tb/rgb_frame_sampler_tb.sv\" into library work",
+      "INFO: [VRFC 10-311] analyzing module rgb_frame_sampler_tb"
+    ]
+  },
+  {
+    "path": "xvlog.pb",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "0ad2010a26416e616c797a696e672025"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "top": "axis_cam_tb",
+    "status": "completed",
+    "markers": [
+      "Result: INTEGRATION PASS",
+      "$finish called at time : 6364935 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/axis_cam_tb/axis_cam_tb.sv\" Line 171"
+    ],
+    "compiled_tb_sha256": "30a5143fdf99bd90bdbf930a9a7f93b545e5272b3e15d4c5ad18f0113effe4d4",
+    "log": "project_knowledge/reviews/rtl_validation/axis_cam_tb/simulate.log"
+  },
+  {
+    "top": "axis_stall_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: B07 REPRODUCED: stalled AXI beat changed from 12 to 34",
+      "$finish called at time : 60 ns"
+    ],
+    "compiled_tb_sha256": "1bb281a400f2d1a3b401b2ef27c22fca0c4b737d161d308c473810431ff4685c",
+    "log": "project_knowledge/reviews/rtl_validation/axis_stall_negative_tb/simulate.log"
+  },
+  {
+    "top": "blackout_recovery_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: RECOVERY REPRODUCED: new START after blackout emitted kind=2 active=1",
+      "$finish called at time : 5588286 ns"
+    ],
+    "compiled_tb_sha256": "1a18049cd4d3fbcbc083713c725c9aa9abcf52198a50e5999c724f69b03df407",
+    "log": "project_knowledge/reviews/rtl_validation/blackout_recovery_negative_tb/simulate.log"
+  },
+  {
+    "top": "camera2_roi_programmer_tb",
+    "status": "completed",
+    "markers": [
+      "CAMERA2 ROI PROGRAMMER PASS: x=110 y=80 width=410 height=250",
+      "$finish called at time : 265 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/camera2_roi_programmer_tb/camera2_roi_programmer_tb.sv\" Line 40"
+    ],
+    "compiled_tb_sha256": "37b75ec0b168ea46c9ed9b5599460dd467269efe92257374c83a11bf32f8968c",
+    "log": "project_knowledge/reviews/rtl_validation/camera2_roi_programmer_tb/simulate.log"
+  },
+  {
+    "top": "cubeocc_dual_classifier_image_tb",
+    "status": "completed",
+    "markers": [
+      "DUAL_TOP_SMOKE_RESULT frames=13",
+      "$finish called at time : 35974186 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/cubeocc_dual_classifier_image_tb/cubeocc_dual_classifier_image_tb.sv\" Line 85"
+    ],
+    "compiled_tb_sha256": "4576f1b39e011562d1ec4d9115c8378ba828ecba446126ab53488ceee74ac992",
+    "log": "project_knowledge/reviews/rtl_validation/cubeocc_dual_classifier_image_tb/simulate.log"
+  },
+  {
+    "top": "cubeocc_top_image_tb",
+    "status": "completed",
+    "markers": [
+      "CUBEOCC TOP IMAGE TB DONE: 13 frames, 13 symbol results emitted",
+      "$finish called at time : 35067566 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/cubeocc_top_image_tb/cubeocc_top_image_tb.sv\" Line 159"
+    ],
+    "compiled_tb_sha256": "adf921e00b795d4301e4ebcefdf46fa50311b87a3723cd9fa190a6cc8486c102",
+    "log": "project_knowledge/reviews/rtl_validation/cubeocc_top_image_tb/simulate.log"
+  },
+  {
+    "top": "cubeocc_tx_tb",
+    "status": "visual_smoke_only",
+    "markers": [
+      "$finish called at time : 3725550 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/cubeocc_tx_tb/cubeocc_tx_tb.sv\" Line 76"
+    ],
+    "compiled_tb_sha256": "4b78b57dd051fc5e9988ef760d86aeb9022b07c7e2ce574ba314b127e484f57b",
+    "log": "project_knowledge/reviews/rtl_validation/cubeocc_tx_tb/simulate.log"
+  },
+  {
+    "top": "cubeocc_uart_image_chain_tb",
+    "status": "completed",
+    "markers": [
+      "UART_IMAGE_CHAIN_RESULT frames=13 packets=13 mismatches=0",
+      "$finish called at time : 36131735 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/cubeocc_uart_image_chain_tb/cubeocc_uart_image_chain_tb.sv\" Line 126"
+    ],
+    "compiled_tb_sha256": "c7959e51214ffc94ea9364c161609b8f17a81d0df65254c6aae27d2a28c9127f",
+    "log": "project_knowledge/reviews/rtl_validation/cubeocc_uart_image_chain_tb/simulate.log"
+  },
+  {
+    "top": "cubeocc_uart_stream_tb",
+    "status": "completed",
+    "markers": [
+      "UART_STREAM_RESULT packets=3 message=CubeOCC failures=0",
+      "$finish called at time : 36465 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/cubeocc_uart_stream_tb/cubeocc_uart_stream_tb.sv\" Line 143"
+    ],
+    "compiled_tb_sha256": "1507784d74e09468a3407754dd79d9b714e12f7ea2afd0a1d47191483821e193",
+    "log": "project_knowledge/reviews/rtl_validation/cubeocc_uart_stream_tb/simulate.log"
+  },
+  {
+    "top": "directional_dual_polynomial_sampler_tb",
+    "status": "completed",
+    "markers": [
+      "DUAL_SAMPLER_RESULT frames=806 failures=0",
+      "$finish called at time : 102163655 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/directional_dual_polynomial_sampler_tb/directional_dual_polynomial_sampler_tb.sv\" Line 125"
+    ],
+    "compiled_tb_sha256": "3ca67ba0e71367ba322a7b7a360e207171aea66052068047ddb9d5baf50e4006",
+    "log": "project_knowledge/reviews/rtl_validation/directional_dual_polynomial_sampler_tb/simulate.log"
+  },
+  {
+    "top": "divider_validation_tb",
+    "status": "completed",
+    "markers": [
+      "DIVIDER_VALIDATION_PASS signed_cases=        406 coordinate_cases=400",
+      "$finish called at time : 177470 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/divider_validation_tb/divider_validation_tb.sv\" Line 33"
+    ],
+    "compiled_tb_sha256": "bab1fee71edd84d663f3e44001cb07c4682cd7dfc7688a1e10bd1dbe8fae4a44",
+    "log": "project_knowledge/reviews/rtl_validation/divider_validation_tb/simulate.log"
+  },
+  {
+    "top": "dual_stall_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: B13 REPRODUCED: pending START overwritten while ready=0 kind=3 word=0100000000000081",
+      "$finish called at time : 174980 ns"
+    ],
+    "compiled_tb_sha256": "89504a908a0299d9af6c72532ada28c9f7f42071a5fda3e5698b65201d4b7225",
+    "log": "project_knowledge/reviews/rtl_validation/dual_stall_negative_tb/simulate.log"
+  },
+  {
+    "top": "grid_corner_frame_guard_tb",
+    "status": "completed",
+    "markers": [
+      "GRID CORNER FRAME GUARD PASS",
+      "$finish called at time : 10405 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/grid_corner_frame_guard_tb/grid_corner_frame_guard_tb.sv\" Line 92"
+    ],
+    "compiled_tb_sha256": "2c6f843dbcb14b431b28d5357e06f0f6cbd5bc780eb1c501365db5f213fddbc0",
+    "log": "project_knowledge/reviews/rtl_validation/grid_corner_frame_guard_tb/simulate.log"
+  },
+  {
+    "top": "guard_end_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: G04 REPRODUCED: invalid END with CLK on terminated transfer",
+      "$finish called at time : 5225 ns"
+    ],
+    "compiled_tb_sha256": "d9a341147ef106a3853a75f2c6c9f2138bbe7ec9c0c0e2e6c01201e9dc59c9f0",
+    "log": "project_knowledge/reviews/rtl_validation/guard_end_negative_tb/simulate.log"
+  },
+  {
+    "top": "guard_start_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: G03 REPRODUCED: mixed DATA falsely acquired as START",
+      "$finish called at time : 2635 ns"
+    ],
+    "compiled_tb_sha256": "fd966f630e79ef892fcf5e650670d4227be6e0f10231f1287a62033413c487dd",
+    "log": "project_knowledge/reviews/rtl_validation/guard_start_negative_tb/simulate.log"
+  },
+  {
+    "top": "i2c_ack_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: B05 REPRODUCED: master drives ACK oe=1 sda=x",
+      "$finish called at time : 10310 ns"
+    ],
+    "compiled_tb_sha256": "b58678e5f8188bbff2f2e06b171ca8cb4caea92be48af4658900915f8688408b",
+    "log": "project_knowledge/reviews/rtl_validation/i2c_ack_negative_tb/simulate.log"
+  },
+  {
+    "top": "i2c_cam_tb",
+    "status": "completed",
+    "markers": [
+      "Result: INTEGRATION PASS",
+      "$finish called at time : 12200080 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/i2c_cam_tb/i2c_cam_tb.sv\" Line 129"
+    ],
+    "compiled_tb_sha256": "9c5a590ff5e3af92db5936df3518739f20ea65c5089506f69b8f43636e8bfabb",
+    "log": "project_knowledge/reviews/rtl_validation/i2c_cam_tb/simulate.log"
+  },
+  {
+    "top": "i2c_frequency_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: B06 REPRODUCED: SCL period=1240000 expected=2500ns",
+      "$finish called at time : 2215 ns"
+    ],
+    "compiled_tb_sha256": "717ae57ac58acc3f59ce4287526766cef82b81acce7cdbfd3674cfeccecacc48",
+    "log": "project_knowledge/reviews/rtl_validation/i2c_frequency_negative_tb/simulate.log"
+  },
+  {
+    "top": "ideal_file_link_tb",
+    "status": "completed",
+    "markers": [
+      "IDEAL_FILE_LINK_RESULT frames=6 packets=6 mismatches=0",
+      "$finish called at time : 16676215 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/ideal_file_link_tb/ideal_file_link_tb.sv\" Line 108"
+    ],
+    "compiled_tb_sha256": "26557cc35d07c896916896f8a5ec999342617c962fc93d227c925abc46f063fa",
+    "log": "project_knowledge/reviews/rtl_validation/ideal_file_link_tb/simulate.log"
+  },
+  {
+    "top": "linear_stall_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: B13 REPRODUCED: pending START overwritten while ready=0 kind=3 word=0100000000000081",
+      "$finish called at time : 105240 ns"
+    ],
+    "compiled_tb_sha256": "fe17579c1f203edbfd208d85db56303fc5f3cd9e8ed7851d1b1a8a9f72b309b8",
+    "log": "project_knowledge/reviews/rtl_validation/linear_stall_negative_tb/simulate.log"
+  },
+  {
+    "top": "roi_start_detector_tb",
+    "status": "completed",
+    "markers": [
+      "Result: ROI PROTOCOL TRACKER PASS",
+      "Result: ANGLED START CORNER PASS",
+      "$finish called at time : 343456 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/roi_start_detector_tb/roi_start_detector_tb.sv\" Line 195"
+    ],
+    "compiled_tb_sha256": "7058d105590308c91f3f90bd4c1013270ee41dac5dac7c8a6f9c2a6e55d34554",
+    "log": "project_knowledge/reviews/rtl_validation/roi_start_detector_tb/simulate.log"
+  },
+  {
+    "top": "uart_stress_tb",
+    "status": "completed",
+    "markers": [
+      "UART_STRESS_PASS packets=261 sequence_wrap=1 midpacket_reset=1",
+      "$finish called at time : 3171445 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/uart_stress_tb/uart_stress_tb.sv\" Line 108"
+    ],
+    "compiled_tb_sha256": "58faf1498530ef6d2d66626f45780f03800f3d3871c1a662830cd90d298674cc",
+    "log": "project_knowledge/reviews/rtl_validation/uart_stress_tb/simulate.log"
+  },
+  {
+    "top": "warp_identity_tb",
+    "status": "completed",
+    "markers": [
+      "WARP_IDENTITY_PASS pixels=19200",
+      "$finish called at time : 2691170 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/warp_identity_tb/warp_identity_tb.sv\" Line 28"
+    ],
+    "compiled_tb_sha256": "d1c836266f80f31d22cf46371271b51a0a6dde0044ea4dc1dd995712acbc16ad",
+    "log": "project_knowledge/reviews/rtl_validation/warp_identity_tb/simulate.log"
+  },
+  {
+    "top": "warp_sof_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: G10 REPRODUCED: SOF first pixel lost write_addr=19199 busy=0",
+      "$finish called at time : 384130 ns"
+    ],
+    "compiled_tb_sha256": "7d7bc16aac6d081fb135c8808bf60cf5f677520967a8625ba5abea0f3b3bbd8d",
+    "log": "project_knowledge/reviews/rtl_validation/warp_sof_negative_tb/simulate.log"
+  },
+  {
+    "top": "warp_stream_negative_tb",
+    "status": "bug_reproduced",
+    "markers": [
+      "Fatal: G01 REPRODUCED: B EOF relaunches stale A pixel= 40 expected=200",
+      "$finish called at time : 2711120 ns"
+    ],
+    "compiled_tb_sha256": "5925e4c0f82f2e62719ae28198612ceb7b88c29634addfbe38810155dd8ea703",
+    "log": "project_knowledge/reviews/rtl_validation/warp_stream_negative_tb/simulate.log"
+  }
+]

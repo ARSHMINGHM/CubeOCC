@@ -1,0 +1,5 @@
+-testplusarg PIXELS=D:/occ_project/CubeOCC/sim/rgb_full_20261128/vectors/pixels.mem
+-testplusarg CELLS=D:/occ_project/CubeOCC/sim/rgb_full_20261128/vectors/cells.mem
+-testplusarg FRAMES=360
+-runall
+-log full_run.log

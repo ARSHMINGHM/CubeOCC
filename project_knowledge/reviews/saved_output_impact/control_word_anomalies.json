@@ -1,0 +1,167 @@
+[
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_019_MildReflection_30fps/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_020_StrongReflection_30fps/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_022_Near_Angle15/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_026_Dark_Screen100/frame_01.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_026_Dark_Screen100/frame_02.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_026_Dark_Screen100/frame_04.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_026_Dark_Screen100/frame_05.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_026_Dark_Screen100/frame_06.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_026_Dark_Screen100/frame_08.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_026_Dark_Screen100/frame_09.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_026_Dark_Screen100/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_031_Dim_Angle30/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_033_Bright_Angle30/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_037_Angle30_SlightDefocus/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_038_Dark_SlightDefocus/frame_01.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_038_Dark_SlightDefocus/frame_04.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_038_Dark_SlightDefocus/frame_05.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_038_Dark_SlightDefocus/frame_06.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_038_Dark_SlightDefocus/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_039_Bright_SlightDefocus/frame_01.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_039_Bright_SlightDefocus/frame_04.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_039_Bright_SlightDefocus/frame_05.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_039_Bright_SlightDefocus/frame_06.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_039_Bright_SlightDefocus/frame_07.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_039_Bright_SlightDefocus/frame_08.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_039_Bright_SlightDefocus/frame_09.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_039_Bright_SlightDefocus/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_041_Angle30_MildReflection/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_guard",
+    "key": "MLCAP_055_Cam60_Defocus_Opt60/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_start_v2",
+    "key": "MLCAP_033_Bright_Angle30/frame_12.png",
+    "issue": "final capture not canonical END word"
+  },
+  {
+    "run": "cubeocc_top_all_start_v2",
+    "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_9.png",
+    "issue": "all-white START word inside DATA positions; may be bloom or control override"
+  },
+  {
+    "run": "cubeocc_top_all_start_v2",
+    "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_11.png",
+    "issue": "END word before positional final frame; timing truth not independently recorded"
+  },
+  {
+    "run": "cubeocc_top_all_start_v2",
+    "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_12.png",
+    "issue": "final capture not canonical END word"
+  }
+]

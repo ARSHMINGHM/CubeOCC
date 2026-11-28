@@ -1,0 +1,5454 @@
+{
+  "format": "cubeocc-rgb-cell-labels-v1",
+  "ground_truth_status": "sender_reference_and_visual_review",
+  "frames": {
+    "MLCAP_017_SlightDefocus_30fps_rgb/frame_00.jpg": {
+      "source_sha256": "0b9aca4b90da250182892c6feff188be8ae092a2be06b918a039d8956fd0ca81",
+      "optical_frame_index": 0,
+      "frame_role": "START",
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 1,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 2,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 3,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 4,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 5,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 6,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 7,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 8,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 9,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 10,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 11,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 12,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 13,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 14,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 15,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 16,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 17,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 18,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 19,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 20,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 21,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 22,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 23,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 24,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 25,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 26,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 27,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 28,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 29,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 30,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 31,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 32,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 33,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 34,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 35,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 36,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 37,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 38,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 39,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 40,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 41,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 42,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 43,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 44,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 45,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 46,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 47,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 48,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 49,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 50,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 51,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 52,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 53,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 54,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 55,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 56,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 57,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 58,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 59,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 60,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 61,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 62,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 63,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        }
+      ],
+      "reference_sequence": null,
+      "reference_clk": null,
+      "reference_pattern_exact_match": true
+    },
+    "MLCAP_017_SlightDefocus_30fps_rgb/frame_01.jpg": {
+      "source_sha256": "cf6f54473b216114a29913d6273d90bc1333487026b074af8ae73ae723daf994",
+      "optical_frame_index": 1,
+      "frame_role": "DATA",
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 1,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "CLK",
+            "CLK",
+            "CLK"
+          ]
+        },
+        {
+          "cell": 2,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "sequence"
+          ]
+        },
+        {
+          "cell": 3,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "sequence"
+          ]
+        },
+        {
+          "cell": 4,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 5,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 6,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 7,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 8,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 9,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 10,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 11,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 12,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 13,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 14,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 15,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 16,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 17,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 18,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 19,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 20,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 21,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 22,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 23,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 24,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 25,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 26,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 27,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 28,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 29,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 30,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 31,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 32,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 33,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 34,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 35,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 36,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 37,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 38,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 39,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 40,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 41,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 42,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 43,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 44,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 45,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 46,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 47,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 48,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 49,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 50,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 51,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 52,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 53,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 54,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 55,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 56,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 57,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 58,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 59,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 60,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 61,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 62,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 63,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        }
+      ],
+      "reference_sequence": 0,
+      "reference_clk": 0,
+      "reference_pattern_exact_match": true
+    },
+    "MLCAP_017_SlightDefocus_30fps_rgb/frame_02.jpg": {
+      "source_sha256": "1aec76b497362422a79cb3710d009ba0b18f7674b5a6b730084ea9b826d4e1d2",
+      "optical_frame_index": 2,
+      "frame_role": "DATA",
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 1,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "CLK",
+            "CLK",
+            "CLK"
+          ]
+        },
+        {
+          "cell": 2,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "sequence"
+          ]
+        },
+        {
+          "cell": 3,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "sequence"
+          ]
+        },
+        {
+          "cell": 4,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 5,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 6,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 7,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 8,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 9,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 10,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 11,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 12,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 13,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 14,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 15,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 16,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 17,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 18,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 19,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 20,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 21,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 22,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 23,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 24,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 25,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 26,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 27,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 28,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 29,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 30,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 31,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 32,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 33,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 34,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 35,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 36,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 37,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 38,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 39,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 40,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 41,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 42,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 43,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 44,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 45,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 46,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 47,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 48,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 49,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 50,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 51,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 52,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 53,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 54,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 55,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 56,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 57,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 58,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 59,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 60,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 61,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 62,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 63,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        }
+      ],
+      "reference_sequence": 1,
+      "reference_clk": 1,
+      "reference_pattern_exact_match": true
+    },
+    "MLCAP_017_SlightDefocus_30fps_rgb/frame_03.jpg": {
+      "source_sha256": "563c44e86a76d340811073c882678e36155e84c18da92f50a9783c98fcb8b874",
+      "optical_frame_index": 3,
+      "frame_role": "DATA",
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 1,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "CLK",
+            "CLK",
+            "CLK"
+          ]
+        },
+        {
+          "cell": 2,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "sequence"
+          ]
+        },
+        {
+          "cell": 3,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "sequence"
+          ]
+        },
+        {
+          "cell": 4,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 5,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 6,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 7,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 8,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 9,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 10,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 11,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 12,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 13,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 14,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 15,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 16,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 17,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 18,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 19,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 20,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 21,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 22,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 23,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 24,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 25,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 26,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 27,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 28,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 29,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 30,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 31,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 32,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 33,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 34,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 35,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 36,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 37,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 38,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 39,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 40,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 41,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 42,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 43,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 44,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 45,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 46,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 47,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 48,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 49,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 50,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 51,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 52,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 53,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 54,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 55,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 56,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 57,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 58,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 59,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 60,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 61,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 62,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 63,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        }
+      ],
+      "reference_sequence": 2,
+      "reference_clk": 0,
+      "reference_pattern_exact_match": true
+    },
+    "MLCAP_017_SlightDefocus_30fps_rgb/frame_04.jpg": {
+      "source_sha256": "da51d21699a4df1a5879204c425fed73e6e8df4d3d9ed66a0fb14efa147732f1",
+      "optical_frame_index": 4,
+      "frame_role": "DATA",
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 1,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "CLK",
+            "CLK",
+            "CLK"
+          ]
+        },
+        {
+          "cell": 2,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "sequence"
+          ]
+        },
+        {
+          "cell": 3,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "sequence"
+          ]
+        },
+        {
+          "cell": 4,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "sequence",
+            "sequence",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 5,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 6,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 7,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 8,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 9,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 10,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 11,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 12,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 13,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 14,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 15,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 16,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 17,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 18,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 19,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 20,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 21,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 22,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 23,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 24,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 25,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 26,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 27,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 28,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 29,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 30,
+          "true_symbol": 4,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 4,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 31,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 32,
+          "true_symbol": 5,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 5,
+          "true_R": 1,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 33,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 34,
+          "true_symbol": 3,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 3,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 35,
+          "true_symbol": 1,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 1,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 36,
+          "true_symbol": 6,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 6,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 37,
+          "true_symbol": 2,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 2,
+          "true_R": 0,
+          "true_G": 1,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 38,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "bitstream",
+            "bitstream",
+            "bitstream"
+          ]
+        },
+        {
+          "cell": 39,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "bitstream",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 40,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 41,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 42,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 43,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 44,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 45,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 46,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 47,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 48,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 49,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 50,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 51,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 52,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 53,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 54,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 55,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 56,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        },
+        {
+          "cell": 57,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 58,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 59,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 60,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 61,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 62,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "padding",
+            "padding",
+            "padding"
+          ]
+        },
+        {
+          "cell": 63,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "marker",
+            "marker",
+            "marker"
+          ]
+        }
+      ],
+      "reference_sequence": 3,
+      "reference_clk": 1,
+      "reference_pattern_exact_match": true
+    },
+    "MLCAP_017_SlightDefocus_30fps_rgb/frame_05.jpg": {
+      "source_sha256": "ebf7a115887ca736e6b448ca7be17f82791c3e60ed3e652d30ba6477a288862f",
+      "optical_frame_index": 5,
+      "frame_role": "END",
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 1,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 2,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 3,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 4,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 5,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 6,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 7,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 8,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 9,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 10,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 11,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 12,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 13,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 14,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 15,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 16,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 17,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 18,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 19,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 20,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 21,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 22,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 23,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 24,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 25,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 26,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 27,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 28,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 29,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 30,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 31,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 32,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 33,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 34,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 35,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 36,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 37,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 38,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 39,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 40,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 41,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 42,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 43,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 44,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 45,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 46,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 47,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 48,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 49,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 50,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 51,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 52,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 53,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 54,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 55,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 56,
+          "true_symbol": 7,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 7,
+          "true_R": 1,
+          "true_G": 1,
+          "true_B": 1,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 57,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 58,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 59,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 60,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 61,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 62,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        },
+        {
+          "cell": 63,
+          "true_symbol": 0,
+          "status": "sender_reference_visual_reviewed",
+          "observed_visual_symbol": 0,
+          "true_R": 0,
+          "true_G": 0,
+          "true_B": 0,
+          "bit_roles_RGB": [
+            "control",
+            "control",
+            "control"
+          ]
+        }
+      ],
+      "reference_sequence": null,
+      "reference_clk": 0,
+      "reference_pattern_exact_match": true
+    }
+  },
+  "truth_source": {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "reference_sha256": "3fee4b7ec02fad87794d6d883b2ced977cc2082644064ee051819a830b079f44",
+    "reference_manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_manifest_sha256": "c631569e69b968525a1dff541650da5a27951b1187a3fe5a239609528290ae07",
+    "source_bitstream_file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_no_ecc.bin",
+    "source_bitstream_sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "observations_file": "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/visual_observations.json",
+    "observations_sha256": "3d59130840dc203a280da699c124696ba68631a611b08c657a0500ecde3097e3",
+    "method": "Unique exact sender-pattern match plus assistant visual review of all cells",
+    "capture_timestamps_available": false
+  }
+}

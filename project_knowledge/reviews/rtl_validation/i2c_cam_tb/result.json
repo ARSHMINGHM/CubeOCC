@@ -1,0 +1,71 @@
+{
+  "top": "i2c_cam_tb",
+  "source": "tb\\i2c_cam_tb.sv",
+  "source_sha256": "9c5a590ff5e3af92db5936df3518739f20ea65c5089506f69b8f43636e8bfabb",
+  "steps": [
+    {
+      "command": [
+        "xvlog.bat",
+        "-sv",
+        "-i",
+        "D:\\occ_project\\CubeOCC\\rtl",
+        "D:\\occ_project\\CubeOCC\\camera_sim\\camera_regs_pkg.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\camera2_roi_programmer.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_dual_classifier_top.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_top.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_tx.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_uart_frame_streamer.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_uart_stream_top.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\directional_dual_polynomial_sampler.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\dvp_to_axis.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\dynamic_threshold_sampler.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\grayscale_grid_8x8.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\grayscale_perspective_grid_8x8.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\grid_corner_frame_guard.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\i2c_master.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\linear_rule_sampler.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\perspective_warp_160x120.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\projective_warp_160x120.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\roi_start_detector.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\roi_warp_grid_pipeline.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\uart_tx_byte.sv",
+        "D:\\occ_project\\CubeOCC\\camera_sim\\dvp_camera_model.sv",
+        "D:\\occ_project\\CubeOCC\\camera_sim\\mipi_camera_model.sv",
+        "D:\\occ_project\\CubeOCC\\tb\\i2c_camera_slave_model.sv",
+        "D:\\occ_project\\CubeOCC\\project_knowledge\\reviews\\rtl_validation\\i2c_cam_tb\\i2c_cam_tb.sv"
+      ],
+      "exit_code": 0,
+      "seconds": 6.52,
+      "log": "project_knowledge\\reviews\\rtl_validation\\i2c_cam_tb\\compile.log"
+    },
+    {
+      "command": [
+        "xelab.bat",
+        "i2c_cam_tb",
+        "-timescale",
+        "1ns/1ps",
+        "-s",
+        "review_snapshot"
+      ],
+      "exit_code": 0,
+      "seconds": 38.67,
+      "log": "project_knowledge\\reviews\\rtl_validation\\i2c_cam_tb\\elaborate.log"
+    },
+    {
+      "command": [
+        "xsim.bat",
+        "review_snapshot",
+        "-tclbatch",
+        "run.tcl"
+      ],
+      "exit_code": 0,
+      "seconds": 36.47,
+      "log": "project_knowledge\\reviews\\rtl_validation\\i2c_cam_tb\\simulate.log"
+    }
+  ],
+  "markers": [
+    "Result: INTEGRATION PASS",
+    "$finish called at time : 12200080 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/i2c_cam_tb/i2c_cam_tb.sv\" Line 129"
+  ],
+  "status": "completed_check_markers"
+}

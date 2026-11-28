@@ -1,0 +1,28 @@
+[
+  {
+    "family": "integer",
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "integer__MLCAP_005_Far_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  },
+  {
+    "family": "integer",
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "integer__MLCAP_009_Angle30_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  }
+]

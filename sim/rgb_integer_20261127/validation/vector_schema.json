@@ -1,0 +1,41 @@
+{
+  "vectors": 116755,
+  "fields": [
+    "sum_R",
+    "sum_G",
+    "sum_B",
+    "integer_symbol",
+    "integer_score_0",
+    "integer_score_1",
+    "integer_score_2",
+    "integer_score_3",
+    "integer_score_4",
+    "integer_score_5",
+    "integer_score_6",
+    "integer_score_7"
+  ],
+  "radix": "hex",
+  "sum_width": 15,
+  "symbol_width": 3,
+  "score_width": 33,
+  "score_encoding": "two complement in exactly score_width bits; leading hex padding zero",
+  "set_order": [
+    {
+      "set": "real_DATA",
+      "count": 1652
+    },
+    {
+      "set": "grid_33_cubed",
+      "count": 35937
+    },
+    {
+      "set": "random_seed42",
+      "count": 65536
+    },
+    {
+      "set": "pairwise_boundary_floor_ceil",
+      "count": 13630
+    }
+  ],
+  "scope": "Classifier input sums and expected output scores/symbol; not camera/ROI/protocol vectors"
+}

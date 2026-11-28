@@ -1,0 +1,782 @@
+[
+  {
+    "path": "rtl/.gitkeep",
+    "lines": 0,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": []
+  },
+  {
+    "path": "rtl/camera2_roi_programmer.sv",
+    "lines": 93,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 7,
+        "text": "module camera2_roi_programmer #("
+      },
+      {
+        "line": 36,
+        "text": "function automatic [COORD_BITS-1:0] min4("
+      },
+      {
+        "line": 42,
+        "text": "function automatic [COORD_BITS-1:0] max4("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/cubeocc_dual_classifier_top.sv",
+    "lines": 91,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "module cubeocc_dual_classifier_top #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/cubeocc_top.sv",
+    "lines": 80,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module cubeocc_top ("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/cubeocc_tx.sv",
+    "lines": 95,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 4,
+        "text": "module cubeocc_tx ("
+      },
+      {
+        "line": 61,
+        "text": "function automatic logic [7:0] get_grid_pixel(input int row, input int col, input int fid);"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/cubeocc_uart_frame_streamer.sv",
+    "lines": 110,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "module cubeocc_uart_frame_streamer #("
+      },
+      {
+        "line": 33,
+        "text": "function automatic [7:0] packet_checksum("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/cubeocc_uart_stream_top.sv",
+    "lines": 50,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "module cubeocc_uart_stream_top #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/directional_dual_polynomial_sampler.sv",
+    "lines": 295,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 9,
+        "text": "module directional_dual_polynomial_sampler #("
+      },
+      {
+        "line": 36,
+        "text": "`include \"generated/dual_directional_coefficients.svh\""
+      },
+      {
+        "line": 117,
+        "text": "function automatic [2:0] pair_left(input logic [4:0] index);"
+      },
+      {
+        "line": 130,
+        "text": "function automatic [2:0] pair_right(input logic [4:0] index);"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/dvp_to_axis.sv",
+    "lines": 63,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "module dvp_to_axis ("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/dynamic_threshold_sampler.sv",
+    "lines": 114,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module dynamic_threshold_sampler ("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/grayscale_grid_8x8.sv",
+    "lines": 115,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 7,
+        "text": "module grayscale_grid_8x8 #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/grayscale_perspective_grid_8x8.sv",
+    "lines": 171,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "module grayscale_perspective_grid_8x8 #("
+      },
+      {
+        "line": 56,
+        "text": "function automatic integer clamp_x(input integer value);"
+      },
+      {
+        "line": 64,
+        "text": "function automatic integer clamp_y(input integer value);"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/grid_corner_frame_guard.sv",
+    "lines": 181,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 10,
+        "text": "module grid_corner_frame_guard #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/i2c_master.sv",
+    "lines": 178,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 4,
+        "text": "module i2c_master #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/linear_rule_sampler.sv",
+    "lines": 296,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 29,
+        "text": "module linear_rule_sampler #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/perspective_warp_160x120.sv",
+    "lines": 154,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "module perspective_warp_160x120 #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/projective_warp_160x120.sv",
+    "lines": 383,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module signed_divider_32 ("
+      },
+      {
+        "line": 72,
+        "text": "module coordinate_divider_8 ("
+      },
+      {
+        "line": 128,
+        "text": "module projective_warp_160x120 #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/rgb_frame_sampler.sv",
+    "lines": 99,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "module rgb_frame_sampler ("
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 15,
+        "text": "typedef enum logic [1:0] {COLLECT, ISSUE, WAIT_RESULT, OUTPUT_FRAME} state_t;"
+      },
+      {
+        "line": 39,
+        "text": ".out_valid(classifier_valid), .out_ready(state == WAIT_RESULT),"
+      },
+      {
+        "line": 77,
+        "text": "ISSUE: if (classifier_ready) state <= WAIT_RESULT;"
+      },
+      {
+        "line": 78,
+        "text": "WAIT_RESULT: if (classifier_valid) begin"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/rgb_svm_classifier.sv",
+    "lines": 60,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 4,
+        "text": "module rgb_svm_classifier ("
+      },
+      {
+        "line": 15,
+        "text": "`include \"rgb_svm_integer_params.svh\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/roi_start_detector.sv",
+    "lines": 559,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 8,
+        "text": "module roi_start_detector #("
+      },
+      {
+        "line": 112,
+        "text": "function automatic logic [Y_BITS-1:0] height_of("
+      },
+      {
+        "line": 119,
+        "text": "function automatic logic [X_BITS-1:0] min_x4(input logic [X_BITS-1:0] a, b, c, d);"
+      },
+      {
+        "line": 128,
+        "text": "function automatic logic [X_BITS-1:0] max_x4(input logic [X_BITS-1:0] a, b, c, d);"
+      },
+      {
+        "line": 137,
+        "text": "function automatic logic [Y_BITS-1:0] min_y4(input logic [Y_BITS-1:0] a, b, c, d);"
+      },
+      {
+        "line": 146,
+        "text": "function automatic logic [Y_BITS-1:0] max_y4(input logic [Y_BITS-1:0] a, b, c, d);"
+      },
+      {
+        "line": 155,
+        "text": "function automatic logic [SCORE_BITS-1:0] abs_x_diff(input logic [X_BITS-1:0] a, b);"
+      },
+      {
+        "line": 159,
+        "text": "function automatic logic [SCORE_BITS-1:0] abs_y_diff(input logic [Y_BITS-1:0] a, b);"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/roi_warp_grid_pipeline.sv",
+    "lines": 117,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 7,
+        "text": "module roi_warp_grid_pipeline #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/uart_tx_byte.sv",
+    "lines": 52,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 4,
+        "text": "module uart_tx_byte #("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/generated/dual_classifier_resource_summary.json",
+    "lines": 61,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "device",
+      "vivado",
+      "clock_constraint_ns",
+      "classifier",
+      "alternate_full_top",
+      "old_poly_only_full_top",
+      "pca30_fused_only_full_top",
+      "production_full_top_baseline",
+      "alternate_minus_baseline"
+    ],
+    "entries": 9,
+    "content": {
+      "device": "xc7a35tcpg236-1",
+      "vivado": "2019.1",
+      "clock_constraint_ns": 10.0,
+      "classifier": {
+        "top": "directional_dual_polynomial_sampler",
+        "slice_luts": 2169,
+        "slice_registers": 2225,
+        "bram_tiles": 0,
+        "dsps": 3,
+        "wns_ns": 1.986,
+        "critical_data_path_ns": 4.208,
+        "cycles_per_8x8_frame": 7489,
+        "latency_us_at_100mhz": 74.89
+      },
+      "alternate_full_top": {
+        "top": "cubeocc_dual_classifier_top",
+        "slice_luts": 9795,
+        "slice_registers": 5378,
+        "bram_tiles": 8,
+        "dsps": 17,
+        "wns_ns": -11.808,
+        "critical_data_path_ns": 21.753,
+        "note": "The unchanged projective warp is the failing 100 MHz path."
+      },
+      "old_poly_only_full_top": {
+        "top": "cubeocc_dual_classifier_top",
+        "model_select": 1,
+        "slice_luts": 9575,
+        "slice_registers": 5193,
+        "bram_tiles": 8,
+        "dsps": 16,
+        "wns_ns": -11.808,
+        "note": "The PCA30-fused branch is disabled and trimmed by synthesis."
+      },
+      "pca30_fused_only_full_top": {
+        "top": "cubeocc_dual_classifier_top",
+        "model_select": 2,
+        "slice_luts": 9569,
+        "slice_registers": 5195,
+        "bram_tiles": 8,
+        "dsps": 16,
+        "wns_ns": -11.808,
+        "note": "The old polynomial branch is disabled and trimmed by synthesis."
+      },
+      "production_full_top_baseline": {
+        "top": "cubeocc_top",
+        "slice_luts": 9622,
+        "slice_registers": 5374,
+        "bram_tiles": 8,
+        "dsps": 17
+      },
+      "alternate_minus_baseline": {
+        "slice_luts": 173,
+        "slice_luts_percent": 1.798,
+        "slice_registers": 4,
+        "slice_registers_percent": 0.074,
+        "bram_tiles": 0,
+        "dsps": 0
+      }
+    }
+  },
+  {
+    "path": "rtl/generated/dual_directional_coefficients.svh",
+    "lines": 91,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "function automatic signed [17:0] coefficient_old_poly(input logic [5:0] index);"
+      },
+      {
+        "line": 49,
+        "text": "function automatic signed [17:0] coefficient_pca30_fused(input logic [5:0] index);"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "rtl/generated/dual_directional_models.json",
+    "lines": 222,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "samples",
+      "features",
+      "terms",
+      "coefficient_bits",
+      "value_shift",
+      "ground_truth",
+      "models",
+      "rtl_test_frames"
+    ],
+    "entries": 8,
+    "content": {
+      "samples": 40800,
+      "features": [
+        "center",
+        "n",
+        "se",
+        "s",
+        "sw",
+        "w",
+        "nw"
+      ],
+      "terms": [
+        "bias",
+        "center",
+        "n",
+        "se",
+        "s",
+        "sw",
+        "w",
+        "nw",
+        "center*center",
+        "center*n",
+        "center*se",
+        "center*s",
+        "center*sw",
+        "center*w",
+        "center*nw",
+        "n*n",
+        "n*se",
+        "n*s",
+        "n*sw",
+        "n*w",
+        "n*nw",
+        "se*se",
+        "se*s",
+        "se*sw",
+        "se*w",
+        "se*nw",
+        "s*s",
+        "s*sw",
+        "s*w",
+        "s*nw",
+        "sw*sw",
+        "sw*w",
+        "sw*nw",
+        "w*w",
+        "w*nw",
+        "nw*nw"
+      ],
+      "coefficient_bits": 18,
+      "value_shift": 3,
+      "ground_truth": "all-set majority vote",
+      "models": {
+        "old_poly": {
+          "all_data_float_errors": 252,
+          "all_data_fixed_errors": 252,
+          "fixed_vs_float_mismatches": 2,
+          "coefficient_scale": 22121.330140437607,
+          "float_coefficients": [
+            -3.7971223840362023,
+            5.9250957861888836,
+            0.38904504861656053,
+            -0.5079215276628457,
+            0.9888412379097868,
+            -0.32314647591373585,
+            -0.1862911834789645,
+            0.07799435329194188,
+            0.9640817853753187,
+            0.7135743993372451,
+            -0.34697472164392,
+            -0.013131261002906876,
+            1.1345357937736325,
+            -0.05308331660009638,
+            -0.2846067285067109,
+            -1.3631199027944225,
+            -0.008412473734616524,
+            0.13627199278360125,
+            -0.2714270248503155,
+            -0.1204797366400375,
+            0.4065398271460627,
+            -0.151853739335119,
+            0.4287384679661765,
+            -0.16224035991232091,
+            -0.02157230616078128,
+            0.6456055827491146,
+            -1.7892804608680217,
+            0.6180496631371061,
+            0.3898014514258288,
+            -0.6425051302932019,
+            -0.8143636257003755,
+            0.025682474572319976,
+            -0.24755039286044925,
+            -0.699989354058938,
+            0.573771261444036,
+            -0.534483107490354
+          ],
+          "fixed_coefficients": [
+            -83997,
+            131071,
+            8606,
+            -11236,
+            21874,
+            -7148,
+            -4121,
+            1725,
+            21327,
+            15785,
+            -7676,
+            -290,
+            25097,
+            -1174,
+            -6296,
+            -30154,
+            -186,
+            3015,
+            -6004,
+            -2665,
+            8993,
+            -3359,
+            9484,
+            -3589,
+            -477,
+            14282,
+            -39581,
+            13672,
+            8623,
+            -14213,
+            -18015,
+            568,
+            -5476,
+            -15485,
+            12693,
+            -11823
+          ],
+          "minimum_absolute_fixed_margin": 130952797
+        },
+        "pca30_fused": {
+          "all_data_float_errors": 239,
+          "all_data_fixed_errors": 239,
+          "fixed_vs_float_mismatches": 0,
+          "coefficient_scale": 14481.518492864005,
+          "float_coefficients": [
+            -2.340091844216912,
+            -1.9439018492610978,
+            1.0394940874875696,
+            -0.3789623880568517,
+            2.0603278025494216,
+            0.4467726439731683,
+            -0.2633791257657484,
+            1.6724424510424707,
+            9.050915486838434,
+            0.09890305333901339,
+            -0.9549764328554429,
+            -1.0284091655507004,
+            0.265294732492482,
+            -0.3275826194844958,
+            -2.975001099251977,
+            -1.460568805701598,
+            0.0412165061211151,
+            -0.028311952259502473,
+            -0.6381903537803955,
+            -0.09114113830510343,
+            0.8051490104820285,
+            -0.2251162598361688,
+            0.6218955788637456,
+            -0.11988632821386046,
+            -0.03017832963134822,
+            0.8989731335408744,
+            -2.0706168221186627,
+            0.7760319877209344,
+            0.17152648738988482,
+            -0.4878023711790538,
+            -0.8014436163511238,
+            0.1123505914363707,
+            -0.17107197175808178,
+            -0.761345800097536,
+            1.076557088804345,
+            -0.914490125495537
+          ],
+          "fixed_coefficients": [
+            -33888,
+            -28151,
+            15053,
+            -5488,
+            29837,
+            6470,
+            -3814,
+            24220,
+            131071,
+            1432,
+            -13830,
+            -14893,
+            3842,
+            -4744,
+            -43083,
+            -21151,
+            597,
+            -410,
+            -9242,
+            -1320,
+            11660,
+            -3260,
+            9006,
+            -1736,
+            -437,
+            13018,
+            -29986,
+            11238,
+            2484,
+            -7064,
+            -11606,
+            1627,
+            -2477,
+            -11025,
+            15590,
+            -13243
+          ],
+          "minimum_absolute_fixed_margin": 15435003
+        }
+      },
+      "rtl_test_frames": 806
+    }
+  },
+  {
+    "path": "rtl/generated/dual_sampler_vectors.txt",
+    "lines": 52453,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# R resets one capture set; F kind old_word pca_word then 64 sums",
+      "R",
+      "F 1 ffffffffffffffff ffffffffffffffff",
+      "20412",
+      "20412",
+      "20412",
+      "20412",
+      "20412"
+    ]
+  },
+  {
+    "path": "rtl/generated/uart_stream_resource_summary.json",
+    "lines": 41,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "device",
+      "vivado",
+      "clock_constraint_ns",
+      "uart",
+      "packetizer_only",
+      "old_poly_uart_top",
+      "pca30_fused_uart_top",
+      "timing_note"
+    ],
+    "entries": 8,
+    "content": {
+      "device": "xc7a35tcpg236-1",
+      "vivado": "2019.1",
+      "clock_constraint_ns": 10.0,
+      "uart": {
+        "baud": 115200,
+        "format": "8-N-1",
+        "packet_bytes": 15,
+        "packet_wire_bits": 150,
+        "packet_time_ms": 1.3021,
+        "maximum_packets_per_second": 768.0
+      },
+      "packetizer_only": {
+        "top": "cubeocc_uart_frame_streamer",
+        "slice_luts": 81,
+        "slice_registers": 122,
+        "bram_tiles": 0,
+        "dsps": 0,
+        "wns_ns": 6.425,
+        "critical_data_path_ns": 3.289
+      },
+      "old_poly_uart_top": {
+        "top": "cubeocc_uart_stream_top",
+        "classifier_model": 1,
+        "slice_luts": 9636,
+        "slice_registers": 5295,
+        "bram_tiles": 8,
+        "dsps": 16,
+        "wns_ns": -11.808
+      },
+      "pca30_fused_uart_top": {
+        "top": "cubeocc_uart_stream_top",
+        "classifier_model": 2,
+        "slice_luts": 9634,
+        "slice_registers": 5293,
+        "bram_tiles": 8,
+        "dsps": 16,
+        "wns_ns": -11.808
+      },
+      "timing_note": "The unchanged projective warp is the failing 100 MHz path; the UART packetizer itself meets 100 MHz."
+    }
+  }
+]

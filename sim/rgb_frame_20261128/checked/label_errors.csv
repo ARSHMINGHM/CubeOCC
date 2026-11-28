@@ -1,0 +1,3 @@
+source_key,frame_role,cell,true_symbol,rtl_symbol,sum_R,sum_G,sum_B
+MLCAP_002_Near_30fps_rgb/frame_01.jpg,DATA,7,7,0,9627,9589,9288
+MLCAP_002_Near_30fps_rgb/frame_01.jpg,DATA,63,7,0,9631,9661,9646

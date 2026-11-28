@@ -1,0 +1,19 @@
+[
+  {
+    "path": "captures/roi_review/roi_review.json",
+    "lines": 1048,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "format",
+      "review_started_utc",
+      "input_dir",
+      "camera_model",
+      "dot_radius_pixels",
+      "grade_definitions",
+      "summary",
+      "images"
+    ],
+    "entries": 8
+  }
+]

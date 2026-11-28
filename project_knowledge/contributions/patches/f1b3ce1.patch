@@ -1,0 +1,122 @@
+commit f1b3ce19ef2fb7839a505f142980fd009e006a56
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Fri Oct 9 23:08:59 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Fri Oct 9 23:08:59 2026 +0330
+
+    top/tb/runner: use linear_rule_sampler, wire guard flags, log symbols_kind, natural frame sort
+
+diff --git a/dataset/run_cubeocc_top_image_sim.py b/dataset/run_cubeocc_top_image_sim.py
+index 4d1f047..347ec88 100644
+--- a/dataset/run_cubeocc_top_image_sim.py
++++ b/dataset/run_cubeocc_top_image_sim.py
+@@ -130,6 +130,7 @@ def main() -> int:
+             str(root / "rtl" / "grayscale_grid_8x8.sv"),
+             str(root / "rtl" / "grid_corner_frame_guard.sv"),
+             str(root / "rtl" / "roi_warp_grid_pipeline.sv"),
++            str(root / "rtl" / "linear_rule_sampler.sv"),
+             str(root / "rtl" / "dynamic_threshold_sampler.sv"),
+             str(root / "rtl" / "cubeocc_top.sv"),
+             str(root / "tb" / "cubeocc_top_image_tb.sv"),
+diff --git a/rtl/cubeocc_top.sv b/rtl/cubeocc_top.sv
+index b44b881..0897f3a 100644
+--- a/rtl/cubeocc_top.sv
++++ b/rtl/cubeocc_top.sv
+@@ -23,7 +23,8 @@ module cubeocc_top (
+     output logic [9:0] roi_bl_x,
+     output logic [9:0] roi_bl_y,
+     output logic       symbols_valid,
+-    output logic [63:0] symbols_data
++    output logic [63:0] symbols_data,
++    output logic [2:0]  symbols_kind      // 0 ignored, 1 START, 2 DATA, 3 END, 4 discarded DATA
+ );
+ 
+     logic        grid_pixel_valid;
+@@ -38,6 +39,13 @@ module cubeocc_top (
+     logic        sampler_tready;
+     logic        sampler_tlast;
+ 
++    // grid_corner_frame_guard decisions (already computed inside the pipeline)
++    logic        guard_frame_checked;
++    logic        guard_start_learned;
++    logic        guard_data_valid;
++    logic        guard_frame_discarded;
++    logic        guard_end_detected;
++
+     roi_warp_grid_pipeline #(.X_BITS(10), .Y_BITS(10)) u_pipeline (
+         .pclk(pclk), .rst_n(rst_n),
+         .cam_vsync(cam_vsync), .cam_href(cam_href), .cam_gray(cam_pixel_data),
+@@ -48,17 +56,23 @@ module cubeocc_top (
+         .roi_br_x(roi_br_x), .roi_br_y(roi_br_y), .roi_bl_x(roi_bl_x), .roi_bl_y(roi_bl_y),
+         .grid_pixel_valid(grid_pixel_valid), .grid_pixel_gray(grid_pixel_gray),
+         .grid_col(grid_col), .grid_row(grid_row), .grid_cell(grid_cell),
+-        .grid_pixel_x(grid_pixel_x), .grid_pixel_y(grid_pixel_y), .grid_frame_done(grid_frame_done)
++        .grid_pixel_x(grid_pixel_x), .grid_pixel_y(grid_pixel_y), .grid_frame_done(grid_frame_done),
++        .guard_frame_checked(guard_frame_checked), .guard_start_learned(guard_start_learned),
++        .guard_data_valid(guard_data_valid), .guard_frame_discarded(guard_frame_discarded),
++        .guard_end_detected(guard_end_detected)
+     );
+ 
+-    dynamic_threshold_sampler u_sampler (
++    linear_rule_sampler u_sampler (
+         .clk(pclk), .rst_n(rst_n),
+         .grid_pixel_valid(grid_pixel_valid), .grid_pixel_gray(grid_pixel_gray),
+         .grid_cell(grid_cell), .grid_col(grid_col), .grid_row(grid_row),
+         .grid_pixel_x(grid_pixel_x), .grid_pixel_y(grid_pixel_y), .grid_frame_done(grid_frame_done),
+         .roi_valid(roi_valid),
++        .guard_frame_checked(guard_frame_checked), .guard_start(guard_start_learned),
++        .guard_data_valid(guard_data_valid), .guard_end(guard_end_detected),
++        .guard_discarded(guard_frame_discarded),
+         .m_axis_tvalid(symbols_valid), .m_axis_tready(sampler_tready),
+-        .m_axis_tdata(symbols_data), .m_axis_tlast(sampler_tlast)
++        .m_axis_tdata(symbols_data), .m_axis_tlast(sampler_tlast), .m_axis_tuser(symbols_kind)
+     );
+ 
+     assign sampler_tready = 1'b1;
+diff --git a/tb/cubeocc_top_image_tb.sv b/tb/cubeocc_top_image_tb.sv
+index 50a63c1..fb38712 100644
+--- a/tb/cubeocc_top_image_tb.sv
++++ b/tb/cubeocc_top_image_tb.sv
+@@ -20,6 +20,7 @@ module cubeocc_top_image_tb;
+     logic [9:0] roi_br_x, roi_br_y, roi_bl_x, roi_bl_y;
+     logic        symbols_valid;
+     logic [63:0] symbols_data;
++    logic [2:0]  symbols_kind;
+ 
+     logic [7:0] frame_mem [0:PIXELS-1];
+ 
+@@ -36,7 +37,7 @@ module cubeocc_top_image_tb;
+         .roi_x(roi_x), .roi_y(roi_y), .roi_width(roi_width), .roi_height(roi_height),
+         .roi_tl_x(roi_tl_x), .roi_tl_y(roi_tl_y), .roi_tr_x(roi_tr_x), .roi_tr_y(roi_tr_y),
+         .roi_br_x(roi_br_x), .roi_br_y(roi_br_y), .roi_bl_x(roi_bl_x), .roi_bl_y(roi_bl_y),
+-        .symbols_valid(symbols_valid), .symbols_data(symbols_data)
++        .symbols_valid(symbols_valid), .symbols_data(symbols_data), .symbols_kind(symbols_kind)
+     );
+ 
+     // Hierarchical, simulation-only taps. cubeocc_top does not forward these
+@@ -115,13 +116,14 @@ module cubeocc_top_image_tb;
+                 @(posedge symbols_valid); #1;
+                 // Guard pulses/levels are registered on the same grid_frame_done
+                 // edge as symbols_valid, so they are stable here.
+-                $fwrite(symbols_file, "%0d,%0d,%0d,%b,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d\n",
++                $fwrite(symbols_file, "%0d,%0d,%0d,%b,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d\n",
+                     frame_index, sampler_state_tap, dynamic_thresh_tap, symbols_data,
+                     state_used, thresh_used,
+                     g_transfer_active_tap, g_start_learned_tap, g_data_valid_tap,
+                     g_discarded_tap, g_end_detected_tap, g_ignored_tap,
+                     g_discard_reason_tap, g_learned_white_tap, g_white_thresh_tap,
+-                    g_tl_tap, g_tr_tap, g_bl_tap, g_br_tap);
++                    g_tl_tap, g_tr_tap, g_bl_tap, g_br_tap,
++                    symbols_kind);
+                 emitted_index = emitted_index + 1;
+             end
+         end
+@@ -140,7 +142,7 @@ module cubeocc_top_image_tb;
+         //   (state 0=IDLE, 1=LEARNING, 2=PROCESSING; the learning frame already shows 2).
+         // state_used / thresh_used: values the sampler really classified this frame with.
+         // g_*: grid_corner_frame_guard outputs for the same frame.
+-        $fwrite(symbols_file, "frame,sampler_state,dynamic_thresh,symbols_data_binary,state_used,thresh_used,g_transfer_active,g_start_learned,g_data_valid,g_discarded,g_end_detected,g_ignored,g_discard_reason,g_learned_white,g_white_threshold,g_tl,g_tr,g_bl,g_br\n");
++        $fwrite(symbols_file, "frame,sampler_state,dynamic_thresh,symbols_data_binary,state_used,thresh_used,g_transfer_active,g_start_learned,g_data_valid,g_discarded,g_end_detected,g_ignored,g_discard_reason,g_learned_white,g_white_threshold,g_tl,g_tr,g_bl,g_br,symbols_kind\n");
+ 
+         reset_pipeline(); frame_index = 0; emitted_index = 0;
+         while (!$feof(list_file)) begin

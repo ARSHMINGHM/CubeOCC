@@ -1,0 +1,642 @@
+commit c91efc5063a0713933e27e05836e227bc736f850
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Sun Sep 20 12:21:18 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Sun Sep 20 12:21:18 2026 +0330
+
+    Implement dynamic threshold sampler with ROI-gated learning and visual review tooling
+    
+    - Added dynamic_threshold_sampler.sv: Learns threshold from the 4 corner cells (0, 7, 56, 63) during the first valid START frame, freezes it, and reuses it for subsequent DATA frames.
+    - Gated the FSM (IDLE -> LEARNING -> PROCESSING) and both accumulation paths (corner sum and per-cell sum) on 'roi_valid'. This prevents pre-lock/transient frames from corrupting the calibration reference on real captures. Wired 'roi_valid' from cubeocc_top into the sampler.
+    - Expanded sum_acc to 32-bit to mitigate earlier overflow risks for larger sampling radii.
+    - Added cubeocc_top_image_tb.sv and run_cubeocc_top_image_sim.py to run the full cubeocc_top pipeline against real captured images via XSim.
+    - Added symbols_review.html and serve_symbols_review.py to provide a browser-based visual review workflow (green = classified 1, red = classified 0) with 1/2/3/S labeling, matching the existing ROI and grid review tools.
+
+diff --git a/dataset/run_cubeocc_top_image_sim.py b/dataset/run_cubeocc_top_image_sim.py
+new file mode 100644
+index 0000000..6e76559
+--- /dev/null
++++ b/dataset/run_cubeocc_top_image_sim.py
+@@ -0,0 +1,243 @@
++#!/usr/bin/env python3
++"""Run the full cubeocc_top (ROI + warp + grid + dynamic_threshold_sampler)
++against real captured images and build a visual review manifest.
++
++Mirrors run_roi_warp_grid_rtl_sim.py's frame_list.txt / capture-set-boundary
++convention so it can be pointed at the same camera_gray folders.
++"""
++
++from __future__ import annotations
++
++import argparse
++import csv
++import json
++import os
++import shutil
++import subprocess
++import sys
++from pathlib import Path
++
++from PIL import Image, ImageDraw
++
++
++WIDTH = 160
++HEIGHT = 120
++PIXELS = WIDTH * HEIGHT
++IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff"}
++DEFAULT_INPUT = Path("sim/roi_rtl_all_v11_independent_edges/camera_gray")
++DEFAULT_OUTPUT = Path("sim/cubeocc_top_image_results")
++DEFAULT_VIVADO_BIN = Path(os.environ.get("VIVADO_BIN", "X:/xilinx/Vivado/2019.1/bin"))
++
++CELL_W = WIDTH // 8
++CELL_H = HEIGHT // 8
++
++
++def executable(vivado_bin: Path, name: str) -> Path:
++    for candidate in (vivado_bin / f"{name}.bat", vivado_bin / name):
++        if candidate.is_file():
++            return candidate
++    raise FileNotFoundError(f"Vivado tool not found: {vivado_bin / (name + '.bat')}")
++
++
++def run(command: list[str], cwd: Path) -> None:
++    print("+", subprocess.list2cmdline(command))
++    completed = subprocess.run(command, cwd=cwd, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
++    (cwd / f"{Path(command[0]).stem}.log").write_text(completed.stdout, encoding="utf-8", errors="replace")
++    if completed.returncode:
++        print(completed.stdout, file=sys.stderr)
++        raise RuntimeError(f"command failed ({completed.returncode}): {command[0]}")
++
++
++def prepare_output(output: Path) -> None:
++    if output.exists():
++        if not (output / "results.json").is_file():
++            raise ValueError(f"refusing to clear unknown folder: {output}")
++        shutil.rmtree(output)
++    output.mkdir(parents=True)
++
++
++def images_in(input_dir: Path) -> list[Path]:
++    return sorted(p for p in input_dir.rglob("*") if p.is_file() and p.suffix.lower() in IMAGE_SUFFIXES)
++
++
++def write_mem(image: Image.Image, path: Path) -> None:
++    path.parent.mkdir(parents=True, exist_ok=True)
++    path.write_text("".join(f"{v:02x}\n" for v in image.get_flattened_data()), encoding="ascii")
++
++
++def read_csv(path: Path) -> list[dict[str, str]]:
++    with path.open(newline="", encoding="ascii") as handle:
++        return list(csv.DictReader(handle))
++
++
++def main() -> int:
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--input-dir", type=Path, default=DEFAULT_INPUT)
++    parser.add_argument("--out", type=Path, default=DEFAULT_OUTPUT)
++    parser.add_argument("--limit", type=int, default=0, help="Optional frame limit; zero means all frames.")
++    parser.add_argument("--capture-set", action="append", default=[],
++                         help="Only run a named capture-set folder; repeat for multiple sets.")
++    parser.add_argument("--vivado-bin", type=Path, default=DEFAULT_VIVADO_BIN)
++    args = parser.parse_args()
++
++    root = Path(__file__).resolve().parents[1]
++    input_dir = args.input_dir.resolve()
++    output = args.out.resolve()
++    try:
++        if not input_dir.is_dir():
++            raise ValueError(f"input folder does not exist: {input_dir}")
++        source_paths = images_in(input_dir)
++        if args.capture_set:
++            selected = set(args.capture_set)
++            source_paths = [p for p in source_paths if p.relative_to(input_dir).parts[0] in selected]
++        if args.limit > 0:
++            source_paths = source_paths[: args.limit]
++        if not source_paths:
++            raise ValueError(f"no camera images found in {input_dir}")
++        prepare_output(output)
++
++        mem_dir = output / "mem"
++        frame_list: list[str] = []
++        sources: list[dict[str, object]] = []
++        previous_set = ""
++        for index, source_path in enumerate(source_paths):
++            relative = source_path.relative_to(input_dir)
++            capture_set = relative.parts[0] if len(relative.parts) > 1 else "root"
++            if previous_set and capture_set != previous_set:
++                frame_list.append("---")
++            previous_set = capture_set
++            mem_path = mem_dir / relative.with_suffix(".mem")
++            with Image.open(source_path) as source:
++                gray = source.convert("L")
++                if gray.size != (WIDTH, HEIGHT):
++                    raise ValueError(f"expected 160x120 camera raster, got {gray.size}: {source_path}")
++                write_mem(gray, mem_path)
++            frame_list.append(mem_path.resolve().as_posix())
++            sources.append({
++                "frame": index,
++                "relative_path": relative.as_posix(),
++                "capture_set": capture_set,
++                "source_path": str(source_path),
++            })
++
++        build = output / "xsim_build"
++        build.mkdir()
++        (build / "frame_list.txt").write_text("\n".join(frame_list) + "\n", encoding="ascii")
++        run([
++            str(executable(args.vivado_bin, "xvlog")), "-sv",
++            str(root / "rtl" / "roi_start_detector.sv"),
++            str(root / "rtl" / "projective_warp_160x120.sv"),
++            str(root / "rtl" / "grayscale_grid_8x8.sv"),
++            str(root / "rtl" / "roi_warp_grid_pipeline.sv"),
++            str(root / "rtl" / "dynamic_threshold_sampler.sv"),
++            str(root / "rtl" / "cubeocc_top.sv"),
++            str(root / "tb" / "cubeocc_top_image_tb.sv"),
++        ], build)
++        run([str(executable(args.vivado_bin, "xelab")), "cubeocc_top_image_tb", "-s", "cubeocc_top_image_tb"], build)
++        run([str(executable(args.vivado_bin, "xsim")), "-runall", "cubeocc_top_image_tb"], build)
++
++        frame_rows = read_csv(build / "pipeline_frames.csv")
++        symbol_rows = read_csv(build / "symbols_results.csv")
++        symbols_by_frame = {int(row["frame"]): row for row in symbol_rows}
++        if len(frame_rows) != len(sources):
++            raise RuntimeError(f"XSim emitted {len(frame_rows)} frame rows; expected {len(sources)}")
++
++        camera_dir = output / "camera_gray"
++        camera_dir.mkdir()
++        warped_file = (build / "warped_pixels.hex").open(encoding="ascii")
++        records: list[dict[str, object]] = []
++        rejected: list[dict[str, object]] = []
++        for source, frame_row in zip(sources, frame_rows):
++            roi_valid = frame_row["roi_valid"] == "1"
++            base = {
++                **source,
++                "roi_valid": roi_valid,
++                "tracking_active": frame_row["tracking_active"] == "1",
++                "roi_box": {
++                    "x": int(frame_row["roi_x"]), "y": int(frame_row["roi_y"]),
++                    "width": int(frame_row["roi_width"]), "height": int(frame_row["roi_height"]),
++                } if roi_valid else None,
++            }
++            if not roi_valid:
++                rejected.append(base)
++                continue
++            symbol_row = symbols_by_frame.get(int(source["frame"]))
++            if symbol_row is None:
++                raise RuntimeError(f"no symbol result for valid-ROI frame {source['relative_path']}")
++            values = []
++            for _ in range(PIXELS):
++                pixel_line = warped_file.readline()
++                if not pixel_line:
++                    raise RuntimeError(f"RTL warped stream ended early at {source['relative_path']}")
++                values.append(int(pixel_line.strip(), 16))
++            warped = Image.new("L", (WIDTH, HEIGHT)); warped.putdata(values)
++            camera_gray_path = camera_dir / Path(str(source["relative_path"])).with_suffix(".png")
++            camera_gray_path.parent.mkdir(parents=True, exist_ok=True)
++            warped.save(camera_gray_path)
++
++            bits = symbol_row["symbols_data_binary"].zfill(64)  # MSB..LSB, bit i = cell i
++            records.append({
++                **base,
++                "camera_gray_path": camera_gray_path.relative_to(output).as_posix(),
++                "sampler_state": int(symbol_row["sampler_state"]),
++                "dynamic_thresh": int(symbol_row["dynamic_thresh"]),
++                "symbols_bits": bits,
++            })
++        if warped_file.readline():
++            raise RuntimeError("RTL emitted more warped pixels than expected")
++        warped_file.close()
++
++        if not records:
++            raise RuntimeError("no valid-ROI frames were produced — check ROI detector lock before debugging the sampler")
++
++        # One quick-look preview (same spirit as run_roi_warp_grid_rtl_sim.py's
++        # grid_preview.png) — the real per-frame review happens in the browser
++        # tool (serve_symbols_review.py), which draws the overlay live from
++        # results.json so it can be zoomed and labeled.
++        preview_record = max(
++            records,
++            key=lambda r: sum(1 for b in r["symbols_bits"] if b == "1"),
++        )
++        with Image.open(output / str(preview_record["camera_gray_path"])) as src:
++            preview = src.convert("RGB").resize((WIDTH * 4, HEIGHT * 4), Image.Resampling.NEAREST)
++        draw = ImageDraw.Draw(preview)
++        bits = preview_record["symbols_bits"]
++        for cell in range(64):
++            r, c = cell // 8, cell % 8
++            bit = bits[63 - cell]  # %b prints MSB..LSB, so bit[cell] is at index (63-cell)
++            left, top = c * CELL_W * 4, r * CELL_H * 4
++            right, bottom = left + CELL_W * 4 - 1, top + CELL_H * 4 - 1
++            color = (60, 220, 90) if bit == "1" else (220, 60, 70)
++            draw.rectangle((left, top, right, bottom), outline=color, width=2)
++            draw.text((left + 4, top + 2), bit, fill=color)
++        preview.save(output / "symbols_preview.png")
++
++        manifest = {
++            "format": "cubeocc-top-image-tb-v1",
++            "input_dir": str(input_dir),
++            "source_frame_count": len(sources),
++            "valid_roi_frame_count": len(records),
++            "rejected_frame_count": len(rejected),
++            "rtl": [
++                "rtl/roi_start_detector.sv", "rtl/projective_warp_160x120.sv",
++                "rtl/grayscale_grid_8x8.sv", "rtl/roi_warp_grid_pipeline.sv",
++                "rtl/dynamic_threshold_sampler.sv", "rtl/cubeocc_top.sv",
++            ],
++            "testbench": "tb/cubeocc_top_image_tb.sv",
++            "simulator": "XSim / Vivado 2019.1",
++            "note": "sampler_state on the frame where dynamic_thresh was learned is 1 (LEARNING); later frames in the same reset-block show 2 (PROCESSING) with that frozen threshold.",
++            "rejected_frames": rejected,
++            "frames": records,
++        }
++        (output / "results.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
++        print(f"Wrote {len(records)} classified frame(s), {len(rejected)} rejected: {output / 'results.json'}")
++        print(f"Quick-look preview: {output / 'symbols_preview.png'}")
++        print("For per-frame review, run: python dataset/serve_symbols_review.py")
++        return 0
++    except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
++        print(f"ERROR: {exc}", file=sys.stderr)
++        return 2
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+\ No newline at end of file
+diff --git a/dataset/serve_symbols_review.py b/dataset/serve_symbols_review.py
+new file mode 100644
+index 0000000..1f4f9d7
+--- /dev/null
++++ b/dataset/serve_symbols_review.py
+@@ -0,0 +1,28 @@
++#!/usr/bin/env python3
++"""Serve the CubeOCC symbol classification review page."""
++
++import argparse
++import webbrowser
++from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
++from pathlib import Path
++
++
++ROOT = Path(__file__).resolve().parents[1]
++
++
++def main() -> int:
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--port", type=int, default=8768)
++    args = parser.parse_args()
++    url = f"http://127.0.0.1:{args.port}/dataset/symbols_review.html"
++    handler = lambda *items, **kwargs: SimpleHTTPRequestHandler(*items, directory=str(ROOT), **kwargs)
++    with ThreadingHTTPServer(("127.0.0.1", args.port), handler) as server:
++        print(f"CubeOCC symbol classification review: {url}")
++        print("Keep this terminal open. Press Ctrl+C when finished.")
++        webbrowser.open(url)
++        server.serve_forever()
++    return 0
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+\ No newline at end of file
+diff --git a/dataset/symbols_review.html b/dataset/symbols_review.html
+new file mode 100644
+index 0000000..4f8de2d
+--- /dev/null
++++ b/dataset/symbols_review.html
+@@ -0,0 +1,96 @@
++<!doctype html>
++<html lang="en">
++<head>
++  <meta charset="utf-8">
++  <meta name="viewport" content="width=device-width,initial-scale=1">
++  <title>CubeOCC Symbol Classification Review</title>
++  <style>
++    :root { color-scheme: dark; font: 15px Segoe UI, sans-serif; background:#101317; color:#edf1f5; }
++    * { box-sizing:border-box; } body { margin:0; } header { padding:14px 20px; border-bottom:1px solid #38414b; display:flex; gap:12px; align-items:center; }
++    button { padding:10px 14px; border:1px solid #59636e; background:#252b32; color:inherit; cursor:pointer; }
++    button:disabled { opacity:.45; } main { display:grid; grid-template-columns:minmax(0,1fr) 340px; min-height:calc(100vh - 64px); }
++    .viewer { overflow:auto; display:grid; place-items:center; background:#080a0d; padding:20px; }
++    canvas { image-rendering:pixelated; max-width:none; box-shadow:0 0 0 1px #39424c; }
++    aside { padding:18px; border-left:1px solid #38414b; overflow:auto; } .panel { margin-bottom:14px; padding:12px; background:#1a1f25; border:1px solid #343d47; }
++    .grades { display:grid; gap:8px; } .true { border-color:#25b76b; } .mid { border-color:#e0a126; } .false { border-color:#e34e55; }
++    .status { white-space:pre-wrap; line-height:1.5; } kbd { padding:2px 6px; border:1px solid #65717e; background:#0e1115; }
++    input[type=range] { width:100%; }
++  </style>
++</head>
++<body>
++  <header><button id="choose">Open cubeocc_top_image results folder</button><strong>CubeOCC Symbol Classification Review</strong><span id="top-status"></span></header>
++  <main>
++    <section class="viewer"><canvas id="frame"></canvas></section>
++    <aside>
++      <div class="panel"><label>Zoom <span id="zoom-value">4x</span></label><input id="zoom" type="range" min="1" max="7" value="4"></div>
++      <div class="panel status" id="status">Choose the folder written by run_cubeocc_top_image_sim.py (it contains results.json).</div>
++      <div class="panel grades">
++        <button id="true" class="true" disabled>Symbols correct <kbd>1</kbd></button>
++        <button id="mid" class="mid" disabled>Mostly correct <kbd>2</kbd></button>
++        <button id="false" class="false" disabled>Wrong <kbd>3</kbd></button>
++        <button id="skip" disabled>Skip <kbd>S</kbd></button>
++      </div>
++      <div class="panel status" id="notice">Green outline = classified 1 (bright). Red outline = classified 0 (dark). Compare against what the sender actually displayed for that frame. Labels save to symbols_review/symbols_review.json.</div>
++    </aside>
++  </main>
++  <script>
++    const canvas=document.getElementById('frame'),ctx=canvas.getContext('2d'),zoom=document.getElementById('zoom');
++    const actions=['true','mid','false','skip'].map(id=>document.getElementById(id));
++    let root,output,report,records=[],index=0,labels={},image,saveTimer,saveDirty=false,cache=new Map();
++    const CELL_W=20,CELL_H=15;
++    function enable(v){actions.forEach(x=>x.disabled=!v)} function current(){return records[index]}
++    async function getFile(path){let d=root,p=path.split('/');for(const n of p.slice(0,-1))d=await d.getDirectoryHandle(n);return d.getFileHandle(p.at(-1))}
++    async function write(name,text){const h=await output.getFileHandle(name,{create:true}),w=await h.createWritable();await w.write(text);await w.close()}
++    // symbols_data_binary is printed MSB..LSB (%b of a 64-bit vector), and
++    // bit[cell] was assigned directly from grid_cell in the RTL, so the
++    // character for cell N sits at string index (63 - N).
++    function bitAt(bits,cell){return bits.charAt(63-cell)}
++    function draw(){
++      const r=current(); if(!r||!image) return;
++      const z=+zoom.value; canvas.width=image.width*z; canvas.height=image.height*z;
++      ctx.imageSmoothingEnabled=false; ctx.drawImage(image,0,0,canvas.width,canvas.height);
++      ctx.lineWidth=Math.max(1,z/2); ctx.font=`${Math.max(10,8*z)}px Segoe UI`;
++      for(let cell=0;cell<64;cell++){
++        const row=Math.floor(cell/8), col=cell%8;
++        const bit=bitAt(r.symbols_bits,cell);
++        const left=col*CELL_W*z, top=row*CELL_H*z, w=CELL_W*z, h=CELL_H*z;
++        ctx.strokeStyle = bit==='1' ? '#3cdc5a' : '#e0424a';
++        ctx.strokeRect(left,top,w,h);
++        ctx.fillStyle = ctx.strokeStyle;
++        ctx.fillText(bit,left+4,top+8*z);
++      }
++    }
++    async function bitmap(r){if(!cache.has(r.camera_gray_path))cache.set(r.camera_gray_path,(async()=>createImageBitmap(await(await getFile(r.camera_gray_path)).getFile()))());return cache.get(r.camera_gray_path)}
++    async function load(){
++      const r=current();
++      if(!r){document.getElementById('status').textContent=`Finished. ${Object.keys(labels).length} frames labeled.`;enable(false);flush();return}
++      document.getElementById('status').textContent=`${index+1}/${records.length}\n${r.relative_path}\ncapture set: ${r.capture_set}\nsampler_state: ${r.sampler_state} (1=threshold learned on this frame, 2=using frozen threshold)\ndynamic_thresh: ${r.dynamic_thresh}\nroi box: ${r.roi_box ? JSON.stringify(r.roi_box) : 'n/a'}`;
++      image=await bitmap(r); draw();
++      records.slice(index+1,index+6).forEach(x=>bitmap(x).catch(()=>{}));
++    }
++    function manifest(){const counts={true:0,mid:0,false:0};Object.values(labels).forEach(v=>counts[v.grade]++);return{format:'cubeocc-symbols-review-v1',source:'results.json',summary:{labeled_count:Object.keys(labels).length,...counts},frames:labels}}
++    async function flush(){if(!saveDirty||!output)return;saveDirty=false;await write('symbols_review.json',JSON.stringify(manifest(),null,2)+'\n')}
++    function grade(value){const r=current();if(!r)return;labels[r.relative_path]={grade:value,capture_set:r.capture_set,symbols_bits:r.symbols_bits,dynamic_thresh:r.dynamic_thresh,sampler_state:r.sampler_state};saveDirty=true;clearTimeout(saveTimer);saveTimer=setTimeout(flush,300);index++;load()}
++    async function choose(){
++      try{
++        root=await window.showDirectoryPicker({mode:'readwrite'});
++        report=JSON.parse(await(await getFile('results.json')).getFile().then(f=>f.text()));
++        if(report.format!=='cubeocc-top-image-tb-v1')throw Error('This is not a cubeocc_top_image_tb result folder.');
++        await root.removeEntry('symbols_review',{recursive:true}).catch(()=>{});
++        output=await root.getDirectoryHandle('symbols_review',{create:true});
++        records=report.frames; index=0; labels={}; cache.clear(); enable(true);
++        document.getElementById('top-status').textContent=`${records.length} frames`;
++        load();
++      }catch(e){document.getElementById('notice').textContent=e.message}
++    }
++    document.getElementById('choose').onclick=choose;
++    zoom.oninput=()=>{document.getElementById('zoom-value').textContent=zoom.value+'x';draw()};
++    document.getElementById('true').onclick=()=>grade('true');
++    document.getElementById('mid').onclick=()=>grade('mid');
++    document.getElementById('false').onclick=()=>grade('false');
++    document.getElementById('skip').onclick=()=>{index++;load()};
++    window.addEventListener('keydown',e=>{if(e.repeat||!root)return;if(e.key==='1')grade('true');if(e.key==='2')grade('mid');if(e.key==='3')grade('false');if(e.key.toLowerCase()==='s'){index++;load()}});
++    window.addEventListener('pagehide',flush);
++  </script>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/rtl/cubeocc_top.sv b/rtl/cubeocc_top.sv
+index 80bfbf1..b44b881 100644
+--- a/rtl/cubeocc_top.sv
++++ b/rtl/cubeocc_top.sv
+@@ -50,15 +50,17 @@ module cubeocc_top (
+         .grid_col(grid_col), .grid_row(grid_row), .grid_cell(grid_cell),
+         .grid_pixel_x(grid_pixel_x), .grid_pixel_y(grid_pixel_y), .grid_frame_done(grid_frame_done)
+     );
++
+     dynamic_threshold_sampler u_sampler (
+         .clk(pclk), .rst_n(rst_n),
+         .grid_pixel_valid(grid_pixel_valid), .grid_pixel_gray(grid_pixel_gray),
+         .grid_cell(grid_cell), .grid_col(grid_col), .grid_row(grid_row),
+         .grid_pixel_x(grid_pixel_x), .grid_pixel_y(grid_pixel_y), .grid_frame_done(grid_frame_done),
++        .roi_valid(roi_valid),
+         .m_axis_tvalid(symbols_valid), .m_axis_tready(sampler_tready),
+         .m_axis_tdata(symbols_data), .m_axis_tlast(sampler_tlast)
+     );
+ 
+-    assign sampler_tready = 1'b1; 
++    assign sampler_tready = 1'b1;
+ 
+ endmodule
+\ No newline at end of file
+diff --git a/rtl/dynamic_threshold_sampler.sv b/rtl/dynamic_threshold_sampler.sv
+index 81a0031..8ed9f80 100644
+--- a/rtl/dynamic_threshold_sampler.sv
++++ b/rtl/dynamic_threshold_sampler.sv
+@@ -12,11 +12,12 @@ module dynamic_threshold_sampler (
+     input  logic [9:0] grid_pixel_x,
+     input  logic [9:0] grid_pixel_y,
+     input  logic       grid_frame_done,
++    input  logic       roi_valid,          // NEW: gate learning/accumulation on a locked ROI
+ 
+-    output logic       m_axis_tvalid,
+-    input  logic       m_axis_tready,
++    output logic        m_axis_tvalid,
++    input  logic        m_axis_tready,
+     output logic [63:0] m_axis_tdata,
+-    output logic       m_axis_tlast
++    output logic        m_axis_tlast
+ );
+     logic [1:0] state;
+     localparam STATE_IDLE       = 2'd0;
+@@ -29,8 +30,9 @@ module dynamic_threshold_sampler (
+     logic [31:0] corner_count;
+     logic [15:0] dynamic_thresh;
+ 
+-    logic [9:0] col_origin; 
+-    logic [9:0] row_origin; 
++    logic [9:0] col_origin;
++    logic [9:0] row_origin;
++
+     logic [4:0] lx;
+     logic [3:0] ly;
+     logic [4:0] abs_dx;
+@@ -39,7 +41,8 @@ module dynamic_threshold_sampler (
+ 
+     assign col_origin = grid_col * 10'd20;
+     assign row_origin = grid_row * 10'd15;
+-    assign lx = (grid_pixel_x - col_origin) & 5'h1f; 
++    assign lx = (grid_pixel_x - col_origin) & 5'h1f;
++
+     assign ly = (grid_pixel_y - row_origin) & 4'h0f;
+     assign abs_dx = (lx >= 5'd10) ? (lx - 5'd10) : (5'd10 - lx);
+     assign abs_dy = (ly >= 4'd7)  ? (ly - 4'd7)  : (4'd7 - ly);
+@@ -67,17 +70,24 @@ module dynamic_threshold_sampler (
+         end else begin
+             if (valid_out && m_axis_tready) valid_out <= 1'b0;
+ 
+-            if (grid_pixel_valid && state == STATE_IDLE) begin
++            // Only start learning once the ROI tracker has actually locked on.
++            // Without this gate, a pre-lock / transient frame could become the
++            // calibration reference and dynamic_thresh would stay wrong forever
++            // (there is no path back to STATE_LEARNING except a full reset).
++            if (grid_pixel_valid && roi_valid && state == STATE_IDLE) begin
+                 state <= STATE_LEARNING;
+             end
+ 
+-            // LEARNING: Accumulate brightness ONLY for the 4 corner cells
+-            if (grid_pixel_valid && state == STATE_LEARNING && is_corner) begin
++            // LEARNING: Accumulate brightness ONLY for the 4 corner cells,
++            // and only while the ROI is actually valid.
++            if (grid_pixel_valid && roi_valid && state == STATE_LEARNING && is_corner) begin
+                 corner_sum <= corner_sum + grid_pixel_gray;
+                 corner_count <= corner_count + 1;
+             end
+ 
+-            if (grid_pixel_valid && dist_sq <= 25) begin
++            // Per-cell circular-sampling accumulation, gated the same way:
++            // pixel coordinates are meaningless if the ROI isn't locked.
++            if (grid_pixel_valid && roi_valid && dist_sq <= 25) begin
+                 sum_acc[grid_cell] <= sum_acc[grid_cell] + grid_pixel_gray;
+             end
+ 
+diff --git a/tb/cubeocc_top_image_tb.sv b/tb/cubeocc_top_image_tb.sv
+new file mode 100644
+index 0000000..bb68580
+--- /dev/null
++++ b/tb/cubeocc_top_image_tb.sv
+@@ -0,0 +1,121 @@
++`timescale 1ns/1ps
++
++// Same frame_list.txt / mem-streaming convention as
++// roi_warp_grid_pipeline_image_tb.sv, but drives the full cubeocc_top
++// (ROI detector -> projective warp -> 8x8 grid -> dynamic_threshold_sampler)
++// so the classified 64-bit symbol word and the learned threshold can be
++// reviewed against the actual captured images.
++module cubeocc_top_image_tb;
++    localparam int W = 160;
++    localparam int H = 120;
++    localparam int PIXELS = W * H;
++
++    logic pclk = 1'b0, rst_n = 1'b0;
++    logic cam_vsync = 1'b1, cam_href = 1'b0;
++    logic [7:0] cam_gray = 8'd0;
++
++    logic roi_valid, roi_tracking_active;
++    logic [9:0] roi_x, roi_y, roi_width, roi_height;
++    logic [9:0] roi_tl_x, roi_tl_y, roi_tr_x, roi_tr_y;
++    logic [9:0] roi_br_x, roi_br_y, roi_bl_x, roi_bl_y;
++    logic        symbols_valid;
++    logic [63:0] symbols_data;
++
++    logic [7:0] frame_mem [0:PIXELS-1];
++
++    integer i, row, col, frame_index, emitted_index;
++    integer list_file, frame_file, symbols_file, warped_file, parsed;
++    string line, mem_path;
++
++    always #5 pclk = ~pclk;
++
++    cubeocc_top dut (
++        .pclk(pclk), .rst_n(rst_n),
++        .cam_vsync(cam_vsync), .cam_href(cam_href), .cam_pixel_data(cam_gray),
++        .roi_valid(roi_valid), .roi_tracking_active(roi_tracking_active),
++        .roi_x(roi_x), .roi_y(roi_y), .roi_width(roi_width), .roi_height(roi_height),
++        .roi_tl_x(roi_tl_x), .roi_tl_y(roi_tl_y), .roi_tr_x(roi_tr_x), .roi_tr_y(roi_tr_y),
++        .roi_br_x(roi_br_x), .roi_br_y(roi_br_y), .roi_bl_x(roi_bl_x), .roi_bl_y(roi_bl_y),
++        .symbols_valid(symbols_valid), .symbols_data(symbols_data)
++    );
++
++    // Hierarchical, simulation-only taps. cubeocc_top does not forward these
++    // as top-level ports (by design, to keep its interface small), but they
++    // are real ports/signals on the u_pipeline / u_sampler instances, exactly
++    // like the ones roi_warp_grid_pipeline_image_tb.sv already reads.
++    wire        detector_frame_done_tap = dut.u_pipeline.detector_frame_done;
++    wire        warp_vsync_tap          = dut.u_pipeline.warp_vsync;
++    wire        warp_href_tap           = dut.u_pipeline.warp_href;
++    wire [7:0]  warp_gray_tap           = dut.u_pipeline.warp_gray;
++    wire [15:0] dynamic_thresh_tap      = dut.u_sampler.dynamic_thresh;
++    wire [1:0]  sampler_state_tap       = dut.u_sampler.state;
++
++    // Dump the rectified 160x120 warped stream, same convention as
++    // roi_warp_grid_pipeline_image_tb.sv, so frames can be turned back into
++    // PNGs for visual review.
++    always @(posedge pclk) begin
++        if (!warp_vsync_tap && warp_href_tap)
++            $fwrite(warped_file, "%02x\n", warp_gray_tap);
++    end
++
++    task automatic reset_pipeline;
++        begin
++            @(negedge pclk); rst_n = 1'b0; cam_vsync = 1'b1; cam_href = 1'b0; cam_gray = 0;
++            repeat (5) @(posedge pclk);
++            @(negedge pclk); rst_n = 1'b1;
++        end
++    endtask
++
++    task automatic send_frame;
++        begin
++            @(negedge pclk); cam_vsync = 1'b0;
++            for (row = 0; row < H; row = row + 1) begin
++                for (col = 0; col < W; col = col + 1) begin
++                    @(negedge pclk); cam_href = 1'b1; cam_gray = frame_mem[row * W + col];
++                end
++                @(negedge pclk); cam_href = 1'b0; cam_gray = 0;
++            end
++            @(negedge pclk); cam_vsync = 1'b1;
++
++            @(posedge detector_frame_done_tap); #1;
++            $fwrite(frame_file, "%0d,%0d,%0d,%0d,%0d,%0d,%0d\n",
++                frame_index, roi_valid, roi_tracking_active, roi_x, roi_y, roi_width, roi_height);
++
++            if (roi_valid) begin
++                @(posedge symbols_valid); #1;
++                $fwrite(symbols_file, "%0d,%0d,%0d,%b\n",
++                    frame_index, sampler_state_tap, dynamic_thresh_tap, symbols_data);
++                emitted_index = emitted_index + 1;
++            end
++        end
++    endtask
++
++    initial begin
++        list_file    = $fopen("frame_list.txt", "r");
++        frame_file   = $fopen("pipeline_frames.csv", "w");
++        symbols_file = $fopen("symbols_results.csv", "w");
++        warped_file  = $fopen("warped_pixels.hex", "w");
++        if (!list_file || !frame_file || !symbols_file || !warped_file)
++            $fatal(1, "Cannot open cubeocc_top_image_tb output files");
++
++        $fwrite(frame_file, "frame,roi_valid,tracking_active,roi_x,roi_y,roi_width,roi_height\n");
++        // sampler_state: 0=IDLE, 1=LEARNING (this frame calibrated dynamic_thresh), 2=PROCESSING
++        $fwrite(symbols_file, "frame,sampler_state,dynamic_thresh,symbols_data_binary\n");
++
++        reset_pipeline(); frame_index = 0; emitted_index = 0;
++        while (!$feof(list_file)) begin
++            line = ""; void'($fgets(line, list_file)); parsed = $sscanf(line, "%s", mem_path);
++            if (parsed == 1) begin
++                if (mem_path == "---") begin
++                    reset_pipeline();
++                end else begin
++                    $readmemh(mem_path, frame_mem);
++                    send_frame(); frame_index = frame_index + 1;
++                end
++            end
++        end
++        $fclose(list_file); $fclose(frame_file); $fclose(symbols_file); $fclose(warped_file);
++        $display("CUBEOCC TOP IMAGE TB DONE: %0d frames, %0d symbol results emitted", frame_index, emitted_index);
++        $finish;
++    end
++endmodule
+\ No newline at end of file
+diff --git a/tb/cubeocc_top_tb.sv b/tb/cubeocc_top_tb.sv
+index 5775f18..bcb7933 100644
+--- a/tb/cubeocc_top_tb.sv
++++ b/tb/cubeocc_top_tb.sv
+@@ -21,7 +21,11 @@ module cubeocc_top_tb;
+   logic [9:0] roi_x, roi_y, roi_width, roi_height;
+   logic [9:0] roi_tl_x, roi_tl_y, roi_tr_x, roi_tr_y, roi_br_x, roi_br_y, roi_bl_x, roi_bl_y;
+ 
+-  dvp_camera_model cam (
++    dvp_camera_model #(
++    .IMAGE_FILE  ("sim/roi_rtl_step1/mem/MLCAP_001_Baseline_30fps/frame_00.mem"),
++    .IMAGE_WIDTH (160),
++    .IMAGE_HEIGHT(120)
++  ) cam (
+     .clk(clk), .rst_n(rst_n),
+     .reg_wr_en(reg_wr_en), .reg_addr(reg_addr), .reg_wdata(reg_wdata),
+     .reg_rd_en(reg_rd_en), .reg_raddr(reg_raddr), .reg_rdata(reg_rdata),

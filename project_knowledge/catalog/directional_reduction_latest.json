@@ -1,0 +1,408 @@
+[
+  {
+    "path": "directional_reduction_latest/best_pca_predictions.csv",
+    "lines": 40801,
+    "inspection": "full text decoded; structural extraction only",
+    "header": [
+      "set",
+      "key",
+      "gidx",
+      "cell",
+      "y",
+      "exact_polynomial_prediction",
+      "best_pca_prediction"
+    ],
+    "data_rows": 40800
+  },
+  {
+    "path": "directional_reduction_latest/best_reduction_cases.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 1935,
+    "height": 1184,
+    "mode": "RGBA",
+    "pixel_sha256": "0d0c31f1172d72d03463a52d61107a4bb7697abea687002ece595b4919249227"
+  },
+  {
+    "path": "directional_reduction_latest/lda_score_distribution.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 1744,
+    "height": 784,
+    "mode": "RGBA",
+    "pixel_sha256": "3c9fc9daf07de4468a20b0af2d457c74ff57a7780aee54d03c178a34e69fb39d"
+  },
+  {
+    "path": "directional_reduction_latest/paired_best_pca.json",
+    "lines": 19,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "reference_exact_polynomial",
+      "best_pca",
+      "best_pca_components",
+      "reference_wrong_pca_right",
+      "reference_right_pca_wrong",
+      "mcnemar_exact_p_unadjusted",
+      "selection_warning"
+    ],
+    "entries": 7,
+    "content": {
+      "reference_exact_polynomial": {
+        "errors": 293,
+        "cells": 40800,
+        "error_percent": 0.7181372549019608,
+        "host_cv_seconds": 12.142460099887103
+      },
+      "best_pca": {
+        "errors": 253,
+        "cells": 40800,
+        "error_percent": 0.6200980392156863,
+        "host_cv_seconds": 10.245888100005686
+      },
+      "best_pca_components": 30,
+      "reference_wrong_pca_right": 52,
+      "reference_right_pca_wrong": 12,
+      "mcnemar_exact_p_unadjusted": 4.5666107004454105e-07,
+      "selection_warning": "The PCA count was selected on this corpus; confirm it without retuning on an untouched exact-truth capture."
+    }
+  },
+  {
+    "path": "directional_reduction_latest/pca_component_error.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 2062,
+    "height": 792,
+    "mode": "RGBA",
+    "pixel_sha256": "f753ba5a1d76e57145023cd55b66089a56d77fcc3b6e8550c1d8e6a3e4fcafca"
+  },
+  {
+    "path": "directional_reduction_latest/pca_explained_variance.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 2064,
+    "height": 792,
+    "mode": "RGBA",
+    "pixel_sha256": "5e39307787225e62fc319e00430ccb1229e6ba445fd50a6c45f3ffa8bf7f8c99"
+  },
+  {
+    "path": "directional_reduction_latest/pca_lda_cases.csv",
+    "lines": 68,
+    "inspection": "full text decoded; structural extraction only",
+    "header": [
+      "name",
+      "family",
+      "method",
+      "pca_components",
+      "polynomial",
+      "scale_polynomial",
+      "errors",
+      "cells",
+      "error_percent",
+      "host_cv_seconds"
+    ],
+    "data_rows": 67
+  },
+  {
+    "path": "directional_reduction_latest/polynomial_pc1_pc2_density.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 2031,
+    "height": 870,
+    "mode": "RGBA",
+    "pixel_sha256": "fc02200c4dab71cf9fd4e4f6d3277c8b581761f9872ff43dd097a821bdfd5fa0"
+  },
+  {
+    "path": "directional_reduction_latest/raw_pc1_pc2_biplot.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 1744,
+    "height": 1263,
+    "mode": "RGBA",
+    "pixel_sha256": "6e1356aa922bb1b384f07ca1b0d64cc1d19c83436d0f3a7bde9b174fccd147b4"
+  },
+  {
+    "path": "directional_reduction_latest/summary.json",
+    "lines": 264,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "features",
+      "cells",
+      "capture_sets",
+      "ground_truth",
+      "raw_pca_explained_variance_percent",
+      "polynomial_pca_explained_variance_percent",
+      "best_pca_components",
+      "best_pca_cumulative_variance_percent",
+      "paired_best_pca",
+      "best_cases",
+      "warning"
+    ],
+    "entries": 11,
+    "content": {
+      "features": [
+        "center",
+        "nb_n",
+        "nb_se",
+        "nb_s",
+        "nb_sw",
+        "nb_w",
+        "nb_nw"
+      ],
+      "cells": 40800,
+      "capture_sets": 62,
+      "ground_truth": "all-set majority vote",
+      "raw_pca_explained_variance_percent": [
+        31.849691724312528,
+        18.82433539545828,
+        13.377521109921378,
+        11.197254558234567,
+        9.126748198578612,
+        8.36103337333162,
+        7.2634156401630205
+      ],
+      "polynomial_pca_explained_variance_percent": [
+        14.223807478387343,
+        8.211453524451217,
+        6.363581385861185,
+        5.370222134548014,
+        5.066574172819324,
+        4.495597300175478,
+        4.286403020091471,
+        3.8478771496388777,
+        3.669023351839331,
+        3.4492689044681057,
+        3.1850426535557426,
+        2.8501923013084522,
+        2.561869899164476,
+        2.469596672855359,
+        2.288867178747165,
+        2.0907632248560963,
+        1.9617395614808193,
+        1.8690728103547178,
+        1.8209208708169493,
+        1.7448790107735492,
+        1.676187993922607,
+        1.6199231792071282,
+        1.5862187513204733,
+        1.510210942028714,
+        1.4887896417510578,
+        1.3710680537152848,
+        1.2465261685142834,
+        1.1602618291908546,
+        1.1340878282936406,
+        1.1064682813417286,
+        0.982893848769709,
+        0.9360483482242816,
+        0.9152810128310833,
+        0.7589771354821108,
+        0.6803043792133552
+      ],
+      "best_pca_components": 30,
+      "best_pca_cumulative_variance_percent": 95.72649527547946,
+      "paired_best_pca": {
+        "reference_exact_polynomial": {
+          "errors": 293,
+          "cells": 40800,
+          "error_percent": 0.7181372549019608,
+          "host_cv_seconds": 12.142460099887103
+        },
+        "best_pca": {
+          "errors": 253,
+          "cells": 40800,
+          "error_percent": 0.6200980392156863,
+          "host_cv_seconds": 10.245888100005686
+        },
+        "best_pca_components": 30,
+        "reference_wrong_pca_right": 52,
+        "reference_right_pca_wrong": 12,
+        "mcnemar_exact_p_unadjusted": 4.5666107004454105e-07,
+        "selection_warning": "The PCA count was selected on this corpus; confirm it without retuning on an untouched exact-truth capture."
+      },
+      "best_cases": [
+        {
+          "name": "Degree 2 (35) -> PCA30 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 30,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 253,
+          "cells": 40800,
+          "error_percent": 0.6200980392156863,
+          "host_cv_seconds": 47.1668956996873
+        },
+        {
+          "name": "Degree 2 (35) -> PCA33 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 33,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 254,
+          "cells": 40800,
+          "error_percent": 0.6225490196078431,
+          "host_cv_seconds": 42.83275289973244
+        },
+        {
+          "name": "Degree 2 (35) -> PCA32 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 32,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 254,
+          "cells": 40800,
+          "error_percent": 0.6225490196078431,
+          "host_cv_seconds": 44.91601289995015
+        },
+        {
+          "name": "Degree 2 (35) -> PCA31 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 31,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 254,
+          "cells": 40800,
+          "error_percent": 0.6225490196078431,
+          "host_cv_seconds": 50.26608390035108
+        },
+        {
+          "name": "Degree 2 (35) -> PCA29 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 29,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 261,
+          "cells": 40800,
+          "error_percent": 0.6397058823529411,
+          "host_cv_seconds": 49.96794930007309
+        },
+        {
+          "name": "Degree 2 (35) -> PCA28 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 28,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 262,
+          "cells": 40800,
+          "error_percent": 0.6421568627450981,
+          "host_cv_seconds": 43.39383229985833
+        },
+        {
+          "name": "Degree 2 (35) -> PCA34 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 34,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 265,
+          "cells": 40800,
+          "error_percent": 0.6495098039215687,
+          "host_cv_seconds": 35.81376009993255
+        },
+        {
+          "name": "Degree 2 (35) -> PCA27 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 27,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 278,
+          "cells": 40800,
+          "error_percent": 0.6813725490196079,
+          "host_cv_seconds": 46.71121080033481
+        },
+        {
+          "name": "Degree 2 (35) -> PCA26 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 26,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 288,
+          "cells": 40800,
+          "error_percent": 0.7058823529411765,
+          "host_cv_seconds": 50.102789000142366
+        },
+        {
+          "name": "Degree 2 current pipeline -> SVM",
+          "family": "poly_svm_exact",
+          "method": "svm",
+          "pca_components": 0,
+          "polynomial": true,
+          "scale_polynomial": false,
+          "errors": 293,
+          "cells": 40800,
+          "error_percent": 0.7181372549019608,
+          "host_cv_seconds": 52.57275759987533
+        },
+        {
+          "name": "Degree 2 (35) -> PCA35 -> SVM",
+          "family": "poly_pca_svm",
+          "method": "svm",
+          "pca_components": 35,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 294,
+          "cells": 40800,
+          "error_percent": 0.7205882352941176,
+          "host_cv_seconds": 31.571642800234258
+        },
+        {
+          "name": "Degree 2 standardized (35) -> SVM",
+          "family": "poly_svm",
+          "method": "svm",
+          "pca_components": 0,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 294,
+          "cells": 40800,
+          "error_percent": 0.7205882352941176,
+          "host_cv_seconds": 41.2526802001521
+        },
+        {
+          "name": "Degree 2 (35) -> PCA31 -> LDA",
+          "family": "poly_pca_lda",
+          "method": "lda",
+          "pca_components": 31,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 299,
+          "cells": 40800,
+          "error_percent": 0.7328431372549019,
+          "host_cv_seconds": 27.91363490000367
+        },
+        {
+          "name": "Degree 2 (35) -> PCA32 -> LDA",
+          "family": "poly_pca_lda",
+          "method": "lda",
+          "pca_components": 32,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 300,
+          "cells": 40800,
+          "error_percent": 0.7352941176470589,
+          "host_cv_seconds": 28.51567060034722
+        },
+        {
+          "name": "Degree 2 (35) -> PCA34 -> LDA",
+          "family": "poly_pca_lda",
+          "method": "lda",
+          "pca_components": 34,
+          "polynomial": true,
+          "scale_polynomial": true,
+          "errors": 303,
+          "cells": 40800,
+          "error_percent": 0.7426470588235294,
+          "host_cv_seconds": 24.701826800126582
+        }
+      ],
+      "warning": "Visual transforms use all data only for plotting. Every reported error fits scaling, PCA, and LDA inside each LOCO training fold."
+    }
+  }
+]

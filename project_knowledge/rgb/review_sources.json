@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "git_head": "f3d20ac",
+  "scope": "Relevant RGB decisions and source interfaces; image mode/dimensions counted; not a semantic or visual review of all files/images",
+  "dataset": {
+    "capture_sets": 60,
+    "images": 360,
+    "images_per_set": 6,
+    "RGB_label_sidecars_found": 0
+  },
+  "sources": {
+    "CubeOCC_Obsidian_Vault/01_CONFIRMED_REQUIREMENTS.md": "d9c6d2a6789b1adea349825c7fd702806360b0f5c0f147ed07dc6f65d46d48c3",
+    "CubeOCC_Obsidian_Vault/03_FRAME_AND_LINK_PROTOCOL.md": "5f600b6fb74304f427dafc46c64c3ff5069e2d071595271780d21785f5cdcf14",
+    "CubeOCC_Obsidian_Vault/05_V1_STREAMING_PIPELINE.md": "c6880886d87b9b1443b48a8c7fa354fc0087d4e7cd3f4bbebfa90c7622613663",
+    "CubeOCC_Obsidian_Vault/09_IMAGE_PROCESSING_EXPERIMENTS.md": "26615013e39e52063212df939ce87b67e0d1972093e24342a6aa502f843df07e",
+    "CubeOCC_Obsidian_Vault/12_DECISION_LOG.md": "93def02378c773dcf503d29654ffe2838f3c6470edf4908d92eeecc30417b823",
+    "CubeOCC_Obsidian_Vault/16_VERSION_ROADMAP.md": "d1a79831eff1e518a1d68de5d5c2cbf84ed17ddb6802d0db0d06e46bf4683d19",
+    "CubeOCC_Obsidian_Vault/17_V2_IMAGE_PROCESSING_ANSWERS_FOR_MOHSEN.md": "d7d24c570df78515f7bc711ef0a609820698fbca14557c992e796bd1c2a2c62f",
+    "dataset/prepare_monitor_capture.py": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+    "dataset/extract_frames_rgb.py": "774fbecf54ecc49505d20417e0e579e41d613a8d1133266549fe60e2be488b11",
+    "camera_sim/image_to_mem.py": "3858289418c6b471abb03dc0b3148af6bd3de36be8fc4aa1c580c156a3d7b4bb",
+    "camera_sim/dvp_camera_model.sv": "d498da1d0d739dad1690638692411846243fa9699a5053c6ab8383f64b21e678",
+    "rtl/roi_warp_grid_pipeline.sv": "0502f6f59d0d5328d4e3e15a039cdeaa2f0b916b8673bd2381fb3d11b9ace56d",
+    "rtl/grayscale_grid_8x8.sv": "8b6044eb635aff89ab5b7b2c7f251a8343afa4aee1e3d06895637929fe6728c9",
+    "rtl/cubeocc_uart_frame_streamer.sv": "154b1c56cf9a3da2cf1131ae388e1e246aa1f44685eb5caddae596ed994f4218",
+    "sender/cubeocc_frame_mapper.py": "17d577724fe847fe6399b72a309471fc20d4c4052687e6601fccd4a7f9c9108b"
+  }
+}

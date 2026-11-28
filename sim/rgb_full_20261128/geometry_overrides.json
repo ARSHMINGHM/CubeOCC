@@ -1,0 +1,738 @@
+{
+  "MLCAP_008_Angle15_30fps_rgb/frame_05.jpg": {
+    "quad": [
+      [
+        241.4653368813926,
+        50.578616890202056
+      ],
+      [
+        813.5711767593555,
+        39.5457837554619
+      ],
+      [
+        798.5183455583978,
+        662.686729259896
+      ],
+      [
+        234.84105042476835,
+        613.5277352625335
+      ]
+    ],
+    "threshold": 180,
+    "method": "three_white_corner_squares_inferred_BR",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_012_BrightRoom_30fps_rgb/frame_00.jpg": {
+    "quad": [
+      [
+        260.0,
+        28.0
+      ],
+      [
+        842.0,
+        40.0
+      ],
+      [
+        833.0,
+        621.0
+      ],
+      [
+        249.0,
+        612.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_012_BrightRoom_30fps_rgb/frame_03.jpg": {
+    "quad": [
+      [
+        150.0,
+        15.0
+      ],
+      [
+        498.0,
+        23.0
+      ],
+      [
+        491.0,
+        372.0
+      ],
+      [
+        142.0,
+        366.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_012_BrightRoom_30fps_rgb/frame_04.jpg": {
+    "quad": [
+      [
+        258.0,
+        22.0
+      ],
+      [
+        838.0,
+        35.0
+      ],
+      [
+        826.0,
+        614.0
+      ],
+      [
+        245.0,
+        603.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_020_StrongReflection_30fps_rgb/frame_05.jpg": {
+    "quad": [
+      [
+        236.3854603222873,
+        34.79515353055758
+      ],
+      [
+        818.2752073932813,
+        28.200825052529584
+      ],
+      [
+        823.6099999087708,
+        604.7896606182828
+      ],
+      [
+        242.0497233042118,
+        615.0545325052504
+      ]
+    ],
+    "threshold": 180,
+    "method": "three_white_corner_squares_inferred_BR",
+    "note": "Reviewed central glare component excluded only for geometry fitting; original RGB pixels used for warp."
+  },
+  "MLCAP_023_Near_Angle30_rgb/frame_03.jpg": {
+    "quad": [
+      [
+        209.0,
+        81.0
+      ],
+      [
+        918.0,
+        27.0
+      ],
+      [
+        900.0,
+        877.0
+      ],
+      [
+        243.0,
+        741.0
+      ]
+    ],
+    "threshold": 60,
+    "method": "white_support_outer_hull",
+    "note": "Full source inspected; threshold 60 recovers dim TL marker."
+  },
+  "MLCAP_024_Far_Angle15_rgb/frame_00.jpg": {
+    "quad": [
+      [
+        238.0,
+        47.0
+      ],
+      [
+        816.0,
+        37.0
+      ],
+      [
+        807.0,
+        640.0
+      ],
+      [
+        241.0,
+        615.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_024_Far_Angle15_rgb/frame_01.jpg": {
+    "quad": [
+      [
+        238.0,
+        45.0
+      ],
+      [
+        817.0,
+        35.0
+      ],
+      [
+        806.0,
+        638.0
+      ],
+      [
+        243.0,
+        613.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_024_Far_Angle15_rgb/frame_02.jpg": {
+    "quad": [
+      [
+        238.0,
+        44.0
+      ],
+      [
+        817.0,
+        34.0
+      ],
+      [
+        806.0,
+        636.0
+      ],
+      [
+        242.0,
+        611.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_025_Far_Angle30_rgb/frame_00.jpg": {
+    "quad": [
+      [
+        208.0,
+        68.0
+      ],
+      [
+        791.0,
+        51.0
+      ],
+      [
+        779.0,
+        720.0
+      ],
+      [
+        210.0,
+        670.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_025_Far_Angle30_rgb/frame_02.jpg": {
+    "quad": [
+      [
+        210.0,
+        54.0
+      ],
+      [
+        795.0,
+        37.0
+      ],
+      [
+        781.0,
+        707.0
+      ],
+      [
+        212.0,
+        656.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_025_Far_Angle30_rgb/frame_03.jpg": {
+    "quad": [
+      [
+        210.0,
+        51.0
+      ],
+      [
+        795.0,
+        34.0
+      ],
+      [
+        782.0,
+        703.0
+      ],
+      [
+        211.0,
+        653.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_028_Bright_Screen100_rgb/frame_00.jpg": {
+    "quad": [
+      [
+        244.0,
+        32.0
+      ],
+      [
+        844.0,
+        31.0
+      ],
+      [
+        844.0,
+        619.0
+      ],
+      [
+        255.0,
+        631.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_039_Bright_SlightDefocus_rgb/frame_00.jpg": {
+    "quad": [
+      [
+        224.0,
+        34.0
+      ],
+      [
+        820.0,
+        29.0
+      ],
+      [
+        818.0,
+        615.0
+      ],
+      [
+        236.0,
+        621.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_039_Bright_SlightDefocus_rgb/frame_01.jpg": {
+    "quad": [
+      [
+        223.0,
+        37.0
+      ],
+      [
+        820.0,
+        30.0
+      ],
+      [
+        818.0,
+        616.0
+      ],
+      [
+        237.0,
+        622.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_039_Bright_SlightDefocus_rgb/frame_02.jpg": {
+    "quad": [
+      [
+        224.0,
+        33.0
+      ],
+      [
+        821.0,
+        28.0
+      ],
+      [
+        818.0,
+        614.0
+      ],
+      [
+        236.0,
+        619.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_039_Bright_SlightDefocus_rgb/frame_03.jpg": {
+    "quad": [
+      [
+        223.0,
+        29.0
+      ],
+      [
+        820.0,
+        22.0
+      ],
+      [
+        818.0,
+        608.0
+      ],
+      [
+        236.0,
+        614.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_039_Bright_SlightDefocus_rgb/frame_05.jpg": {
+    "quad": [
+      [
+        223.14241663344114,
+        35.169492584007465
+      ],
+      [
+        821.186360051046,
+        29.641669196589692
+      ],
+      [
+        815.3755926812746,
+        614.1257383428933
+      ],
+      [
+        234.76500469984734,
+        621.7788068223582
+      ]
+    ],
+    "threshold": 180,
+    "method": "three_white_corner_squares_inferred_BR",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_043_Bright_MildReflection_rgb/frame_00.jpg": {
+    "quad": [
+      [
+        243.0,
+        37.0
+      ],
+      [
+        831.0,
+        31.0
+      ],
+      [
+        832.0,
+        614.0
+      ],
+      [
+        254.0,
+        619.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_043_Bright_MildReflection_rgb/frame_02.jpg": {
+    "quad": [
+      [
+        243.0,
+        26.0
+      ],
+      [
+        831.0,
+        20.0
+      ],
+      [
+        832.0,
+        603.0
+      ],
+      [
+        255.0,
+        608.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_043_Bright_MildReflection_rgb/frame_03.jpg": {
+    "quad": [
+      [
+        243.0,
+        24.0
+      ],
+      [
+        831.0,
+        17.0
+      ],
+      [
+        832.0,
+        600.0
+      ],
+      [
+        254.0,
+        604.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_043_Bright_MildReflection_rgb/frame_04.jpg": {
+    "quad": [
+      [
+        243.0,
+        27.0
+      ],
+      [
+        831.0,
+        21.0
+      ],
+      [
+        832.0,
+        604.0
+      ],
+      [
+        255.0,
+        609.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_043_Bright_MildReflection_rgb/frame_05.jpg": {
+    "quad": [
+      [
+        242.97326849613398,
+        30.05947035834021
+      ],
+      [
+        831.3952982690425,
+        24.589514979139874
+      ],
+      [
+        827.8149576326263,
+        604.2899301736109
+      ],
+      [
+        253.8310275789337,
+        613.0325795641608
+      ]
+    ],
+    "threshold": 180,
+    "method": "three_white_corner_squares_inferred_BR",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_05.jpg": {
+    "quad": [
+      [
+        245.93000983165774,
+        29.91177382651735
+      ],
+      [
+        824.7244873998837,
+        37.639159728966504
+      ],
+      [
+        820.9367384063268,
+        608.7469156970603
+      ],
+      [
+        243.6621624415724,
+        612.1522860166161
+      ]
+    ],
+    "threshold": 180,
+    "method": "three_white_corner_squares_inferred_BR",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_058_Locked_Far_rgb/frame_03.jpg": {
+    "quad": [
+      [
+        251.0,
+        35.0
+      ],
+      [
+        829.0,
+        39.0
+      ],
+      [
+        830.0,
+        622.0
+      ],
+      [
+        244.0,
+        617.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_060_Locked_Bright_rgb/frame_00.jpg": {
+    "quad": [
+      [
+        241.0,
+        34.0
+      ],
+      [
+        877.0,
+        31.0
+      ],
+      [
+        874.0,
+        666.0
+      ],
+      [
+        247.0,
+        664.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_060_Locked_Bright_rgb/frame_01.jpg": {
+    "quad": [
+      [
+        145.0,
+        18.0
+      ],
+      [
+        503.0,
+        16.0
+      ],
+      [
+        501.0,
+        373.0
+      ],
+      [
+        149.0,
+        372.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_060_Locked_Bright_rgb/frame_02.jpg": {
+    "quad": [
+      [
+        144.0,
+        23.0
+      ],
+      [
+        501.0,
+        21.0
+      ],
+      [
+        500.0,
+        378.0
+      ],
+      [
+        147.0,
+        377.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_060_Locked_Bright_rgb/frame_03.jpg": {
+    "quad": [
+      [
+        241.0,
+        34.0
+      ],
+      [
+        877.0,
+        31.0
+      ],
+      [
+        874.0,
+        666.0
+      ],
+      [
+        246.0,
+        663.0
+      ]
+    ],
+    "threshold": 200,
+    "method": "white_support_outer_hull",
+    "note": "Threshold 200 excludes keyboard; full source inspected."
+  },
+  "MLCAP_060_Locked_Bright_rgb/frame_04.jpg": {
+    "quad": [
+      [
+        241.0,
+        34.0
+      ],
+      [
+        877.0,
+        31.0
+      ],
+      [
+        874.0,
+        666.0
+      ],
+      [
+        247.0,
+        664.0
+      ]
+    ],
+    "threshold": 180,
+    "method": "white_support_outer_hull",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_060_Locked_Bright_rgb/frame_05.jpg": {
+    "quad": [
+      [
+        241.3161721214919,
+        34.30191868081838
+      ],
+      [
+        877.6228832250371,
+        31.71955201274407
+      ],
+      [
+        871.8897002776968,
+        667.3220843775364
+      ],
+      [
+        246.37429441272437,
+        663.2523202780058
+      ]
+    ],
+    "threshold": 180,
+    "method": "three_white_corner_squares_inferred_BR",
+    "note": "Assistant selected threshold 180 after comparing source/grid alternatives."
+  },
+  "MLCAP_062_Locked_Angle30_rgb/frame_03.jpg": {
+    "quad": [
+      [
+        101.0,
+        56.0
+      ],
+      [
+        498.0,
+        34.0
+      ],
+      [
+        489.0,
+        500.0
+      ],
+      [
+        113.0,
+        445.0
+      ]
+    ],
+    "threshold": 40,
+    "method": "white_support_outer_hull",
+    "note": "Full source inspected; threshold 40 restores TL. Ghost/transition-like color visible; reference transfer provisional."
+  }
+}

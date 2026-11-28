@@ -1,0 +1,452 @@
+[
+  {
+    "path": "sender/cubeocc_sender_gui.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "sender/cubeocc_frame_mapper.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "sender/cubeocc_frame_player.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "sender/Testing/check_sender_bitstream.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "sender/Testing/check_frame_mapping.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "dataset/check_linear_rule_rtl.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "dataset/explore_directional_neighbors.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "dataset/cell_error_report.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "dataset/export_directional_dual_rtl.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "dataset/run_cubeocc_top_image_sim.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "dataset/svm_cv_report.py",
+    "status": "targeted_source_review",
+    "remaining": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read."
+  },
+  {
+    "path": "dataset/ambiguity_report.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/compare_directional_pca_lda.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/compare_feature_reduction.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/compare_roi_reference.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/evaluate_ambiguous_flag.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/explore_hardware_features.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/export_svm_weights.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/extract_frames_grayscale.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/extract_frames_rgb.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/feature_correlation_pca.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/find_missed_bads.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/prepare_monitor_capture.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/preprocess_dashboard.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/preprocess_visualize.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/roi_corner_labeler.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/roi_start_detector_model.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/run_grayscale_grid_rtl_sim.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/run_roi_rtl_sim.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/run_roi_warp_grid_rtl_sim.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/serve_grayscale_grid_review.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/serve_roi_comparison_review.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/serve_roi_rtl_review.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/serve_symbols_review.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/test_svm_eval.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/train_v2_svm.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/visualize_directional_pca30.py",
+    "status": "structure_reviewed",
+    "remaining": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending."
+  },
+  {
+    "path": "dataset/grayscale_grid_review.html",
+    "status": "structure_reviewed",
+    "remaining": "Titles, script functions and persistence/API structure inspected; no browser UI run."
+  },
+  {
+    "path": "dataset/roi_comparison_review.html",
+    "status": "structure_reviewed",
+    "remaining": "Titles, script functions and persistence/API structure inspected; no browser UI run."
+  },
+  {
+    "path": "dataset/roi_rtl_review.html",
+    "status": "structure_reviewed",
+    "remaining": "Titles, script functions and persistence/API structure inspected; no browser UI run."
+  },
+  {
+    "path": "dataset/symbols_review.html",
+    "status": "structure_reviewed",
+    "remaining": "Titles, script functions and persistence/API structure inspected; no browser UI run."
+  },
+  {
+    "path": "tb/axis_cam_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/camera2_roi_programmer_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/cubeocc_dual_classifier_image_tb.sv",
+    "status": "targeted_source_review",
+    "remaining": "Top wiring, camera input generation and output wait behavior inspected."
+  },
+  {
+    "path": "tb/cubeocc_top_image_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/cubeocc_top_tb.sv",
+    "status": "targeted_source_review",
+    "remaining": "Top wiring, camera input generation and output wait behavior inspected."
+  },
+  {
+    "path": "tb/cubeocc_tx_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/cubeocc_uart_image_chain_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/cubeocc_uart_stream_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/directional_dual_polynomial_sampler_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/dvp_camera_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/grayscale_grid_8x8_image_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/grayscale_perspective_grid_image_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/grid_corner_frame_guard_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/i2c_camera_slave_model.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/i2c_cam_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/image_file_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/mipi_camera_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/roi_start_detector_image_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/roi_start_detector_tb.sv",
+    "status": "structure_reviewed",
+    "remaining": "Module/task/check/failure inventory inspected; selected timing and synchronization sections read."
+  },
+  {
+    "path": "tb/roi_warp_grid_pipeline_image_tb.sv",
+    "status": "targeted_source_review",
+    "remaining": "Top wiring, camera input generation and output wait behavior inspected."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_01_SENDER_BITSTREAM_TOOL.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_02_SENDER_BITSTREAM_TESTING.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_03_SENDER_FRAME_MAPPING.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_04_SENDER_FRAME_PLAYER.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_05_FULL_FRAME_GENERATION_WALKTHROUGH.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/11_VERIFICATION_CHECKLIST.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/13_MONTH_PLAN.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_01_MONITOR_CAPTURE_DATASET_LABELING.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_02_ROI_WARP_AND_DEGRADATION_TOOL.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_04_MANUAL_ROI_CORNER_REVIEW.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_05_FPGA_START_ROI_DETECTOR.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_06_SOURCES_AND_FPGA_UI.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_07_XSIM_RTL_ROI_REVIEW.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_08_FPGA_CAMERA2_GRAYSCALE_GRID_REVIEW.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_10_V2_CLASSIFIER_PIPELINE_ARCHITECTURE.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_11_V2_TRAINING_VALIDATION_COMMANDS.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_12_V2_WORK_LOG_DECISIONS_AND_REJECTIONS.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_13_V2_TASK_CHECKLIST.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_14_V2_SCRIPT_OUTPUTS_LOG.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_15_V2_NONLINEAR_SVM_SESSION.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_16_FEATURE_CORRELATION_PCA.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_17_RECENT_V2_BRANCH_MERGE_SUMMARY.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_18_LATEST_GRID_SVM_RETRAIN.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_20_FEATURE_REDUCTION_PCA_LDA_DECISION.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_21_ADDITIONAL_HARDWARE_FEATURE_SEARCH.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_22_DIRECTIONAL_NEIGHBOR_FEATURE_SEARCH.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_TASK_BACKLOG.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/17_V2_IMAGE_PROCESSING_ANSWERS_FOR_MOHSEN.md",
+    "status": "structure_reviewed",
+    "remaining": "Headings, task and cross-reference inventory extracted; not all prose semantically reviewed."
+  }
+]

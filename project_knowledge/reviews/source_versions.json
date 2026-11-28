@@ -1,0 +1,228 @@
+[
+  {
+    "path": "camera_sim/camera_regs_pkg.sv",
+    "sha256": "112021f863d5f0bf361261c4304aa5b7c2b56b50db6bc2b9ba6764127523f213",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "camera_sim/dvp_camera_model.sv",
+    "sha256": "d498da1d0d739dad1690638692411846243fa9699a5053c6ab8383f64b21e678",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "camera_sim/mipi_camera_model.sv",
+    "sha256": "1da0d720fc7db1570eca45d80da801ec741017d4994c820a909268e22f466323",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "dataset/ambiguity_report.py",
+    "sha256": "922ae4263a3367197dd1070872c70957324140ce5b8ae0f8603168cf17706172",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "dataset/cell_error_report.py",
+    "sha256": "8e6bdb4b38f5d296113001b06b20e1aa1a22c0935b3c1a4d44426ff9b26e6cf1",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B09"
+    ]
+  },
+  {
+    "path": "dataset/check_linear_rule_rtl.py",
+    "sha256": "0a129f94457b1ab31b4cd5c07628362cad07e1874cac5e5f161d758f2858aacf",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "dataset/evaluate_ambiguous_flag.py",
+    "sha256": "ce6d3f25825dbc5f95eef632864a5a9aeeaa3f7b7edff948c932fb8e4916e4b7",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B02"
+    ]
+  },
+  {
+    "path": "dataset/export_linear_rule.py",
+    "sha256": "123cf9d903496d3fff833ec074b6decb1bbbd897076a9a3617a3a78b9293921b",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B03",
+      "B09"
+    ]
+  },
+  {
+    "path": "dataset/extract_frames_grayscale.py",
+    "sha256": "33f8b65e094260542b6e4313672cfbfa7f6fee723f16fb05d0785a3348c687f3",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "dataset/extract_frames_rgb.py",
+    "sha256": "774fbecf54ecc49505d20417e0e579e41d613a8d1133266549fe60e2be488b11",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B11",
+      "B14"
+    ]
+  },
+  {
+    "path": "dataset/feature_correlation_pca.py",
+    "sha256": "a766d1e5ba5925244a2a8bef5acca5e68a46b0fbf45ced7638cd4f626523f360",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "dataset/preprocess_dashboard.py",
+    "sha256": "f1ad2b9f133a151b583a137808a1bd7e374d4c02260737d94b036cf80d9b3f45",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "dataset/preprocess_visualize.py",
+    "sha256": "f4f32e48a131f9d446fbf3548ec873a45b80138d93976cca8a4d3e9ff8aa3802",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "dataset/run_cubeocc_top_image_sim.py",
+    "sha256": "73faf41be620349a8fdd8df8a165f02aa8cf0e73485a6e2abee5e8fbb8c1d9c7",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B01"
+    ]
+  },
+  {
+    "path": "dataset/serve_symbols_review.py",
+    "sha256": "497823dfa3d225f7465d0f3972289e98c49cc32ea04fe7757db8b7093b280394",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "dataset/svm_cv_report.py",
+    "sha256": "c07348e294a102b2662a94ef5bf61060a8ac6ba87ba888c28bd893dddbe7f323",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B09"
+    ]
+  },
+  {
+    "path": "dataset/symbols_review.html",
+    "sha256": "4481024fadb811a6b94a9fbfe840e2960ab76eb689399150c2c28aecdf5382d1",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B01",
+      "B04"
+    ]
+  },
+  {
+    "path": "dataset/train_v2_svm.py",
+    "sha256": "8d4055b3a5e527da73308ee4a1868534b2d943ee91a0e8facc858488de49167a",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B09"
+    ]
+  },
+  {
+    "path": "rtl/cubeocc_top.sv",
+    "sha256": "1583b27b4b714afa744dc326ff3f36fd01c31869296777deecaeb517239c1bf0",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "rtl/cubeocc_tx.sv",
+    "sha256": "a0fcb09a6b9dfd51cf00a9d55d50fb9c3a035ebb939709ea889a77af1987f68b",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "rtl/dvp_to_axis.sv",
+    "sha256": "20eec3730ced101359b726a91c59ca26c70a147e73e12dc43cfdde3f2c90c7f0",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B07"
+    ]
+  },
+  {
+    "path": "rtl/dynamic_threshold_sampler.sv",
+    "sha256": "f48fe0171cd1cc1656c259d852c7e69055291c33ee300bac09687482f10b5fea",
+    "review": "targeted source review in this session",
+    "findings": []
+  },
+  {
+    "path": "rtl/i2c_master.sv",
+    "sha256": "6745069c2214f8e7732e70288af9aa235c04095d0112144388089d672cc37737",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B05",
+      "B06"
+    ]
+  },
+  {
+    "path": "rtl/linear_rule_sampler.sv",
+    "sha256": "d82fc0b32706df012450eed91f4bbfef9251212960e4d52e62916c56f6f8727d",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B13"
+    ]
+  },
+  {
+    "path": "tb/axis_cam_tb.sv",
+    "sha256": "30a5143fdf99bd90bdbf930a9a7f93b545e5272b3e15d4c5ad18f0113effe4d4",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B12"
+    ]
+  },
+  {
+    "path": "tb/cubeocc_top_image_tb.sv",
+    "sha256": "adf921e00b795d4301e4ebcefdf46fa50311b87a3723cd9fa190a6cc8486c102",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B08"
+    ]
+  },
+  {
+    "path": "tb/cubeocc_top_tb.sv",
+    "sha256": "9941959df1e01b30098dae08fb2eb84d8874edb14209b4d007eb6450cb23c372",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B12"
+    ]
+  },
+  {
+    "path": "tb/cubeocc_tx_tb.sv",
+    "sha256": "4b78b57dd051fc5e9988ef760d86aeb9022b07c7e2ce574ba314b127e484f57b",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B12"
+    ]
+  },
+  {
+    "path": "tb/dvp_camera_tb.sv",
+    "sha256": "7363e4bedfceef8f7a0671930b98c4694e3d080d0dc4f0ec03b394634cee69fd",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B12"
+    ]
+  },
+  {
+    "path": "tb/i2c_cam_tb.sv",
+    "sha256": "9c5a590ff5e3af92db5936df3518739f20ea65c5089506f69b8f43636e8bfabb",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B12"
+    ]
+  },
+  {
+    "path": "tb/mipi_camera_tb.sv",
+    "sha256": "4bb88162ac1cc8601bcbf6dcaa8511325e1c045fdfe7bdd7baf9906442e4f0ab",
+    "review": "targeted source review in this session",
+    "findings": [
+      "B12"
+    ]
+  }
+]

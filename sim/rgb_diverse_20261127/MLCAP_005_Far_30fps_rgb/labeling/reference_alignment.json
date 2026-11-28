@@ -1,0 +1,107 @@
+{
+  "format": "cubeocc-rgb-reference-alignment-v1",
+  "truth_source": {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "reference_sha256": "3fee4b7ec02fad87794d6d883b2ced977cc2082644064ee051819a830b079f44",
+    "reference_manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_manifest_sha256": "c631569e69b968525a1dff541650da5a27951b1187a3fe5a239609528290ae07",
+    "source_bitstream_file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_no_ecc.bin",
+    "source_bitstream_sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "observations_file": "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/visual_observations.json",
+    "observations_sha256": "3b26072db01f9961fa8c053a34debc27c55ab5ca8e7c30d1a0ad02ecb3f8a001",
+    "method": "Unique exact sender-pattern match plus assistant visual review of all cells",
+    "capture_timestamps_available": false
+  },
+  "frames": [
+    {
+      "source_key": "MLCAP_005_Far_30fps_rgb/frame_00.jpg",
+      "filename": "frame_00.jpg",
+      "reference_index": 0,
+      "type": "START",
+      "symbol_differences": 0,
+      "sequence": null,
+      "clk": null
+    },
+    {
+      "source_key": "MLCAP_005_Far_30fps_rgb/frame_01.jpg",
+      "filename": "frame_01.jpg",
+      "reference_index": 1,
+      "type": "DATA",
+      "symbol_differences": 0,
+      "sequence": 0,
+      "clk": 0
+    },
+    {
+      "source_key": "MLCAP_005_Far_30fps_rgb/frame_02.jpg",
+      "filename": "frame_02.jpg",
+      "reference_index": 2,
+      "type": "DATA",
+      "symbol_differences": 0,
+      "sequence": 1,
+      "clk": 1
+    },
+    {
+      "source_key": "MLCAP_005_Far_30fps_rgb/frame_03.jpg",
+      "filename": "frame_03.jpg",
+      "reference_index": 3,
+      "type": "DATA",
+      "symbol_differences": 0,
+      "sequence": 2,
+      "clk": 0
+    },
+    {
+      "source_key": "MLCAP_005_Far_30fps_rgb/frame_04.jpg",
+      "filename": "frame_04.jpg",
+      "reference_index": 4,
+      "type": "DATA",
+      "symbol_differences": 0,
+      "sequence": 3,
+      "clk": 1
+    },
+    {
+      "source_key": "MLCAP_005_Far_30fps_rgb/frame_05.jpg",
+      "filename": "frame_05.jpg",
+      "reference_index": 5,
+      "type": "END",
+      "symbol_differences": 0,
+      "sequence": null,
+      "clk": 0
+    }
+  ],
+  "candidate_count": 24,
+  "exact_candidate_count": 1,
+  "matched_symbols": 384,
+  "runner_up_symbol_differences": 139,
+  "logical_order_verified": true,
+  "capture_timestamps_verified": false,
+  "recovered_payload_bytes": 76,
+  "recovered_sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+  "recovered_matches_sender": true,
+  "frame_payload_bits": 177,
+  "sequence_bits_per_DATA": 8,
+  "bitstream_bits_per_DATA": 169,
+  "bitstream_bits_total": 608,
+  "DATA_padding_bits": 68,
+  "all_cell_label_counts": {
+    "0": 121,
+    "1": 24,
+    "2": 22,
+    "3": 28,
+    "4": 28,
+    "5": 28,
+    "6": 32,
+    "7": 101
+  },
+  "data_cell_label_counts": {
+    "0": 58,
+    "1": 24,
+    "2": 22,
+    "3": 28,
+    "4": 28,
+    "5": 28,
+    "6": 32,
+    "7": 16
+  },
+  "scope": "Annotations and reference identity; not automatic color classification or an independent performance test",
+  "script_sha256": "76291e95cc50ee4aeebad8f916508984d8faa96fe8f3a2eb2aff9ad84121b10d"
+}

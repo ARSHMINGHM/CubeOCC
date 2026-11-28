@@ -1,0 +1,2026 @@
+[
+  {
+    "path": ".gitignore",
+    "total_lines": 54,
+    "mohsen_lines": 18,
+    "other_lines": 36,
+    "mohsen_percent": 33.33,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 36,
+      "mohsenn.safari83@gmail.com": 18
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 18
+    },
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/00_HOME.md",
+    "total_lines": 202,
+    "mohsen_lines": 105,
+    "other_lines": 97,
+    "mohsen_percent": 51.98,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 97,
+      "mohsenn.safari83@gmail.com": 105
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 105
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/01_CONFIRMED_REQUIREMENTS.md",
+    "total_lines": 219,
+    "mohsen_lines": 0,
+    "other_lines": 219,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 219
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/02_OPEN_QUESTIONS.md",
+    "total_lines": 60,
+    "mohsen_lines": 11,
+    "other_lines": 49,
+    "mohsen_percent": 18.33,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 49,
+      "mohsenn.safari83@gmail.com": 11
+    },
+    "mohsen_commit_lines": {
+      "168a4a0": 11
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/03_FRAME_AND_LINK_PROTOCOL.md",
+    "total_lines": 134,
+    "mohsen_lines": 0,
+    "other_lines": 134,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 134
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/04_CAMERA_ROI_AND_CALIBRATION.md",
+    "total_lines": 127,
+    "mohsen_lines": 0,
+    "other_lines": 127,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 127
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/05_V1_STREAMING_PIPELINE.md",
+    "total_lines": 108,
+    "mohsen_lines": 0,
+    "other_lines": 108,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 108
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/06_OPTIONAL_PARALLEL_PIPELINES.md",
+    "total_lines": 90,
+    "mohsen_lines": 0,
+    "other_lines": 90,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 90
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_01_SENDER_BITSTREAM_TOOL.md",
+    "total_lines": 128,
+    "mohsen_lines": 0,
+    "other_lines": 128,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 128
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_02_SENDER_BITSTREAM_TESTING.md",
+    "total_lines": 182,
+    "mohsen_lines": 0,
+    "other_lines": 182,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 182
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_03_SENDER_FRAME_MAPPING.md",
+    "total_lines": 178,
+    "mohsen_lines": 0,
+    "other_lines": 178,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 178
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_04_SENDER_FRAME_PLAYER.md",
+    "total_lines": 96,
+    "mohsen_lines": 0,
+    "other_lines": 96,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 96
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_05_FULL_FRAME_GENERATION_WALKTHROUGH.md",
+    "total_lines": 226,
+    "mohsen_lines": 0,
+    "other_lines": 226,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 226
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/07_ECC_AND_METRICS.md",
+    "total_lines": 133,
+    "mohsen_lines": 0,
+    "other_lines": 133,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 133
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/08_SIMULATION_CAMERA_MODEL.md",
+    "total_lines": 204,
+    "mohsen_lines": 63,
+    "other_lines": 141,
+    "mohsen_percent": 30.88,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 141,
+      "mohsenn.safari83@gmail.com": 63
+    },
+    "mohsen_commit_lines": {
+      "d4412db": 63
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/09_IMAGE_PROCESSING_EXPERIMENTS.md",
+    "total_lines": 141,
+    "mohsen_lines": 0,
+    "other_lines": 141,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 141
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/10_ADAPTIVE_TRANSMISSION_EXPERIMENT.md",
+    "total_lines": 58,
+    "mohsen_lines": 0,
+    "other_lines": 58,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 58
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/11_VERIFICATION_CHECKLIST.md",
+    "total_lines": 92,
+    "mohsen_lines": 0,
+    "other_lines": 92,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 92
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/12_DECISION_LOG.md",
+    "total_lines": 255,
+    "mohsen_lines": 15,
+    "other_lines": 240,
+    "mohsen_percent": 5.88,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 240,
+      "mohsenn.safari83@gmail.com": 15
+    },
+    "mohsen_commit_lines": {
+      "d4412db": 3,
+      "1d51a77": 12
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/13_MONTH_PLAN.md",
+    "total_lines": 42,
+    "mohsen_lines": 0,
+    "other_lines": 42,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 42
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/14_GLOSSARY.md",
+    "total_lines": 53,
+    "mohsen_lines": 0,
+    "other_lines": 53,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 53
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_01_MONITOR_CAPTURE_DATASET_LABELING.md",
+    "total_lines": 201,
+    "mohsen_lines": 0,
+    "other_lines": 201,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 201
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_02_ROI_WARP_AND_DEGRADATION_TOOL.md",
+    "total_lines": 173,
+    "mohsen_lines": 0,
+    "other_lines": 173,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 173
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_04_MANUAL_ROI_CORNER_REVIEW.md",
+    "total_lines": 116,
+    "mohsen_lines": 6,
+    "other_lines": 110,
+    "mohsen_percent": 5.17,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 110,
+      "mohsenn.safari83@gmail.com": 6
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 6
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_05_FPGA_START_ROI_DETECTOR.md",
+    "total_lines": 162,
+    "mohsen_lines": 0,
+    "other_lines": 162,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 162
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_06_SOURCES_AND_FPGA_UI.md",
+    "total_lines": 159,
+    "mohsen_lines": 0,
+    "other_lines": 159,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 159
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_07_XSIM_RTL_ROI_REVIEW.md",
+    "total_lines": 333,
+    "mohsen_lines": 0,
+    "other_lines": 333,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 333
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_08_FPGA_CAMERA2_GRAYSCALE_GRID_REVIEW.md",
+    "total_lines": 192,
+    "mohsen_lines": 0,
+    "other_lines": 192,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 192
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md",
+    "total_lines": 244,
+    "mohsen_lines": 238,
+    "other_lines": 6,
+    "mohsen_percent": 97.54,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 238,
+      "arshmin22@gmail.com": 6
+    },
+    "mohsen_commit_lines": {
+      "076f0f9": 17,
+      "0a5a0af": 22,
+      "b845371": 79,
+      "20818a7": 80,
+      "7839f4f": 27,
+      "78c0785": 13
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_10_V2_CLASSIFIER_PIPELINE_ARCHITECTURE.md",
+    "total_lines": 149,
+    "mohsen_lines": 138,
+    "other_lines": 11,
+    "mohsen_percent": 92.62,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 138,
+      "arshmin22@gmail.com": 11
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 138
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_11_V2_TRAINING_VALIDATION_COMMANDS.md",
+    "total_lines": 348,
+    "mohsen_lines": 258,
+    "other_lines": 90,
+    "mohsen_percent": 74.14,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 258,
+      "arshmin22@gmail.com": 90
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 258
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_12_V2_WORK_LOG_DECISIONS_AND_REJECTIONS.md",
+    "total_lines": 151,
+    "mohsen_lines": 147,
+    "other_lines": 4,
+    "mohsen_percent": 97.35,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 147,
+      "arshmin22@gmail.com": 4
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 147
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_13_V2_TASK_CHECKLIST.md",
+    "total_lines": 289,
+    "mohsen_lines": 266,
+    "other_lines": 23,
+    "mohsen_percent": 92.04,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 266,
+      "arshmin22@gmail.com": 23
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 266
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_14_V2_SCRIPT_OUTPUTS_LOG.md",
+    "total_lines": 760,
+    "mohsen_lines": 753,
+    "other_lines": 7,
+    "mohsen_percent": 99.08,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 753,
+      "arshmin22@gmail.com": 7
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 753
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_15_V2_NONLINEAR_SVM_SESSION.md",
+    "total_lines": 281,
+    "mohsen_lines": 281,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 281
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 281
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_16_FEATURE_CORRELATION_PCA.md",
+    "total_lines": 122,
+    "mohsen_lines": 122,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 122
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 122
+    },
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_17_RECENT_V2_BRANCH_MERGE_SUMMARY.md",
+    "total_lines": 612,
+    "mohsen_lines": 0,
+    "other_lines": 612,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 612
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_18_LATEST_GRID_SVM_RETRAIN.md",
+    "total_lines": 418,
+    "mohsen_lines": 0,
+    "other_lines": 418,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 418
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_19_SVM_LEAKAGE_FEATURE_FPGA_AUDIT.md",
+    "total_lines": 221,
+    "mohsen_lines": 0,
+    "other_lines": 221,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 221
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_20_FEATURE_REDUCTION_PCA_LDA_DECISION.md",
+    "total_lines": 189,
+    "mohsen_lines": 0,
+    "other_lines": 189,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 189
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_21_ADDITIONAL_HARDWARE_FEATURE_SEARCH.md",
+    "total_lines": 114,
+    "mohsen_lines": 0,
+    "other_lines": 114,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 114
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_22_DIRECTIONAL_NEIGHBOR_FEATURE_SEARCH.md",
+    "total_lines": 191,
+    "mohsen_lines": 0,
+    "other_lines": 191,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 191
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_23_DIRECTIONAL_PCA_LDA_STUDY.md",
+    "total_lines": 187,
+    "mohsen_lines": 0,
+    "other_lines": 187,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 187
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_24_DUAL_POLYNOMIAL_FPGA_CLASSIFIERS.md",
+    "total_lines": 262,
+    "mohsen_lines": 0,
+    "other_lines": 262,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 262
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_25_FPGA_UART_OUTPUT_AND_SIM_DECODER.md",
+    "total_lines": 251,
+    "mohsen_lines": 0,
+    "other_lines": 251,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 251
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/15_TASK_BACKLOG.md",
+    "total_lines": 204,
+    "mohsen_lines": 0,
+    "other_lines": 204,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 204
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/16_VERSION_ROADMAP.md",
+    "total_lines": 220,
+    "mohsen_lines": 0,
+    "other_lines": 220,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 220
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/17_V2_IMAGE_PROCESSING_ANSWERS_FOR_MOHSEN.md",
+    "total_lines": 42,
+    "mohsen_lines": 0,
+    "other_lines": 42,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 42
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/README.md",
+    "total_lines": 32,
+    "mohsen_lines": 0,
+    "other_lines": 32,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 32
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "README.md",
+    "total_lines": 121,
+    "mohsen_lines": 0,
+    "other_lines": 121,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 121
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "camera_sim/camera_regs_pkg.sv",
+    "total_lines": 26,
+    "mohsen_lines": 26,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 26
+    },
+    "mohsen_commit_lines": {
+      "d4412db": 26
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "camera_sim/dvp_camera_model.sv",
+    "total_lines": 153,
+    "mohsen_lines": 114,
+    "other_lines": 39,
+    "mohsen_percent": 74.51,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 114,
+      "arshmin22@gmail.com": 39
+    },
+    "mohsen_commit_lines": {
+      "d4412db": 114
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "camera_sim/image_to_mem.py",
+    "total_lines": 46,
+    "mohsen_lines": 0,
+    "other_lines": 46,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 46
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "camera_sim/mipi_camera_model.sv",
+    "total_lines": 160,
+    "mohsen_lines": 160,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 160
+    },
+    "mohsen_commit_lines": {
+      "d4412db": 160
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "cleanup_sim.sh",
+    "total_lines": 45,
+    "mohsen_lines": 45,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 45
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 45
+    },
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "dataset/ambiguity_report.py",
+    "total_lines": 525,
+    "mohsen_lines": 525,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 525
+    },
+    "mohsen_commit_lines": {
+      "78c0785": 107,
+      "0a5a0af": 418
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/audit_svm_pipeline.py",
+    "total_lines": 185,
+    "mohsen_lines": 0,
+    "other_lines": 185,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 185
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/cell_error_report.py",
+    "total_lines": 190,
+    "mohsen_lines": 190,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 190
+    },
+    "mohsen_commit_lines": {
+      "076f0f9": 164,
+      "242d8dd": 26
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/check_linear_rule_rtl.py",
+    "total_lines": 130,
+    "mohsen_lines": 128,
+    "other_lines": 2,
+    "mohsen_percent": 98.46,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 128,
+      "arshmin22@gmail.com": 2
+    },
+    "mohsen_commit_lines": {
+      "e3deac6": 85,
+      "78c0785": 24,
+      "20818a7": 19
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/compare_directional_pca_lda.py",
+    "total_lines": 282,
+    "mohsen_lines": 0,
+    "other_lines": 282,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 282
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/compare_feature_reduction.py",
+    "total_lines": 276,
+    "mohsen_lines": 0,
+    "other_lines": 276,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 276
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/compare_roi_reference.py",
+    "total_lines": 367,
+    "mohsen_lines": 0,
+    "other_lines": 367,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 367
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/evaluate_ambiguous_flag.py",
+    "total_lines": 109,
+    "mohsen_lines": 109,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 109
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 109
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/explore_directional_neighbors.py",
+    "total_lines": 417,
+    "mohsen_lines": 0,
+    "other_lines": 417,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 417
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/explore_hardware_features.py",
+    "total_lines": 266,
+    "mohsen_lines": 0,
+    "other_lines": 266,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 266
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/export_directional_dual_rtl.py",
+    "total_lines": 260,
+    "mohsen_lines": 0,
+    "other_lines": 260,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 260
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/export_linear_rule.py",
+    "total_lines": 196,
+    "mohsen_lines": 196,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 196
+    },
+    "mohsen_commit_lines": {
+      "e3deac6": 150,
+      "20818a7": 45,
+      "78c0785": 1
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/extract_frames_grayscale.py",
+    "total_lines": 136,
+    "mohsen_lines": 136,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 136
+    },
+    "mohsen_commit_lines": {
+      "12208fb": 136
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/extract_frames_rgb.py",
+    "total_lines": 85,
+    "mohsen_lines": 85,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 85
+    },
+    "mohsen_commit_lines": {
+      "12208fb": 45,
+      "8323777": 2,
+      "8e128e9": 38
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/feature_correlation_pca.py",
+    "total_lines": 204,
+    "mohsen_lines": 204,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 204
+    },
+    "mohsen_commit_lines": {
+      "0a5a0af": 204
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/grayscale_grid_review.html",
+    "total_lines": 59,
+    "mohsen_lines": 0,
+    "other_lines": 59,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 59
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/prepare_monitor_capture.py",
+    "total_lines": 374,
+    "mohsen_lines": 0,
+    "other_lines": 374,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 374
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/preprocess_dashboard.py",
+    "total_lines": 111,
+    "mohsen_lines": 111,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 111
+    },
+    "mohsen_commit_lines": {
+      "242d8dd": 111
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/preprocess_visualize.py",
+    "total_lines": 55,
+    "mohsen_lines": 55,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 55
+    },
+    "mohsen_commit_lines": {
+      "242d8dd": 55
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/roi_comparison_review.html",
+    "total_lines": 258,
+    "mohsen_lines": 0,
+    "other_lines": 258,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 258
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/roi_corner_labeler.py",
+    "total_lines": 434,
+    "mohsen_lines": 0,
+    "other_lines": 434,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 434
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/roi_rtl_review.html",
+    "total_lines": 208,
+    "mohsen_lines": 0,
+    "other_lines": 208,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 208
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/roi_start_detector_model.py",
+    "total_lines": 499,
+    "mohsen_lines": 0,
+    "other_lines": 499,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 499
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/run_cubeocc_top_image_sim.py",
+    "total_lines": 271,
+    "mohsen_lines": 237,
+    "other_lines": 34,
+    "mohsen_percent": 87.45,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 237,
+      "arshmin22@gmail.com": 34
+    },
+    "mohsen_commit_lines": {
+      "c91efc5": 235,
+      "be62504": 1,
+      "f1b3ce1": 1
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/run_grayscale_grid_rtl_sim.py",
+    "total_lines": 206,
+    "mohsen_lines": 0,
+    "other_lines": 206,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 206
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/run_roi_rtl_sim.py",
+    "total_lines": 272,
+    "mohsen_lines": 0,
+    "other_lines": 272,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 272
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/run_roi_warp_grid_rtl_sim.py",
+    "total_lines": 308,
+    "mohsen_lines": 0,
+    "other_lines": 308,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 308
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/serve_grayscale_grid_review.py",
+    "total_lines": 28,
+    "mohsen_lines": 0,
+    "other_lines": 28,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 28
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/serve_roi_comparison_review.py",
+    "total_lines": 30,
+    "mohsen_lines": 0,
+    "other_lines": 30,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 30
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/serve_roi_rtl_review.py",
+    "total_lines": 30,
+    "mohsen_lines": 0,
+    "other_lines": 30,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 30
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/serve_symbols_review.py",
+    "total_lines": 28,
+    "mohsen_lines": 28,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 28
+    },
+    "mohsen_commit_lines": {
+      "c91efc5": 28
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/svm_cv_report.py",
+    "total_lines": 342,
+    "mohsen_lines": 342,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 342
+    },
+    "mohsen_commit_lines": {
+      "242d8dd": 116,
+      "0a5a0af": 226
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/symbols_review.html",
+    "total_lines": 96,
+    "mohsen_lines": 96,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 96
+    },
+    "mohsen_commit_lines": {
+      "c91efc5": 96
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/train_v2_svm.py",
+    "total_lines": 206,
+    "mohsen_lines": 206,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 206
+    },
+    "mohsen_commit_lines": {
+      "242d8dd": 206
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "dataset/visualize_directional_pca30.py",
+    "total_lines": 216,
+    "mohsen_lines": 0,
+    "other_lines": 216,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 216
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "fix_hls_export.bat",
+    "total_lines": 7,
+    "mohsen_lines": 0,
+    "other_lines": 7,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 7
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "fix_hls_export.ps1",
+    "total_lines": 25,
+    "mohsen_lines": 0,
+    "other_lines": 25,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 25
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "hls/cubeocc_hls.cpp",
+    "total_lines": 14,
+    "mohsen_lines": 0,
+    "other_lines": 14,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 14
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "hls/cubeocc_hls.h",
+    "total_lines": 15,
+    "mohsen_lines": 0,
+    "other_lines": 15,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 15
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "hls/cubeocc_hls_tb.cpp",
+    "total_lines": 56,
+    "mohsen_lines": 0,
+    "other_lines": 56,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 56
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "hls_create_project.tcl",
+    "total_lines": 27,
+    "mohsen_lines": 0,
+    "other_lines": 27,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 27
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "rtl/camera2_roi_programmer.sv",
+    "total_lines": 93,
+    "mohsen_lines": 0,
+    "other_lines": 93,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 93
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/cubeocc_dual_classifier_top.sv",
+    "total_lines": 91,
+    "mohsen_lines": 0,
+    "other_lines": 91,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 91
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/cubeocc_top.sv",
+    "total_lines": 80,
+    "mohsen_lines": 49,
+    "other_lines": 31,
+    "mohsen_percent": 61.25,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 31,
+      "mohsenn.safari83@gmail.com": 49
+    },
+    "mohsen_commit_lines": {
+      "72cc050": 29,
+      "f1b3ce1": 17,
+      "c91efc5": 3
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/cubeocc_tx.sv",
+    "total_lines": 95,
+    "mohsen_lines": 95,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 95
+    },
+    "mohsen_commit_lines": {
+      "76eb2e9": 95
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/cubeocc_uart_frame_streamer.sv",
+    "total_lines": 110,
+    "mohsen_lines": 0,
+    "other_lines": 110,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 110
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/cubeocc_uart_stream_top.sv",
+    "total_lines": 50,
+    "mohsen_lines": 0,
+    "other_lines": 50,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 50
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/directional_dual_polynomial_sampler.sv",
+    "total_lines": 295,
+    "mohsen_lines": 0,
+    "other_lines": 295,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 295
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/dvp_to_axis.sv",
+    "total_lines": 63,
+    "mohsen_lines": 63,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 63
+    },
+    "mohsen_commit_lines": {
+      "1d51a77": 63
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/dynamic_threshold_sampler.sv",
+    "total_lines": 114,
+    "mohsen_lines": 114,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 114
+    },
+    "mohsen_commit_lines": {
+      "72cc050": 94,
+      "c91efc5": 20
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/generated/dual_directional_coefficients.svh",
+    "total_lines": 91,
+    "mohsen_lines": 0,
+    "other_lines": 91,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 91
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/grayscale_grid_8x8.sv",
+    "total_lines": 115,
+    "mohsen_lines": 0,
+    "other_lines": 115,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 115
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/grayscale_perspective_grid_8x8.sv",
+    "total_lines": 171,
+    "mohsen_lines": 0,
+    "other_lines": 171,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 171
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/grid_corner_frame_guard.sv",
+    "total_lines": 181,
+    "mohsen_lines": 0,
+    "other_lines": 181,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 181
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/i2c_master.sv",
+    "total_lines": 178,
+    "mohsen_lines": 162,
+    "other_lines": 16,
+    "mohsen_percent": 91.01,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 162,
+      "arshmin22@gmail.com": 16
+    },
+    "mohsen_commit_lines": {
+      "1d51a77": 162
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/linear_rule_sampler.sv",
+    "total_lines": 296,
+    "mohsen_lines": 291,
+    "other_lines": 5,
+    "mohsen_percent": 98.31,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 291,
+      "arshmin22@gmail.com": 5
+    },
+    "mohsen_commit_lines": {
+      "43a35b9": 217,
+      "20818a7": 33,
+      "78c0785": 41
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/perspective_warp_160x120.sv",
+    "total_lines": 154,
+    "mohsen_lines": 0,
+    "other_lines": 154,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 154
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/projective_warp_160x120.sv",
+    "total_lines": 383,
+    "mohsen_lines": 0,
+    "other_lines": 383,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 383
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/roi_start_detector.sv",
+    "total_lines": 559,
+    "mohsen_lines": 0,
+    "other_lines": 559,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 559
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/roi_warp_grid_pipeline.sv",
+    "total_lines": 117,
+    "mohsen_lines": 0,
+    "other_lines": 117,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 117
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "rtl/uart_tx_byte.sv",
+    "total_lines": 52,
+    "mohsen_lines": 0,
+    "other_lines": 52,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 52
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "run_uart_image_chain_sim.bat",
+    "total_lines": 24,
+    "mohsen_lines": 0,
+    "other_lines": 24,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 24
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "run_uart_stream_sim.bat",
+    "total_lines": 13,
+    "mohsen_lines": 0,
+    "other_lines": 13,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 13
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "sender/README.md",
+    "total_lines": 207,
+    "mohsen_lines": 0,
+    "other_lines": 207,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 207
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "sender/Testing/README.md",
+    "total_lines": 81,
+    "mohsen_lines": 0,
+    "other_lines": 81,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 81
+    },
+    "mohsen_commit_lines": {},
+    "category": "documentation"
+  },
+  {
+    "path": "sender/Testing/check_frame_mapping.py",
+    "total_lines": 207,
+    "mohsen_lines": 0,
+    "other_lines": 207,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 207
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "sender/Testing/check_sender_bitstream.py",
+    "total_lines": 163,
+    "mohsen_lines": 0,
+    "other_lines": 163,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 163
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "sender/cubeocc_frame_mapper.py",
+    "total_lines": 724,
+    "mohsen_lines": 0,
+    "other_lines": 724,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 724
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "sender/cubeocc_frame_player.py",
+    "total_lines": 261,
+    "mohsen_lines": 0,
+    "other_lines": 261,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 261
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "sender/cubeocc_sender_gui.py",
+    "total_lines": 752,
+    "mohsen_lines": 0,
+    "other_lines": 752,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 752
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/axis_cam_tb.sv",
+    "total_lines": 176,
+    "mohsen_lines": 159,
+    "other_lines": 17,
+    "mohsen_percent": 90.34,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 159,
+      "arshmin22@gmail.com": 17
+    },
+    "mohsen_commit_lines": {
+      "1d51a77": 159
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/camera2_roi_programmer_tb.sv",
+    "total_lines": 42,
+    "mohsen_lines": 0,
+    "other_lines": 42,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 42
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/cubeocc_dual_classifier_image_tb.sv",
+    "total_lines": 87,
+    "mohsen_lines": 0,
+    "other_lines": 87,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 87
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/cubeocc_top_image_tb.sv",
+    "total_lines": 161,
+    "mohsen_lines": 157,
+    "other_lines": 4,
+    "mohsen_percent": 97.52,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 157,
+      "arshmin22@gmail.com": 4
+    },
+    "mohsen_commit_lines": {
+      "c91efc5": 112,
+      "f1b3ce1": 6,
+      "0a5a0af": 6,
+      "076f0f9": 33
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/cubeocc_top_tb.sv",
+    "total_lines": 98,
+    "mohsen_lines": 52,
+    "other_lines": 46,
+    "mohsen_percent": 53.06,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 46,
+      "mohsenn.safari83@gmail.com": 52
+    },
+    "mohsen_commit_lines": {
+      "72cc050": 47,
+      "c91efc5": 5
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/cubeocc_tx_tb.sv",
+    "total_lines": 79,
+    "mohsen_lines": 79,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 79
+    },
+    "mohsen_commit_lines": {
+      "76eb2e9": 79
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/cubeocc_uart_image_chain_tb.sv",
+    "total_lines": 128,
+    "mohsen_lines": 0,
+    "other_lines": 128,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 128
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/cubeocc_uart_stream_tb.sv",
+    "total_lines": 145,
+    "mohsen_lines": 0,
+    "other_lines": 145,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 145
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/directional_dual_polynomial_sampler_tb.sv",
+    "total_lines": 127,
+    "mohsen_lines": 0,
+    "other_lines": 127,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 127
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/dvp_camera_tb.sv",
+    "total_lines": 122,
+    "mohsen_lines": 122,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 122
+    },
+    "mohsen_commit_lines": {
+      "d4412db": 122
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/grayscale_grid_8x8_image_tb.sv",
+    "total_lines": 120,
+    "mohsen_lines": 0,
+    "other_lines": 120,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 120
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/grayscale_perspective_grid_image_tb.sv",
+    "total_lines": 66,
+    "mohsen_lines": 0,
+    "other_lines": 66,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 66
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/grid_corner_frame_guard_tb.sv",
+    "total_lines": 94,
+    "mohsen_lines": 0,
+    "other_lines": 94,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 94
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/i2c_cam_tb.sv",
+    "total_lines": 134,
+    "mohsen_lines": 117,
+    "other_lines": 17,
+    "mohsen_percent": 87.31,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 117,
+      "arshmin22@gmail.com": 17
+    },
+    "mohsen_commit_lines": {
+      "1d51a77": 117
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/i2c_camera_slave_model.sv",
+    "total_lines": 118,
+    "mohsen_lines": 0,
+    "other_lines": 118,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 118
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/image_file_tb.sv",
+    "total_lines": 121,
+    "mohsen_lines": 0,
+    "other_lines": 121,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 121
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/mipi_camera_tb.sv",
+    "total_lines": 123,
+    "mohsen_lines": 123,
+    "other_lines": 0,
+    "mohsen_percent": 100.0,
+    "author_line_counts": {
+      "mohsenn.safari83@gmail.com": 123
+    },
+    "mohsen_commit_lines": {
+      "d4412db": 123
+    },
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/roi_start_detector_image_tb.sv",
+    "total_lines": 168,
+    "mohsen_lines": 0,
+    "other_lines": 168,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 168
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/roi_start_detector_tb.sv",
+    "total_lines": 197,
+    "mohsen_lines": 0,
+    "other_lines": 197,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 197
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "tb/roi_warp_grid_pipeline_image_tb.sv",
+    "total_lines": 156,
+    "mohsen_lines": 0,
+    "other_lines": 156,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 156
+    },
+    "mohsen_commit_lines": {},
+    "category": "authored_source_or_test"
+  },
+  {
+    "path": "vivado/report_camera2_pipeline_resources.tcl",
+    "total_lines": 62,
+    "mohsen_lines": 0,
+    "other_lines": 62,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 62
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/report_dual_classifier_resources.tcl",
+    "total_lines": 44,
+    "mohsen_lines": 0,
+    "other_lines": 44,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 44
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/report_roi_start_detector_resources.tcl",
+    "total_lines": 29,
+    "mohsen_lines": 0,
+    "other_lines": 29,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 29
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/report_uart_stream_resources.tcl",
+    "total_lines": 51,
+    "mohsen_lines": 0,
+    "other_lines": 51,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 51
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/select_directional_model.tcl",
+    "total_lines": 45,
+    "mohsen_lines": 0,
+    "other_lines": 45,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 45
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/select_uart_output_model.tcl",
+    "total_lines": 44,
+    "mohsen_lines": 0,
+    "other_lines": 44,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 44
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/use_both_directional_models.tcl",
+    "total_lines": 3,
+    "mohsen_lines": 0,
+    "other_lines": 3,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 3
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/use_old_poly_model.tcl",
+    "total_lines": 4,
+    "mohsen_lines": 0,
+    "other_lines": 4,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 4
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/use_pca30_fused_model.tcl",
+    "total_lines": 4,
+    "mohsen_lines": 0,
+    "other_lines": 4,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 4
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/use_uart_old_poly.tcl",
+    "total_lines": 2,
+    "mohsen_lines": 0,
+    "other_lines": 2,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 2
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado/use_uart_pca30_fused.tcl",
+    "total_lines": 2,
+    "mohsen_lines": 0,
+    "other_lines": 2,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 2
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  },
+  {
+    "path": "vivado_create_project.tcl",
+    "total_lines": 67,
+    "mohsen_lines": 0,
+    "other_lines": 67,
+    "mohsen_percent": 0.0,
+    "author_line_counts": {
+      "arshmin22@gmail.com": 67
+    },
+    "mohsen_commit_lines": {},
+    "category": "build_or_maintenance"
+  }
+]

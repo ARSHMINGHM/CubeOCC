@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Python syntax",
+    "status": "PASS",
+    "detail": {
+      "files": 40,
+      "scope": "syntax only"
+    },
+    "seconds": 0.672
+  },
+  {
+    "name": "All Hamming modes and single-bit injection",
+    "status": "PASS",
+    "detail": {
+      "codewords": 8224,
+      "single_bit_error_corrections": 192752,
+      "decoder": "independent parity-position decoder; not production checker"
+    },
+    "seconds": 4.281
+  },
+  {
+    "name": "All BCH modes independent GF root and distance checks",
+    "status": "PASS",
+    "detail": {
+      "codewords": 3271,
+      "exhaustive_minimum_distance": {
+        "bch_15_7_5": 5,
+        "bch_15_5_7": 7,
+        "bch_31_11_11": 11
+      },
+      "larger_modes": "512 random messages plus zero and basis vectors; root checks only, not decoder"
+    },
+    "seconds": 3.156
+  },
+  {
+    "name": "Streaming encoder and frame mapping boundaries",
+    "status": "PASS",
+    "detail": {
+      "ECC_lengths": 132,
+      "mapping_roundtrips": 528,
+      "variants": "V1 grayscale CLK plus experimental RGB/sequence; no camera channel"
+    },
+    "seconds": 17.391
+  }
+]

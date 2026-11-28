@@ -1,0 +1,1182 @@
+{
+  "frozen_selection_sha256": "11ac33f46f4cd8bdb2d811d78485da76a3a48a6af1edd0c7f2ca5c8cbae9b6d2",
+  "preferred_svm_family_fixed_before_evaluation": "svm_8class",
+  "float_replay_heldout": "exact decisions",
+  "models": {
+    "threshold": {
+      "config": {
+        "family": "threshold",
+        "features": "START_ratio",
+        "degree": 1,
+        "C": null,
+        "candidate_id": "candidate_01"
+      },
+      "cells": 472,
+      "symbol_errors": 0,
+      "SER": 0.0,
+      "confusion_matrix": [
+        [
+          116,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          44,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          56,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          56,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          56,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          64,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          32
+        ]
+      ],
+      "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+      "physical_bits": 1416,
+      "physical_bit_errors": 0,
+      "physical_BER": 0.0,
+      "channels_RGB": {
+        "R": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "G": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "B": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        }
+      },
+      "bit_roles": {
+        "sequence": {
+          "bits": 64,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "bitstream": {
+          "bits": 1216,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "padding": {
+          "bits": 136,
+          "errors": 0,
+          "BER": 0.0
+        }
+      },
+      "DATA_frames": 8,
+      "DATA_frames_with_symbol_error": 0,
+      "by_capture_group": {
+        "MLCAP_005_Far_30fps_rgb": {
+          "cells": 236,
+          "symbol_errors": 0,
+          "SER": 0.0,
+          "confusion_matrix": [
+            [
+              58,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              22,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+          "physical_bits": 708,
+          "physical_bit_errors": 0,
+          "physical_BER": 0.0,
+          "channels_RGB": {
+            "R": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "G": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "B": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "bit_roles": {
+            "sequence": {
+              "bits": 32,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "bitstream": {
+              "bits": 608,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "padding": {
+              "bits": 68,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "DATA_frames": 4,
+          "DATA_frames_with_symbol_error": 0
+        },
+        "MLCAP_009_Angle30_30fps_rgb": {
+          "cells": 236,
+          "symbol_errors": 0,
+          "SER": 0.0,
+          "confusion_matrix": [
+            [
+              58,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              22,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+          "physical_bits": 708,
+          "physical_bit_errors": 0,
+          "physical_BER": 0.0,
+          "channels_RGB": {
+            "R": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "G": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "B": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "bit_roles": {
+            "sequence": {
+              "bits": 32,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "bitstream": {
+              "bits": 608,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "padding": {
+              "bits": 68,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "DATA_frames": 4,
+          "DATA_frames_with_symbol_error": 0
+        }
+      }
+    },
+    "svm_bits": {
+      "config": {
+        "family": "svm_bits",
+        "features": "raw",
+        "degree": 2,
+        "C": 0.1,
+        "candidate_id": "candidate_07"
+      },
+      "cells": 472,
+      "symbol_errors": 0,
+      "SER": 0.0,
+      "confusion_matrix": [
+        [
+          116,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          44,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          56,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          56,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          56,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          64,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          32
+        ]
+      ],
+      "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+      "physical_bits": 1416,
+      "physical_bit_errors": 0,
+      "physical_BER": 0.0,
+      "channels_RGB": {
+        "R": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "G": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "B": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        }
+      },
+      "bit_roles": {
+        "sequence": {
+          "bits": 64,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "bitstream": {
+          "bits": 1216,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "padding": {
+          "bits": 136,
+          "errors": 0,
+          "BER": 0.0
+        }
+      },
+      "DATA_frames": 8,
+      "DATA_frames_with_symbol_error": 0,
+      "by_capture_group": {
+        "MLCAP_005_Far_30fps_rgb": {
+          "cells": 236,
+          "symbol_errors": 0,
+          "SER": 0.0,
+          "confusion_matrix": [
+            [
+              58,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              22,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+          "physical_bits": 708,
+          "physical_bit_errors": 0,
+          "physical_BER": 0.0,
+          "channels_RGB": {
+            "R": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "G": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "B": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "bit_roles": {
+            "sequence": {
+              "bits": 32,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "bitstream": {
+              "bits": 608,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "padding": {
+              "bits": 68,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "DATA_frames": 4,
+          "DATA_frames_with_symbol_error": 0
+        },
+        "MLCAP_009_Angle30_30fps_rgb": {
+          "cells": 236,
+          "symbol_errors": 0,
+          "SER": 0.0,
+          "confusion_matrix": [
+            [
+              58,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              22,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+          "physical_bits": 708,
+          "physical_bit_errors": 0,
+          "physical_BER": 0.0,
+          "channels_RGB": {
+            "R": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "G": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "B": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "bit_roles": {
+            "sequence": {
+              "bits": 32,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "bitstream": {
+              "bits": 608,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "padding": {
+              "bits": 68,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "DATA_frames": 4,
+          "DATA_frames_with_symbol_error": 0
+        }
+      }
+    },
+    "svm_8class": {
+      "config": {
+        "family": "svm_8class",
+        "features": "raw",
+        "degree": 1,
+        "C": 0.1,
+        "candidate_id": "candidate_19"
+      },
+      "cells": 472,
+      "symbol_errors": 0,
+      "SER": 0.0,
+      "confusion_matrix": [
+        [
+          116,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          44,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          56,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          56,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          56,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          64,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          32
+        ]
+      ],
+      "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+      "physical_bits": 1416,
+      "physical_bit_errors": 0,
+      "physical_BER": 0.0,
+      "channels_RGB": {
+        "R": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "G": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "B": {
+          "bits": 472,
+          "errors": 0,
+          "BER": 0.0
+        }
+      },
+      "bit_roles": {
+        "sequence": {
+          "bits": 64,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "bitstream": {
+          "bits": 1216,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "padding": {
+          "bits": 136,
+          "errors": 0,
+          "BER": 0.0
+        }
+      },
+      "DATA_frames": 8,
+      "DATA_frames_with_symbol_error": 0,
+      "by_capture_group": {
+        "MLCAP_005_Far_30fps_rgb": {
+          "cells": 236,
+          "symbol_errors": 0,
+          "SER": 0.0,
+          "confusion_matrix": [
+            [
+              58,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              22,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+          "physical_bits": 708,
+          "physical_bit_errors": 0,
+          "physical_BER": 0.0,
+          "channels_RGB": {
+            "R": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "G": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "B": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "bit_roles": {
+            "sequence": {
+              "bits": 32,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "bitstream": {
+              "bits": 608,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "padding": {
+              "bits": 68,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "DATA_frames": 4,
+          "DATA_frames_with_symbol_error": 0
+        },
+        "MLCAP_009_Angle30_30fps_rgb": {
+          "cells": 236,
+          "symbol_errors": 0,
+          "SER": 0.0,
+          "confusion_matrix": [
+            [
+              58,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              22,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+          "physical_bits": 708,
+          "physical_bit_errors": 0,
+          "physical_BER": 0.0,
+          "channels_RGB": {
+            "R": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "G": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "B": {
+              "bits": 236,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "bit_roles": {
+            "sequence": {
+              "bits": 32,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "bitstream": {
+              "bits": 608,
+              "errors": 0,
+              "BER": 0.0
+            },
+            "padding": {
+              "bits": 68,
+              "errors": 0,
+              "BER": 0.0
+            }
+          },
+          "DATA_frames": 4,
+          "DATA_frames_with_symbol_error": 0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Same message across capture groups; acquisition-session independence unknown",
+    "Only reviewed DATA payload cells; START/END detection, CLK decoding and ROI failures not scored",
+    "No RTL, quantization, post-ECC, throughput, physical camera or hardware claim"
+  ]
+}

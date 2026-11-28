@@ -1,0 +1,519 @@
+{
+  "scope": "Existing stored artifacts, no source fixes or overwritten original results",
+  "truth_file": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_no_ecc_8x8_grayscale_clk_frames.jsonl",
+  "truth_vs_vote_bit_differences": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "grades": {
+    "reported": {
+      "labeled_count": 807,
+      "true": 669,
+      "mid": 19,
+      "false": 119
+    },
+    "actual_count": 806,
+    "actual_counts": {
+      "true": 669,
+      "false": 118,
+      "mid": 19
+    }
+  },
+  "leave_one_set_out_vote_differences": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "dataset_key_mismatches": {
+    "labels_without_exact_result_key": [
+      "MLCAP_044_Near_MildReflection/frame_9.png",
+      "MLCAP_054_Cam60_Screen100_Opt60/frame_09.png"
+    ],
+    "results_without_exact_label_key": [
+      "MLCAP_044_Near_MildReflection/frame_09.png",
+      "MLCAP_054_Cam60_Screen100_Opt60/frame_9.png"
+    ],
+    "label_image_keys_missing_on_disk": [
+      "MLCAP_044_Near_MildReflection/frame_9.png",
+      "MLCAP_054_Cam60_Screen100_Opt60/frame_09.png"
+    ],
+    "scope": "Only exact file/key matching is used by current build; no silent alias correction performed in this audit."
+  },
+  "stored_guard_csv": {
+    "rows": 806,
+    "has_symbols_kind": false,
+    "events": {
+      "g_start_learned": 63,
+      "g_data_valid": 659,
+      "g_discarded": 22,
+      "g_end_detected": 61,
+      "g_ignored": 1
+    },
+    "csv_json_word_mismatches": 0,
+    "corner_image_mismatches": 0
+  },
+  "runs": [
+    {
+      "run": "cubeocc_top_all_guard",
+      "format": "cubeocc-top-image-tb-v1",
+      "frames": 806,
+      "sampler_state_counts": {
+        "2": 806
+      },
+      "dynamic_thresh_counts": {
+        "125": 117,
+        "65": 13,
+        "124": 65,
+        "126": 65,
+        "99": 26,
+        "102": 13,
+        "107": 26,
+        "98": 13,
+        "106": 26,
+        "104": 39,
+        "116": 13,
+        "96": 13,
+        "122": 13,
+        "117": 13,
+        "95": 52,
+        "89": 13,
+        "109": 13,
+        "88": 13,
+        "114": 26,
+        "93": 26,
+        "121": 26,
+        "71": 13,
+        "113": 13,
+        "100": 13,
+        "87": 13,
+        "120": 13,
+        "111": 13,
+        "103": 13,
+        "123": 13,
+        "101": 13,
+        "68": 13,
+        "108": 13,
+        "80": 13,
+        "92": 13,
+        "110": 13
+      },
+      "missing_kind_field": 806,
+      "xsim_symbols_csv_exists": true,
+      "wrong_frames_after_golden_aware_alignment": 154,
+      "aligned_bit_errors_all_64_cells": 1993,
+      "index_bit_errors_all_64_cells": 2233,
+      "aligned_payload_cells_including_CLK": 40920,
+      "aligned_payload_errors_including_CLK": 1933,
+      "shifted_frames": 9,
+      "stored_order_problems": [
+        {
+          "set": "MLCAP_054_Cam60_Screen100_Opt60",
+          "frame_numbers_in_stored_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            9
+          ]
+        }
+      ],
+      "noncanonical_final_capture": [
+        "MLCAP_019_MildReflection_30fps/frame_12.png",
+        "MLCAP_020_StrongReflection_30fps/frame_12.png",
+        "MLCAP_022_Near_Angle15/frame_12.png",
+        "MLCAP_026_Dark_Screen100/frame_12.png",
+        "MLCAP_031_Dim_Angle30/frame_12.png",
+        "MLCAP_033_Bright_Angle30/frame_12.png",
+        "MLCAP_037_Angle30_SlightDefocus/frame_12.png",
+        "MLCAP_038_Dark_SlightDefocus/frame_12.png",
+        "MLCAP_039_Bright_SlightDefocus/frame_12.png",
+        "MLCAP_041_Angle30_MildReflection/frame_12.png",
+        "MLCAP_055_Cam60_Defocus_Opt60/frame_12.png"
+      ],
+      "UI_accepts_stored_format": true
+    },
+    {
+      "run": "cubeocc_top_all_start_v2",
+      "format": "cubeocc-top-image-tb-v1",
+      "frames": 806,
+      "sampler_state_counts": {
+        "0": 806
+      },
+      "dynamic_thresh_counts": {
+        "0": 806
+      },
+      "missing_kind_field": 806,
+      "xsim_symbols_csv_exists": false,
+      "wrong_frames_after_golden_aware_alignment": 86,
+      "aligned_bit_errors_all_64_cells": 413,
+      "index_bit_errors_all_64_cells": 671,
+      "aligned_payload_cells_including_CLK": 40800,
+      "aligned_payload_errors_including_CLK": 409,
+      "shifted_frames": 10,
+      "stored_order_problems": [
+        {
+          "set": "MLCAP_054_Cam60_Screen100_Opt60",
+          "frame_numbers_in_stored_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            9
+          ]
+        }
+      ],
+      "noncanonical_final_capture": [
+        "MLCAP_033_Bright_Angle30/frame_12.png",
+        "MLCAP_054_Cam60_Screen100_Opt60/frame_12.png"
+      ],
+      "UI_accepts_stored_format": true
+    }
+  ],
+  "stored_guard_affected_control_events": [
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_11.png",
+      "csv_frame": 699,
+      "events": {
+        "g_start_learned": 0,
+        "g_data_valid": 0,
+        "g_discarded": 0,
+        "g_end_detected": 1,
+        "g_ignored": 0
+      },
+      "frame_average": 38,
+      "CLK_average": 57,
+      "corners": [
+        160,
+        87,
+        88,
+        64
+      ],
+      "dynamic_white_threshold": 131,
+      "old_symbols_hex": "4000000000064c61",
+      "start_v2_symbols_hex": "0100000000000081"
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_12.png",
+      "csv_frame": 700,
+      "events": {
+        "g_start_learned": 0,
+        "g_data_valid": 0,
+        "g_discarded": 0,
+        "g_end_detected": 0,
+        "g_ignored": 1
+      },
+      "frame_average": 13,
+      "CLK_average": 6,
+      "corners": [
+        243,
+        249,
+        242,
+        2
+      ],
+      "dynamic_white_threshold": 131,
+      "old_symbols_hex": "0100000000000081",
+      "start_v2_symbols_hex": "8100000000000081"
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_9.png",
+      "csv_frame": 701,
+      "events": {
+        "g_start_learned": 1,
+        "g_data_valid": 0,
+        "g_discarded": 0,
+        "g_end_detected": 0,
+        "g_ignored": 0
+      },
+      "frame_average": 132,
+      "CLK_average": 10,
+      "corners": [
+        230,
+        236,
+        228,
+        230
+      ],
+      "dynamic_white_threshold": 142,
+      "old_symbols_hex": "e12777b3b6b021b9",
+      "start_v2_symbols_hex": "ffffffffffffffff"
+    }
+  ],
+  "old_guard_clean_discard_impact": {
+    "scope": "actual old guard run; exclude MLCAP_048; payload defined by exact sender + existing DP alignment",
+    "clean_payload_frames": 559,
+    "clean_payload_frames_discarded": 6,
+    "guard_false_positive_percent": 1.073345259391771,
+    "total_payload_discarded": 21,
+    "note": "Not a replacement for missing original start_v2 kind logs."
+  },
+  "old_guard_evaluator_reproduction": {
+    "stdout": "\n==========================================================\n Evaluation of Flags (Set MLCAP_048 excluded)\n==========================================================\nTotal frames evaluated: 793\nBad frames (>=3 errors): 105\nGood DATA frames (<=1 error, kind 2/5): 552\n\n--- Ambiguous Flag (kind=5) ---\nRecall (Bad frames caught): 0 / 105 = 0.0%\nFalse Positive Rate (Good DATA frames lost): 0 / 552 = 0.0%\n\n--- Discarded Flag (kind=4, by Guard) ---\nRecall (Bad frames caught): 8 / 105 = 7.6%\nFalse Positive Rate (Good DATA frames lost): 0 / 552 = 0.0%\n\n--- Combined System Performance ---\nTotal Bad Frames Removed: 8 / 105 (7.6%)\nTotal Good DATA Frames Lost: 0 / 552 (0.0%)\n",
+    "kind_source": "derived exclusively from original stored guard event columns; not the missing start_v2 kind log"
+  },
+  "export_impact": [
+    {
+      "file": "linear_rule/rule.json",
+      "white_ref": "mean4",
+      "cells": 40800,
+      "float_errors": 637,
+      "exported_integer_errors": 637,
+      "different_bits": 0,
+      "affected_frames": 0,
+      "affected_capture_sets": 0,
+      "float_correct_integer_wrong": 0,
+      "float_wrong_integer_correct": 0,
+      "export_constants_match_mean4_or_start_quantizer": true,
+      "unsupported_reference_export": false,
+      "scope": "all-data inference with stored coefficients; not a new CV score"
+    },
+    {
+      "file": "linear_rule_bilinear/rule.json",
+      "white_ref": "bilinear",
+      "cells": 40800,
+      "float_errors": 648,
+      "exported_integer_errors": 637,
+      "different_bits": 99,
+      "affected_frames": 51,
+      "affected_capture_sets": 16,
+      "float_correct_integer_wrong": 44,
+      "float_wrong_integer_correct": 55,
+      "export_constants_match_mean4_or_start_quantizer": true,
+      "unsupported_reference_export": true,
+      "scope": "all-data inference with stored coefficients; not a new CV score"
+    },
+    {
+      "file": "linear_rule_start/rule.json",
+      "white_ref": "start",
+      "cells": 40800,
+      "float_errors": 470,
+      "exported_integer_errors": 471,
+      "different_bits": 1,
+      "affected_frames": 1,
+      "affected_capture_sets": 1,
+      "float_correct_integer_wrong": 1,
+      "float_wrong_integer_correct": 0,
+      "export_constants_match_mean4_or_start_quantizer": true,
+      "unsupported_reference_export": false,
+      "scope": "all-data inference with stored coefficients; not a new CV score"
+    }
+  ],
+  "saved_CV_prediction_checks": [
+    {
+      "file": "directional_neighbor_latest/winner_predictions.csv",
+      "statistics": {
+        "baseline_prediction": {
+          "errors": 336,
+          "cells": 40800,
+          "error_percent": 0.8235294117647058,
+          "CLK_errors": 16,
+          "CLK_cells": 680
+        },
+        "winner_prediction": {
+          "errors": 293,
+          "cells": 40800,
+          "error_percent": 0.7181372549019608,
+          "CLK_errors": 16,
+          "CLK_cells": 680
+        }
+      },
+      "labels_different_from_exact_sender_at_stored_alignment": 0,
+      "saved_prediction_rows_with_missing_current_image": {
+        "MLCAP_044_Near_MildReflection/frame_9.png": 60,
+        "MLCAP_054_Cam60_Screen100_Opt60/frame_09.png": 60
+      },
+      "stored_frames_not_in_current_feature_build": [
+        "MLCAP_044_Near_MildReflection/frame_9.png",
+        "MLCAP_054_Cam60_Screen100_Opt60/frame_09.png"
+      ],
+      "current_feature_frames_not_in_saved_predictions": [
+        "MLCAP_047_Cam60_Opt60/frame_11.png",
+        "MLCAP_048_Cam30_Opt60/frame_11.png"
+      ],
+      "shared_frames_with_different_alignment": [
+        {
+          "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_07.png",
+          "saved_gidx": 7,
+          "current_build_gidx": 6
+        },
+        {
+          "key": "MLCAP_056_Cam60_Reflection_Opt60/frame_07.png",
+          "saved_gidx": 7,
+          "current_build_gidx": 6
+        }
+      ]
+    },
+    {
+      "file": "directional_reduction_latest/best_pca_predictions.csv",
+      "statistics": {
+        "exact_polynomial_prediction": {
+          "errors": 293,
+          "cells": 40800,
+          "error_percent": 0.7181372549019608,
+          "CLK_errors": 16,
+          "CLK_cells": 680
+        },
+        "best_pca_prediction": {
+          "errors": 253,
+          "cells": 40800,
+          "error_percent": 0.6200980392156863,
+          "CLK_errors": 12,
+          "CLK_cells": 680
+        }
+      },
+      "labels_different_from_exact_sender_at_stored_alignment": 0,
+      "saved_prediction_rows_with_missing_current_image": {
+        "MLCAP_044_Near_MildReflection/frame_9.png": 60,
+        "MLCAP_054_Cam60_Screen100_Opt60/frame_09.png": 60
+      },
+      "stored_frames_not_in_current_feature_build": [
+        "MLCAP_044_Near_MildReflection/frame_9.png",
+        "MLCAP_054_Cam60_Screen100_Opt60/frame_09.png"
+      ],
+      "current_feature_frames_not_in_saved_predictions": [
+        "MLCAP_047_Cam60_Opt60/frame_11.png",
+        "MLCAP_048_Cam30_Opt60/frame_11.png"
+      ],
+      "shared_frames_with_different_alignment": [
+        {
+          "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_07.png",
+          "saved_gidx": 7,
+          "current_build_gidx": 6
+        },
+        {
+          "key": "MLCAP_056_Cam60_Reflection_Opt60/frame_07.png",
+          "saved_gidx": 7,
+          "current_build_gidx": 6
+        }
+      ]
+    }
+  ],
+  "checkout_changes": [
+    {
+      "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_no_ecc.bin",
+      "worktree_bytes": 1520,
+      "HEAD_blob_bytes": 1466,
+      "metadata_input_bytes": 1466,
+      "CRLF_in_worktree": 54,
+      "LF_in_HEAD_blob": 54,
+      "worktree_equals_HEAD": false,
+      "CRLF_to_LF_equals_HEAD": true,
+      "canonical_reference_copy": "project_knowledge/reviews/saved_output_impact/sender_bitstreams_Text_01_Long_original_no_ecc.bin"
+    },
+    {
+      "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_no_ecc.bin",
+      "worktree_bytes": 76,
+      "HEAD_blob_bytes": 76,
+      "metadata_input_bytes": 76,
+      "CRLF_in_worktree": 0,
+      "LF_in_HEAD_blob": 0,
+      "worktree_equals_HEAD": true,
+      "CRLF_to_LF_equals_HEAD": true,
+      "canonical_reference_copy": "project_knowledge/reviews/saved_output_impact/sender_bitstreams_Text_01_Short_original_no_ecc.bin"
+    }
+  ],
+  "git_eol_evidence": {
+    "core_autocrlf": "true",
+    "bin_eol": "i/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_15_5_7.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_15_7_5.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_31_11_11.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_31_16_7.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_31_21_5.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_extended_hamming_16_11.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_extended_hamming_32_26.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_extended_hamming_8_4.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_hamming_15_11.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_hamming_31_26.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_hamming_7_4.bin\ni/lf    w/crlf  attr/                 \tsim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_no_ecc.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_15_5_7.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_15_7_5.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_31_11_11.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_31_16_7.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_31_21_5.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_extended_hamming_16_11.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_extended_hamming_32_26.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_extended_hamming_8_4.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_hamming_15_11.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_hamming_31_26.bin\ni/-text w/-text attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_hamming_7_4.bin\ni/none  w/none  attr/                 \tsim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_no_ecc.bin\n"
+  },
+  "sender": {
+    "manifests": 48,
+    "PNG_files_checked_at_all_cell_centers": 6154,
+    "PNG_cell_mismatches": [],
+    "mappings_failed": 2,
+    "folders_with_extra_or_missing_PNG": 0,
+    "stream_files": 24,
+    "stream_mismatches_against_HEAD_input": 1,
+    "original_text_scope": "re-encoded input from committed no-ECC Git blob; original typed text is not separately saved",
+    "no_ECC_mappings_pass_against_HEAD_reference": true
+  },
+  "B08_current_vs_old": {
+    "old_guard_csv_pulses_present": true,
+    "fresh_13_frame_pulses_all_zero": true,
+    "scope": "old guard CSV is not damaged by this current-TB logging bug"
+  }
+}

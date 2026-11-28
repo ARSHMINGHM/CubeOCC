@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-27",
+  "real_images": 6,
+  "cell_crops": 384,
+  "sample_rows": 384,
+  "samples_per_cell": 81,
+  "source_hashes_unchanged": true,
+  "all_outputs_RGB": true,
+  "geometry_visual_review": "6 originals and 6 rectified overlays inspected by assistant",
+  "ground_truth_labels": "all null, intentionally unlabeled",
+  "repeat_output_protection_passed": true,
+  "synthetic_tests_exit_code": 0,
+  "synthetic_test_output": "test_all_eight_colors_and_asymmetric_payload (test_prepare_rgb_pilot.GeometryTests.test_all_eight_colors_and_asymmetric_payload) ... ok\ntest_all_white_start_preserves_full_extent (test_prepare_rgb_pilot.GeometryTests.test_all_white_start_preserves_full_extent) ... ok\ntest_end_infers_black_bottom_right_without_cropping (test_prepare_rgb_pilot.GeometryTests.test_end_infers_black_bottom_right_without_cropping) ... ok\ntest_no_white_support_fails_explicitly (test_prepare_rgb_pilot.GeometryTests.test_no_white_support_fails_explicitly) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.112s\n\nOK\n",
+  "source_sha256": {
+    "dataset/prepare_rgb_pilot.py": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+    "dataset/prepare_monitor_capture.py": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+    "dataset/test_prepare_rgb_pilot.py": "d5d2780845d7e4a6ed02fcfafc6d9bdac62391aee424d9bbd0aadcc53b4ff6fa"
+  }
+}

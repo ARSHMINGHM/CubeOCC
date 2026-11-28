@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-27",
+  "reviewed_labels": 384,
+  "DATA_cell_rows": 236,
+  "class_counts": {
+    "0": 58,
+    "5": 28,
+    "2": 22,
+    "1": 24,
+    "3": 28,
+    "7": 16,
+    "4": 28,
+    "6": 32
+  },
+  "bit_roles": {
+    "sequence": 32,
+    "bitstream": 608,
+    "padding": 68
+  },
+  "source_images_unchanged": true,
+  "exact_reference_verified": true,
+  "recovered_bytes": 76,
+  "recovered_matches_sender": true,
+  "current_script_safe_replay_identical": true,
+  "existing_labels_protected": true,
+  "unit_tests_exit_code": 0,
+  "unit_test_output": "test_ambiguous_and_inexact_references_are_rejected (test_label_rgb_pilot.ReferenceTests.test_ambiguous_and_inexact_references_are_rejected) ... ok\ntest_filename_order_does_not_assign_optical_order (test_label_rgb_pilot.ReferenceTests.test_filename_order_does_not_assign_optical_order) ... ok\ntest_non_byte_aligned_coded_bits_keep_zero_file_padding (test_label_rgb_pilot.ReferenceTests.test_non_byte_aligned_coded_bits_keep_zero_file_padding) ... ok\ntest_one_reference_frame_cannot_explain_two_captures (test_label_rgb_pilot.ReferenceTests.test_one_reference_frame_cannot_explain_two_captures) ... ok\ntest_sequence_boundary_can_cross_one_RGB_cell (test_label_rgb_pilot.ReferenceTests.test_sequence_boundary_can_cross_one_RGB_cell) ... ok\ntest_visual_annotation_must_be_valid_eight_by_eight (test_label_rgb_pilot.ReferenceTests.test_visual_annotation_must_be_valid_eight_by_eight) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.002s\n\nOK\n",
+  "interpretation": "Validation of reviewed annotations and reference association; no trained RGB receiver accuracy claim."
+}

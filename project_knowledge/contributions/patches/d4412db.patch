@@ -1,0 +1,784 @@
+commit d4412dbd4e171b124628e4ee324509cfdca769dc
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Sun Aug 23 22:29:03 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Sun Aug 23 22:29:03 2026 +0330
+
+    docs: update obsidian vault for DVP focus and OV5640 sim models
+    
+    - Added OV5640 behavioral models (DVP & MIPI) to simulation sources.
+    - Updated 08_SIMULATION_CAMERA_MODEL.md with interface contract,
+      dual-camera strategy, and image loading plan.
+    - Logged V1 decision: Prioritize DVP for physical hardware, defer MIPI to V2.
+    - Recorded regression test results (ROI windowing & FPS scaling PASS).
+
+diff --git a/CubeOCC_Obsidian_Vault/08_SIMULATION_CAMERA_MODEL.md b/CubeOCC_Obsidian_Vault/08_SIMULATION_CAMERA_MODEL.md
+index 94a3248..4c293d4 100644
+--- a/CubeOCC_Obsidian_Vault/08_SIMULATION_CAMERA_MODEL.md
++++ b/CubeOCC_Obsidian_Vault/08_SIMULATION_CAMERA_MODEL.md
+@@ -1,8 +1,8 @@
+ ---
+ project: CubeOCC
+ type: testbench
+-status: v1
+-last_reviewed: 2026-08-22
++status: v1-active
++last_reviewed: 2026-08-23
+ ---
+ 
+ # Simulation Camera Model
+@@ -10,24 +10,48 @@ last_reviewed: 2026-08-22
+ ## Goal
+ 
+ The FPGA code should interact with the testbench as if the testbench were an actual camera sensor.
+-
+ Long-term goal: replace the simulated camera with a real physical camera without redesigning the core FPGA receiver.
+ 
+-## Camera register model
++## Current Status
+ 
+-Model relevant sensor registers such as:
++- **DVP Model:** Active and passing regression tests. (Primary V1 target)
++- **MIPI Model:** Active and passing regression tests. (Deferred to V2 for physical hardware)
++- Both models simulate OV5640 behavior, including 16-bit SCCB register addresses (e.g., `0x3800` for HSTART) and true hardware ROI windowing (FPS increases as window shrinks).
+ 
+-```text
+-ROI_X_START
+-ROI_Y_START
+-ROI_WIDTH
+-ROI_HEIGHT
+-EXPOSURE / gain placeholders if needed
+-STREAM_ENABLE
+-FRAME_STATUS
+-```
++## Dual Camera Simulation Strategy
++
++The CubeOCC architecture uses two cameras (Camera 1 for Grayscale tracking, Camera 2 for RGB data). In the simulation environment, both cameras use the exact same `dvp_camera_model` module. There is no need to write a separate module for Camera 1. The distinction is handled by the testbench parameters:
++
++- **Camera 1 (Tracking):** Driven at a higher frame rate (~60 FPS target), and the testbench feeds it grayscale or down-scaled image data.
++- **Camera 2 (Data):** Driven at a lower frame rate (~30 FPS target), and the testbench feeds it the full RGB image data.
++
++## Architecture & Philosophy
++
++The camera models are **Behavioral SystemVerilog Testbenches**. They are not synthesizable and do not consume FPGA resources (LUTs/FFs/BRAMs). They run purely in the computer's memory (XSim) to emulate a physical OV5640 sensor. This allows FPGA RTL code to be developed and debugged before physical hardware is available.
++
++## DVP Camera Interface Contract (For FPGA RTL)
++
++When writing the FPGA-side RTL (I2C Master & DVP-to-AXIS), it must connect to these conceptual interfaces:
++
++### 1. Control Bus (SCCB / I2C)
++
++The FPGA I2C Master will write to 16-bit addresses to configure the sensor.
++
++- `REG_STREAM_ENABLE` (`0x3008`): Turns pixel streaming on/off.
++- `REG_ROI_HSTART` (`0x3800`): Horizontal start coordinate.
++- `REG_ROI_VSTART` (`0x3802`): Vertical start coordinate.
++- `REG_ROI_HSIZE` (`0x3804`): ROI Width.
++- `REG_ROI_VSIZE` (`0x3806`): ROI Height.
+ 
+-Camera 1/control logic writes ROI information. Camera 2 model uses those registers to determine which pixels are emitted.
++### 2. Pixel Data Stream (DVP)
++
++The DVP-to-AXI4-Stream module will read these signals from the camera:
++
++- `pclk`: Pixel clock (driven by camera).
++- `vsync`: Frame start/active (Active Low during frame, High during blanking).
++- `href`: Horizontal reference (Active High when pixel data is valid).
++- `pixel_data [7:0]`: 8-bit pixel value.
++- `sof`: Start of frame marker (convenience signal for simulation).
+ 
+ ## Sensor-level crop simulation
+ 
+@@ -35,33 +59,26 @@ Correct conceptual flow:
+ 
+ ```text
+ full source image in testbench
+--> simulated sensor register window
+--> only cropped ROI appears on Camera 2 pixel bus
+--> FPGA receives cropped stream
++  -> simulated sensor register window
++  -> only cropped ROI appears on Camera 2 pixel bus
++  -> FPGA receives cropped stream
+ ```
+ 
+-Not:
++_(Not: FPGA receives full image -> FPGA crops it)_
+ 
+-```text
+-FPGA receives full image
+--> FPGA crops it
+-```
++## Testing & Image Loading Mechanism
+ 
+-## Pixel-stream interface
++### Current State
+ 
+-Exact sensor is still TBD. Define an abstraction that can later map cleanly to the chosen device, e.g.:
++The testbench currently uses a mathematical test pattern (**`test_pixel(row, col)`**) to verify timing, ROI boundaries, and FPS behavior.
+ 
+-```text
+-pixel_data
+-pixel_valid
+-line_valid
+-frame_valid
+-frame_start
+-```
++### V1 Image Loading Plan (Real OCC Data)
+ 
+-or AXI4-Stream Video if selected.
++To test actual CubeOCC LED grids:
+ 
+-## Startup sequence
++1. **Image to Memory File:** A Python script will convert real captured photos (e.g., phone picture of an 8x8 LED grid) into a hex text file (**`.mem`** or **`.txt`**).
++2. **Testbench Loading:** The SystemVerilog testbench will use **`$readmemh`** to load this image file into a local memory array.
++3. **ROI Streaming:** When the FPGA configures the ROI registers, the camera model will read only the corresponding pixels from the memory array and output them on the DVP interface.
+ 
+ ```mermaid
+ sequenceDiagram
+@@ -81,7 +98,7 @@ sequenceDiagram
+     C2->>DUT: cropped RGB ROI stream
+ ```
+ 
+-## Dataset conditions
++## Dataset conditions (For V1/V2 Testing)
+ 
+ - distance
+ - viewing angle
+@@ -96,7 +113,7 @@ sequenceDiagram
+ 
+ Glare is included as a condition, not a correction feature.
+ 
+-## Faults to simulate
++## Faults to simulate (For V1/V2 Testing)
+ 
+ - repeated captures of same CLK
+ - new optical frame / CLK toggle
+@@ -110,3 +127,26 @@ Glare is included as a condition, not a correction feature.
+ - START
+ - END
+ - all 8 legal RGB DATA symbols
++
++## System Integration Flow
++
++```mermaid
++flowchart LR
++    subgraph Testbench_Domain["Testbench Domain"]
++        IMG[Image File .mem] --> CAM[DVP Camera Model]
++    end
++
++    subgraph FPGA_Domain["FPGA Domain (DUT)"]
++        I2C[I2C Master] -->|SCCB| CAM
++        CAM -->|pclk, href, vsync| D2A[DVP to AXI-Stream]
++        D2A -->|AXI4-Stream| HLS[HLS Pixel Pipeline]
++    end
++```
++
++## Regression Test Results (2026-08-23)
++
++| **Case**   | **Resolution** | **DVP FPS** | **MIPI FPS** | **Status** |
++| ---------- | -------------- | ----------- | ------------ | ---------- |
++| A (Full)   | 2592x1944      | 16          | 78           | PASS       |
++| B (Half)   | 2592x972       | 31          | 156          | PASS       |
++| C (Narrow) | 128x720        | 168         | 3343         | PASS       |
+diff --git a/CubeOCC_Obsidian_Vault/12_DECISION_LOG.md b/CubeOCC_Obsidian_Vault/12_DECISION_LOG.md
+index 82c67df..7d5d426 100644
+--- a/CubeOCC_Obsidian_Vault/12_DECISION_LOG.md
++++ b/CubeOCC_Obsidian_Vault/12_DECISION_LOG.md
+@@ -70,3 +70,10 @@ V1 simple RGB thresholds. V2 normalized RGB.
+ ## 2026-08-22 — ECC table expanded
+ 
+ Compare no ECC, multiple Hamming codes and multiple BCH codes. Document useful payload per 177-bit frame and correction capability.
++
++## 2026-08-23 — DVP First, MIPI Deferred
++
++- Decision by Armin: Focus V1 physical implementation strictly on DVP.
++- MIPI implementation on FPGA (D-PHY routing/debugging) can be complex and time-consuming.
++- MIPI behavioral model is built and passing tests but is marked optional/V2 for physical integration.
++- DVP is selected as the primary interface for the one-month V1 baseline.
+diff --git a/camera_sim/camera_regs_pkg.sv b/camera_sim/camera_regs_pkg.sv
+new file mode 100644
+index 0000000..37a549a
+--- /dev/null
++++ b/camera_sim/camera_regs_pkg.sv
+@@ -0,0 +1,26 @@
++//------------------------------------------------------------------------
++// camera_regs_pkg.sv
++// Updated to match OV5640 Datasheet Register Map for Windowing (ROI)
++//------------------------------------------------------------------------
++package camera_regs_pkg;
++
++  // Using 16-bit addresses to match OV5640 SCCB/I2C protocol
++  typedef enum logic [15:0] {
++    REG_STREAM_ENABLE = 16'h3008, // System reset / power down (Placeholder for stream enable)
++    REG_ROI_HSTART    = 16'h3800, // Horizontal start (HSTART)
++    REG_ROI_VSTART    = 16'h3802, // Vertical start (VSTART)
++    REG_ROI_HSIZE     = 16'h3804, // Horizontal size (Width)
++    REG_ROI_VSIZE     = 16'h3806  // Vertical size (Height)
++  } camera_reg_addr_e;
++
++  // REG_FRAME_STATUS bit map
++  localparam int FS_FRAME_ACTIVE = 0;
++  localparam int FS_LINE_ACTIVE  = 1;
++  localparam int FS_STREAMING    = 2;
++
++  // Simple synchronous test-pattern generator
++  function automatic logic [7:0] test_pixel(input int row, input int col);
++    test_pixel = (row[7:0] ^ col[7:0]) + 8'd1;
++  endfunction
++
++endpackage : camera_regs_pkg
+\ No newline at end of file
+diff --git a/camera_sim/dvp_camera_model.sv b/camera_sim/dvp_camera_model.sv
+new file mode 100644
+index 0000000..c647e2b
+--- /dev/null
++++ b/camera_sim/dvp_camera_model.sv
+@@ -0,0 +1,121 @@
++`timescale 1ns/1ps
++
++module dvp_camera_model
++  import camera_regs_pkg::*;
++#(
++  parameter int  SENSOR_MAX_WIDTH  = 2592,
++  parameter int  SENSOR_MAX_HEIGHT = 1944,
++  parameter int  HBLANK            = 688,
++  parameter real PCLK_PERIOD_NS    = 10.0,
++  parameter int  VBLANK            = 10
++)(
++  input  logic                  clk,
++  input  logic                  rst_n,
++  input  logic                  reg_wr_en,
++  input  logic [15:0]           reg_addr,
++  input  logic [15:0]           reg_wdata,
++  input  logic                  reg_rd_en,
++  input  logic [15:0]           reg_raddr,
++  output logic [15:0]           reg_rdata,
++
++  output logic                  pclk,
++  output logic                  vsync,
++  output logic                  href,
++  output logic [7:0]            pixel_data,
++  output logic                  sof
++);
++
++  logic        stream_enable;
++  logic [15:0] roi_x_start, roi_y_start, roi_width, roi_height;
++  logic        frame_active, line_active;
++
++  always_ff @(posedge clk or negedge rst_n) begin
++    if (!rst_n) begin
++      stream_enable <= 1'b0;
++      roi_x_start   <= 16'd0;
++      roi_y_start   <= 16'd0;
++      roi_width     <= SENSOR_MAX_WIDTH[15:0];
++      roi_height    <= SENSOR_MAX_HEIGHT[15:0];
++    end else if (reg_wr_en) begin
++      case (reg_addr)
++        REG_STREAM_ENABLE: stream_enable <= reg_wdata[0];
++        REG_ROI_HSTART:    roi_x_start   <= reg_wdata;
++        REG_ROI_VSTART:    roi_y_start   <= reg_wdata;
++        REG_ROI_HSIZE:     roi_width     <= reg_wdata;
++        REG_ROI_VSIZE:      roi_height    <= reg_wdata;
++        default: ;
++      endcase
++    end
++  end
++
++  always_comb begin
++    reg_rdata = 16'h0000;
++    if (reg_rd_en) begin
++      case (reg_raddr)
++        REG_STREAM_ENABLE: reg_rdata = {15'd0, stream_enable};
++        REG_ROI_HSTART:    reg_rdata = roi_x_start;
++        REG_ROI_VSTART:    reg_rdata = roi_y_start;
++        REG_ROI_HSIZE:     reg_rdata = roi_width;
++        REG_ROI_VSIZE:      reg_rdata = roi_height;
++        default: reg_rdata = 16'hFFFF;
++      endcase
++    end
++  end
++
++  initial pclk = 1'b0;
++  always #(PCLK_PERIOD_NS/2.0) pclk = ~pclk;
++
++  initial begin
++    vsync        = 1'b1; 
++    href         = 1'b0;
++    pixel_data   = '0;
++    sof          = 1'b0;
++    frame_active = 1'b0;
++    line_active  = 1'b0;
++    wait (rst_n === 1'b1);
++    forever begin
++      if (stream_enable) begin
++        drive_one_frame(roi_x_start, roi_y_start, roi_width, roi_height);
++      end else begin
++        @(posedge pclk);
++      end
++    end
++  end
++
++  task automatic drive_one_frame(
++    input int unsigned x0, input int unsigned y0,
++    input int unsigned w,  input int unsigned h
++  );
++    int row, col;
++    begin
++      frame_active = 1'b1;
++      vsync = 1'b0;
++      
++      sof = 1'b1;
++      @(posedge pclk);
++      sof = 1'b0;
++
++      for (row = 0; row < h; row++) begin
++        line_active = 1'b1;
++        href = 1'b0;
++        repeat (HBLANK) @(posedge pclk); 
++        href = 1'b1;
++        for (col = 0; col < w; col++) begin
++          pixel_data = test_pixel(y0 + row, x0 + col);
++          @(posedge pclk);
++        end
++        href = 1'b0;
++        line_active = 1'b0;
++      end
++
++      vsync = 1'b1; 
++
++      repeat (VBLANK) begin
++        repeat (w + HBLANK) @(posedge pclk);
++      end
++
++      frame_active = 1'b0;
++    end
++  endtask
++
++endmodule : dvp_camera_model
+\ No newline at end of file
+diff --git a/camera_sim/dvp_camera_tb.sv b/camera_sim/dvp_camera_tb.sv
+new file mode 100644
+index 0000000..276bc0a
+--- /dev/null
++++ b/camera_sim/dvp_camera_tb.sv
+@@ -0,0 +1,122 @@
++`timescale 1ns/1ps
++
++module dvp_camera_tb;
++  import camera_regs_pkg::*;
++
++  logic clk;
++  logic rst_n;
++  logic reg_wr_en;
++  logic [15:0] reg_addr;
++  logic [15:0] reg_wdata;
++  logic reg_rd_en;
++  logic [15:0] reg_raddr;
++  logic [15:0] reg_rdata;
++
++  logic pclk, vsync, href, sof;
++  logic [7:0] pixel_data;
++
++  dvp_camera_model dut (
++    .clk(clk), .rst_n(rst_n),
++    .reg_wr_en(reg_wr_en), .reg_addr(reg_addr), .reg_wdata(reg_wdata),
++    .reg_rd_en(reg_rd_en), .reg_raddr(reg_raddr), .reg_rdata(reg_rdata),
++    .pclk(pclk), .vsync(vsync), .href(href), .pixel_data(pixel_data), .sof(sof)
++  );
++
++  initial clk = 1'b0;
++  always #5 clk = ~clk; 
++
++  task automatic reg_write(input camera_reg_addr_e a, input [15:0] d);
++    begin
++      @(posedge clk);
++      reg_wr_en = 1'b1; reg_addr = a; reg_wdata = d;
++      @(posedge clk);
++      reg_wr_en = 1'b0;
++    end
++  endtask
++
++  task automatic program_roi(input int x0, input int y0, input int w, input int h);
++    begin
++      reg_write(REG_ROI_HSTART, x0[15:0]);
++      reg_write(REG_ROI_VSTART, y0[15:0]);
++      reg_write(REG_ROI_HSIZE,  w[15:0]);
++      reg_write(REG_ROI_VSIZE,   h[15:0]);
++    end
++  endtask
++
++  task automatic run_case(
++    input string name,
++    input int x0, input int y0, input int w, input int h
++  );
++    int local_pix;
++    real t0, t1, frame_time_ns;
++    begin
++      $display("------------------------------------------------------------------");
++      $display(" Case: %s", name);
++      $display(" Window: (%0d,%0d) - (%0d,%0d) = %0dx%0d", x0, y0, x0+w-1, y0+h-1, w, h);
++      $display("------------------------------------------------------------------");
++
++      reg_write(REG_STREAM_ENABLE, 16'h0000);
++      program_roi(x0, y0, w, h);
++
++      @(posedge clk);
++      reg_write(REG_STREAM_ENABLE, 16'h0001);
++
++      // ??? ?? ?? ???? ??? ???? ???
++      @(posedge sof);
++      t0 = $realtime;
++      
++      // ????? ???????? ??? ???? ?? ????
++      local_pix = 0;
++      fork : count_pixels
++        begin
++          forever begin
++            @(posedge pclk);
++            if (href) local_pix++;
++          end
++        end
++      join_none
++      
++      // ??? ?? ?? ???? ???? ???? ??? (???? ?? ???? ???? ????)
++      @(posedge sof);
++      t1 = $realtime;
++      
++      // ????? ???? ???????
++      disable count_pixels;
++
++      reg_write(REG_STREAM_ENABLE, 16'h0000);
++
++      frame_time_ns = t1 - t0;
++      $display(" Measured frame time: %.1f ns (%.1f us)", frame_time_ns, frame_time_ns/1000.0);
++      $display(" Measured FPS: ~%0d", (frame_time_ns > 0.0) ? int'(1.0e9 / frame_time_ns) : 0);
++      $display(" Active pixels counted: %0d (expected %0d)", local_pix, w*h);
++
++      if (local_pix == w*h)
++        $display(" Result: PASS");
++      else
++        $display(" Result: FAIL (pixel count mismatch)");
++      $display("");
++    end
++  endtask
++
++  initial begin
++    reg_wr_en = 0; reg_addr = 0; reg_wdata = 0;
++    reg_rd_en = 0; reg_raddr = 0;
++    rst_n = 0;
++    repeat (5) @(posedge clk);
++    rst_n = 1;
++
++    $display("================================================================");
++    $display(" OV5640 DVP Camera Model - Register-Driven ROI Regression");
++    $display("================================================================");
++
++    run_case("A: Full res (2592x1944)",     0,   0, 2592, 1944);
++    run_case("B: Half-height (2592x972)",   0, 486, 2592,  972);
++    run_case("C: Tall-narrow (128x720)",    0,   0,  128,  720);
++
++    $display("================================================================");
++    $display(" OVERALL: DONE");
++    $display("================================================================");
++    $finish;
++  end
++
++endmodule : dvp_camera_tb
+\ No newline at end of file
+diff --git a/camera_sim/mipi_camera_model.sv b/camera_sim/mipi_camera_model.sv
+new file mode 100644
+index 0000000..5551bd4
+--- /dev/null
++++ b/camera_sim/mipi_camera_model.sv
+@@ -0,0 +1,160 @@
++`timescale 1ns/1ps
++
++module mipi_camera_model
++  import camera_regs_pkg::*;
++#(
++  parameter int  SENSOR_MAX_WIDTH  = 2592,
++  parameter int  SENSOR_MAX_HEIGHT = 1944,
++  parameter real BYTE_PERIOD_NS    = 2.5,   // Abstracted deserialized byte rate
++  parameter int  LINE_GAP_BYTES    = 32,    // Inter-line packet gap (blanking)
++  parameter int  FRAME_GAP_BYTES   = 128    // Inter-frame packet gap (blanking)
++)(
++  input  logic                  clk,
++  input  logic                  rst_n,
++  input  logic                  reg_wr_en,
++  input  logic [15:0]           reg_addr,
++  input  logic [15:0]           reg_wdata,
++  input  logic                  reg_rd_en,
++  input  logic [15:0]           reg_raddr,
++  output logic [15:0]           reg_rdata,
++
++  // ---- raw CSI-2-like byte-serial view ----
++  output logic                  byte_clk,
++  output logic                  byte_valid,
++  output logic [7:0]            byte_data,
++  output logic                  sop,
++  output logic                  eop,
++  output logic [7:0]            packet_di,
++
++  // ---- DVP-shaped convenience view ----
++  output logic                  frame_valid,
++  output logic                  line_valid,
++  output logic [7:0]            pixel_data,
++  output logic                  sof
++);
++
++  localparam logic [7:0] DI_FRAME_START = 8'h00;
++  localparam logic [7:0] DI_FRAME_END   = 8'h01;
++  localparam logic [7:0] DI_RAW8        = 8'h2A;
++
++  logic        stream_enable;
++  logic [15:0] roi_x_start, roi_y_start, roi_width, roi_height;
++  logic        frame_active, line_active;
++
++  always_ff @(posedge clk or negedge rst_n) begin
++    if (!rst_n) begin
++      stream_enable <= 1'b0;
++      roi_x_start   <= 16'd0;
++      roi_y_start   <= 16'd0;
++      roi_width     <= SENSOR_MAX_WIDTH[15:0];
++      roi_height    <= SENSOR_MAX_HEIGHT[15:0];
++    end else if (reg_wr_en) begin
++      case (reg_addr)
++        REG_STREAM_ENABLE: stream_enable <= reg_wdata[0];
++        REG_ROI_HSTART:    roi_x_start   <= reg_wdata;
++        REG_ROI_VSTART:    roi_y_start   <= reg_wdata;
++        REG_ROI_HSIZE:     roi_width     <= reg_wdata;
++        REG_ROI_VSIZE:      roi_height    <= reg_wdata;
++        default: ;
++      endcase
++    end
++  end
++
++  always_comb begin
++    reg_rdata = 16'h0000;
++    if (reg_rd_en) begin
++      case (reg_raddr)
++        REG_STREAM_ENABLE: reg_rdata = {15'd0, stream_enable};
++        REG_ROI_HSTART:    reg_rdata = roi_x_start;
++        REG_ROI_VSTART:    reg_rdata = roi_y_start;
++        REG_ROI_HSIZE:     reg_rdata = roi_width;
++        REG_ROI_VSIZE:      reg_rdata = roi_height;
++        default: reg_rdata = 16'hFFFF;
++      endcase
++    end
++  end
++
++  initial byte_clk = 1'b0;
++  always #(BYTE_PERIOD_NS/2.0) byte_clk = ~byte_clk;
++
++  initial begin
++    byte_valid = 1'b0; byte_data = '0; sop = 1'b0; eop = 1'b0; packet_di = '0;
++    frame_valid = 1'b0; line_valid = 1'b0; pixel_data = '0; sof = 1'b0;
++    frame_active = 1'b0; line_active = 1'b0;
++    wait (rst_n === 1'b1);
++    forever begin
++      if (stream_enable) begin
++        drive_one_frame(roi_x_start, roi_y_start, roi_width, roi_height);
++      end else begin
++        @(posedge byte_clk);
++      end
++    end
++  end
++
++  task automatic send_short_packet(input logic [7:0] di, input logic [15:0] wc);
++    begin
++      sop = 1'b1; packet_di = di;
++      byte_valid = 1'b1; byte_data = di;           @(posedge byte_clk);
++      byte_data  = wc[7:0];                        @(posedge byte_clk);
++      byte_data  = wc[15:8];                        @(posedge byte_clk);
++      byte_data  = 8'h00; eop = 1'b1;               @(posedge byte_clk);
++      byte_valid = 1'b0; sop = 1'b0; eop = 1'b0;
++    end
++  endtask
++
++  task automatic send_long_packet_line(
++    input int unsigned x0, input int unsigned row, input int unsigned w
++  );
++    int col;
++    begin
++      sop = 1'b1; packet_di = DI_RAW8;
++      byte_valid = 1'b1;
++      byte_data = DI_RAW8;                          @(posedge byte_clk);
++      byte_data = w[7:0];                            @(posedge byte_clk);
++      byte_data = w[15:8];                           @(posedge byte_clk);
++      byte_data = 8'h00;                             @(posedge byte_clk);
++      sop = 1'b0;
++
++      line_active = 1'b1;
++      for (col = 0; col < w; col++) begin
++        byte_data  = test_pixel(row, x0 + col);
++        pixel_data = byte_data;
++        line_valid = 1'b1;
++        @(posedge byte_clk);
++      end
++      line_valid = 1'b0;
++
++      byte_data = 8'h00; @(posedge byte_clk); // checksum byte 0
++      eop = 1'b1;
++      byte_data = 8'h00; @(posedge byte_clk); // checksum byte 1
++      byte_valid = 1'b0; eop = 1'b0;
++      line_active = 1'b0;
++
++      repeat (LINE_GAP_BYTES) @(posedge byte_clk);
++    end
++  endtask
++
++  task automatic drive_one_frame(
++    input int unsigned x0, input int unsigned y0,
++    input int unsigned w,  input int unsigned h
++  );
++    int row;
++    begin
++      frame_active = 1'b1;
++      frame_valid  = 1'b1;
++
++      send_short_packet(DI_FRAME_START, 16'h0000);
++      sof = 1'b1; @(posedge byte_clk); sof = 1'b0;
++
++      for (row = 0; row < h; row++)
++        send_long_packet_line(x0, y0 + row, w);
++
++      send_short_packet(DI_FRAME_END, 16'h0000);
++      repeat (FRAME_GAP_BYTES) @(posedge byte_clk);
++
++      frame_active = 1'b0;
++      frame_valid  = 1'b0;
++    end
++  endtask
++
++endmodule : mipi_camera_model
+\ No newline at end of file
+diff --git a/camera_sim/mipi_camera_tb.sv b/camera_sim/mipi_camera_tb.sv
+new file mode 100644
+index 0000000..b0d57fd
+--- /dev/null
++++ b/camera_sim/mipi_camera_tb.sv
+@@ -0,0 +1,123 @@
++`timescale 1ns/1ps
++
++module mipi_camera_tb;
++  import camera_regs_pkg::*;
++
++  logic clk;
++  logic rst_n;
++  logic reg_wr_en;
++  logic [15:0] reg_addr;
++  logic [15:0] reg_wdata;
++  logic reg_rd_en;
++  logic [15:0] reg_raddr;
++  logic [15:0] reg_rdata;
++
++  logic byte_clk, byte_valid, sop, eop;
++  logic [7:0] byte_data, packet_di;
++  logic frame_valid, line_valid, sof;
++  logic [7:0] pixel_data;
++
++  mipi_camera_model dut (
++    .clk(clk), .rst_n(rst_n),
++    .reg_wr_en(reg_wr_en), .reg_addr(reg_addr), .reg_wdata(reg_wdata),
++    .reg_rd_en(reg_rd_en), .reg_raddr(reg_raddr), .reg_rdata(reg_rdata),
++    .byte_clk(byte_clk), .byte_valid(byte_valid), .byte_data(byte_data),
++    .sop(sop), .eop(eop), .packet_di(packet_di),
++    .frame_valid(frame_valid), .line_valid(line_valid),
++    .pixel_data(pixel_data), .sof(sof)
++  );
++
++  initial clk = 1'b0;
++  always #5 clk = ~clk; // 100 MHz register-bus clock
++
++  task automatic reg_write(input camera_reg_addr_e a, input [15:0] d);
++    begin
++      @(posedge clk);
++      reg_wr_en = 1'b1; reg_addr = a; reg_wdata = d;
++      @(posedge clk);
++      reg_wr_en = 1'b0;
++    end
++  endtask
++
++  task automatic program_roi(input int x0, input int y0, input int w, input int h);
++    begin
++      reg_write(REG_ROI_HSTART, x0[15:0]);
++      reg_write(REG_ROI_VSTART, y0[15:0]);
++      reg_write(REG_ROI_HSIZE,  w[15:0]);
++      reg_write(REG_ROI_VSIZE,   h[15:0]);
++    end
++  endtask
++
++  task automatic run_case(
++    input string name,
++    input int x0, input int y0, input int w, input int h
++  );
++    int local_pix;
++    real t0, t1, frame_time_ns;
++    begin
++      $display("------------------------------------------------------------------");
++      $display(" Case: %s", name);
++      $display(" Window: (%0d,%0d) - (%0d,%0d) = %0dx%0d", x0, y0, x0+w-1, y0+h-1, w, h);
++      $display("------------------------------------------------------------------");
++
++      reg_write(REG_STREAM_ENABLE, 16'h0000);
++      program_roi(x0, y0, w, h);
++
++      @(posedge clk);
++      reg_write(REG_STREAM_ENABLE, 16'h0001);
++
++      @(posedge sof);
++      t0 = $realtime;
++      
++      local_pix = 0;
++      fork : count_pixels
++        begin
++          forever begin
++            @(posedge byte_clk);
++            if (line_valid) local_pix++;
++          end
++        end
++      join_none
++      
++      @(posedge sof);
++      t1 = $realtime;
++      
++      disable count_pixels;
++
++      reg_write(REG_STREAM_ENABLE, 16'h0000);
++
++      frame_time_ns = t1 - t0;
++      $display(" Measured frame time: %.1f ns (%.1f us)", frame_time_ns, frame_time_ns/1000.0);
++      $display(" Measured FPS: ~%0d", (frame_time_ns > 0.0) ? int'(1.0e9 / frame_time_ns) : 0);
++      $display(" Active pixels counted: %0d (expected %0d)", local_pix, w*h);
++
++      if (local_pix == w*h)
++        $display(" Result: PASS");
++      else
++        $display(" Result: FAIL (pixel count mismatch)");
++      $display("");
++    end
++  endtask
++
++  initial begin
++    reg_wr_en = 0; reg_addr = 0; reg_wdata = 0;
++    reg_rd_en = 0; reg_raddr = 0;
++    rst_n = 0;
++    repeat (5) @(posedge clk);
++    rst_n = 1;
++
++    $display("================================================================");
++    $display(" OV5640 MIPI Camera Model - Register-Driven ROI Regression");
++    $display("================================================================");
++
++    run_case("A: Full res (2592x1944)",   0,   0, 2592, 1944);
++    run_case("B: Half-height (2592x972)", 0, 486, 2592,  972);
++    run_case("C: Tall-narrow (128x720)",  0,   0,  128,  720);
++
++    $display("================================================================");
++    $display(" OVERALL: DONE");
++    $display("================================================================");
++    $finish;
++  end
++
++endmodule : mipi_camera_tb
+\ No newline at end of file

@@ -1,0 +1,97 @@
+{
+  "format": "cubeocc-rgb-visual-observations-v1",
+  "review_date": "2026-11-27",
+  "reviewer": "assistant_visual_review",
+  "method": "Complete row-wise visual reading of all six numbered RGB grid panels, cross-checked with source-board overlays. No classifier or automatic color threshold generated these annotations.",
+  "review_notes": "Angle30: all six source overlays and grids reviewed after rejecting border glare and sparse keyboard reflection; END uses three-marker BR inference.",
+  "reviewed_panels": [
+    "qa/source_overlays_contact_sheet.png",
+    "qa/grid_overlays_contact_sheet.png"
+  ],
+  "frames": {
+    "frame_00.jpg": {
+      "source_sha256": "8dd5d603f7274c68c7ebf0d9e179d18f408e2b1d8ea9382be76a07c976614dd6",
+      "visual_role": "START",
+      "rows": [
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777"
+      ]
+    },
+    "frame_01.jpg": {
+      "source_sha256": "1be2a54b2055051dfd4a412cf62053dc748903cf87f8da77c20f3c768243ef46",
+      "visual_role": "DATA",
+      "rows": [
+        "70000527",
+        "15031274",
+        "44734462",
+        "44034661",
+        "54134462",
+        "54410072",
+        "15710062",
+        "71453027"
+      ]
+    },
+    "frame_02.jpg": {
+      "source_sha256": "2490d2d91b16242a5a9b68daf130546b45e1d05e426782160ac066d7be3a1996",
+      "visual_role": "DATA",
+      "rows": [
+        "77003647",
+        "32020163",
+        "33666545",
+        "30467544",
+        "36223563",
+        "10063557",
+        "33467141",
+        "71006317"
+      ]
+    },
+    "frame_03.jpg": {
+      "source_sha256": "edd79c62a9320c18888ecc80aae04475bcbcda0a3102b6dc4ccf7e423fec242d",
+      "visual_role": "DATA",
+      "rows": [
+        "70005227",
+        "67144100",
+        "67565350",
+        "20164320",
+        "62571100",
+        "62157334",
+        "23564100",
+        "76555637"
+      ]
+    },
+    "frame_04.jpg": {
+      "source_sha256": "aa3bc992931e8adf03413392aaf25650318a12e41ba5a7e10aa2f96ebdaeb5df",
+      "visual_role": "DATA",
+      "rows": [
+        "77006757",
+        "67100715",
+        "57332625",
+        "64320645",
+        "56316270",
+        "00000000",
+        "00000000",
+        "70000007"
+      ]
+    },
+    "frame_05.jpg": {
+      "source_sha256": "0f3330da4eec0a22a63a944d80c36d0aa81997ffe203747b5b6458941baa72bf",
+      "visual_role": "END",
+      "rows": [
+        "70000007",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "70000000"
+      ]
+    }
+  }
+}

@@ -1,0 +1,595 @@
+commit 72cc0506d99b89537574ab15e09753f7a9cbcd1d
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Sat Sep 19 23:47:06 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Sat Sep 19 23:47:06 2026 +0330
+
+    Add dynamic threshold sampler learning from 4 corners
+
+diff --git a/rtl/cubeocc_top.sv b/rtl/cubeocc_top.sv
+index 1c79557..80bfbf1 100644
+--- a/rtl/cubeocc_top.sv
++++ b/rtl/cubeocc_top.sv
+@@ -8,12 +8,6 @@ module cubeocc_top (
+     input  logic       cam_href,
+     input  logic [7:0] cam_pixel_data,
+ 
+-    output logic [7:0] m_axis_tdata,
+-    output logic       m_axis_tvalid,
+-    input  logic       m_axis_tready,
+-    output logic       m_axis_tlast,
+-    output logic       m_axis_tuser,
+-
+     output logic       roi_valid,
+     output logic       roi_tracking_active,
+     output logic [9:0] roi_x,
+@@ -27,236 +21,44 @@ module cubeocc_top (
+     output logic [9:0] roi_br_x,
+     output logic [9:0] roi_br_y,
+     output logic [9:0] roi_bl_x,
+-    output logic [9:0] roi_bl_y
++    output logic [9:0] roi_bl_y,
++    output logic       symbols_valid,
++    output logic [63:0] symbols_data
+ );
+ 
+-    logic [7:0] axis_cam_tdata;
+-    logic       axis_cam_tvalid;
+-    logic       axis_cam_tready;
+-    logic       axis_cam_tlast;
+-    logic       axis_cam_tuser;
+-
+-    logic [7:0] hls_axis_tdata;
+-    logic       hls_axis_tvalid;
+-    logic       hls_axis_tlast;
+-    logic       hls_axis_tuser;
+-    logic [6:0] out_col_count;
+-    logic       out_fire;
+-
+-    logic [5:0]  hls_awaddr;
+-    logic        hls_awvalid;
+-    logic        hls_awready;
+-    logic [31:0] hls_wdata;
+-    logic [3:0]  hls_wstrb;
+-    logic        hls_wvalid;
+-    logic        hls_wready;
+-    logic [1:0]  hls_bresp;
+-    logic        hls_bvalid;
+-    logic [5:0]  hls_araddr;
+-    logic        hls_arvalid;
+-    logic        hls_arready;
+-    logic [31:0] hls_rdata;
+-    logic [1:0]  hls_rresp;
+-    logic        hls_rvalid;
+-
+-    typedef enum logic [3:0] {
+-        HLS_INIT_SEND,
+-        HLS_INIT_RESP,
+-        HLS_INIT_DONE
+-    } hls_init_state_e;
+-
+-    hls_init_state_e hls_init_state;
+-    logic [1:0] hls_init_index;
+-    logic       hls_aw_done;
+-    logic       hls_w_done;
+-    logic [5:0] hls_next_addr;
+-    logic [31:0] hls_next_data;
+-
+-    always_comb begin
+-        case (hls_init_index)
+-            2'd0: begin
+-                hls_next_addr = 6'h10;
+-                hls_next_data = 32'd92160;
+-            end
+-            2'd1: begin
+-                hls_next_addr = 6'h18;
+-                hls_next_data = 32'd127;
+-            end
+-            2'd2: begin
+-                hls_next_addr = 6'h20;
+-                hls_next_data = 32'd0;
+-            end
+-            default: begin
+-                hls_next_addr = 6'h00;
+-                hls_next_data = 32'h00000081;
+-            end
+-        endcase
+-    end
+-
+-    always_ff @(posedge pclk or negedge rst_n) begin
+-        if (!rst_n) begin
+-            hls_init_state <= HLS_INIT_SEND;
+-            hls_init_index <= 2'd0;
+-            hls_aw_done <= 1'b0;
+-            hls_w_done <= 1'b0;
+-            hls_awaddr <= 6'd0;
+-            hls_awvalid <= 1'b0;
+-            hls_wdata <= 32'd0;
+-            hls_wstrb <= 4'hf;
+-            hls_wvalid <= 1'b0;
+-        end else begin
+-            hls_awvalid <= 1'b0;
+-            hls_wvalid <= 1'b0;
+-
+-            case (hls_init_state)
+-                HLS_INIT_SEND: begin
+-                    hls_awaddr <= hls_next_addr;
+-                    hls_wdata <= hls_next_data;
+-
+-                    if (!hls_aw_done) begin
+-                        hls_awvalid <= 1'b1;
+-                    end
+-                    if (!hls_w_done) begin
+-                        hls_wvalid <= 1'b1;
+-                    end
+-
+-                    if (hls_awready) begin
+-                        hls_aw_done <= 1'b1;
+-                    end
+-                    if (hls_wready) begin
+-                        hls_w_done <= 1'b1;
+-                    end
+-
+-                    if ((hls_aw_done || hls_awready) && (hls_w_done || hls_wready)) begin
+-                        hls_init_state <= HLS_INIT_RESP;
+-                    end
+-                end
+-
+-                HLS_INIT_RESP: begin
+-                    if (hls_bvalid) begin
+-                        hls_aw_done <= 1'b0;
+-                        hls_w_done <= 1'b0;
+-                        if (hls_init_index == 2'd3) begin
+-                            hls_init_state <= HLS_INIT_DONE;
+-                        end else begin
+-                            hls_init_index <= hls_init_index + 1'b1;
+-                            hls_init_state <= HLS_INIT_SEND;
+-                        end
+-                    end
+-                end
+-
+-                HLS_INIT_DONE: begin
+-                    if (hls_bvalid) begin
+-                        hls_init_state <= HLS_INIT_DONE;
+-                    end
+-                end
+-            endcase
+-        end
+-    end
+-
+-    assign hls_araddr = 6'd0;
+-    assign hls_arvalid = 1'b0;
+-    assign out_fire = hls_axis_tvalid && m_axis_tready;
+-
+-    always_ff @(posedge pclk or negedge rst_n) begin
+-        if (!rst_n) begin
+-            out_col_count <= 7'd0;
+-        end else if (out_fire) begin
+-            if (out_col_count == 7'd127) begin
+-                out_col_count <= 7'd0;
+-            end else begin
+-                out_col_count <= out_col_count + 1'b1;
+-            end
+-        end
+-    end
+-
+-    assign m_axis_tdata = hls_axis_tdata;
+-    assign m_axis_tvalid = hls_axis_tvalid;
+-    assign m_axis_tlast = hls_axis_tvalid && (out_col_count == 7'd127);
+-    assign m_axis_tuser = hls_axis_tuser;
+-
+-    // Camera 1 tracking runs beside the DVP-to-AXIS data path. The current
+-    // constants are V1 test defaults and become camera-control registers
+-    // when Camera 2 ROI I2C programming is integrated.
+-    roi_start_detector u_roi_tracker (
+-        .pclk(pclk),
+-        .rst_n(rst_n),
+-        .vsync(cam_vsync),
+-        .href(cam_href),
+-        .pixel_data(cam_pixel_data),
+-        .bright_threshold(8'd180),
+-        .min_line_run(10'd20),
+-        .min_roi_height(10'd12),
+-        .full_off_max_pixels(32'd0),
+-        .roi_valid,
+-        .tracking_active(roi_tracking_active),
+-        .frame_done(),
+-        .roi_x,
+-        .roi_y,
+-        .roi_width,
+-        .roi_height,
+-        .roi_tl_x,
+-        .roi_tl_y,
+-        .roi_tr_x,
+-        .roi_tr_y,
+-        .roi_br_x,
+-        .roi_br_y,
+-        .roi_bl_x,
+-        .roi_bl_y
++    logic        grid_pixel_valid;
++    logic [7:0]  grid_pixel_gray;
++    logic [5:0]  grid_cell;
++    logic        grid_frame_done;
++    logic [9:0]  grid_pixel_x;
++    logic [9:0]  grid_pixel_y;
++    logic [2:0]  grid_col;
++    logic [2:0]  grid_row;
++
++    logic        sampler_tready;
++    logic        sampler_tlast;
++
++    roi_warp_grid_pipeline #(.X_BITS(10), .Y_BITS(10)) u_pipeline (
++        .pclk(pclk), .rst_n(rst_n),
++        .cam_vsync(cam_vsync), .cam_href(cam_href), .cam_gray(cam_pixel_data),
++        .bright_threshold(8'd180), .min_line_run(10'd20), .min_roi_height(10'd12), .full_off_max_pixels(32'd0),
++        .roi_valid(roi_valid), .tracking_active(roi_tracking_active),
++        .roi_x(roi_x), .roi_y(roi_y), .roi_width(roi_width), .roi_height(roi_height),
++        .roi_tl_x(roi_tl_x), .roi_tl_y(roi_tl_y), .roi_tr_x(roi_tr_x), .roi_tr_y(roi_tr_y),
++        .roi_br_x(roi_br_x), .roi_br_y(roi_br_y), .roi_bl_x(roi_bl_x), .roi_bl_y(roi_bl_y),
++        .grid_pixel_valid(grid_pixel_valid), .grid_pixel_gray(grid_pixel_gray),
++        .grid_col(grid_col), .grid_row(grid_row), .grid_cell(grid_cell),
++        .grid_pixel_x(grid_pixel_x), .grid_pixel_y(grid_pixel_y), .grid_frame_done(grid_frame_done)
+     );
+-
+-    dvp_to_axis u_dvp_to_axis (
+-        .pclk(pclk),
+-        .rst_n(rst_n),
+-        .vsync(cam_vsync),
+-        .href(cam_href),
+-        .pixel_data(cam_pixel_data),
+-        .m_axis_tdata(axis_cam_tdata),
+-        .m_axis_tvalid(axis_cam_tvalid),
+-        .m_axis_tready(axis_cam_tready),
+-        .m_axis_tlast(axis_cam_tlast),
+-        .m_axis_tuser(axis_cam_tuser)
++    dynamic_threshold_sampler u_sampler (
++        .clk(pclk), .rst_n(rst_n),
++        .grid_pixel_valid(grid_pixel_valid), .grid_pixel_gray(grid_pixel_gray),
++        .grid_cell(grid_cell), .grid_col(grid_col), .grid_row(grid_row),
++        .grid_pixel_x(grid_pixel_x), .grid_pixel_y(grid_pixel_y), .grid_frame_done(grid_frame_done),
++        .m_axis_tvalid(symbols_valid), .m_axis_tready(sampler_tready),
++        .m_axis_tdata(symbols_data), .m_axis_tlast(sampler_tlast)
+     );
+ 
+-    cubeocc_hls_0 u_cubeocc_hls (
+-        .s_axi_CTRL_AWADDR(hls_awaddr),
+-        .s_axi_CTRL_AWVALID(hls_awvalid),
+-        .s_axi_CTRL_AWREADY(hls_awready),
+-        .s_axi_CTRL_WDATA(hls_wdata),
+-        .s_axi_CTRL_WSTRB(hls_wstrb),
+-        .s_axi_CTRL_WVALID(hls_wvalid),
+-        .s_axi_CTRL_WREADY(hls_wready),
+-        .s_axi_CTRL_BRESP(hls_bresp),
+-        .s_axi_CTRL_BVALID(hls_bvalid),
+-        .s_axi_CTRL_BREADY(1'b1),
+-        .s_axi_CTRL_ARADDR(hls_araddr),
+-        .s_axi_CTRL_ARVALID(hls_arvalid),
+-        .s_axi_CTRL_ARREADY(hls_arready),
+-        .s_axi_CTRL_RDATA(hls_rdata),
+-        .s_axi_CTRL_RRESP(hls_rresp),
+-        .s_axi_CTRL_RVALID(hls_rvalid),
+-        .s_axi_CTRL_RREADY(1'b1),
+-        .ap_clk(pclk),
+-        .ap_rst_n(rst_n),
+-        .interrupt(),
+-        .s_axis_TVALID(axis_cam_tvalid),
+-        .s_axis_TREADY(axis_cam_tready),
+-        .s_axis_TDATA(axis_cam_tdata),
+-        .s_axis_TDEST(1'b0),
+-        .s_axis_TKEEP(1'b1),
+-        .s_axis_TSTRB(1'b1),
+-        .s_axis_TUSER(axis_cam_tuser),
+-        .s_axis_TLAST(axis_cam_tlast),
+-        .s_axis_TID(1'b0),
+-        .m_axis_TVALID(hls_axis_tvalid),
+-        .m_axis_TREADY(m_axis_tready),
+-        .m_axis_TDATA(hls_axis_tdata),
+-        .m_axis_TDEST(),
+-        .m_axis_TKEEP(),
+-        .m_axis_TSTRB(),
+-        .m_axis_TUSER(hls_axis_tuser),
+-        .m_axis_TLAST(hls_axis_tlast),
+-        .m_axis_TID()
+-    );
++    assign sampler_tready = 1'b1; 
+ 
+-endmodule
++endmodule
+\ No newline at end of file
+diff --git a/rtl/dynamic_threshold_sampler.sv b/rtl/dynamic_threshold_sampler.sv
+new file mode 100644
+index 0000000..81a0031
+--- /dev/null
++++ b/rtl/dynamic_threshold_sampler.sv
+@@ -0,0 +1,104 @@
++`timescale 1ns/1ps
++
++module dynamic_threshold_sampler (
++    input  logic       clk,
++    input  logic       rst_n,
++
++    input  logic       grid_pixel_valid,
++    input  logic [7:0] grid_pixel_gray,
++    input  logic [5:0] grid_cell,
++    input  logic [2:0] grid_col,
++    input  logic [2:0] grid_row,
++    input  logic [9:0] grid_pixel_x,
++    input  logic [9:0] grid_pixel_y,
++    input  logic       grid_frame_done,
++
++    output logic       m_axis_tvalid,
++    input  logic       m_axis_tready,
++    output logic [63:0] m_axis_tdata,
++    output logic       m_axis_tlast
++);
++    logic [1:0] state;
++    localparam STATE_IDLE       = 2'd0;
++    localparam STATE_LEARNING   = 2'd1;
++    localparam STATE_PROCESSING = 2'd2;
++
++    logic [31:0] sum_acc [0:63];
++
++    logic [31:0] corner_sum;
++    logic [31:0] corner_count;
++    logic [15:0] dynamic_thresh;
++
++    logic [9:0] col_origin; 
++    logic [9:0] row_origin; 
++    logic [4:0] lx;
++    logic [3:0] ly;
++    logic [4:0] abs_dx;
++    logic [3:0] abs_dy;
++    logic [11:0] dist_sq;
++
++    assign col_origin = grid_col * 10'd20;
++    assign row_origin = grid_row * 10'd15;
++    assign lx = (grid_pixel_x - col_origin) & 5'h1f; 
++    assign ly = (grid_pixel_y - row_origin) & 4'h0f;
++    assign abs_dx = (lx >= 5'd10) ? (lx - 5'd10) : (5'd10 - lx);
++    assign abs_dy = (ly >= 4'd7)  ? (ly - 4'd7)  : (4'd7 - ly);
++    assign dist_sq = (abs_dx * abs_dx) + (abs_dy * abs_dy);
++
++    logic [31:0] limit;
++    assign limit = dynamic_thresh * 81;
++
++    logic [63:0] symbols_reg;
++    logic        valid_out;
++
++    // Check if current cell is one of the 4 corners (0, 7, 56, 63)
++    logic is_corner;
++    assign is_corner = (grid_cell == 6'd0 || grid_cell == 6'd7 || grid_cell == 6'd56 || grid_cell == 6'd63);
++
++    integer i;
++    always @(posedge clk) begin
++        if (!rst_n) begin
++            state <= STATE_IDLE;
++            corner_sum <= 0;
++            corner_count <= 0;
++            dynamic_thresh <= 8'd128;
++            valid_out <= 0;
++            for (i=0; i<64; i=i+1) sum_acc[i] <= 32'd0;
++        end else begin
++            if (valid_out && m_axis_tready) valid_out <= 1'b0;
++
++            if (grid_pixel_valid && state == STATE_IDLE) begin
++                state <= STATE_LEARNING;
++            end
++
++            // LEARNING: Accumulate brightness ONLY for the 4 corner cells
++            if (grid_pixel_valid && state == STATE_LEARNING && is_corner) begin
++                corner_sum <= corner_sum + grid_pixel_gray;
++                corner_count <= corner_count + 1;
++            end
++
++            if (grid_pixel_valid && dist_sq <= 25) begin
++                sum_acc[grid_cell] <= sum_acc[grid_cell] + grid_pixel_gray;
++            end
++
++            if (grid_frame_done) begin
++                if (state == STATE_LEARNING) begin
++                    if (corner_count > 0) begin
++                        dynamic_thresh <= (corner_sum / corner_count) >> 1;
++                    end
++                    state <= STATE_PROCESSING;
++                end
++
++                for (i=0; i<64; i=i+1) begin
++                    symbols_reg[i] <= (sum_acc[i] > limit) ? 1'b1 : 1'b0;
++                    sum_acc[i] <= 32'd0;
++                end
++                valid_out <= 1'b1;
++            end
++        end
++    end
++
++    assign m_axis_tvalid = valid_out;
++    assign m_axis_tdata  = symbols_reg;
++    assign m_axis_tlast  = 1'b1;
++endmodule
+\ No newline at end of file
+diff --git a/tb/cubeocc_top_tb.sv b/tb/cubeocc_top_tb.sv
+index 6ff07be..5775f18 100644
+--- a/tb/cubeocc_top_tb.sv
++++ b/tb/cubeocc_top_tb.sv
+@@ -3,59 +3,39 @@
+ module cubeocc_top_tb;
+   import camera_regs_pkg::*;
+ 
+-  localparam int ROI_WIDTH  = 128;
+-  localparam int ROI_HEIGHT = 720;
+-  localparam int ROI_PIXELS = ROI_WIDTH * ROI_HEIGHT;
+-
+-  logic clk;
+-  logic rst_n;
++  localparam int ROI_WIDTH  = 160;
++  localparam int ROI_HEIGHT = 120;
+ 
++  logic clk, rst_n;
+   logic reg_wr_en;
+-  logic [15:0] reg_addr;
+-  logic [15:0] reg_wdata;
++  logic [15:0] reg_addr, reg_wdata;
+   logic reg_rd_en;
+-  logic [15:0] reg_raddr;
+-  logic [15:0] reg_rdata;
++  logic [15:0] reg_raddr, reg_rdata;
+ 
+-  logic pclk;
+-  logic vsync;
+-  logic href;
+-  logic sof;
++  logic pclk, vsync, href, sof;
+   logic [7:0] pixel_data;
+-
+-  logic [7:0] axis_tdata;
+-  logic axis_tvalid;
+-  logic axis_tready;
+-  logic axis_tlast;
+-  logic axis_tuser;
++  logic       symbols_valid;
++  logic [63:0] symbols_data;
++  logic       roi_valid;
++  logic       roi_tracking_active;
++  logic [9:0] roi_x, roi_y, roi_width, roi_height;
++  logic [9:0] roi_tl_x, roi_tl_y, roi_tr_x, roi_tr_y, roi_br_x, roi_br_y, roi_bl_x, roi_bl_y;
+ 
+   dvp_camera_model cam (
+-    .clk(clk),
+-    .rst_n(rst_n),
+-    .reg_wr_en(reg_wr_en),
+-    .reg_addr(reg_addr),
+-    .reg_wdata(reg_wdata),
+-    .reg_rd_en(reg_rd_en),
+-    .reg_raddr(reg_raddr),
+-    .reg_rdata(reg_rdata),
+-    .pclk(pclk),
+-    .vsync(vsync),
+-    .href(href),
+-    .pixel_data(pixel_data),
+-    .sof(sof)
++    .clk(clk), .rst_n(rst_n),
++    .reg_wr_en(reg_wr_en), .reg_addr(reg_addr), .reg_wdata(reg_wdata),
++    .reg_rd_en(reg_rd_en), .reg_raddr(reg_raddr), .reg_rdata(reg_rdata),
++    .pclk(pclk), .vsync(vsync), .href(href), .pixel_data(pixel_data), .sof(sof)
+   );
+ 
+   cubeocc_top dut (
+-    .pclk(pclk),
+-    .rst_n(rst_n),
+-    .cam_vsync(vsync),
+-    .cam_href(href),
+-    .cam_pixel_data(pixel_data),
+-    .m_axis_tdata(axis_tdata),
+-    .m_axis_tvalid(axis_tvalid),
+-    .m_axis_tready(axis_tready),
+-    .m_axis_tlast(axis_tlast),
+-    .m_axis_tuser(axis_tuser)
++    .pclk(pclk), .rst_n(rst_n),
++    .cam_vsync(vsync), .cam_href(href), .cam_pixel_data(pixel_data),
++    .roi_valid(roi_valid), .roi_tracking_active(roi_tracking_active),
++    .roi_x(roi_x), .roi_y(roi_y), .roi_width(roi_width), .roi_height(roi_height),
++    .roi_tl_x(roi_tl_x), .roi_tl_y(roi_tl_y), .roi_tr_x(roi_tr_x), .roi_tr_y(roi_tr_y),
++    .roi_br_x(roi_br_x), .roi_br_y(roi_br_y), .roi_bl_x(roi_bl_x), .roi_bl_y(roi_bl_y),
++    .symbols_valid(symbols_valid), .symbols_data(symbols_data)
+   );
+ 
+   initial clk = 1'b0;
+@@ -64,73 +44,51 @@ module cubeocc_top_tb;
+   task automatic reg_write(input camera_reg_addr_e a, input [15:0] d);
+     begin
+       @(posedge clk);
+-      reg_wr_en = 1'b1;
+-      reg_addr = a;
+-      reg_wdata = d;
++      reg_wr_en = 1'b1; reg_addr = a; reg_wdata = d;
+       @(posedge clk);
+       reg_wr_en = 1'b0;
+     end
+   endtask
+ 
+-  int axis_pix_count;
+-  int axis_line_count;
++  int frame_count;
+ 
+   always @(posedge pclk) begin
+-    if (axis_tvalid && axis_tready) begin
+-      axis_pix_count <= axis_pix_count + 1;
+-      if (axis_tlast) begin
+-        axis_line_count <= axis_line_count + 1;
+-      end
++    if (symbols_valid) begin
++      $display("--------------------------------------------------");
++      $display(" Frame %0d Grid Symbols: %b", frame_count, symbols_data);
++      frame_count <= frame_count + 1;
+     end
+   end
+ 
+   initial begin
+-    reg_wr_en = 1'b0;
+-    reg_addr = 16'd0;
+-    reg_wdata = 16'd0;
+-    reg_rd_en = 1'b0;
+-    reg_raddr = 16'd0;
+-    rst_n = 1'b0;
+-    axis_tready = 1'b1;
+-    axis_pix_count = 0;
+-    axis_line_count = 0;
++    rst_n = 0;
++    reg_wr_en = 0; reg_addr = 0; reg_wdata = 0;
++    reg_rd_en = 0; reg_raddr = 0;
++    frame_count = 0;
+ 
+     repeat (10) @(posedge clk);
+-    rst_n = 1'b1;
++    rst_n = 1;
+ 
+     $display("================================================================");
+-    $display(" CubeOCC top-level DVP camera to HLS/AXIS integration test");
++    $display(" CubeOCC Dynamic Threshold Test (160x120 Math Pattern)");
+     $display("================================================================");
+ 
+     reg_write(REG_STREAM_ENABLE, 16'h0000);
+-    reg_write(REG_ROI_HSTART, 16'h0000);
+-    reg_write(REG_ROI_VSTART, 16'h0000);
++    reg_write(REG_ROI_HSTART, 16'd0);
++    reg_write(REG_ROI_VSTART, 16'd0);
+     reg_write(REG_ROI_HSIZE, ROI_WIDTH[15:0]);
+     reg_write(REG_ROI_VSIZE, ROI_HEIGHT[15:0]);
+     reg_write(REG_STREAM_ENABLE, 16'h0001);
++    repeat (500000) @(posedge pclk);
+ 
+-    fork
+-      begin : timeout_block
+-        #50000000;
+-        $display(" Result: FAIL (timeout waiting for cubeocc_top output frame)");
+-        $finish;
+-      end
+-      begin : wait_frames
+-        @(posedge axis_tuser);
+-        axis_pix_count = 0;
+-        axis_line_count = 0;
+-        @(posedge axis_tuser);
+-        $display(" Output pixels: %0d (expected %0d)", axis_pix_count, ROI_PIXELS);
+-        $display(" Output lines:  %0d (expected %0d)", axis_line_count, ROI_HEIGHT);
+-
+-        if (axis_pix_count == ROI_PIXELS && axis_line_count == ROI_HEIGHT) begin
+-          $display(" Result: CUBEOCC TOP PASS");
+-        end else begin
+-          $display(" Result: CUBEOCC TOP FAIL");
+-        end
+-        $finish;
+-      end
+-    join_any
++    if (frame_count > 0) begin
++      $display(" Result: PIPELINE PASS (Processed %0d frames)", frame_count);
++    end else begin
++      $display(" Result: PIPELINE FAIL (No frames processed)");
++    end
++
++    $display("================================================================");
++    $finish;
+   end
+ 
+-endmodule : cubeocc_top_tb
++endmodule : cubeocc_top_tb
+\ No newline at end of file

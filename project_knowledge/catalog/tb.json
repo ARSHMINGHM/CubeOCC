@@ -1,0 +1,901 @@
+[
+  {
+    "path": "tb/.gitkeep",
+    "lines": 0,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": []
+  },
+  {
+    "path": "tb/axis_cam_tb.sv",
+    "lines": 176,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module axis_cam_tb;"
+      },
+      {
+        "line": 81,
+        "text": "task automatic i2c_write(input [15:0] addr, input [15:0] data);"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 157,
+        "text": "$display(\" Result: INTEGRATION FAIL (Timeout waiting for SOF)\");"
+      },
+      {
+        "line": 168,
+        "text": "$display(\" Result: INTEGRATION PASS\");"
+      },
+      {
+        "line": 170,
+        "text": "$display(\" Result: INTEGRATION FAIL (Pixel count mismatch)\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/camera2_roi_programmer_tb.sv",
+    "lines": 42,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module camera2_roi_programmer_tb;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 19,
+        "text": "$fatal(1,\"write %0d got %h=%h expected %h=%h\",writes,i2c_reg_addr,i2c_reg_data,expected_addr[writes],expected_data[writes]);"
+      },
+      {
+        "line": 38,
+        "text": "if(writes!=5 || error) $fatal(1,\"ROI programmer failed writes=%0d error=%0d\",writes,error);"
+      },
+      {
+        "line": 39,
+        "text": "$display(\"CAMERA2 ROI PROGRAMMER PASS: x=%0d y=%0d width=%0d height=%0d\",roi_x,roi_y,roi_width,roi_height);"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/cubeocc_dual_classifier_image_tb.sv",
+    "lines": 87,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 4,
+        "text": "module cubeocc_dual_classifier_image_tb;"
+      },
+      {
+        "line": 36,
+        "text": "task automatic reset_dut;"
+      },
+      {
+        "line": 44,
+        "text": "task automatic send_frame;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 68,
+        "text": "if (!list_file || !result_file) $fatal(1, \"Cannot open smoke-test files\");"
+      },
+      {
+        "line": 82,
+        "text": "$display(\"DUAL_TOP_SMOKE_RESULT frames=%0d\", frame_index);"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/cubeocc_top_image_tb.sv",
+    "lines": 161,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 8,
+        "text": "module cubeocc_top_image_tb;"
+      },
+      {
+        "line": 90,
+        "text": "task automatic reset_pipeline;"
+      },
+      {
+        "line": 98,
+        "text": "task automatic send_frame;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 136,
+        "text": "$fatal(1, \"Cannot open cubeocc_top_image_tb output files\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/cubeocc_top_image_tb.sv.bak",
+    "lines": 163,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "`timescale 1ns/1ps",
+      "// Same frame_list.txt / mem-streaming convention as",
+      "// roi_warp_grid_pipeline_image_tb.sv, but drives the full cubeocc_top",
+      "// (ROI detector -> projective warp -> 8x8 grid -> dynamic_threshold_sampler)",
+      "// so the classified 64-bit symbol word and the learned threshold can be",
+      "// reviewed against the actual captured images.",
+      "module cubeocc_top_image_tb;",
+      "    localparam int W = 160;"
+    ]
+  },
+  {
+    "path": "tb/cubeocc_top_tb.sv",
+    "lines": 98,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module cubeocc_top_tb;"
+      },
+      {
+        "line": 48,
+        "text": "task automatic reg_write(input camera_reg_addr_e a, input [15:0] d);"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 89,
+        "text": "$display(\" Result: PIPELINE PASS (Processed %0d frames)\", frame_count);"
+      },
+      {
+        "line": 91,
+        "text": "$display(\" Result: PIPELINE FAIL (No frames processed)\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/cubeocc_tx_tb.sv",
+    "lines": 79,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module cubeocc_tx_tb;"
+      },
+      {
+        "line": 23,
+        "text": "task automatic capture_grid(input int fid);"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/cubeocc_uart_image_chain_tb.sv",
+    "lines": 128,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "module cubeocc_uart_image_chain_tb;"
+      },
+      {
+        "line": 33,
+        "text": "function automatic [63:0] expected_word(input integer index);"
+      },
+      {
+        "line": 53,
+        "text": "function automatic [2:0] expected_kind(input integer index);"
+      },
+      {
+        "line": 61,
+        "text": "task automatic receive_byte(output [7:0] value);"
+      },
+      {
+        "line": 73,
+        "text": "task automatic receive_and_check_packet(input integer index);"
+      },
+      {
+        "line": 94,
+        "text": "task automatic send_camera_frame;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 109,
+        "text": "if (!list_file) $fatal(1, \"Cannot open real-image frame list\");"
+      },
+      {
+        "line": 117,
+        "text": "if (parsed != 1 || mem_path == \"---\") $fatal(1, \"Bad frame-list entry %0d\", frame_index);"
+      },
+      {
+        "line": 124,
+        "text": "$display(\"UART_IMAGE_CHAIN_RESULT frames=13 packets=13 mismatches=%0d\", failures);"
+      },
+      {
+        "line": 125,
+        "text": "if (failures != 0) $fatal(1, \"Full camera-to-UART regression failed\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/cubeocc_uart_stream_tb.sv",
+    "lines": 145,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "module cubeocc_uart_stream_tb;"
+      },
+      {
+        "line": 34,
+        "text": "task automatic send_frame(input [2:0] kind, input [63:0] symbols);"
+      },
+      {
+        "line": 46,
+        "text": "task automatic receive_byte(output [7:0] value);"
+      },
+      {
+        "line": 62,
+        "text": "task automatic receive_packet(input [2:0] expected_kind, input [7:0] expected_sequence);"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 141,
+        "text": "$display(\"UART_STREAM_RESULT packets=3 message=CubeOCC failures=%0d\", failures);"
+      },
+      {
+        "line": 142,
+        "text": "if (failures != 0) $fatal(1, \"UART stream regression failed\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/directional_dual_polynomial_sampler_tb.sv",
+    "lines": 127,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module directional_dual_polynomial_sampler_tb;"
+      },
+      {
+        "line": 41,
+        "text": "task automatic reset_dut;"
+      },
+      {
+        "line": 50,
+        "text": "task automatic send_frame;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 90,
+        "text": "$display(\"FAIL frame=%0d kind=%0d/%0d old=%016h/%016h pca=%016h/%016h\","
+      },
+      {
+        "line": 101,
+        "text": "if (!input_file) $fatal(1, \"Cannot open dual_sampler_vectors.txt\");"
+      },
+      {
+        "line": 111,
+        "text": "if (parsed != 3) $fatal(1, \"Malformed frame header\");"
+      },
+      {
+        "line": 114,
+        "text": "if (parsed != 1) $fatal(1, \"Malformed cell sum\");"
+      },
+      {
+        "line": 123,
+        "text": "$display(\"DUAL_SAMPLER_RESULT frames=%0d failures=%0d\", frames, failures);"
+      },
+      {
+        "line": 124,
+        "text": "if (failures != 0) $fatal(1, \"Dual sampler regression failed\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/dvp_camera_tb.sv",
+    "lines": 122,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module dvp_camera_tb;"
+      },
+      {
+        "line": 28,
+        "text": "task automatic reg_write(input camera_reg_addr_e a, input [15:0] d);"
+      },
+      {
+        "line": 37,
+        "text": "task automatic program_roi(input int x0, input int y0, input int w, input int h);"
+      },
+      {
+        "line": 46,
+        "text": "task automatic run_case("
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 94,
+        "text": "$display(\" Result: PASS\");"
+      },
+      {
+        "line": 96,
+        "text": "$display(\" Result: FAIL (pixel count mismatch)\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/grayscale_grid_8x8_image_tb.sv",
+    "lines": 120,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module grayscale_grid_8x8_image_tb;"
+      },
+      {
+        "line": 64,
+        "text": "task automatic clear_results;"
+      },
+      {
+        "line": 73,
+        "text": "task automatic send_frame;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 93,
+        "text": "if (!$value$plusargs(\"RESULT=%s\", result_path)) result_path = \"grid_results.csv\";"
+      },
+      {
+        "line": 98,
+        "text": "if (!list_file || !result_file || !warped_file) $fatal(1, \"Cannot open warp/grid files\");"
+      },
+      {
+        "line": 117,
+        "text": "$display(\"FPGA WARP + GRAYSCALE GRID PASS: %0d frame(s)\", frame_index);"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/grayscale_perspective_grid_image_tb.sv",
+    "lines": 66,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module grayscale_perspective_grid_image_tb;"
+      },
+      {
+        "line": 27,
+        "text": "task automatic clear_stats;"
+      },
+      {
+        "line": 31,
+        "text": "task automatic send_frame;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 48,
+        "text": "if(!$value$plusargs(\"RESULT=%s\",result_path))result_path=\"grid_results.csv\";"
+      },
+      {
+        "line": 50,
+        "text": "if(!list_file||!result_file)$fatal(1,\"Cannot open input/output\");"
+      },
+      {
+        "line": 57,
+        "text": "if(!warp_file)$fatal(1,\"Cannot open warped output\");"
+      },
+      {
+        "line": 64,
+        "text": "$display(\"FPGA PERSPECTIVE GRID PASS: %0d frame(s)\",frame_index);$finish;"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/grid_corner_frame_guard_tb.sv",
+    "lines": 94,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module grid_corner_frame_guard_tb;"
+      },
+      {
+        "line": 37,
+        "text": "task automatic send_cells;"
+      },
+      {
+        "line": 56,
+        "text": "task automatic fill(input logic [7:0] value);"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 70,
+        "text": "$fatal(1, \"START calibration failed: active=%0d white=%0d threshold=%0d\","
+      },
+      {
+        "line": 77,
+        "text": "$fatal(1, \"valid DATA frame was not accepted\");"
+      },
+      {
+        "line": 83,
+        "text": "$fatal(1, \"dark-corner DATA frame was not discarded\");"
+      },
+      {
+        "line": 89,
+        "text": "$fatal(1, \"END frame was not detected\");"
+      },
+      {
+        "line": 91,
+        "text": "$display(\"GRID CORNER FRAME GUARD PASS\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/i2c_cam_tb.sv",
+    "lines": 134,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module i2c_cam_tb;"
+      },
+      {
+        "line": 59,
+        "text": "task automatic i2c_write(input [15:0] addr, input [15:0] data);"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 113,
+        "text": "$display(\" Result: INTEGRATION FAIL (Timeout waiting for SOF)\");"
+      },
+      {
+        "line": 126,
+        "text": "$display(\" Result: INTEGRATION PASS\");"
+      },
+      {
+        "line": 128,
+        "text": "$display(\" Result: INTEGRATION FAIL (Pixel count mismatch)\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/i2c_camera_slave_model.sv",
+    "lines": 118,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module i2c_camera_slave_model #("
+      },
+      {
+        "line": 26,
+        "text": "task automatic clear_bus_state;"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/image_file_tb.sv",
+    "lines": 121,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "module image_file_tb;"
+      },
+      {
+        "line": 72,
+        "text": "task automatic reg_write(input camera_reg_addr_e a, input [15:0] d);"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 103,
+        "text": "$display(\" Result: FAIL (timeout)\");"
+      },
+      {
+        "line": 112,
+        "text": "$display(\" Result: IMAGE FILE TEST PASS\");"
+      },
+      {
+        "line": 114,
+        "text": "$display(\" Result: IMAGE FILE TEST FAIL\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/mipi_camera_tb.sv",
+    "lines": 123,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module mipi_camera_tb;"
+      },
+      {
+        "line": 33,
+        "text": "task automatic reg_write(input camera_reg_addr_e a, input [15:0] d);"
+      },
+      {
+        "line": 42,
+        "text": "task automatic program_roi(input int x0, input int y0, input int w, input int h);"
+      },
+      {
+        "line": 51,
+        "text": "task automatic run_case("
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 95,
+        "text": "$display(\" Result: PASS\");"
+      },
+      {
+        "line": 97,
+        "text": "$display(\" Result: FAIL (pixel count mismatch)\");"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/rgb_frame_sampler_tb.sv",
+    "lines": 149,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 2,
+        "text": "module rgb_frame_sampler_tb;"
+      },
+      {
+        "line": 25,
+        "text": "task automatic reset_and_quiet;"
+      },
+      {
+        "line": 37,
+        "text": "task automatic send_constant(input integer count);"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 28,
+        "text": "if (pixel_ready !== 0 || frame_valid !== 0) $fatal(1,\"Active handshake in reset\");"
+      },
+      {
+        "line": 33,
+        "text": "if (pixel_ready !== 1 || frame_valid !== 0) $fatal(1,\"Stale frame after reset\");"
+      },
+      {
+        "line": 42,
+        "text": "if (pixel_ready !== 1) $fatal(1,\"Directed raster unexpectedly blocked\");"
+      },
+      {
+        "line": 50,
+        "text": "$fatal(1,\"Invalid fixture arguments\");"
+      },
+      {
+        "line": 53,
+        "text": "if (!fd) $fatal(1,\"Cannot open cell reference\");"
+      },
+      {
+        "line": 59,
+        "text": "if (parsed != 12) $fatal(1,\"Missing reference cell %0d\",i);"
+      },
+      {
+        "line": 63,
+        "text": "if (!$feof(fd) || parsed==1) $fatal(1,\"Extra cell reference data\");"
+      },
+      {
+        "line": 75,
+        "text": "if (!frame_valid || symbols !== {64{3'd7}}) $fatal(1,\"Directed white frame failed\");"
+      },
+      {
+        "line": 78,
+        "text": "if (!frame_valid || pixel_ready || symbols !== {64{3'd7}}) $fatal(1,\"Directed output changed during stall\");"
+      },
+      {
+        "line": 83,
+        "text": "if (!cell_csv || !frame_csv) $fatal(1,\"Cannot open RTL result files\");"
+      },
+      {
+        "line": 99,
+        "text": "$fatal(1,\"Pixel geometry mismatch at accepted pixel %0d\",accepted);"
+      },
+      {
+        "line": 106,
+        "text": "if (issued>=64 || dut.classify_cell !== issued[5:0]) $fatal(1,\"Cell issue ordering failed\");"
+      },
+      {
+        "line": 110,
+        "text": "$fatal(1,\"Cell sums mismatch frame %0d cell %0d\",checked,issued);"
+      },
+      {
+        "line": 114,
+        "text": "if (produced>=64 || dut.classify_cell !== produced[5:0]) $fatal(1,\"Cell result ordering failed\");"
+      },
+      {
+        "line": 116,
+        "text": "if (dut.classifier_symbol !== reference_symbol[expected_index]) $fatal(1,\"Cell symbol mismatch\");"
+      },
+      {
+        "line": 121,
+        "text": "$fatal(1,\"Score mismatch frame %0d cell %0d class %0d\",checked,produced,k);"
+      },
+      {
+        "line": 128,
+        "text": "$fatal(1,\"Frame output mismatch frame %0d\",checked);"
+      },
+      {
+        "line": 135,
+        "text": "if (cycle>num_frames*23000+1000) $fatal(1,\"Stream timeout\");"
+      },
+      {
+        "line": 140,
+        "text": "if (frame_valid || !pixel_ready) $fatal(1,\"Unexpected frame after drain\");"
+      },
+      {
+        "line": 144,
+        "text": "$fatal(1,\"Incomplete handshake coverage\");"
+      },
+      {
+        "line": 145,
+        "text": "$display(\"PASS rgb_frame_sampler frames=%0d pixels=%0d cells=%0d scores=%0d output_stalls=%0d input_blocked=%0d source_bubbles=%0d\","
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/rgb_svm_classifier_tb.sv",
+    "lines": 131,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 2,
+        "text": "module rgb_svm_classifier_tb;"
+      },
+      {
+        "line": 12,
+        "text": "task automatic reset_and_check;"
+      },
+      {
+        "line": 26,
+        "text": "task automatic submit_tie;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 17,
+        "text": "if ({in_ready,out_valid} !== 2'b00) $fatal(1, \"Handshake active during reset\");"
+      },
+      {
+        "line": 22,
+        "text": "if ({in_ready,out_valid} !== 2'b10) $fatal(1, \"Stale operation after reset\");"
+      },
+      {
+        "line": 32,
+        "text": "if (in_ready !== 1) $fatal(1, \"Directed input blocked\");"
+      },
+      {
+        "line": 49,
+        "text": "!$value$plusargs(\"COUNT=%d\", n_vectors) || n_vectors < 1) $fatal(1, \"Missing vector path/count\");"
+      },
+      {
+        "line": 51,
+        "text": "if (!fd) $fatal(1, \"Cannot open vectors: %s\", vector_file);"
+      },
+      {
+        "line": 67,
+        "text": "$fatal(1, \"Directed maximum-score tie failed\");"
+      },
+      {
+        "line": 80,
+        "text": "if (parsed != 12) $fatal(1, \"Malformed vector %0d\", sent);"
+      },
+      {
+        "line": 93,
+        "text": "$fatal(1, \"Unexpected valid/latency on vector %0d at cycle %0d\", checked, cycle);"
+      },
+      {
+        "line": 95,
+        "text": "if (out_symbol !== expected_symbol) $fatal(1, \"Vector %0d class %h expected %h\", checked,out_symbol,expected_symbol);"
+      },
+      {
+        "line": 98,
+        "text": "$fatal(1,\"Vector %0d class %0d score %h expected %h\",checked,k,out_scores[33*k +: 33],expected_scores[33*k +: 33]);"
+      },
+      {
+        "line": 105,
+        "text": "if (pending) $fatal(1, \"Overwrote a pending vector\");"
+      },
+      {
+        "line": 114,
+        "text": "if (cycle > 30*n_vectors+300) $fatal(1, \"Handshake timeout\");"
+      },
+      {
+        "line": 117,
+        "text": "if (!$feof(fd) || parsed == 1) $fatal(1, \"Unexpected trailing vector data\");"
+      },
+      {
+        "line": 123,
+        "text": "if (out_valid !== 0 || in_ready !== 1) $fatal(1, \"Spurious output after drain\");"
+      },
+      {
+        "line": 126,
+        "text": "$fatal(1, \"Incomplete vector/handshake coverage\");"
+      },
+      {
+        "line": 127,
+        "text": "$display(\"PASS rgb_svm_classifier vectors=%0d scores=%0d stalled_cycles=%0d idle_ready_cycles=%0d simultaneous=%0d latency_edges=8\","
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/roi_start_detector_image_tb.sv",
+    "lines": 168,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "module roi_start_detector_image_tb;"
+      },
+      {
+        "line": 66,
+        "text": "task automatic send_frame;"
+      },
+      {
+        "line": 93,
+        "text": "task automatic reset_tracker;"
+      },
+      {
+        "line": 105,
+        "text": "task automatic write_result(input integer index);"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 138,
+        "text": "$fatal(1, \"Cannot open FILE_LIST: %s\", file_list_path);"
+      },
+      {
+        "line": 142,
+        "text": "$fatal(1, \"Cannot write RESULT_FILE: %s\", result_path);"
+      },
+      {
+        "line": 165,
+        "text": "$display(\"Result: ROI RTL IMAGE RUN PASS (%0d frames)\", frame_index);"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/roi_start_detector_tb.sv",
+    "lines": 197,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module roi_start_detector_tb;"
+      },
+      {
+        "line": 49,
+        "text": "task automatic send_pixels(input int frame_kind);"
+      },
+      {
+        "line": 106,
+        "text": "task automatic wait_for_frame;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 120,
+        "text": "$display(\"Result: FAIL START acquisition\");"
+      },
+      {
+        "line": 127,
+        "text": "$display(\"Result: FAIL DATA outside-corner update\");"
+      },
+      {
+        "line": 134,
+        "text": "$display(\"Result: FAIL tiny-noise box rejection\");"
+      },
+      {
+        "line": 141,
+        "text": "$display(\"Result: FAIL in-tolerance anchor movement\");"
+      },
+      {
+        "line": 148,
+        "text": "$display(\"Result: FAIL cumulative anchor drift rejection\");"
+      },
+      {
+        "line": 155,
+        "text": "$display(\"Result: FAIL prior-ROI hold\");"
+      },
+      {
+        "line": 162,
+        "text": "$display(\"Result: FAIL full-off stop\");"
+      },
+      {
+        "line": 169,
+        "text": "$display(\"Result: FAIL idle DATA ignore\");"
+      },
+      {
+        "line": 176,
+        "text": "$display(\"Result: ROI PROTOCOL TRACKER PASS\");"
+      },
+      {
+        "line": 178,
+        "text": "$display(\"Result: FAIL START reacquisition\");"
+      },
+      {
+        "line": 189,
+        "text": "$display(\"Result: ANGLED START CORNER PASS\");"
+      },
+      {
+        "line": 191,
+        "text": "$display(\"Result: FAIL angled START corners TL=(%0d,%0d) TR=(%0d,%0d) BR=(%0d,%0d) BL=(%0d,%0d)\","
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "tb/roi_warp_grid_pipeline_image_tb.sv",
+    "lines": 156,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module roi_warp_grid_pipeline_image_tb;"
+      },
+      {
+        "line": 81,
+        "text": "task automatic clear_stats;"
+      },
+      {
+        "line": 90,
+        "text": "task automatic reset_pipeline;"
+      },
+      {
+        "line": 98,
+        "text": "task automatic send_frame;"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 134,
+        "text": "$fatal(1, \"Cannot open direct-pipeline files\");"
+      },
+      {
+        "line": 153,
+        "text": "$display(\"DIRECT FPGA ROI + WARP + GRID PASS: %0d frames, %0d emitted\", frame_index, emitted_index);"
+      }
+    ],
+    "absolute_path_literals": []
+  }
+]

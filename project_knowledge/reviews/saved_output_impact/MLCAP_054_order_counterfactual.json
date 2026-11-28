@@ -1,0 +1,111 @@
+{
+  "stored": [
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_00.png",
+      "guard_kind": 1
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_01.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_02.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_03.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_04.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_05.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_06.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_07.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_08.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_10.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_11.png",
+      "guard_kind": 3
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_12.png",
+      "guard_kind": 0
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_9.png",
+      "guard_kind": 1
+    }
+  ],
+  "natural": [
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_00.png",
+      "guard_kind": 1
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_01.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_02.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_03.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_04.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_05.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_06.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_07.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_08.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_9.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_10.png",
+      "guard_kind": 2
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_11.png",
+      "guard_kind": 3
+    },
+    {
+      "key": "MLCAP_054_Cam60_Screen100_Opt60/frame_12.png",
+      "guard_kind": 0
+    }
+  ],
+  "scope": "arithmetic replay of actual RTL guard predicates on original saved pixels, not a new HDL simulation"
+}

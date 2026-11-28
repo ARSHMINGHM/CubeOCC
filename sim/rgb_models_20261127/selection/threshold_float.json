@@ -1,0 +1,23 @@
+{
+  "format": "cubeocc-rgb-float-v1",
+  "config": {
+    "family": "threshold",
+    "features": "START_ratio",
+    "degree": 1,
+    "C": null,
+    "candidate_id": "candidate_01"
+  },
+  "feature_columns": [
+    "ratio_to_START_R",
+    "ratio_to_START_G",
+    "ratio_to_START_B"
+  ],
+  "symbol_mapping": "4*R + 2*G + B",
+  "quantized": false,
+  "thresholds": [
+    0.5954573209632927,
+    0.7578525855393328,
+    0.5872131683735293
+  ],
+  "comparison": "x >= threshold"
+}

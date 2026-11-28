@@ -1,0 +1,1198 @@
+{
+  "format": "cubeocc-rgb-preprocessing-v1",
+  "input_dir": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb",
+  "output_size": [
+    160,
+    120
+  ],
+  "channel_order": "RGB",
+  "grid": [
+    8,
+    8
+  ],
+  "interpolation": "Pillow bicubic, one shared inverse homography for RGB",
+  "color_correction": "none",
+  "denoise": "bypass",
+  "sample_pixels_per_cell": 81,
+  "optical_order_verified": false,
+  "truth_source": null,
+  "script_sha256": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+  "geometry_source_sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+  "frames": [
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_00.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_00.jpg",
+      "source_sha256": "e2a0c67d1303e8385f907baccb3ebc2bf638d3b6b48ed9c04fd634d520a2a1e3",
+      "source_size": [
+        965,
+        999
+      ],
+      "output_id": "frame_00",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          63.0,
+          45.0
+        ],
+        "tr": [
+          930.0,
+          56.0
+        ],
+        "br": [
+          930.0,
+          917.0
+        ],
+        "bl": [
+          61.0,
+          925.0
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 964,
+        "components": [
+          {
+            "box": [
+              60,
+              44,
+              873,
+              883
+            ],
+            "area": 755179,
+            "vertices": [
+              [
+                63,
+                45
+              ],
+              [
+                930,
+                56
+              ],
+              [
+                930,
+                917
+              ],
+              [
+                61,
+                925
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            63,
+            45
+          ],
+          [
+            930,
+            56
+          ],
+          [
+            930,
+            917
+          ],
+          [
+            61,
+            925
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 258
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_01.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_01.jpg",
+      "source_sha256": "c52a1b74830ceea899d3727eb92407f19d56a3df3150512ee6e18ad96ea21067",
+      "source_size": [
+        987,
+        963
+      ],
+      "output_id": "frame_01",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          85.0,
+          35.0
+        ],
+        "tr": [
+          903.0,
+          104.0
+        ],
+        "br": [
+          906.0,
+          871.0
+        ],
+        "bl": [
+          84.0,
+          909.0
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 950,
+        "components": [
+          {
+            "box": [
+              85,
+              35,
+              111,
+              112
+            ],
+            "area": 12004,
+            "vertices": [
+              [
+                85,
+                35
+              ],
+              [
+                194,
+                37
+              ],
+              [
+                195,
+                146
+              ],
+              [
+                85,
+                142
+              ]
+            ]
+          },
+          {
+            "box": [
+              847,
+              90,
+              89,
+              61
+            ],
+            "area": 2640,
+            "vertices": [
+              [
+                935,
+                145
+              ],
+              [
+                849,
+                149
+              ],
+              [
+                849,
+                96
+              ],
+              [
+                858,
+                90
+              ],
+              [
+                903,
+                104
+              ]
+            ]
+          },
+          {
+            "box": [
+              737,
+              154,
+              106,
+              106
+            ],
+            "area": 10969,
+            "vertices": [
+              [
+                841,
+                154
+              ],
+              [
+                841,
+                257
+              ],
+              [
+                737,
+                258
+              ],
+              [
+                739,
+                155
+              ]
+            ]
+          },
+          {
+            "box": [
+              306,
+              258,
+              108,
+              109
+            ],
+            "area": 11560,
+            "vertices": [
+              [
+                306,
+                260
+              ],
+              [
+                413,
+                260
+              ],
+              [
+                413,
+                365
+              ],
+              [
+                307,
+                365
+              ]
+            ]
+          },
+          {
+            "box": [
+              735,
+              582,
+              107,
+              107
+            ],
+            "area": 11209,
+            "vertices": [
+              [
+                736,
+                582
+              ],
+              [
+                838,
+                584
+              ],
+              [
+                841,
+                686
+              ],
+              [
+                736,
+                688
+              ]
+            ]
+          },
+          {
+            "box": [
+              305,
+              689,
+              109,
+              111
+            ],
+            "area": 11911,
+            "vertices": [
+              [
+                413,
+                690
+              ],
+              [
+                413,
+                797
+              ],
+              [
+                306,
+                799
+              ],
+              [
+                306,
+                692
+              ]
+            ]
+          },
+          {
+            "box": [
+              848,
+              801,
+              80,
+              85
+            ],
+            "area": 4893,
+            "vertices": [
+              [
+                849,
+                801
+              ],
+              [
+                927,
+                807
+              ],
+              [
+                906,
+                871
+              ],
+              [
+                871,
+                885
+              ],
+              [
+                849,
+                881
+              ]
+            ]
+          },
+          {
+            "box": [
+              83,
+              802,
+              112,
+              109
+            ],
+            "area": 11622,
+            "vertices": [
+              [
+                194,
+                803
+              ],
+              [
+                191,
+                909
+              ],
+              [
+                84,
+                909
+              ],
+              [
+                85,
+                805
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            903,
+            104
+          ],
+          [
+            906,
+            871
+          ],
+          [
+            84,
+            909
+          ],
+          [
+            85,
+            35
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 14134
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_02.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_02.jpg",
+      "source_sha256": "5f54310bcef780e61600c9b2135164c8542f65ef02671695c14a5ec692225fb5",
+      "source_size": [
+        966,
+        966
+      ],
+      "output_id": "frame_02",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          64.0,
+          28.0
+        ],
+        "tr": [
+          931.0,
+          38.0
+        ],
+        "br": [
+          931.0,
+          899.0
+        ],
+        "bl": [
+          62.0,
+          907.0
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 933,
+        "components": [
+          {
+            "box": [
+              63,
+              27,
+              223,
+              117
+            ],
+            "area": 24838,
+            "vertices": [
+              [
+                63,
+                29
+              ],
+              [
+                284,
+                32
+              ],
+              [
+                285,
+                142
+              ],
+              [
+                65,
+                139
+              ]
+            ]
+          },
+          {
+            "box": [
+              824,
+              37,
+              108,
+              111
+            ],
+            "area": 11699,
+            "vertices": [
+              [
+                931,
+                38
+              ],
+              [
+                930,
+                145
+              ],
+              [
+                825,
+                147
+              ],
+              [
+                825,
+                38
+              ]
+            ]
+          },
+          {
+            "box": [
+              501,
+              145,
+              431,
+              706
+            ],
+            "area": 93266,
+            "vertices": [
+              [
+                715,
+                145
+              ],
+              [
+                930,
+                577
+              ],
+              [
+                931,
+                682
+              ],
+              [
+                609,
+                850
+              ],
+              [
+                501,
+                786
+              ],
+              [
+                501,
+                364
+              ]
+            ]
+          },
+          {
+            "box": [
+              824,
+              792,
+              109,
+              109
+            ],
+            "area": 11771,
+            "vertices": [
+              [
+                931,
+                793
+              ],
+              [
+                932,
+                898
+              ],
+              [
+                827,
+                900
+              ],
+              [
+                824,
+                793
+              ]
+            ]
+          },
+          {
+            "box": [
+              62,
+              796,
+              114,
+              114
+            ],
+            "area": 12570,
+            "vertices": [
+              [
+                174,
+                796
+              ],
+              [
+                172,
+                906
+              ],
+              [
+                64,
+                909
+              ],
+              [
+                63,
+                798
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            931,
+            899
+          ],
+          [
+            62,
+            907
+          ],
+          [
+            64,
+            28
+          ],
+          [
+            931,
+            38
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 14697
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_03.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_03.jpg",
+      "source_sha256": "fd3a225799e2fdae7e2a2dffee8825bcbc2064a3983798e0fa4cf507c65366f6",
+      "source_size": [
+        958,
+        978
+      ],
+      "output_id": "frame_03",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          56.0,
+          36.0
+        ],
+        "tr": [
+          923.0,
+          47.0
+        ],
+        "br": [
+          923.0,
+          908.0
+        ],
+        "bl": [
+          55.0,
+          917.0
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 936,
+        "components": [
+          {
+            "box": [
+              54,
+              36,
+              655,
+              882
+            ],
+            "area": 150507,
+            "vertices": [
+              [
+                56,
+                36
+              ],
+              [
+                386,
+                169
+              ],
+              [
+                708,
+                801
+              ],
+              [
+                601,
+                907
+              ],
+              [
+                55,
+                917
+              ]
+            ]
+          },
+          {
+            "box": [
+              494,
+              46,
+              109,
+              109
+            ],
+            "area": 8135,
+            "vertices": [
+              [
+                602,
+                46
+              ],
+              [
+                601,
+                154
+              ],
+              [
+                495,
+                153
+              ],
+              [
+                496,
+                56
+              ]
+            ]
+          },
+          {
+            "box": [
+              816,
+              46,
+              108,
+              109
+            ],
+            "area": 11619,
+            "vertices": [
+              [
+                923,
+                47
+              ],
+              [
+                922,
+                154
+              ],
+              [
+                816,
+                153
+              ],
+              [
+                818,
+                46
+              ]
+            ]
+          },
+          {
+            "box": [
+              492,
+              262,
+              111,
+              216
+            ],
+            "area": 11866,
+            "vertices": [
+              [
+                495,
+                262
+              ],
+              [
+                602,
+                264
+              ],
+              [
+                598,
+                477
+              ],
+              [
+                493,
+                368
+              ]
+            ]
+          },
+          {
+            "box": [
+              706,
+              263,
+              109,
+              109
+            ],
+            "area": 9244,
+            "vertices": [
+              [
+                813,
+                263
+              ],
+              [
+                814,
+                370
+              ],
+              [
+                709,
+                370
+              ],
+              [
+                707,
+                264
+              ]
+            ]
+          },
+          {
+            "box": [
+              816,
+              800,
+              109,
+              110
+            ],
+            "area": 11805,
+            "vertices": [
+              [
+                924,
+                801
+              ],
+              [
+                923,
+                908
+              ],
+              [
+                821,
+                909
+              ],
+              [
+                816,
+                802
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            923,
+            908
+          ],
+          [
+            55,
+            917
+          ],
+          [
+            56,
+            36
+          ],
+          [
+            923,
+            47
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 14486
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_04.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_04.jpg",
+      "source_sha256": "5e615fb2cfca5be17edd296bae212cc7a31618cced5d31827f44c7f0b07d580e",
+      "source_size": [
+        951,
+        976
+      ],
+      "output_id": "frame_04",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          48.0,
+          39.0
+        ],
+        "tr": [
+          916.0,
+          50.0
+        ],
+        "br": [
+          916.0,
+          910.0
+        ],
+        "bl": [
+          47.0,
+          919.0
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 928,
+        "components": [
+          {
+            "box": [
+              48,
+              38,
+              225,
+              549
+            ],
+            "area": 61506,
+            "vertices": [
+              [
+                50,
+                38
+              ],
+              [
+                269,
+                43
+              ],
+              [
+                271,
+                586
+              ],
+              [
+                50,
+                369
+              ]
+            ]
+          },
+          {
+            "box": [
+              592,
+              47,
+              136,
+              219
+            ],
+            "area": 23898,
+            "vertices": [
+              [
+                702,
+                48
+              ],
+              [
+                727,
+                155
+              ],
+              [
+                700,
+                263
+              ],
+              [
+                594,
+                265
+              ],
+              [
+                596,
+                48
+              ]
+            ]
+          },
+          {
+            "box": [
+              808,
+              48,
+              109,
+              111
+            ],
+            "area": 11868,
+            "vertices": [
+              [
+                811,
+                48
+              ],
+              [
+                916,
+                50
+              ],
+              [
+                915,
+                157
+              ],
+              [
+                808,
+                156
+              ]
+            ]
+          },
+          {
+            "box": [
+              699,
+              456,
+              173,
+              132
+            ],
+            "area": 12030,
+            "vertices": [
+              [
+                871,
+                477
+              ],
+              [
+                806,
+                587
+              ],
+              [
+                699,
+                585
+              ],
+              [
+                700,
+                480
+              ],
+              [
+                811,
+                456
+              ]
+            ]
+          },
+          {
+            "box": [
+              50,
+              477,
+              114,
+              111
+            ],
+            "area": 12490,
+            "vertices": [
+              [
+                163,
+                480
+              ],
+              [
+                163,
+                587
+              ],
+              [
+                51,
+                587
+              ],
+              [
+                51,
+                477
+              ]
+            ]
+          },
+          {
+            "box": [
+              808,
+              802,
+              110,
+              110
+            ],
+            "area": 11937,
+            "vertices": [
+              [
+                916,
+                803
+              ],
+              [
+                917,
+                909
+              ],
+              [
+                811,
+                911
+              ],
+              [
+                808,
+                804
+              ]
+            ]
+          },
+          {
+            "box": [
+              47,
+              806,
+              114,
+              114
+            ],
+            "area": 12752,
+            "vertices": [
+              [
+                159,
+                806
+              ],
+              [
+                157,
+                917
+              ],
+              [
+                47,
+                919
+              ],
+              [
+                48,
+                809
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            916,
+            910
+          ],
+          [
+            47,
+            919
+          ],
+          [
+            48,
+            39
+          ],
+          [
+            916,
+            50
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 8284
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\Screenshot_20260915_224541_Studio.jpg",
+      "source_sha256": "a45ac89c614df6a9f1eac8589b5c1c6b9b5b8125a89f92e3fff490711eb10e5e",
+      "source_size": [
+        967,
+        984
+      ],
+      "output_id": "Screenshot_20260915_224541_Studio",
+      "geometry_method": "three_white_corner_squares_inferred_BR",
+      "outer_corners": {
+        "tl": [
+          64.13245402763299,
+          33.78467529508853
+        ],
+        "tr": [
+          931.1532069859765,
+          44.74656099738058
+        ],
+        "br": [
+          928.7038627304477,
+          896.7155659312883
+        ],
+        "bl": [
+          63.305644530357284,
+          912.8387456510245
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 951,
+        "components": [
+          {
+            "box": [
+              64,
+              33,
+              113,
+              115
+            ],
+            "area": 12625,
+            "vertices": [
+              [
+                64,
+                33
+              ],
+              [
+                175,
+                36
+              ],
+              [
+                176,
+                146
+              ],
+              [
+                64,
+                143
+              ]
+            ]
+          },
+          {
+            "box": [
+              824,
+              43,
+              109,
+              110
+            ],
+            "area": 11784,
+            "vertices": [
+              [
+                932,
+                45
+              ],
+              [
+                931,
+                151
+              ],
+              [
+                824,
+                151
+              ],
+              [
+                826,
+                43
+              ]
+            ]
+          },
+          {
+            "box": [
+              63,
+              800,
+              114,
+              115
+            ],
+            "area": 12825,
+            "vertices": [
+              [
+                175,
+                800
+              ],
+              [
+                174,
+                911
+              ],
+              [
+                63,
+                914
+              ],
+              [
+                64,
+                803
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            931,
+            44
+          ],
+          [
+            932,
+            150
+          ],
+          [
+            174,
+            911
+          ],
+          [
+            63,
+            914
+          ],
+          [
+            64,
+            33
+          ]
+        ],
+        "marker_vertex_rms_pixels": 1.0036018450816175,
+        "marker_vertex_max_error_pixels": 1.5586683014132423
+      },
+      "non_grayscale_pixels": 68
+    }
+  ],
+  "errors": []
+}

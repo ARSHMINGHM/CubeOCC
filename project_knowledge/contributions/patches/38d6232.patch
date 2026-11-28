@@ -1,0 +1,612 @@
+commit 38d62329e833062e7e8dcc1e6102e354f5974e43
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Tue Sep 15 22:56:13 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Tue Sep 15 22:56:13 2026 +0330
+
+    chore(dataset): complete RGB ML dataset (rows 001-062)
+    
+    - Captured RGB videos and extracted 6 frames per video for all MLCAP_001 to MLCAP_062.
+    - Includes Baseline, Distance, Angle, Brightness, Screen brightness, Blur, Glare, and FPS stress conditions.
+    - RGB dataset collection is now 100% complete.
+
+diff --git a/captures_rgb/MLCAP_001_Baseline_30fps_rgb/Screenshot_20260915_224837_Studio.jpg b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/Screenshot_20260915_224837_Studio.jpg
+new file mode 100644
+index 0000000..c603bee
+Binary files /dev/null and b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/Screenshot_20260915_224837_Studio.jpg differ
+diff --git a/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..470f102
+Binary files /dev/null and b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..1ea73ee
+Binary files /dev/null and b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..2e14b9b
+Binary files /dev/null and b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..50a8e35
+Binary files /dev/null and b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..b9a567a
+Binary files /dev/null and b/captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg b/captures_rgb/MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg
+new file mode 100644
+index 0000000..1f92226
+Binary files /dev/null and b/captures_rgb/MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg differ
+diff --git a/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..8407f0f
+Binary files /dev/null and b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..03114b8
+Binary files /dev/null and b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..307f341
+Binary files /dev/null and b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..edb9ea4
+Binary files /dev/null and b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..fec3d27
+Binary files /dev/null and b/captures_rgb/MLCAP_002_Near_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..0b0d2e7
+Binary files /dev/null and b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..555b304
+Binary files /dev/null and b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..f126226
+Binary files /dev/null and b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..b34095d
+Binary files /dev/null and b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..34cd494
+Binary files /dev/null and b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..326358c
+Binary files /dev/null and b/captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..22673f0
+Binary files /dev/null and b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..39cb524
+Binary files /dev/null and b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..9280dd0
+Binary files /dev/null and b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..75eada1
+Binary files /dev/null and b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..306cb31
+Binary files /dev/null and b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..1931a0f
+Binary files /dev/null and b/captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..090b358
+Binary files /dev/null and b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..1ecaa6e
+Binary files /dev/null and b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..d0c68c4
+Binary files /dev/null and b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..7a68df9
+Binary files /dev/null and b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..401cafb
+Binary files /dev/null and b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..64980c0
+Binary files /dev/null and b/captures_rgb/MLCAP_005_Far_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..cf4bd75
+Binary files /dev/null and b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..7f54c6c
+Binary files /dev/null and b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..05348ae
+Binary files /dev/null and b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..c7ed57e
+Binary files /dev/null and b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..a5d8395
+Binary files /dev/null and b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..9324b86
+Binary files /dev/null and b/captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..e4acd65
+Binary files /dev/null and b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..4c3538d
+Binary files /dev/null and b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..54c9d00
+Binary files /dev/null and b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..f6c1a29
+Binary files /dev/null and b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..4d9ff67
+Binary files /dev/null and b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..be2b4d5
+Binary files /dev/null and b/captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..287c485
+Binary files /dev/null and b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..024cb69
+Binary files /dev/null and b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..9f68476
+Binary files /dev/null and b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..afd764e
+Binary files /dev/null and b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..6b6d52b
+Binary files /dev/null and b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..ff5070f
+Binary files /dev/null and b/captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..7299414
+Binary files /dev/null and b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..e6336e4
+Binary files /dev/null and b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..41b3c0a
+Binary files /dev/null and b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..91dd893
+Binary files /dev/null and b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..f8288ea
+Binary files /dev/null and b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..8c98e3d
+Binary files /dev/null and b/captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..14d7510
+Binary files /dev/null and b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..72a7b20
+Binary files /dev/null and b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..7c8a787
+Binary files /dev/null and b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..160e63e
+Binary files /dev/null and b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..ee3952a
+Binary files /dev/null and b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..cd1c4a3
+Binary files /dev/null and b/captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..e28e072
+Binary files /dev/null and b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..2841bab
+Binary files /dev/null and b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..6e2253d
+Binary files /dev/null and b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..e9262d5
+Binary files /dev/null and b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..49a96e7
+Binary files /dev/null and b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..7b0ec32
+Binary files /dev/null and b/captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..273571e
+Binary files /dev/null and b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..ae00cf6
+Binary files /dev/null and b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..177c88f
+Binary files /dev/null and b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..969c5c6
+Binary files /dev/null and b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..d822459
+Binary files /dev/null and b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..f2c0e31
+Binary files /dev/null and b/captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..67bfeda
+Binary files /dev/null and b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..20ff346
+Binary files /dev/null and b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..7ce3603
+Binary files /dev/null and b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..c577b21
+Binary files /dev/null and b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..dbfa4a3
+Binary files /dev/null and b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..4f98565
+Binary files /dev/null and b/captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..a553bd4
+Binary files /dev/null and b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..1bc7913
+Binary files /dev/null and b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..7e7e997
+Binary files /dev/null and b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..6849e9f
+Binary files /dev/null and b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..c7a0234
+Binary files /dev/null and b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..d7c00c2
+Binary files /dev/null and b/captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..bd5ba05
+Binary files /dev/null and b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..bbb481f
+Binary files /dev/null and b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..3a28b10
+Binary files /dev/null and b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..c617770
+Binary files /dev/null and b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..694ba5d
+Binary files /dev/null and b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..8da1d31
+Binary files /dev/null and b/captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_016_Screen100_30fps_rgb/Screenshot_20260915_211701_Studio.jpg b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/Screenshot_20260915_211701_Studio.jpg
+new file mode 100644
+index 0000000..646ebe1
+Binary files /dev/null and b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/Screenshot_20260915_211701_Studio.jpg differ
+diff --git a/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..5b7565f
+Binary files /dev/null and b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..e7b3a83
+Binary files /dev/null and b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..567e6aa
+Binary files /dev/null and b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..052a23e
+Binary files /dev/null and b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..ce3db5c
+Binary files /dev/null and b/captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..fa660d1
+Binary files /dev/null and b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..3b76d8f
+Binary files /dev/null and b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..39919bf
+Binary files /dev/null and b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..4d8b144
+Binary files /dev/null and b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..aec3912
+Binary files /dev/null and b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..566d0b8
+Binary files /dev/null and b/captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..adf84c4
+Binary files /dev/null and b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..a926d5f
+Binary files /dev/null and b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..9a4f05c
+Binary files /dev/null and b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..b9ceacb
+Binary files /dev/null and b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..d3d2040
+Binary files /dev/null and b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..8ce741c
+Binary files /dev/null and b/captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..ee0b47d
+Binary files /dev/null and b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..bc7a688
+Binary files /dev/null and b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..28db2f3
+Binary files /dev/null and b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..c29e6b2
+Binary files /dev/null and b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..98f65ac
+Binary files /dev/null and b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..8fb8d8f
+Binary files /dev/null and b/captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_00.jpg b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..52e366f
+Binary files /dev/null and b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_01.jpg b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..e5747bf
+Binary files /dev/null and b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_02.jpg b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..6148c20
+Binary files /dev/null and b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_03.jpg b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..b92a684
+Binary files /dev/null and b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_04.jpg b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..473658c
+Binary files /dev/null and b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_05.jpg b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..bc28d99
+Binary files /dev/null and b/captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_00.jpg b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..266a26f
+Binary files /dev/null and b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_01.jpg b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..6816d0c
+Binary files /dev/null and b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_02.jpg b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..60df432
+Binary files /dev/null and b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_03.jpg b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..db3d9b9
+Binary files /dev/null and b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_04.jpg b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..ef9b8eb
+Binary files /dev/null and b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_05.jpg b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..8de95ac
+Binary files /dev/null and b/captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_00.jpg b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..833c759
+Binary files /dev/null and b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_01.jpg b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..13110f7
+Binary files /dev/null and b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_02.jpg b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..9858333
+Binary files /dev/null and b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_03.jpg b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..ef305fa
+Binary files /dev/null and b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_04.jpg b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..23c3212
+Binary files /dev/null and b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_05.jpg b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..12256f6
+Binary files /dev/null and b/captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_00.jpg b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..71041cf
+Binary files /dev/null and b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_01.jpg b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..89cb8b2
+Binary files /dev/null and b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_02.jpg b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..31bc45b
+Binary files /dev/null and b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_03.jpg b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..7db829d
+Binary files /dev/null and b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_04.jpg b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..144cca4
+Binary files /dev/null and b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_05.jpg b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..b1ada52
+Binary files /dev/null and b/captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_00.jpg b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..2594673
+Binary files /dev/null and b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_01.jpg b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..c5d786a
+Binary files /dev/null and b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_02.jpg b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..8f2716d
+Binary files /dev/null and b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_03.jpg b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..818f3e1
+Binary files /dev/null and b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_04.jpg b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..206c7c8
+Binary files /dev/null and b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_05.jpg b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..54850ec
+Binary files /dev/null and b/captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_05.jpg differ
+diff --git a/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_00.jpg b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_00.jpg
+new file mode 100644
+index 0000000..32adda0
+Binary files /dev/null and b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_00.jpg differ
+diff --git a/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_01.jpg b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_01.jpg
+new file mode 100644
+index 0000000..21884a6
+Binary files /dev/null and b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_01.jpg differ
+diff --git a/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_02.jpg b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_02.jpg
+new file mode 100644
+index 0000000..d7622a6
+Binary files /dev/null and b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_02.jpg differ
+diff --git a/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_03.jpg b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_03.jpg
+new file mode 100644
+index 0000000..ea2a2a6
+Binary files /dev/null and b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_03.jpg differ
+diff --git a/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_04.jpg b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_04.jpg
+new file mode 100644
+index 0000000..842931a
+Binary files /dev/null and b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_04.jpg differ
+diff --git a/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_05.jpg b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_05.jpg
+new file mode 100644
+index 0000000..c0954e9
+Binary files /dev/null and b/captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_05.jpg differ

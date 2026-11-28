@@ -1,0 +1,32 @@
+[
+  {
+    "path": "xsim.dir/work/rgb_frame_sampler.sdb",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "126c1f03090000a00000000040e47a1f"
+  },
+  {
+    "path": "xsim.dir/work/rgb_frame_sampler_tb.sdb",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "126c1f03090000a00000000040e47a1f"
+  },
+  {
+    "path": "xsim.dir/work/rgb_svm_classifier.sdb",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "126c1f03090000a00000000040e47a1f"
+  },
+  {
+    "path": "xsim.dir/work/work.rlx",
+    "lines": 8,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "0.6",
+      "2019.1",
+      "May 24 2019",
+      "15:06:07",
+      "D:/occ_project/CubeOCC/rtl/rgb_frame_sampler.sv,1795850352,systemVerilog,,D:/occ_project/CubeOCC/tb/rgb_frame_sampler_tb.sv,,rgb_frame_sampler,,,D:/occ_project/CubeOCC/sim/rgb_integer_20261127/validation,,,,,",
+      "D:/occ_project/CubeOCC/rtl/rgb_svm_classifier.sv,1795807770,systemVerilog,,D:/occ_project/CubeOCC/rtl/rgb_frame_sampler.sv,D:/occ_project/CubeOCC/sim/rgb_integer_20261127/validation/rgb_svm_integer_params.svh,rgb_svm_classifier,,,D:/occ_pro",
+      "D:/occ_project/CubeOCC/sim/rgb_integer_20261127/validation/rgb_svm_integer_params.svh,1795807341,verilog,,,,,,,,,,,,",
+      "D:/occ_project/CubeOCC/tb/rgb_frame_sampler_tb.sv,1795851054,systemVerilog,,,,rgb_frame_sampler_tb,,,D:/occ_project/CubeOCC/sim/rgb_integer_20261127/validation,,,,,"
+    ]
+  }
+]

@@ -1,0 +1,510 @@
+commit 20818a7b053ff2f12576dec19a28bdafd48fb2ca
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Sat Oct 10 18:05:35 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Sat Oct 10 18:05:35 2026 +0330
+
+    rtl: per-cell START white map in linear_rule_sampler (all-cell error 0.63 percent)
+    
+    XSim on 806 frames matches the integer model (0 mismatches). Cross-validated payload error 0.91 percent vs 1.14 (mean4) and 1.32 (bilinear corners). Exporter/checker support --white-ref start. Remaining errors: MLCAP_048 content mismatch and a few transition frames.
+
+diff --git a/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md b/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md
+index f85f24e..dda268d 100644
+--- a/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md
++++ b/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md
+@@ -13,9 +13,10 @@ alternatives. No RTL was changed in this step.
+ 
+ ## Data
+ 
+-- 62 capture sets x 13 frames = 806 grayscale frames (a stray duplicate
+-  `frame_9.png` in MLCAP_054 was removed; MLCAP_044 had a non-padded
+-  `frame_9.png` that sorts after `frame_12.png` in plain string order).
++- 62 capture sets x 13 frames = 806 grayscale frames (MLCAP_054 had both `frame_09.png`
++  and `frame_9.png`; one file was removed and `frame_9.png` is the one that remains).
++  A non-padded `frame_9.png` sorts after `frame_12.png` in plain string order, which
++  scrambled the processing order of MLCAP_044 (renamed since) and MLCAP_054 (not yet).
+ - Manual frame-level labels (`symbols_review.json`): true 669, mid 19, false 119
+   (807 labels from the first run). A few labels are known to be wrong.
+ - Golden message per frame index is **approximate**: per-index majority of frames
+@@ -119,25 +120,99 @@ in-sample; the cross-validated figure is 1.14 %).
+   038 (3.5 %), 033 (2.9 %), 020 (2.3 %), 022 (2.2 %), 037 (1.7 %).
+ - Not measured: FPGA resources (no synthesis run yet), timing closure.
+ - Frame kinds per set (`check_linear_rule_rtl.py`): 50 of 62 sets give S, 11 x D, E.
+-  The 63 START / 61 END counts are explained by two sets:
++  The 63 START / 61 END counts come from two sets:
+   - MLCAP_033: the END frame is not recognised (kind x, discarded DATA);
+-  - MLCAP_054 (Cam60/Opt60): S D x9 E i S, i.e. END at position 10, an ignored frame
+-    and another START; most likely the capture really contains END, then the sender
+-    loops (check the images frame_10..frame_12), not a guard error.
+-    The guard START test is permissive (average >= 96 and bright corners) but this
+-    data gives no evidence that it misfires.
++  - MLCAP_054: S D x9 E i S is a processing-order artefact. The sim runner still sorts
++    file names as plain strings, so `frame_9.png` is processed after `frame_12.png`:
++    frame_11 -> END, frame_12 -> ignored, frame_9 (a DATA frame) -> START. The forced
++    all-ones START word then gives 30 wrong cells for that frame. Evidence: per-frame
++    errors (frame_9: 30 black-as-white, frame_11 equals the END word, frame_12 has one
++    wrong cell) and the string-sort order reproduces the S D x9 E i S sequence exactly.
++    The guard accepts any frame as START while inactive if its average is >= 96 and the
++    corners are bright; on the 14 local sets 115 of 143 DATA frames pass that test, so only
++    the frame order protects the START decision.
+ - The 22 discarded DATA frames (kind 4) are spread over 11 sets (002, 012, 022, 023,
+   025, 026, 029, 039, 043, 055 and the END of 033); the weakest corner was BL in 17
+   of them. Whether their payload is as accurate as accepted frames is not measured
+   yet (needs per-frame errors joined with `symbols_kind`).
+ 
++## After renaming 054 `frame_9.png` -> `frame_09.png` (second linear run)
++
++- Frame kinds for MLCAP_054 are now S D x10 E i: the trailing START is gone, but
++  frame_11 (a DATA frame with a mostly black payload) is still taken as END and the
++  real END (frame_12) is ignored. In the previous run frame_11 had corner averages
++  160 / 87 / 88 / 64 (TL / TR / BL / BR) with a learned white of 210, i.e. a
++  `dynamic_white_threshold >> 1` of 65: BR was one count below the END limit. The
++  cell-error report can hide this because its alignment matches frame_11 to the END
++  word. The END test uses an absolute limit (about 0.31 x white); true END frames
++  in this run have BR / min(other corners) <= 0.19, the false one 0.73.
++- MLCAP_033: the END capture itself is partial (TL average 7), so its x is not a
++  guard threshold problem.
++- `--white-ref bilinear` (white reference interpolated from the 4 corners per cell)
++  is worse than the mean of the 4 corners on all 62 sets: 1.32 % vs 1.14 %
++  cross-validated payload error. Not adopted; the RTL keeps mean4.
++
++## What the photos show (MLCAP_022 frame_03, MLCAP_054 frame_11)
++
++Luminance measured on the original JPGs (not on the warped 160x120 frames):
++
++- MLCAP_054 frame_11: TL / TR / BL markers 227 / 225 / 224, BR marker 173, data cells
++  that should be white 123-132, black 8. This looks like a display update caught
++  half-way from DATA 11 to END: cells white in 11 but black in END (BR and the top-row
++  data cells) are partly dark, the top more (0.55) than the bottom (0.77 at BR), and the
++  markers that stay white are full white. The guard calling it END is therefore not a
++  plain threshold error; a blended frame is neither DATA nor END. The earlier proposal
++  of a relative-BR END test is withdrawn: it would turn this frame into DATA with
++  unreliable cells.
++- MLCAP_022 frame_03: white is 223 on the right, 148 / 142 on the left (TL cell, BL
++  block), BR marker 178; cells that should be black read 5 to 70. The left side is
++  about 0.65 of the right: a viewing-angle brightness gradient. With the mean of the 4
++  corners as white reference (about 173) a white cell with white neighbours needs about
++  154, so white cells on the left (about 145) read black. This matches the errors at
++  cells 48-50 and 57-59 in 022 and 023.
++- Probe on the 14 local sets (black cells misread as white with a fixed 0.5 x white
++  threshold): in the hard sets 67 % when the cell was white in the previous frame vs 67 %
++  when it was black, so temporal ghosting does not explain the hard sets (they look like
++  a global black-level lift, weakly neighbour dependent); in the easy sets 2.1 % vs 0.4 %.
++- Open: `export_linear_rule.py --white-ref start` (per-cell white map taken from the
++  START frame, no interpolation) is implemented; on the 14 local sets it gives 2.75 %
++  vs 2.77 % for mean4 (they have no strong gradient); the 62-set run decides.
++
++## RTL with the per-cell START white map (`--white-ref start`)
++
++- Cross-validated payload error (62 sets, leave-one-set-out): 0.91 % vs 1.14 % for mean4
++  and 1.32 % for bilinear corners.
++- XSim run on all 806 frames, `check_linear_rule_rtl.py`: 0 mismatches against the
++  integer model for every kind (START 62, DATA 660, END 61, discarded DATA 22, ignored 1).
++  Constants (12-bit): WC 2047, WN2 -272, WN3 -181, WN4 -136, WW -1126 (WW multiplies the
++  START sum of the same cell).
++- `cell_error_report.py` on the RTL output: 327 wrong cells of 51,584 = 0.63 % (0.84 %
++  with the mean4 reference, 3.86 % with the original sampler); 244 black-as-white, 83
++  white-as-black; 38 of 62 sets without errors. Payload cells only: at most
++  327 / 40,920 = 0.80 % (the RTL constants are fitted on the same sets, so this is
++  in-sample; the cross-validated figure is 0.91 %).
++- Worst sets: 048 (7.9 %), 026 (6.0 %), 038 (4.9 %), 033 (2.9 %), 039 (2.5 %), 037 (2.4 %),
++  015 (2.0 %), 020 (1.9 %), 022 (1.7 %). 055 fell from 9.1 % to 0.12 %; 037 and 038 got a
++  little worse than with mean4.
++- Where the remaining errors are: MLCAP_048 (content mismatch) 66 of 327; eight frames with
++  9 or more wrong cells hold about 116 more (015 f3, 026 f8 and f10, 030 f3, 033 f9, 037 f2,
++  038 f1, 047 f11). Several of these are transition captures: 038 f1 is closer to the START
++  word (13 cells) than to its own golden frame (25), 033 f9 is closer to frame 8 (10) than
++  to frame 9 (21), and 047 f11 is 2 bits from END (an alignment artefact, not a decoding
++  error). Cells 1, 2, 3, 12, 21, ... are wrong in frame_03 of three different sets (015,
++  030, 048) for an unknown reason.
++- Risk: the START map is copied from whatever frame the guard accepts as START.
++
+ ## Open items
+ 
+ - [x] Provisional: linear rule with frame white reference + neighbor (model I) in RTL.
+ - [ ] Compare payload error of discarded DATA frames (kind 4) with accepted ones; if
+       equal, the guard DARK_CORNER threshold (5/8 of the weakest START corner) drops
+       good frames because of the dim BL corner.
+-- [ ] MLCAP_033: END not detected; MLCAP_054: confirm the E i S sequence from the images.
++- [ ] Natural sort in `run_cubeocc_top_image_sim.py` (or rename 054 `frame_9.png` to `frame_09.png`) and rerun.
++- [ ] MLCAP_033: END not detected (bright room?).
++- [ ] Flag blended/transition frames (cells in an ambiguous band) instead of decoding them.
++- [ ] Harden the guard START test (all cells bright, not just the average) once tuned on all sets.
+ - [ ] Sender `*_frames.jsonl` to replace the approximate golden.
+ - [ ] Investigate the BL corner (cell 56, guard DARK_CORNER).
+ - [ ] Patch the sim runner with natural frame sorting; confirm MLCAP_044 naming.
+diff --git a/dataset/check_linear_rule_rtl.py b/dataset/check_linear_rule_rtl.py
+index 36db53b..1212567 100644
+--- a/dataset/check_linear_rule_rtl.py
++++ b/dataset/check_linear_rule_rtl.py
+@@ -22,7 +22,7 @@ MASK = ((XX - 10) ** 2 + (YY - 7) ** 2) <= 25
+ CORNERS = (0, 7, 56, 63)
+ START_WORD = (1 << 64) - 1
+ END_WORD = 0x0100_0000_0000_0081
+-DEFAULT = dict(Wc=2047, Wn2=-354, Wn3=-236, Wn4=-177, Ww=-278)
++DEFAULT = dict(Wc=2047, Wn2=-272, Wn3=-181, Wn4=-136, Ww=-1126)   # start-map rule (62 sets)
+ 
+ def cell_sums(img):
+     S = np.zeros(64, dtype=np.int64)
+@@ -31,7 +31,8 @@ def cell_sums(img):
+         S[c] = int(img[r * CH:(r + 1) * CH, cc * CW:(cc + 1) * CW].astype(np.int64)[MASK].sum())
+     return S
+ 
+-def rule_word(S, k):
++def rule_word(S, k, white_map=None):
++    """white_map: per-cell white sums (START frame) -> start-map rule; None -> old mean-of-4-corners rule."""
+     corner_term = k["Ww"] * int(S[list(CORNERS)].sum())
+     word = 0
+     for c in range(64):
+@@ -42,7 +43,8 @@ def rule_word(S, k):
+         if cc > 0: nbrs.append(c - 1)
+         if cc < 7: nbrs.append(c + 1)
+         wn = {2: k["Wn2"], 3: k["Wn3"], 4: k["Wn4"]}[len(nbrs)]
+-        score = k["Wc"] * int(S[c]) + wn * int(sum(S[n] for n in nbrs)) + corner_term
++        white_term = k["Ww"] * int(white_map[c]) if white_map is not None else corner_term
++        score = k["Wc"] * int(S[c]) + wn * int(sum(S[n] for n in nbrs)) + white_term
+         if c in CORNERS or score > 0:
+             word |= 1 << c
+     return word
+@@ -54,8 +56,12 @@ def main():
+     a = ap.parse_args()
+     sim = Path(a.sim_dir)
+     k = DEFAULT
++    mode = "start"
+     if a.rule:
+-        k = json.loads(Path(a.rule).read_text())["int_constants"]
++        rj = json.loads(Path(a.rule).read_text())
++        k = rj["int_constants"]
++        mode = "start" if rj.get("white_ref") == "start" else "mean4"
++    print(f"rule mode: {mode}  constants: {k}")
+     res = json.loads((sim / "results.json").read_text())["frames"]
+     path = {f["frame"]: f["camera_gray_path"] for f in res}
+     set_of = {f["frame"]: f["capture_set"] for f in res}
+@@ -63,14 +69,25 @@ def main():
+     if "symbols_kind" not in rows[0]:
+         sys.exit("symbols_results.csv has no symbols_kind column: use the updated cubeocc_top_image_tb.sv")
+     bad = {}; total = {}; shown = 0; seq = {}
++    cur_set = None; start_map = None
+     for r in rows:
+         f = int(r["frame"]); kind = int(r["symbols_kind"])
+         got = int(r["symbols_data_binary"], 2)
++        if set_of[f] != cur_set:                 # the testbench resets the DUT between capture sets
++            cur_set = set_of[f]; start_map = None
++        img = np.array(Image.open(sim / path[f]).convert("L"))
++        S = cell_sums(img)
+         if kind == 1: exp = START_WORD
+         elif kind == 3: exp = END_WORD
+         else:
+-            img = np.array(Image.open(sim / path[f]).convert("L"))
+-            exp = rule_word(cell_sums(img), k)
++            if mode == "start":
++                # RTL: START map once a START was accepted, else flat mean of the 4 corner sums (floor)
++                wm = start_map if start_map is not None else np.full(64, int(S[list(CORNERS)].sum()) >> 2)
++                exp = rule_word(S, k, wm)
++            else:
++                exp = rule_word(S, k)
++        if kind == 1:
++            start_map = S.copy()                 # an accepted START becomes the per-cell white map
+         total[kind] = total.get(kind, 0) + 1
+         seq.setdefault(set_of[f], []).append(kind)
+         if got != exp:
+diff --git a/dataset/export_linear_rule.py b/dataset/export_linear_rule.py
+index 6881782..84e5e77 100644
+--- a/dataset/export_linear_rule.py
++++ b/dataset/export_linear_rule.py
+@@ -36,7 +36,18 @@ warnings.filterwarnings("ignore")
+ CORNERS = scv.CORNERS
+ 
+ def white_ref(m, mode):
++    """Frame white reference: one number, or (bilinear) one value per cell."""
+     c = m[CORNERS]
++    if mode == "bilinear":
++        # white level interpolated from the 4 corner markers at every cell centre:
++        # follows a brightness gradient (e.g. a dim bottom-left corner)
++        TL, TR, BL, BR = m[0], m[7], m[56], m[63]
++        w = np.zeros(64)
++        for cell in range(64):
++            r, cc = divmod(cell, 8)
++            u, v = cc / 7.0, r / 7.0
++            w[cell] = (1 - u) * (1 - v) * TL + u * (1 - v) * TR + (1 - u) * v * BL + u * v * BR
++        return w
+     return {"mean4": c.mean(), "median4": float(np.median(c)), "max4": c.max()}[mode]
+ 
+ def n_neighbors(cell):
+@@ -52,6 +63,17 @@ def build(a):
+     rows = []
+     for s, frames in by.items():
+         path = cer.align(frames, gold)
++        start_white = None
++        if a.white_ref == "start":
++            # per-cell white map = the 64 circle means of the START frame (all cells white):
++            # captures any brightness gradient (viewing angle, vignetting) of this capture
++            for f, j in zip(frames, path):
++                p0 = Path(a.image_dir) / f["key"]
++                if j == 0 and p0.exists():
++                    start_white = scv.cell_stats(np.array(Image.open(p0).convert("L")))[0]
++                    break
++            if start_white is None:
++                continue
+         for f, j in zip(frames, path):
+             p = Path(a.image_dir) / f["key"]
+             if not p.exists() or not (1 <= j <= 11):
+@@ -59,7 +81,11 @@ def build(a):
+             img = np.array(Image.open(p).convert("L"))
+             m, v, mx, mn = scv.cell_stats(img)
+             nb = scv.neighbor_mean(m)
+-            w = white_ref(m, a.white_ref)
++            if a.white_ref == "start":
++                wv = start_white
++            else:
++                w = white_ref(m, a.white_ref)
++                wv = w if a.white_ref == "bilinear" else np.full(64, w)
+             S = np.rint(m * 81).astype(np.int64)                      # exact integer sums of the 81-pixel circle
+             for c in range(64):
+                 if c in CORNERS:
+@@ -70,9 +96,10 @@ def build(a):
+                 if r < 7: nbr.append(c + 8)
+                 if cc > 0: nbr.append(c - 1)
+                 if cc < 7: nbr.append(c + 1)
+-                rows.append(dict(set=s, cell=c, y=int(gold_cells[j][c]), mean=m[c], nb=nb[c], white=w,
++                rows.append(dict(set=s, cell=c, y=int(gold_cells[j][c]), mean=m[c], nb=nb[c], white=wv[c],
+                                  S=int(S[c]), Snb=int(sum(S[k] for k in nbr)), n=len(nbr),
+                                  Scorn=int(sum(S[k] for k in CORNERS)),
++                                 Sstart=int(np.rint(wv[c] * 81)) if a.white_ref == "start" else 0,
+                                  samp=int(f["bits"][63 - c])))
+     return pd.DataFrame(rows)
+ 
+@@ -94,27 +121,29 @@ def rule_float(coef, d):
+     a, b, g = coef
+     return (a * d["mean"] + b * d.nb + g * d.white > 0).astype(int)
+ 
+-def int_constants(coef, bits):
++def int_constants(coef, bits, mode="mean4"):
+     a, b, g = coef
+     # folded constants acting on the integer sums S:
+     Wc = a / 81.0                       # S_cell/81 = mean
+     Wn = {n: b / (81.0 * n) for n in (2, 3, 4)}
+-    Ww = g / (4 * 81.0)                 # white = (sum of 4 corner sums)/(4*81)
++    # white = (sum of the 4 corner sums)/(4*81)  (mean4)   or   S_start[cell]/81  (start)
++    Ww = g / 81.0 if mode == "start" else g / (4 * 81.0)
+     mx = max(abs(Wc), abs(Ww), *[abs(v) for v in Wn.values()])
+     k = (2 ** (bits - 1) - 1) / mx
+     q = lambda x: int(np.rint(x * k))
+     return dict(Wc=q(Wc), Wn2=q(Wn[2]), Wn3=q(Wn[3]), Wn4=q(Wn[4]), Ww=q(Ww)), k
+ 
+-def rule_int(consts, d):
++def rule_int(consts, d, mode="mean4"):
+     wn = d.n.map({2: consts["Wn2"], 3: consts["Wn3"], 4: consts["Wn4"]})
+-    score = consts["Wc"] * d.S + wn * d.Snb + consts["Ww"] * d.Scorn
++    white = d.Sstart if mode == "start" else d.Scorn
++    score = consts["Wc"] * d.S + wn * d.Snb + consts["Ww"] * white
+     return (score > 0).astype(int)
+ 
+ def main():
+     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+     ap.add_argument("--frames", required=True); ap.add_argument("--grades")
+     ap.add_argument("--image-dir", required=True); ap.add_argument("--golden-jsonl")
+-    ap.add_argument("--white-ref", choices=["mean4", "median4", "max4"], default="mean4")
++    ap.add_argument("--white-ref", choices=["mean4", "median4", "max4", "bilinear", "start"], default="mean4")
+     ap.add_argument("--bits", type=int, default=12)
+     ap.add_argument("--out", default="linear_rule")
+     a = ap.parse_args()
+@@ -130,9 +159,9 @@ def main():
+         pred["sklearn"][te.index] = float_predict_sklearn(clf, sc, te)
+         pred["float rule"][te.index] = rule_float(coef, te)
+         for b in widths:
+-            if a.white_ref == "mean4":          # the integer form uses the sum of the 4 corners = mean4
+-                consts, _ = int_constants(coef, b)
+-                pred[f"int{b}"][te.index] = rule_int(consts, te)
++            if a.white_ref in ("mean4", "start"):   # integer forms exist for these two references
++                consts, _ = int_constants(coef, b, a.white_ref)
++                pred[f"int{b}"][te.index] = rule_int(consts, te, a.white_ref)
+             else:
+                 pred[f"int{b}"][te.index] = pred["float rule"][te.index]
+     err = lambda p: 100 * (p != df.y.values).mean()
+@@ -141,20 +170,23 @@ def main():
+     print(f"  model I, sklearn (float, with division)  {err(pred['sklearn']):6.2f}")
+     print(f"  same rule, division-free float           {err(pred['float rule']):6.2f}"
+           f"   (bits differing from sklearn: {int((pred['sklearn'] != pred['float rule']).sum())})")
+-    if a.white_ref != "mean4":
+-        print("  (integer rows are only meaningful with --white-ref mean4; copied from the float rule here)")
++    if a.white_ref not in ("mean4", "start"):
++        print("  (integer rows are only meaningful with --white-ref mean4 or start; copied from the float rule here)")
+     for b in widths:
+         print(f"  integer weights, {b:2d} bits                 {err(pred[f'int{b}']):6.2f}"
+               f"   (bits differing from float rule: {int((pred['float rule'] != pred[f'int{b}']).sum())})")
+ 
+     clf, sc, coef = fit(df)
+-    consts, k = int_constants(coef, a.bits)
++    consts, k = int_constants(coef, a.bits, a.white_ref if a.white_ref in ("mean4", "start") else "mean4")
+     print("\nfinal rule trained on all payload cells (in-sample, not an accuracy estimate):")
+     print(f"  score = {coef[0]:+.6f}*mean {coef[1]:+.6f}*neighbor_mean {coef[2]:+.6f}*white   (bit = score > 0)")
+     print(f"\ninteger constants on the sums S (circle of 81 pixels), {a.bits}-bit signed, scale 2^x = {k:.4g}:")
+     for name, v in consts.items():
+         print(f"  localparam signed [{a.bits-1}:0] {name.upper():4s} = {v};")
+-    print("  // score = WC*S_cell + WN{n}*(sum of neighbor S) + WW*(S_TL+S_TR+S_BL+S_BR);  bit = score > 0")
++    if a.white_ref == "start":
++        print("  // score = WC*S_cell + WN{n}*(sum of neighbor S) + WW*S_start[cell];  bit = score > 0")
++    else:
++        print("  // score = WC*S_cell + WN{n}*(sum of neighbor S) + WW*(S_TL+S_TR+S_BL+S_BR);  bit = score > 0")
+     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+     (out / "rule.json").write_text(json.dumps({"white_ref": a.white_ref, "float_coef_mean_nb_white": coef,
+                                                "int_bits": a.bits, "int_constants": consts}, indent=2))
+diff --git a/linear_rule_start/rule.json b/linear_rule_start/rule.json
+new file mode 100644
+index 0000000..1165f74
+--- /dev/null
++++ b/linear_rule_start/rule.json
+@@ -0,0 +1,16 @@
++{
++  "white_ref": "start",
++  "float_coef_mean_nb_white": [
++    5.752914414109695,
++    -1.5290268788175847,
++    -3.1647125466755264
++  ],
++  "int_bits": 12,
++  "int_constants": {
++    "Wc": 2047,
++    "Wn2": -272,
++    "Wn3": -181,
++    "Wn4": -136,
++    "Ww": -1126
++  }
++}
+\ No newline at end of file
+diff --git a/rtl/linear_rule_sampler.sv b/rtl/linear_rule_sampler.sv
+index b363456..01fb307 100644
+--- a/rtl/linear_rule_sampler.sv
++++ b/rtl/linear_rule_sampler.sv
+@@ -8,30 +8,36 @@
+ // export_linear_rule.py, model "I"):
+ //
+ //   score = WC * S_cell  +  WN[n] * (sum of the S of the n neighbours)
+-//                        +  WW * (S_TL + S_TR + S_BL + S_BR)
++//                        +  WW * S_white[cell]
+ //   bit   = score > 0                      n = 2 (grid corner), 3 (edge), 4 (interior)
+ //
+-// The 1/81, 1/n and 1/4 of the means are folded into the constants, so the rule
+-// needs only integer multiplies and adds. The four corner markers are white in
+-// every DATA frame by protocol and are forced to 1; they only feed the white
+-// reference. START / END frames are decided by grid_corner_frame_guard (corner
+-// based) and emitted as their protocol patterns; m_axis_tuser tells what the
+-// frame was.
++// S_white[cell] is the sum of the same cell in the START frame (all cells white), so
++// every cell has its own white reference and a brightness gradient across the
++// screen (viewing angle, vignetting) is calibrated out. Until a START has been
++// accepted, a flat map is used instead: the mean of the 4 corner sums.
++// The 1/81 and 1/n of the means are folded into the constants, so the rule needs only
++// integer multiplies and adds. The four corner markers are white in every DATA
++// frame by protocol and are forced to 1. START / END frames are decided by
++// grid_corner_frame_guard (corner based) and emitted as their protocol patterns;
++// m_axis_tuser tells what the frame was.
+ //
+ // Timing: classification runs after grid_frame_done and takes 8 cycles per cell
+ // (about 530 cycles). The warp cannot start the next output frame earlier than
+ // one input frame time (>= 19,000 cycles), so the 64 sums are not overwritten;
+ // if pixels ever arrive while busy, `overrun` is set (sticky) and they are dropped.
+ //
++// Cost: 64 x 15 flip-flops for the START map and 3 multipliers (cell, neighbours, white).
++//
+ // Simulation-only compatibility: `state` and `dynamic_thresh` keep the names read
+ // by cubeocc_top_image_tb.sv. state: 0 = accumulating, 1 = classifying.
+ // dynamic_thresh: mean white level of the 4 corners for the last frame (logging).
+ module linear_rule_sampler #(
++    // constants from dataset/export_linear_rule.py --white-ref start (62 capture sets)
+     parameter signed [11:0] WC  = 12'sd2047,
+-    parameter signed [11:0] WN2 = -12'sd354,
+-    parameter signed [11:0] WN3 = -12'sd236,
+-    parameter signed [11:0] WN4 = -12'sd177,
+-    parameter signed [11:0] WW  = -12'sd278
++    parameter signed [11:0] WN2 = -12'sd272,
++    parameter signed [11:0] WN3 = -12'sd181,
++    parameter signed [11:0] WN4 = -12'sd136,
++    parameter signed [11:0] WW  = -12'sd1126
+ )(
+     input  logic       clk,
+     input  logic       rst_n,
+@@ -77,9 +83,13 @@ module linear_rule_sampler #(
+     logic [14:0] s_c;
+     logic [16:0] nb_acc;
+     logic [16:0] corner_sum;
+-    logic signed [31:0] corner_term;
++    logic [14:0] corner_avg;                 // flat white map used before the first START
++    logic [14:0] start_sum [0:63];           // per-cell white map = sums of the START frame
++    logic        start_valid;
++    logic [14:0] w_cell;
+     logic signed [31:0] prod_c;
+     logic signed [31:0] prod_n;
++    logic signed [31:0] prod_w;
+     logic signed [31:0] score;
+     logic [63:0] work;
+ 
+@@ -136,9 +146,12 @@ module linear_rule_sampler #(
+             s_c <= 15'd0;
+             nb_acc <= 17'd0;
+             corner_sum <= 17'd0;
+-            corner_term <= 32'sd0;
++            corner_avg <= 15'd0;
++            start_valid <= 1'b0;
++            w_cell <= 15'd0;
+             prod_c <= 32'sd0;
+             prod_n <= 32'sd0;
++            prod_w <= 32'sd0;
+             score <= 32'sd0;
+             work <= 64'd0;
+             lat_start <= 1'b0; lat_data <= 1'b0; lat_end <= 1'b0; lat_disc <= 1'b0;
+@@ -147,7 +160,10 @@ module linear_rule_sampler #(
+             symbols_reg <= 64'd0;
+             kind_reg <= 3'd0;
+             dynamic_thresh <= 16'd0;
+-            for (i = 0; i < 64; i = i + 1) sum_acc[i] <= 15'd0;
++            for (i = 0; i < 64; i = i + 1) begin
++                sum_acc[i] <= 15'd0;
++                start_sum[i] <= 15'd0;
++            end
+         end else begin
+             if (valid_out && m_axis_tready) valid_out <= 1'b0;
+ 
+@@ -179,7 +195,7 @@ module linear_rule_sampler #(
+                 end
+ 
+                 M_CORNER_MUL: begin
+-                    corner_term <= $signed(WW) * $signed({1'b0, corner_sum});
++                    corner_avg <= corner_sum[16:2];          // mean of the 4 corner sums
+                     // corner_sum / 324 (4 corners x 81 pixels), logging only
+                     dynamic_thresh <= ({8'b0, corner_sum} * 25'd202) >> 16;
+                     cidx <= 6'd0;
+@@ -191,6 +207,7 @@ module linear_rule_sampler #(
+                     case (ph)
+                         3'd0: begin
+                             s_c <= sum_acc[cidx];
++                            w_cell <= start_valid ? start_sum[cidx] : corner_avg;
+                             nb_acc <= 17'd0;
+                             ph <= 3'd1;
+                         end
+@@ -213,10 +230,11 @@ module linear_rule_sampler #(
+                         3'd5: begin
+                             prod_c <= $signed(WC)     * $signed({1'b0, s_c});
+                             prod_n <= $signed(wn_sel) * $signed({1'b0, nb_acc});
++                            prod_w <= $signed(WW)     * $signed({1'b0, w_cell});
+                             ph <= 3'd6;
+                         end
+                         3'd6: begin
+-                            score <= prod_c + prod_n + corner_term;
++                            score <= prod_c + prod_n + prod_w;
+                             ph <= 3'd7;
+                         end
+                         default: begin
+@@ -240,6 +258,11 @@ module linear_rule_sampler #(
+                     end else begin
+                         symbols_reg <= work;       kind_reg <= 3'd0;
+                     end
++                    if (lat_start) begin
++                        // an accepted START frame becomes the per-cell white map
++                        for (i = 0; i < 64; i = i + 1) start_sum[i] <= sum_acc[i];
++                        start_valid <= 1'b1;
++                    end
+                     for (i = 0; i < 64; i = i + 1) sum_acc[i] <= 15'd0;
+                     lat_start <= 1'b0; lat_data <= 1'b0; lat_end <= 1'b0; lat_disc <= 1'b0;
+                     valid_out <= 1'b1;

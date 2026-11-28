@@ -1,0 +1,97 @@
+{
+  "format": "cubeocc-rgb-visual-observations-v1",
+  "review_date": "2026-11-27",
+  "reviewer": "assistant_visual_review",
+  "method": "Complete row-wise visual reading of all six numbered RGB grid panels, cross-checked with source-board overlays. No classifier or automatic color threshold generated these annotations.",
+  "review_notes": "DarkRoom: all six grids and source overlays reviewed; black cells retain ambient texture, colors remain identifiable.",
+  "reviewed_panels": [
+    "qa/source_overlays_contact_sheet.png",
+    "qa/grid_overlays_contact_sheet.png"
+  ],
+  "frames": {
+    "frame_00.jpg": {
+      "source_sha256": "46e6bffa2bceb1f344e0c27c2fe7c71963af8abecc4b38a19e9a93e4609633a9",
+      "visual_role": "START",
+      "rows": [
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777",
+        "77777777"
+      ]
+    },
+    "frame_01.jpg": {
+      "source_sha256": "74b97e5118591560e5b268d858849d6e2ab5390830f91da0c3aad7948ec64eae",
+      "visual_role": "DATA",
+      "rows": [
+        "70000527",
+        "15031274",
+        "44734462",
+        "44034661",
+        "54134462",
+        "54410072",
+        "15710062",
+        "71453027"
+      ]
+    },
+    "frame_02.jpg": {
+      "source_sha256": "751e270080f2ae11f089d578e9af83bca4c496ff091dfc1743d21a36aece8586",
+      "visual_role": "DATA",
+      "rows": [
+        "77003647",
+        "32020163",
+        "33666545",
+        "30467544",
+        "36223563",
+        "10063557",
+        "33467141",
+        "71006317"
+      ]
+    },
+    "frame_03.jpg": {
+      "source_sha256": "bd4cec951503f0788c42ea8b35a68adefc5845c4b958530863f67ff4cdcc1904",
+      "visual_role": "DATA",
+      "rows": [
+        "70005227",
+        "67144100",
+        "67565350",
+        "20164320",
+        "62571100",
+        "62157334",
+        "23564100",
+        "76555637"
+      ]
+    },
+    "frame_04.jpg": {
+      "source_sha256": "30c46d0322f69ecf2ad422d7240a2006bc426245066867fc049958bb8e58d541",
+      "visual_role": "DATA",
+      "rows": [
+        "77006757",
+        "67100715",
+        "57332625",
+        "64320645",
+        "56316270",
+        "00000000",
+        "00000000",
+        "70000007"
+      ]
+    },
+    "frame_05.jpg": {
+      "source_sha256": "c6ab259ff9066b977b24ec4058a564135eccc8fd3f8b6d8bc5a1046704a5558b",
+      "visual_role": "END",
+      "rows": [
+        "70000007",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "70000000"
+      ]
+    }
+  }
+}

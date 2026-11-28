@@ -1,0 +1,38 @@
+[
+  {
+    "capture_group": "MLCAP_002_Near_30fps_rgb",
+    "returncode": 0,
+    "stdout": "{\n  \"candidate_count\": 24,\n  \"matched_symbols\": 384,\n  \"runner_up_differences\": 139,\n  \"DATA_cells\": 236,\n  \"recovered_payload_bytes\": 76,\n  \"reference\": \"sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "returncode": 0,
+    "stdout": "{\n  \"candidate_count\": 24,\n  \"matched_symbols\": 384,\n  \"runner_up_differences\": 139,\n  \"DATA_cells\": 236,\n  \"recovered_payload_bytes\": 76,\n  \"reference\": \"sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "returncode": 0,
+    "stdout": "{\n  \"candidate_count\": 24,\n  \"matched_symbols\": 384,\n  \"runner_up_differences\": 139,\n  \"DATA_cells\": 236,\n  \"recovered_payload_bytes\": 76,\n  \"reference\": \"sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+    "returncode": 0,
+    "stdout": "{\n  \"candidate_count\": 24,\n  \"matched_symbols\": 384,\n  \"runner_up_differences\": 139,\n  \"DATA_cells\": 236,\n  \"recovered_payload_bytes\": 76,\n  \"reference\": \"sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+    "returncode": 0,
+    "stdout": "{\n  \"candidate_count\": 24,\n  \"matched_symbols\": 384,\n  \"runner_up_differences\": 139,\n  \"DATA_cells\": 236,\n  \"recovered_payload_bytes\": 76,\n  \"reference\": \"sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "returncode": 0,
+    "stdout": "{\n  \"candidate_count\": 24,\n  \"matched_symbols\": 384,\n  \"runner_up_differences\": 139,\n  \"DATA_cells\": 236,\n  \"recovered_payload_bytes\": 76,\n  \"reference\": \"sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl\"\n}\n",
+    "stderr": ""
+  }
+]

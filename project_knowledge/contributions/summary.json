@@ -1,0 +1,513 @@
+{
+  "generated_utc": "2026-11-23T18:14:45.313653+00:00",
+  "repository": "https://github.com/ARSHMINGHM/CubeOCC",
+  "github_login": "MohsenSafari83",
+  "identity_email": "mohsenn.safari83@gmail.com",
+  "identity_note": "Git author identity matches local user config; GitHub public commit API maps 0a5a0af author to MohsenSafari83.",
+  "remote_heads_verified_2026_11_23": {
+    "hls-draft": "70d3df10a65f6a1fc2b7a578a465ef075894f3f5",
+    "main": "f3d20ac8832d0637b5581f9b03bb2bd42d21149f",
+    "v2/threshold-baseline-debug": "0a5a0af6b7e4038d7c86e6b856df01d89da5328d",
+    "vivado_review": "a76b59d2ba49331f05ddc42d7e58f7bda168a924"
+  },
+  "local_head": "f3d20ac8832d0637b5581f9b03bb2bd42d21149f",
+  "all_reachable_commits": 65,
+  "mohsen_objects": 32,
+  "by_scope": {
+    "published_main": 26,
+    "published_other_branch": 2,
+    "local_stash": 3,
+    "local_only_branch": 1
+  },
+  "published_nonmerge_commits": 27,
+  "unique_historical_paths_nonmerge_nonstash": 2590,
+  "unique_paths_by_category": {
+    "build_or_maintenance": 2,
+    "editor_settings": 2,
+    "documentation": 14,
+    "tool_project_or_generated": 517,
+    "authored_source_or_test": 40,
+    "image_or_video_data": 2002,
+    "analysis_or_simulation_output": 12,
+    "other": 1
+  },
+  "direct_nonstash_file_events_by_status": {
+    "M": 194,
+    "A": 1514,
+    "R": 838,
+    "D": 85
+  },
+  "source_files_with_surviving_mohsen_lines": [
+    {
+      "path": "camera_sim/camera_regs_pkg.sv",
+      "total_lines": 26,
+      "mohsen_lines": 26,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 26
+      },
+      "mohsen_commit_lines": {
+        "d4412db": 26
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "camera_sim/dvp_camera_model.sv",
+      "total_lines": 153,
+      "mohsen_lines": 114,
+      "other_lines": 39,
+      "mohsen_percent": 74.51,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 114,
+        "arshmin22@gmail.com": 39
+      },
+      "mohsen_commit_lines": {
+        "d4412db": 114
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "camera_sim/mipi_camera_model.sv",
+      "total_lines": 160,
+      "mohsen_lines": 160,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 160
+      },
+      "mohsen_commit_lines": {
+        "d4412db": 160
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/ambiguity_report.py",
+      "total_lines": 525,
+      "mohsen_lines": 525,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 525
+      },
+      "mohsen_commit_lines": {
+        "78c0785": 107,
+        "0a5a0af": 418
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/cell_error_report.py",
+      "total_lines": 190,
+      "mohsen_lines": 190,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 190
+      },
+      "mohsen_commit_lines": {
+        "076f0f9": 164,
+        "242d8dd": 26
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/check_linear_rule_rtl.py",
+      "total_lines": 130,
+      "mohsen_lines": 128,
+      "other_lines": 2,
+      "mohsen_percent": 98.46,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 128,
+        "arshmin22@gmail.com": 2
+      },
+      "mohsen_commit_lines": {
+        "e3deac6": 85,
+        "78c0785": 24,
+        "20818a7": 19
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/evaluate_ambiguous_flag.py",
+      "total_lines": 109,
+      "mohsen_lines": 109,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 109
+      },
+      "mohsen_commit_lines": {
+        "0a5a0af": 109
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/export_linear_rule.py",
+      "total_lines": 196,
+      "mohsen_lines": 196,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 196
+      },
+      "mohsen_commit_lines": {
+        "e3deac6": 150,
+        "20818a7": 45,
+        "78c0785": 1
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/extract_frames_grayscale.py",
+      "total_lines": 136,
+      "mohsen_lines": 136,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 136
+      },
+      "mohsen_commit_lines": {
+        "12208fb": 136
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/extract_frames_rgb.py",
+      "total_lines": 85,
+      "mohsen_lines": 85,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 85
+      },
+      "mohsen_commit_lines": {
+        "12208fb": 45,
+        "8323777": 2,
+        "8e128e9": 38
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/feature_correlation_pca.py",
+      "total_lines": 204,
+      "mohsen_lines": 204,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 204
+      },
+      "mohsen_commit_lines": {
+        "0a5a0af": 204
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/preprocess_dashboard.py",
+      "total_lines": 111,
+      "mohsen_lines": 111,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 111
+      },
+      "mohsen_commit_lines": {
+        "242d8dd": 111
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/preprocess_visualize.py",
+      "total_lines": 55,
+      "mohsen_lines": 55,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 55
+      },
+      "mohsen_commit_lines": {
+        "242d8dd": 55
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/run_cubeocc_top_image_sim.py",
+      "total_lines": 271,
+      "mohsen_lines": 237,
+      "other_lines": 34,
+      "mohsen_percent": 87.45,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 237,
+        "arshmin22@gmail.com": 34
+      },
+      "mohsen_commit_lines": {
+        "c91efc5": 235,
+        "be62504": 1,
+        "f1b3ce1": 1
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/serve_symbols_review.py",
+      "total_lines": 28,
+      "mohsen_lines": 28,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 28
+      },
+      "mohsen_commit_lines": {
+        "c91efc5": 28
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/svm_cv_report.py",
+      "total_lines": 342,
+      "mohsen_lines": 342,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 342
+      },
+      "mohsen_commit_lines": {
+        "242d8dd": 116,
+        "0a5a0af": 226
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/symbols_review.html",
+      "total_lines": 96,
+      "mohsen_lines": 96,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 96
+      },
+      "mohsen_commit_lines": {
+        "c91efc5": 96
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "dataset/train_v2_svm.py",
+      "total_lines": 206,
+      "mohsen_lines": 206,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 206
+      },
+      "mohsen_commit_lines": {
+        "242d8dd": 206
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "rtl/cubeocc_top.sv",
+      "total_lines": 80,
+      "mohsen_lines": 49,
+      "other_lines": 31,
+      "mohsen_percent": 61.25,
+      "author_line_counts": {
+        "arshmin22@gmail.com": 31,
+        "mohsenn.safari83@gmail.com": 49
+      },
+      "mohsen_commit_lines": {
+        "72cc050": 29,
+        "f1b3ce1": 17,
+        "c91efc5": 3
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "rtl/cubeocc_tx.sv",
+      "total_lines": 95,
+      "mohsen_lines": 95,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 95
+      },
+      "mohsen_commit_lines": {
+        "76eb2e9": 95
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "rtl/dvp_to_axis.sv",
+      "total_lines": 63,
+      "mohsen_lines": 63,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 63
+      },
+      "mohsen_commit_lines": {
+        "1d51a77": 63
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "rtl/dynamic_threshold_sampler.sv",
+      "total_lines": 114,
+      "mohsen_lines": 114,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 114
+      },
+      "mohsen_commit_lines": {
+        "72cc050": 94,
+        "c91efc5": 20
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "rtl/i2c_master.sv",
+      "total_lines": 178,
+      "mohsen_lines": 162,
+      "other_lines": 16,
+      "mohsen_percent": 91.01,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 162,
+        "arshmin22@gmail.com": 16
+      },
+      "mohsen_commit_lines": {
+        "1d51a77": 162
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "rtl/linear_rule_sampler.sv",
+      "total_lines": 296,
+      "mohsen_lines": 291,
+      "other_lines": 5,
+      "mohsen_percent": 98.31,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 291,
+        "arshmin22@gmail.com": 5
+      },
+      "mohsen_commit_lines": {
+        "43a35b9": 217,
+        "20818a7": 33,
+        "78c0785": 41
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "tb/axis_cam_tb.sv",
+      "total_lines": 176,
+      "mohsen_lines": 159,
+      "other_lines": 17,
+      "mohsen_percent": 90.34,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 159,
+        "arshmin22@gmail.com": 17
+      },
+      "mohsen_commit_lines": {
+        "1d51a77": 159
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "tb/cubeocc_top_image_tb.sv",
+      "total_lines": 161,
+      "mohsen_lines": 157,
+      "other_lines": 4,
+      "mohsen_percent": 97.52,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 157,
+        "arshmin22@gmail.com": 4
+      },
+      "mohsen_commit_lines": {
+        "c91efc5": 112,
+        "f1b3ce1": 6,
+        "0a5a0af": 6,
+        "076f0f9": 33
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "tb/cubeocc_top_tb.sv",
+      "total_lines": 98,
+      "mohsen_lines": 52,
+      "other_lines": 46,
+      "mohsen_percent": 53.06,
+      "author_line_counts": {
+        "arshmin22@gmail.com": 46,
+        "mohsenn.safari83@gmail.com": 52
+      },
+      "mohsen_commit_lines": {
+        "72cc050": 47,
+        "c91efc5": 5
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "tb/cubeocc_tx_tb.sv",
+      "total_lines": 79,
+      "mohsen_lines": 79,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 79
+      },
+      "mohsen_commit_lines": {
+        "76eb2e9": 79
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "tb/dvp_camera_tb.sv",
+      "total_lines": 122,
+      "mohsen_lines": 122,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 122
+      },
+      "mohsen_commit_lines": {
+        "d4412db": 122
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "tb/i2c_cam_tb.sv",
+      "total_lines": 134,
+      "mohsen_lines": 117,
+      "other_lines": 17,
+      "mohsen_percent": 87.31,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 117,
+        "arshmin22@gmail.com": 17
+      },
+      "mohsen_commit_lines": {
+        "1d51a77": 117
+      },
+      "category": "authored_source_or_test"
+    },
+    {
+      "path": "tb/mipi_camera_tb.sv",
+      "total_lines": 123,
+      "mohsen_lines": 123,
+      "other_lines": 0,
+      "mohsen_percent": 100.0,
+      "author_line_counts": {
+        "mohsenn.safari83@gmail.com": 123
+      },
+      "mohsen_commit_lines": {
+        "d4412db": 123
+      },
+      "category": "authored_source_or_test"
+    }
+  ],
+  "method": "All reachable refs; unique commit SHA deduplication; author attribution, not push activity. Merge first-parent patches stored but excluded from direct-authorship totals. Blame counts physical surviving lines including comments/blank lines, not effort or ownership. Tool-generated directories retain complete path/status inventories but their line statistics and patch bodies are intentionally omitted.",
+  "limitations": [
+    "Deleted remote branches, unreachable/deleted commits and work never committed cannot be recovered from this history.",
+    "A commit author is evidence of submitted changes, not proof of sole intellectual or manual authorship.",
+    "Generated files, copied source and dataset assets are separately categorized; line counts are not productivity scores.",
+    "Current working-tree changes made during the review are excluded; blame uses committed HEAD."
+  ]
+}

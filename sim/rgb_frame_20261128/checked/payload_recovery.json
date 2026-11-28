@@ -1,0 +1,93 @@
+[
+  {
+    "family": "rtl_frame",
+    "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "rtl_frame__MLCAP_001_Baseline_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  },
+  {
+    "family": "rtl_frame",
+    "capture_group": "MLCAP_002_Near_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "rtl_frame__MLCAP_002_Near_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  },
+  {
+    "family": "rtl_frame",
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "rtl_frame__MLCAP_005_Far_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  },
+  {
+    "family": "rtl_frame",
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "rtl_frame__MLCAP_009_Angle30_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  },
+  {
+    "family": "rtl_frame",
+    "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "rtl_frame__MLCAP_010_DarkRoom_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  },
+  {
+    "family": "rtl_frame",
+    "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "rtl_frame__MLCAP_013_Screen40_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  },
+  {
+    "family": "rtl_frame",
+    "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "bytes": 76,
+    "bitstream_bits": 608,
+    "bitstream_errors": 0,
+    "payload_matches_reviewed_sender": true,
+    "sequence_bit_errors": 0,
+    "padding_bit_errors": 0,
+    "file": "rtl_frame__MLCAP_017_SlightDefocus_30fps_rgb.bin",
+    "sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "scope": "Known DATA ordering/ROI/roles from reviewed metadata; no guard/CLK or timing receiver test"
+  }
+]

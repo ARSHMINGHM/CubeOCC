@@ -1,0 +1,43 @@
+{
+  "scan_completed_utc": "2026-11-28T09:58:31.174469+00:00",
+  "git_head": "f3d20ac8832d0637b5581f9b03bb2bd42d21149f",
+  "indexer_sha256": "66607689dd4c3c962d98873aaad330a483e6ee1b085b5a5d4091aac0e9395b46",
+  "files": 14653,
+  "bytes": 432938464,
+  "by_kind": {
+    "text": 1696,
+    "binary": 210,
+    "image": 12747
+  },
+  "by_status": {
+    "text_indexed": 1696,
+    "bytes_read": 210,
+    "image_decoded": 12747
+  },
+  "semantic_review": {
+    "not_recorded": 14053,
+    "document_reviewed": 22,
+    "structure_reviewed": 76,
+    "source_reviewed": 125,
+    "visually_reviewed": 44,
+    "geometry_visually_reviewed": 318,
+    "targeted_source_review": 15
+  },
+  "errors": [],
+  "format_issues": [
+    {
+      "path": "repomix-output.xml",
+      "error": "syntax error: line 1, column 0"
+    },
+    {
+      "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.adb.annotation.xml",
+      "error": "not well-formed (invalid token): line 3, column 258"
+    }
+  ],
+  "excluded_directory_names": [
+    ".git",
+    "__pycache__",
+    "project_knowledge"
+  ],
+  "note": "Inventory/extraction is not line-by-line semantic or visual review. Git internals and knowledge output are excluded."
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "check": "float replay threshold",
+    "passed": true,
+    "real_DATA_cells": 1652,
+    "synthetic_color_probes": 4096
+  },
+  {
+    "check": "float replay svm_bits",
+    "passed": true,
+    "real_DATA_cells": 1652,
+    "synthetic_color_probes": 4096
+  },
+  {
+    "check": "float replay svm_8class",
+    "passed": true,
+    "real_DATA_cells": 1652,
+    "synthetic_color_probes": 4096
+  },
+  {
+    "check": "170 folds, group separation and scaler fit counts",
+    "passed": true
+  },
+  {
+    "check": "independent CSV confusion/bit-error recomputation",
+    "passed": true
+  },
+  {
+    "check": "six recovered payload files equal actual sender raw bytes",
+    "passed": true,
+    "bytes_each": 76
+  },
+  {
+    "check": "frozen model tamper",
+    "passed": true,
+    "rejection": "Frozen model changed"
+  },
+  {
+    "check": "plan tamper",
+    "passed": true,
+    "rejection": "Training code or experiment plan changed after selection"
+  },
+  {
+    "check": "dataset fingerprint drift",
+    "passed": true,
+    "rejection": "Dataset changed after selection"
+  },
+  {
+    "check": "frozen experiment artifacts unchanged",
+    "passed": true
+  }
+]

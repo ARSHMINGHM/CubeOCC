@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Fri Nov 27 23:01:46 2026
+# Process ID: 4312
+# Current directory: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_svm_20261127
+# Command line: xsim.exe -mode tcl -source {xsim.dir/rgb_svm_run/xsim_script.tcl}
+# Log file: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_svm_20261127/xsim.log
+# Journal file: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_svm_20261127\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/rgb_svm_run/xsim_script.tcl
+# xsim {rgb_svm_run} -testplusarg VECTORS=D:/occ_project/CubeOCC/sim/rgb_integer_20261127/validation/test_vectors.mem -testplusarg COUNT=116755 -autoloadwcfg -runall
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+run -all
+PASS rgb_svm_classifier vectors=116755 scores=934040 stalled_cycles=161976 idle_ready_cycles=81302 simultaneous=96364 latency_edges=8
+$finish called at time : 12942495 ns : File "D:/occ_project/CubeOCC/tb/rgb_svm_classifier_tb.sv" Line 129
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 221.996 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 23:02:03 2026...

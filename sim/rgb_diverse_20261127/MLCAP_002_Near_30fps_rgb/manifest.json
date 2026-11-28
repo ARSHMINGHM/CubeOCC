@@ -1,0 +1,259 @@
+{
+  "format": "cubeocc-rgb-preprocessing-v1",
+  "input_dir": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb",
+  "output_size": [
+    160,
+    120
+  ],
+  "channel_order": "RGB",
+  "grid": [
+    8,
+    8
+  ],
+  "interpolation": "Pillow bicubic, one shared inverse homography for RGB",
+  "color_correction": "none",
+  "denoise": "bypass",
+  "sample_pixels_per_cell": 81,
+  "optical_order_verified": false,
+  "truth_source": null,
+  "script_sha256": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+  "geometry_source_sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+  "frames": [
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_00.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_00.jpg",
+      "source_sha256": "e2a0c67d1303e8385f907baccb3ebc2bf638d3b6b48ed9c04fd634d520a2a1e3",
+      "source_size": [
+        965,
+        999
+      ],
+      "output_id": "frame_00",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          64.0,
+          45.0
+        ],
+        "tr": [
+          928.0,
+          57.0
+        ],
+        "br": [
+          929.0,
+          916.0
+        ],
+        "bl": [
+          62.0,
+          925.0
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 964,
+        "components": [
+          {
+            "box": [
+              61,
+              45,
+              870,
+              881
+            ],
+            "area": 751824,
+            "vertices": [
+              [
+                64,
+                45
+              ],
+              [
+                928,
+                57
+              ],
+              [
+                929,
+                916
+              ],
+              [
+                62,
+                925
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            64,
+            45
+          ],
+          [
+            928,
+            57
+          ],
+          [
+            929,
+            916
+          ],
+          [
+            62,
+            925
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 212
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\Screenshot_20260915_224541_Studio.jpg",
+      "source_sha256": "a45ac89c614df6a9f1eac8589b5c1c6b9b5b8125a89f92e3fff490711eb10e5e",
+      "source_size": [
+        967,
+        984
+      ],
+      "output_id": "Screenshot_20260915_224541_Studio",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          65.0,
+          34.0
+        ],
+        "tr": [
+          930.0,
+          88.0
+        ],
+        "br": [
+          172.0,
+          910.0
+        ],
+        "bl": [
+          67.0,
+          911.0
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 951,
+        "components": [
+          {
+            "box": [
+              65,
+              34,
+              111,
+              113
+            ],
+            "area": 12161,
+            "vertices": [
+              [
+                65,
+                34
+              ],
+              [
+                174,
+                37
+              ],
+              [
+                174,
+                146
+              ],
+              [
+                65,
+                143
+              ]
+            ]
+          },
+          {
+            "box": [
+              825,
+              51,
+              107,
+              100
+            ],
+            "area": 7864,
+            "vertices": [
+              [
+                930,
+                88
+              ],
+              [
+                930,
+                150
+              ],
+              [
+                825,
+                150
+              ],
+              [
+                828,
+                51
+              ]
+            ]
+          },
+          {
+            "box": [
+              64,
+              801,
+              112,
+              111
+            ],
+            "area": 11964,
+            "vertices": [
+              [
+                175,
+                802
+              ],
+              [
+                173,
+                909
+              ],
+              [
+                67,
+                911
+              ],
+              [
+                64,
+                805
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            930,
+            88
+          ],
+          [
+            172,
+            910
+          ],
+          [
+            67,
+            911
+          ],
+          [
+            65,
+            34
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 268
+    }
+  ],
+  "errors": [
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_01.jpg",
+      "reason": "No usable white ROI support"
+    },
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_02.jpg",
+      "reason": "Unsupported white geometry: provide reviewed outer corners"
+    },
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_03.jpg",
+      "reason": "Unsupported white geometry: provide reviewed outer corners"
+    },
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_04.jpg",
+      "reason": "Unsupported white geometry: provide reviewed outer corners"
+    }
+  ]
+}

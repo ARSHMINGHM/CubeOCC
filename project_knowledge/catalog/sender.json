@@ -1,0 +1,1028 @@
+[
+  {
+    "path": "sender/README.md",
+    "lines": 207,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# CubeOCC Sender Bitstream Generator",
+      "## GUI",
+      "## CLI Test",
+      "## Notes",
+      "## Mode Selection",
+      "## Map Bitstreams To V1 Frames",
+      "## Preview Mapped Frame Images"
+    ],
+    "open_tasks": [],
+    "links": []
+  },
+  {
+    "path": "sender/cubeocc_frame_mapper.py",
+    "lines": 724,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Map CubeOCC sender bitstreams into logical optical frames.\n\nThe mapper follows CubeOCC_Obsidian_Vault/03_FRAME_AND_LINK_PROTOCOL.md:\n  - START frame: all 64 cells are white/on.\n  - DATA frames: four white corner markers, one CLK/toggle cell, and\n    59 grayscale payload cells in row-major order.\n  - END frame: TL/TR/BL white, BR off, CLK off, all payload cells off.\n\nThe defaults are the confirmed V1 protocol. Extra grid, RGB, and sequence\noptions are experimental knobs for V1.5/V2 exploration.",
+    "imports": [
+      "PIL",
+      "__future__",
+      "argparse",
+      "dataclasses",
+      "json",
+      "pathlib",
+      "sys",
+      "tkinter",
+      "typing"
+    ],
+    "definitions": [
+      {
+        "name": "MappingConfig",
+        "line": 54,
+        "end_line": 72,
+        "doc": null
+      },
+      {
+        "name": "load_metadata",
+        "line": 75,
+        "end_line": 76,
+        "doc": null
+      },
+      {
+        "name": "is_sender_metadata",
+        "line": 79,
+        "end_line": 84,
+        "doc": null
+      },
+      {
+        "name": "iter_packed_bits",
+        "line": 87,
+        "end_line": 101,
+        "doc": null
+      },
+      {
+        "name": "chunk_bits",
+        "line": 104,
+        "end_line": 114,
+        "doc": null
+      },
+      {
+        "name": "corner_cells",
+        "line": 117,
+        "end_line": 118,
+        "doc": null
+      },
+      {
+        "name": "validate_grid",
+        "line": 121,
+        "end_line": 135,
+        "doc": null
+      },
+      {
+        "name": "payload_cells",
+        "line": 138,
+        "end_line": 141,
+        "doc": null
+      },
+      {
+        "name": "bits_to_symbol",
+        "line": 144,
+        "end_line": 150,
+        "doc": null
+      },
+      {
+        "name": "flatten",
+        "line": 153,
+        "end_line": 154,
+        "doc": null
+      },
+      {
+        "name": "make_start_frame",
+        "line": 157,
+        "end_line": 158,
+        "doc": null
+      },
+      {
+        "name": "make_end_frame",
+        "line": 161,
+        "end_line": 169,
+        "doc": null
+      },
+      {
+        "name": "int_to_bits",
+        "line": 172,
+        "end_line": 173,
+        "doc": null
+      },
+      {
+        "name": "symbol_to_bits",
+        "line": 176,
+        "end_line": 178,
+        "doc": null
+      },
+      {
+        "name": "make_data_frame",
+        "line": 181,
+        "end_line": 204,
+        "doc": null
+      },
+      {
+        "name": "symbol_color",
+        "line": 207,
+        "end_line": 215,
+        "doc": null
+      },
+      {
+        "name": "render_frame_png",
+        "line": 218,
+        "end_line": 230,
+        "doc": null
+      },
+      {
+        "name": "maybe_render_frame",
+        "line": 233,
+        "end_line": 259,
+        "doc": null
+      },
+      {
+        "name": "write_frames",
+        "line": 262,
+        "end_line": 363,
+        "doc": null
+      },
+      {
+        "name": "parse_preset",
+        "line": 366,
+        "end_line": 381,
+        "doc": null
+      },
+      {
+        "name": "parse_presets",
+        "line": 384,
+        "end_line": 392,
+        "doc": null
+      },
+      {
+        "name": "find_bitstream_pairs",
+        "line": 395,
+        "end_line": 401,
+        "doc": null
+      },
+      {
+        "name": "write_batch",
+        "line": 404,
+        "end_line": 453,
+        "doc": null
+      },
+      {
+        "name": "default_metadata_path",
+        "line": 456,
+        "end_line": 457,
+        "doc": null
+      },
+      {
+        "name": "FrameMapperGui",
+        "line": 460,
+        "end_line": 664,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 667,
+        "end_line": 720,
+        "doc": null
+      },
+      {
+        "name": "clk",
+        "line": 64,
+        "end_line": 65,
+        "doc": null
+      },
+      {
+        "name": "variant",
+        "line": 68,
+        "end_line": 72,
+        "doc": null
+      },
+      {
+        "name": "__init__",
+        "line": 461,
+        "end_line": 485,
+        "doc": null
+      },
+      {
+        "name": "_build",
+        "line": 487,
+        "end_line": 558,
+        "doc": null
+      },
+      {
+        "name": "_current_preset_text",
+        "line": 560,
+        "end_line": 561,
+        "doc": null
+      },
+      {
+        "name": "_all_preset_text",
+        "line": 563,
+        "end_line": 567,
+        "doc": null
+      },
+      {
+        "name": "_add_current_preset",
+        "line": 569,
+        "end_line": 570,
+        "doc": null
+      },
+      {
+        "name": "_add_preset",
+        "line": 572,
+        "end_line": 578,
+        "doc": null
+      },
+      {
+        "name": "_remove_selected_preset",
+        "line": 580,
+        "end_line": 585,
+        "doc": null
+      },
+      {
+        "name": "_clear_presets",
+        "line": 587,
+        "end_line": 590,
+        "doc": null
+      },
+      {
+        "name": "_choose_bitstream",
+        "line": 592,
+        "end_line": 599,
+        "doc": null
+      },
+      {
+        "name": "_choose_metadata",
+        "line": 601,
+        "end_line": 604,
+        "doc": null
+      },
+      {
+        "name": "_choose_input_dir",
+        "line": 606,
+        "end_line": 610,
+        "doc": null
+      },
+      {
+        "name": "_choose_output",
+        "line": 612,
+        "end_line": 615,
+        "doc": null
+      },
+      {
+        "name": "_run",
+        "line": 617,
+        "end_line": 661,
+        "doc": null
+      },
+      {
+        "name": "run",
+        "line": 663,
+        "end_line": 664,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--gui",
+      "--bitstream",
+      "--input-dir",
+      "--metadata",
+      "--out",
+      "--rows",
+      "--cols",
+      "--clk-row",
+      "--clk-col",
+      "--symbol-mode",
+      "--sync-mode",
+      "--sequence-bits",
+      "--presets",
+      "--image-mode",
+      "--preview-count",
+      "--cell-px"
+    ]
+  },
+  {
+    "path": "sender/cubeocc_frame_player.py",
+    "lines": 261,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Preview mapped CubeOCC frame PNGs.\n\nThis is a sender-side display helper for folders created by\ncubeocc_frame_mapper.py when image mode is preview or all.",
+    "imports": [
+      "PIL",
+      "__future__",
+      "argparse",
+      "dataclasses",
+      "pathlib",
+      "re",
+      "sys",
+      "time",
+      "tkinter",
+      "typing"
+    ],
+    "definitions": [
+      {
+        "name": "FrameImage",
+        "line": 39,
+        "end_line": 42,
+        "doc": null
+      },
+      {
+        "name": "discover_frames",
+        "line": 45,
+        "end_line": 53,
+        "doc": null
+      },
+      {
+        "name": "FramePlayerGui",
+        "line": 56,
+        "end_line": 235,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 238,
+        "end_line": 257,
+        "doc": null
+      },
+      {
+        "name": "__init__",
+        "line": 57,
+        "end_line": 79,
+        "doc": null
+      },
+      {
+        "name": "_build",
+        "line": 81,
+        "end_line": 112,
+        "doc": null
+      },
+      {
+        "name": "_choose_folder",
+        "line": 114,
+        "end_line": 118,
+        "doc": null
+      },
+      {
+        "name": "_load_frames",
+        "line": 120,
+        "end_line": 127,
+        "doc": null
+      },
+      {
+        "name": "_fps",
+        "line": 129,
+        "end_line": 132,
+        "doc": null
+      },
+      {
+        "name": "_delay_for",
+        "line": 134,
+        "end_line": 139,
+        "doc": null
+      },
+      {
+        "name": "_ensure_viewer",
+        "line": 141,
+        "end_line": 155,
+        "doc": null
+      },
+      {
+        "name": "_run_fullscreen",
+        "line": 157,
+        "end_line": 168,
+        "doc": null
+      },
+      {
+        "name": "_stop",
+        "line": 170,
+        "end_line": 179,
+        "doc": null
+      },
+      {
+        "name": "_manual_next",
+        "line": 181,
+        "end_line": 188,
+        "doc": null
+      },
+      {
+        "name": "_manual_prev",
+        "line": 190,
+        "end_line": 195,
+        "doc": null
+      },
+      {
+        "name": "_schedule_next",
+        "line": 197,
+        "end_line": 201,
+        "doc": null
+      },
+      {
+        "name": "_advance_timed",
+        "line": 203,
+        "end_line": 216,
+        "doc": null
+      },
+      {
+        "name": "_draw_current",
+        "line": 218,
+        "end_line": 232,
+        "doc": null
+      },
+      {
+        "name": "run",
+        "line": 234,
+        "end_line": 235,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--folder",
+      "--fps",
+      "--manual"
+    ]
+  },
+  {
+    "path": "sender/cubeocc_sender_gui.py",
+    "lines": 752,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "CubeOCC sender bitstream generator.\n\nInputs:\n  - typed text, or\n  - a dragged/dropped or browsed file\n\nOutputs:\n  - raw text bitstream with no ECC\n  - Hamming and BCH encoded bitstreams matching CubeOCC_Obsidian_Vault/07_ECC_AND_METRICS.md\n\nThe generated files are intended for the sender-side pipeline before optical\nframe generation. BCH encoding uses narrow-sense primitive binary BCH codes.",
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "functools",
+      "json",
+      "pathlib",
+      "re",
+      "sys",
+      "time",
+      "tkinter",
+      "tkinterdnd2",
+      "typing"
+    ],
+    "definitions": [
+      {
+        "name": "EccMode",
+        "line": 46,
+        "end_line": 53,
+        "doc": null
+      },
+      {
+        "name": "bytes_to_bits",
+        "line": 74,
+        "end_line": 79,
+        "doc": null
+      },
+      {
+        "name": "bits_to_string",
+        "line": 82,
+        "end_line": 88,
+        "doc": null
+      },
+      {
+        "name": "chunk_bits",
+        "line": 91,
+        "end_line": 96,
+        "doc": null
+      },
+      {
+        "name": "is_power_of_two",
+        "line": 99,
+        "end_line": 100,
+        "doc": null
+      },
+      {
+        "name": "encode_hamming_block",
+        "line": 103,
+        "end_line": 127,
+        "doc": null
+      },
+      {
+        "name": "poly_trim",
+        "line": 130,
+        "end_line": 131,
+        "doc": null
+      },
+      {
+        "name": "poly_degree",
+        "line": 134,
+        "end_line": 135,
+        "doc": null
+      },
+      {
+        "name": "poly_mul",
+        "line": 138,
+        "end_line": 145,
+        "doc": null
+      },
+      {
+        "name": "poly_divmod",
+        "line": 148,
+        "end_line": 161,
+        "doc": null
+      },
+      {
+        "name": "gf_tables",
+        "line": 164,
+        "end_line": 180,
+        "doc": null
+      },
+      {
+        "name": "gf_mul",
+        "line": 183,
+        "end_line": 186,
+        "doc": null
+      },
+      {
+        "name": "gf_pow_alpha",
+        "line": 189,
+        "end_line": 190,
+        "doc": null
+      },
+      {
+        "name": "minimal_polynomial",
+        "line": 193,
+        "end_line": 222,
+        "doc": null
+      },
+      {
+        "name": "bch_generator_poly",
+        "line": 225,
+        "end_line": 242,
+        "doc": null
+      },
+      {
+        "name": "bits_to_int",
+        "line": 248,
+        "end_line": 252,
+        "doc": null
+      },
+      {
+        "name": "int_to_bits",
+        "line": 255,
+        "end_line": 256,
+        "doc": null
+      },
+      {
+        "name": "encode_bch_block",
+        "line": 259,
+        "end_line": 271,
+        "doc": null
+      },
+      {
+        "name": "encode_bits",
+        "line": 274,
+        "end_line": 305,
+        "doc": null
+      },
+      {
+        "name": "safe_stem",
+        "line": 308,
+        "end_line": 311,
+        "doc": null
+      },
+      {
+        "name": "read_input_file",
+        "line": 314,
+        "end_line": 315,
+        "doc": null
+      },
+      {
+        "name": "BitReader",
+        "line": 318,
+        "end_line": 341,
+        "doc": null
+      },
+      {
+        "name": "BitTextWriter",
+        "line": 344,
+        "end_line": 374,
+        "doc": null
+      },
+      {
+        "name": "BitBinaryWriter",
+        "line": 377,
+        "end_line": 414,
+        "doc": null
+      },
+      {
+        "name": "make_bit_writer",
+        "line": 417,
+        "end_line": 422,
+        "doc": null
+      },
+      {
+        "name": "encode_hamming_int",
+        "line": 425,
+        "end_line": 427,
+        "doc": null
+      },
+      {
+        "name": "encode_bch_int",
+        "line": 430,
+        "end_line": 438,
+        "doc": null
+      },
+      {
+        "name": "encoding_table",
+        "line": 442,
+        "end_line": 454,
+        "doc": null
+      },
+      {
+        "name": "write_no_ecc_stream",
+        "line": 457,
+        "end_line": 472,
+        "doc": null
+      },
+      {
+        "name": "write_ecc_stream",
+        "line": 475,
+        "end_line": 504,
+        "doc": null
+      },
+      {
+        "name": "select_modes",
+        "line": 507,
+        "end_line": 531,
+        "doc": null
+      },
+      {
+        "name": "write_mode_outputs",
+        "line": 534,
+        "end_line": 586,
+        "doc": null
+      },
+      {
+        "name": "SenderGui",
+        "line": 589,
+        "end_line": 689,
+        "doc": null
+      },
+      {
+        "name": "run_cli",
+        "line": 692,
+        "end_line": 738,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 741,
+        "end_line": 748,
+        "doc": null
+      },
+      {
+        "name": "__init__",
+        "line": 319,
+        "end_line": 322,
+        "doc": null
+      },
+      {
+        "name": "read_block_int",
+        "line": 324,
+        "end_line": 341,
+        "doc": null
+      },
+      {
+        "name": "__init__",
+        "line": 345,
+        "end_line": 349,
+        "doc": null
+      },
+      {
+        "name": "write_int",
+        "line": 351,
+        "end_line": 358,
+        "doc": null
+      },
+      {
+        "name": "flush",
+        "line": 360,
+        "end_line": 363,
+        "doc": null
+      },
+      {
+        "name": "close",
+        "line": 365,
+        "end_line": 368,
+        "doc": null
+      },
+      {
+        "name": "__enter__",
+        "line": 370,
+        "end_line": 371,
+        "doc": null
+      },
+      {
+        "name": "__exit__",
+        "line": 373,
+        "end_line": 374,
+        "doc": null
+      },
+      {
+        "name": "__init__",
+        "line": 378,
+        "end_line": 383,
+        "doc": null
+      },
+      {
+        "name": "write_int",
+        "line": 385,
+        "end_line": 395,
+        "doc": null
+      },
+      {
+        "name": "flush",
+        "line": 397,
+        "end_line": 400,
+        "doc": null
+      },
+      {
+        "name": "close",
+        "line": 402,
+        "end_line": 408,
+        "doc": null
+      },
+      {
+        "name": "__enter__",
+        "line": 410,
+        "end_line": 411,
+        "doc": null
+      },
+      {
+        "name": "__exit__",
+        "line": 413,
+        "end_line": 414,
+        "doc": null
+      },
+      {
+        "name": "__init__",
+        "line": 590,
+        "end_line": 599,
+        "doc": null
+      },
+      {
+        "name": "_build_ui",
+        "line": 601,
+        "end_line": 637,
+        "doc": null
+      },
+      {
+        "name": "_handle_drop",
+        "line": 639,
+        "end_line": 643,
+        "doc": null
+      },
+      {
+        "name": "set_input_file",
+        "line": 645,
+        "end_line": 648,
+        "doc": null
+      },
+      {
+        "name": "choose_file",
+        "line": 650,
+        "end_line": 653,
+        "doc": null
+      },
+      {
+        "name": "clear_file",
+        "line": 655,
+        "end_line": 658,
+        "doc": null
+      },
+      {
+        "name": "choose_output_dir",
+        "line": 660,
+        "end_line": 663,
+        "doc": null
+      },
+      {
+        "name": "generate",
+        "line": 665,
+        "end_line": 689,
+        "doc": null
+      },
+      {
+        "name": "parse_extra",
+        "line": 705,
+        "end_line": 720,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "sender/Testing/README.md",
+    "lines": 81,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# Sender Bitstream Testing",
+      "## Generate Test Bitstreams",
+      "## Check No-ECC Output",
+      "## Check Hamming Output",
+      "## Notes",
+      "## Map And Check V1 Frames"
+    ],
+    "open_tasks": [],
+    "links": []
+  },
+  {
+    "path": "sender/Testing/check_frame_mapping.py",
+    "lines": 207,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Check CubeOCC frame mapping output.\n\nThis validates the START/DATA/END frame shapes from\n03_FRAME_AND_LINK_PROTOCOL.md and reconstructs the DATA payload bits back to\nthe original packed sender bitstream. The default mapper output is confirmed\nV1, but this checker also handles experimental larger-grid, RGB, and sequence\nmetadata variants recorded in the manifest.",
+    "imports": [
+      "__future__",
+      "argparse",
+      "json",
+      "pathlib",
+      "sys",
+      "typing"
+    ],
+    "definitions": [
+      {
+        "name": "iter_packed_bits",
+        "line": 25,
+        "end_line": 39,
+        "doc": null
+      },
+      {
+        "name": "load_json",
+        "line": 42,
+        "end_line": 43,
+        "doc": null
+      },
+      {
+        "name": "load_frames",
+        "line": 46,
+        "end_line": 55,
+        "doc": null
+      },
+      {
+        "name": "cell_symbol",
+        "line": 58,
+        "end_line": 59,
+        "doc": null
+      },
+      {
+        "name": "int_to_bits",
+        "line": 62,
+        "end_line": 63,
+        "doc": null
+      },
+      {
+        "name": "symbol_to_bits",
+        "line": 66,
+        "end_line": 68,
+        "doc": null
+      },
+      {
+        "name": "on_symbol",
+        "line": 71,
+        "end_line": 72,
+        "doc": null
+      },
+      {
+        "name": "off_symbol",
+        "line": 75,
+        "end_line": 76,
+        "doc": null
+      },
+      {
+        "name": "check_start",
+        "line": 79,
+        "end_line": 84,
+        "doc": null
+      },
+      {
+        "name": "check_end",
+        "line": 87,
+        "end_line": 106,
+        "doc": null
+      },
+      {
+        "name": "reconstruct_payload",
+        "line": 109,
+        "end_line": 151,
+        "doc": null
+      },
+      {
+        "name": "check_mapping",
+        "line": 154,
+        "end_line": 181,
+        "doc": null
+      },
+      {
+        "name": "default_manifest_path",
+        "line": 184,
+        "end_line": 187,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 190,
+        "end_line": 203,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--bitstream",
+      "--frames",
+      "--manifest"
+    ]
+  },
+  {
+    "path": "sender/Testing/check_sender_bitstream.py",
+    "lines": 163,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Check CubeOCC sender bitstream outputs.\n\nThis verifies generated `.bin` files against their companion `.json` metadata\nand the original input file.\n\nSupported checks:\n  - No ECC: packed bits match the original input bits.\n  - Hamming / Extended Hamming: codewords decode back to the original input bits.\n\nBCH decode is intentionally not included yet; BCH is a later comparison path.",
+    "imports": [
+      "__future__",
+      "argparse",
+      "json",
+      "pathlib",
+      "sys",
+      "typing"
+    ],
+    "definitions": [
+      {
+        "name": "is_power_of_two",
+        "line": 24,
+        "end_line": 25,
+        "doc": null
+      },
+      {
+        "name": "bytes_to_bits",
+        "line": 28,
+        "end_line": 35,
+        "doc": null
+      },
+      {
+        "name": "chunk_bits",
+        "line": 38,
+        "end_line": 40,
+        "doc": null
+      },
+      {
+        "name": "hamming_data_positions",
+        "line": 43,
+        "end_line": 44,
+        "doc": null
+      },
+      {
+        "name": "decode_hamming_codeword",
+        "line": 47,
+        "end_line": 76,
+        "doc": null
+      },
+      {
+        "name": "load_metadata",
+        "line": 79,
+        "end_line": 80,
+        "doc": null
+      },
+      {
+        "name": "check_no_ecc",
+        "line": 83,
+        "end_line": 92,
+        "doc": null
+      },
+      {
+        "name": "check_hamming",
+        "line": 95,
+        "end_line": 125,
+        "doc": null
+      },
+      {
+        "name": "check_bitstream",
+        "line": 128,
+        "end_line": 139,
+        "doc": null
+      },
+      {
+        "name": "find_metadata_for_bitstream",
+        "line": 142,
+        "end_line": 143,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 146,
+        "end_line": 159,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--input",
+      "--bitstream",
+      "--metadata"
+    ]
+  }
+]

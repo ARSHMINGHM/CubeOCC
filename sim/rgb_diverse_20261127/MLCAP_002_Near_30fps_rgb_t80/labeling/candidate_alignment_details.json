@@ -1,0 +1,1058 @@
+[
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 6,
+    "symbol_differences": 0,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 2,
+        "type": "DATA",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 4,
+        "type": "DATA",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 5,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_no_ecc_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 72,
+    "symbol_differences": 139,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 49,
+        "type": "DATA",
+        "symbol_differences": 35
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 10,
+        "type": "DATA",
+        "symbol_differences": 32
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 51,
+        "type": "DATA",
+        "symbol_differences": 38
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 70,
+        "type": "DATA",
+        "symbol_differences": 34
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 71,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_15_7_5_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_15_7_5_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 151,
+    "symbol_differences": 157,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 97,
+        "type": "DATA",
+        "symbol_differences": 37
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 98,
+        "type": "DATA",
+        "symbol_differences": 40
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 38
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 132,
+        "type": "DATA",
+        "symbol_differences": 42
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 150,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_11_11_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_11_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 13,
+    "symbol_differences": 159,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 44
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 6,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 11,
+        "type": "DATA",
+        "symbol_differences": 29
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 12,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_16_7_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_16_7_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 137,
+    "symbol_differences": 163,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 33,
+        "type": "DATA",
+        "symbol_differences": 40
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 2,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 23,
+        "type": "DATA",
+        "symbol_differences": 44
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 135,
+        "type": "DATA",
+        "symbol_differences": 34
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 136,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_21_5_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_21_5_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 105,
+    "symbol_differences": 164,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 25,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 54,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 67,
+        "type": "DATA",
+        "symbol_differences": 44
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 103,
+        "type": "DATA",
+        "symbol_differences": 32
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 104,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_7_4_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_7_4_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 124,
+    "symbol_differences": 164,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 68,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 9,
+        "type": "DATA",
+        "symbol_differences": 42
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 100,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 122,
+        "type": "DATA",
+        "symbol_differences": 31
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 123,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_11_11_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_11_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 198,
+    "symbol_differences": 165,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 97,
+        "type": "DATA",
+        "symbol_differences": 42
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 2,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 83,
+        "type": "DATA",
+        "symbol_differences": 42
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 196,
+        "type": "DATA",
+        "symbol_differences": 36
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 197,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_15_11_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_15_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 97,
+    "symbol_differences": 166,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 54,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 90,
+        "type": "DATA",
+        "symbol_differences": 40
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 63,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 95,
+        "type": "DATA",
+        "symbol_differences": 36
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 96,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_15_5_7_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_15_5_7_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 211,
+    "symbol_differences": 168,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 24,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 174,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 183,
+        "type": "DATA",
+        "symbol_differences": 44
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 209,
+        "type": "DATA",
+        "symbol_differences": 35
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 210,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_16_11_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_16_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 104,
+    "symbol_differences": 171,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 79,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 72,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 17,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 102,
+        "type": "DATA",
+        "symbol_differences": 33
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 103,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_32_26_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_32_26_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 88,
+    "symbol_differences": 171,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 4,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 8,
+        "type": "DATA",
+        "symbol_differences": 48
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 13,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 86,
+        "type": "DATA",
+        "symbol_differences": 35
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 87,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_15_7_5_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_15_7_5_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 10,
+    "symbol_differences": 172,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 2,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 44
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 8,
+        "type": "DATA",
+        "symbol_differences": 38
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 9,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_31_26_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_31_26_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 85,
+    "symbol_differences": 174,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 32,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 34,
+        "type": "DATA",
+        "symbol_differences": 42
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 44
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 83,
+        "type": "DATA",
+        "symbol_differences": 42
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 84,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_8_4_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_8_4_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 10,
+    "symbol_differences": 174,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 4,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 48
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 6,
+        "type": "DATA",
+        "symbol_differences": 48
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 8,
+        "type": "DATA",
+        "symbol_differences": 33
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 9,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_8_4_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_8_4_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 141,
+    "symbol_differences": 175,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 11,
+        "type": "DATA",
+        "symbol_differences": 44
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 13,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 34,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 140,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_21_5_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_21_5_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 8,
+    "symbol_differences": 175,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 4,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 49
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 6,
+        "type": "DATA",
+        "symbol_differences": 32
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 7,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_32_26_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_32_26_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 7,
+    "symbol_differences": 176,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 49
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 2,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 48
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 5,
+        "type": "DATA",
+        "symbol_differences": 33
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 6,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_31_26_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_31_26_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 7,
+    "symbol_differences": 177,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 48
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 4,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 5,
+        "type": "DATA",
+        "symbol_differences": 35
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 6,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_7_4_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_7_4_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 9,
+    "symbol_differences": 178,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 6,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 4,
+        "type": "DATA",
+        "symbol_differences": 49
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 7,
+        "type": "DATA",
+        "symbol_differences": 35
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 8,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_16_11_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_16_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 8,
+    "symbol_differences": 179,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 48
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 50
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 4,
+        "type": "DATA",
+        "symbol_differences": 48
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 6,
+        "type": "DATA",
+        "symbol_differences": 33
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 7,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_15_5_7_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_15_5_7_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 13,
+    "symbol_differences": 184,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 2,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 9,
+        "type": "DATA",
+        "symbol_differences": 48
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 11,
+        "type": "DATA",
+        "symbol_differences": 45
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 12,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_16_7_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_16_7_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 9,
+    "symbol_differences": 184,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 7,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 43
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 6,
+        "type": "DATA",
+        "symbol_differences": 49
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 5,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 8,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  },
+  {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_15_11_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_15_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_frames": 7,
+    "symbol_differences": 193,
+    "matches": [
+      {
+        "filename": "frame_00.jpg",
+        "reference_index": 0,
+        "type": "START",
+        "symbol_differences": 0
+      },
+      {
+        "filename": "frame_01.jpg",
+        "reference_index": 4,
+        "type": "DATA",
+        "symbol_differences": 50
+      },
+      {
+        "filename": "frame_02.jpg",
+        "reference_index": 2,
+        "type": "DATA",
+        "symbol_differences": 46
+      },
+      {
+        "filename": "frame_03.jpg",
+        "reference_index": 3,
+        "type": "DATA",
+        "symbol_differences": 47
+      },
+      {
+        "filename": "frame_04.jpg",
+        "reference_index": 1,
+        "type": "DATA",
+        "symbol_differences": 50
+      },
+      {
+        "filename": "Screenshot_20260915_224541_Studio.jpg",
+        "reference_index": 6,
+        "type": "END",
+        "symbol_differences": 0
+      }
+    ]
+  }
+]

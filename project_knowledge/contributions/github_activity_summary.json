@@ -1,0 +1,188 @@
+{
+  "all_issues_read": 84,
+  "issues_created_by_mohsen": 2,
+  "issues_assigned_to_mohsen": 10,
+  "issues_closed_by_mohsen": 11,
+  "pull_requests_read": 0,
+  "issue_comments_read": 12,
+  "issue_comments_authored_by_mohsen": 0,
+  "related_issues": [
+    {
+      "number": 44,
+      "title": "[Circular sampling and averaging] Report image-processing metrics: pixels, lines, cells, symbols, errors, and recovered bits.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/44",
+      "created_at": "2026-08-29T14:59:15Z",
+      "closed_at": "2026-10-22T11:15:19Z"
+    },
+    {
+      "number": 43,
+      "title": "[Circular sampling and averaging] Recover grayscale/on-off DATA symbols from per-cell averages.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/43",
+      "created_at": "2026-08-29T14:59:13Z",
+      "closed_at": "2026-10-22T11:15:27Z"
+    },
+    {
+      "number": 40,
+      "title": "[Input and geometry] Find each cell center and estimate average cell size.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/40",
+      "created_at": "2026-08-29T14:59:07Z",
+      "closed_at": "2026-10-22T11:15:40Z"
+    },
+    {
+      "number": 35,
+      "title": "Label each monitor-capture image set with grid size, camera FPS, and optical frame rate.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [
+        "MohsenSafari83"
+      ],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/35",
+      "created_at": "2026-08-29T14:58:56Z",
+      "closed_at": "2026-09-16T16:08:56Z"
+    },
+    {
+      "number": 34,
+      "title": "Label each monitor-capture image set with blur, glare/reflection, and exposure.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [
+        "MohsenSafari83"
+      ],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/34",
+      "created_at": "2026-08-29T14:58:54Z",
+      "closed_at": "2026-09-16T16:07:53Z"
+    },
+    {
+      "number": 33,
+      "title": "Label each monitor-capture image set with brightness and screen brightness.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [
+        "MohsenSafari83"
+      ],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/33",
+      "created_at": "2026-08-29T14:58:52Z",
+      "closed_at": "2026-09-16T16:07:39Z"
+    },
+    {
+      "number": 32,
+      "title": "Label each monitor-capture image set with viewing angle.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [
+        "MohsenSafari83"
+      ],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/32",
+      "created_at": "2026-08-29T14:58:50Z",
+      "closed_at": "2026-09-16T16:07:22Z"
+    },
+    {
+      "number": 31,
+      "title": "Label each monitor-capture image set with distance.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [
+        "MohsenSafari83"
+      ],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/31",
+      "created_at": "2026-08-29T14:58:48Z",
+      "closed_at": "2026-09-16T16:07:00Z"
+    },
+    {
+      "number": 21,
+      "title": "[Camera 1 unit - ROI / tracking camera] Capture real monitor photos with another camera for ROI/tracking tests.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [
+        "MohsenSafari83"
+      ],
+      "closed_by": "ARSHMINGHM",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/21",
+      "created_at": "2026-08-29T14:58:28Z",
+      "closed_at": "2026-09-18T10:20:35Z"
+    },
+    {
+      "number": 16,
+      "title": "[Shared camera model] Stream image-backed pixels through the camera model using camera timing signals.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/16",
+      "created_at": "2026-08-29T14:58:17Z",
+      "closed_at": "2026-10-22T11:19:30Z"
+    },
+    {
+      "number": 14,
+      "title": "[Shared camera model] Add image-folder input for V1 grayscale sender frames.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [
+        "ARSHMINGHM",
+        "MohsenSafari83"
+      ],
+      "closed_by": "ARSHMINGHM",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/14",
+      "created_at": "2026-08-29T14:58:13Z",
+      "closed_at": "2026-09-18T10:21:13Z"
+    },
+    {
+      "number": 13,
+      "title": "[Shared camera model] Build V1 simulation camera model behavior close to physical hardware.",
+      "state": "closed",
+      "created_by": "ARSHMINGHM",
+      "assignees": [
+        "ARSHMINGHM",
+        "MohsenSafari83"
+      ],
+      "closed_by": "ARSHMINGHM",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/13",
+      "created_at": "2026-08-29T14:58:11Z",
+      "closed_at": "2026-09-18T10:20:58Z"
+    },
+    {
+      "number": 2,
+      "title": "Implement FPGA RTL: I2C Master & DVP-to-AXI4-Stream Interface",
+      "state": "closed",
+      "created_by": "MohsenSafari83",
+      "assignees": [
+        "MohsenSafari83"
+      ],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/2",
+      "created_at": "2026-08-23T19:07:47Z",
+      "closed_at": "2026-08-24T21:53:45Z"
+    },
+    {
+      "number": 1,
+      "title": "Milestone: OV5640 Behavioral Simulation & Obsidian Vault Update",
+      "state": "closed",
+      "created_by": "MohsenSafari83",
+      "assignees": [
+        "MohsenSafari83"
+      ],
+      "closed_by": "MohsenSafari83",
+      "url": "https://github.com/ARSHMINGHM/CubeOCC/issues/1",
+      "created_at": "2026-08-23T19:06:12Z",
+      "closed_at": "2026-08-23T19:06:20Z"
+    }
+  ],
+  "note": "Assignment and closure are evidence of task tracking, not proof of sole implementation. Shared issues remain shared."
+}

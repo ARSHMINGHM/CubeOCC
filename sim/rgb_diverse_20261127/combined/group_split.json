@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {
+      "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+      "split": "development",
+      "condition": "Baseline"
+    },
+    {
+      "capture_group": "MLCAP_002_Near_30fps_rgb",
+      "split": "development",
+      "condition": "Near"
+    },
+    {
+      "capture_group": "MLCAP_005_Far_30fps_rgb",
+      "split": "heldout",
+      "condition": "Far"
+    },
+    {
+      "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+      "split": "heldout",
+      "condition": "Angle30"
+    },
+    {
+      "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+      "split": "development",
+      "condition": "DarkRoom"
+    },
+    {
+      "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+      "split": "development",
+      "condition": "Screen40"
+    },
+    {
+      "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+      "split": "development",
+      "condition": "SlightDefocus"
+    }
+  ],
+  "policy": "Capture-group separation fixed before classifier training. Far and Angle30 held out. Same sender message in every group, so new-payload generalization is not tested.",
+  "within_development_validation": "Use capture_group as the validation group; never random cells/images.",
+  "heldout_use": "Evaluate only after feature/model/parameter selection within development groups."
+}

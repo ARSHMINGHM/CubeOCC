@@ -1,0 +1,23 @@
+[
+  {
+    "check": "prepare preserves existing output",
+    "passed": true
+  },
+  {
+    "check": "verify preserves existing output",
+    "passed": true
+  },
+  {
+    "check": "360 original source hashes and final canonical hashes verified",
+    "passed": true
+  },
+  {
+    "check": "source identity coverage exactly equals 360 disk captures",
+    "passed": true
+  },
+  {
+    "check": "RTL all-cell sums, scores, symbols and packed frames replay verified",
+    "passed": true,
+    "cells": 23040
+  }
+]

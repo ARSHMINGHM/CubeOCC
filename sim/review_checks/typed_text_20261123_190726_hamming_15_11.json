@@ -1,0 +1,10 @@
+{
+  "mode": "Hamming (15,11)",
+  "input_bits": 152,
+  "output_bits": 210,
+  "data_bits_per_codeword": 11,
+  "coded_bits_per_codeword": 15,
+  "padding_bits": 2,
+  "codewords": 14,
+  "output_format": "bin"
+}

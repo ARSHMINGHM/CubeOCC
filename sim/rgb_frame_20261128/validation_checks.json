@@ -1,0 +1,20 @@
+[
+  {
+    "check": "prepare_rgb_frame_vectors.py refuses existing output",
+    "passed": true
+  },
+  {
+    "check": "check_rgb_frame_results.py refuses existing output",
+    "passed": true
+  },
+  {
+    "check": "all prior fixture/result hashes unchanged after overwrite attempts",
+    "passed": true
+  },
+  {
+    "check": "one-bit perturbation in blue at raster (10,7) detected in cell 0 sum",
+    "passed": true,
+    "expected_fatal": "Cell sums mismatch frame 0 cell 0",
+    "simulation_exit_code": 0
+  }
+]

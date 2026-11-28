@@ -1,0 +1,35 @@
+{
+  "input_name": "typed_text",
+  "input_bytes": 19,
+  "input_bits": 152,
+  "created_at_local": "20261123_190726",
+  "source_note": "CubeOCC_Obsidian_Vault/07_ECC_AND_METRICS.md",
+  "mode_selector": "v1",
+  "output_format": "bin",
+  "files": [
+    {
+      "mode": "No ECC",
+      "bitstream": "typed_text_20261123_190726_no_ecc.bin",
+      "metadata": "typed_text_20261123_190726_no_ecc.json",
+      "input_bits": 152,
+      "output_bits": 152,
+      "data_bits_per_codeword": null,
+      "coded_bits_per_codeword": null,
+      "padding_bits": 0,
+      "codewords": 0,
+      "output_format": "bin"
+    },
+    {
+      "mode": "Hamming (15,11)",
+      "bitstream": "typed_text_20261123_190726_hamming_15_11.bin",
+      "metadata": "typed_text_20261123_190726_hamming_15_11.json",
+      "input_bits": 152,
+      "output_bits": 210,
+      "data_bits_per_codeword": 11,
+      "coded_bits_per_codeword": 15,
+      "padding_bits": 2,
+      "codewords": 14,
+      "output_format": "bin"
+    }
+  ]
+}

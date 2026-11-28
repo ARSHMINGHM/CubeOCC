@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "no_ecc",
+    "first_frame": 0,
+    "frames": 3,
+    "metadata": {
+      "mode": "No ECC",
+      "input_bits": 32,
+      "output_bits": 32,
+      "data_bits_per_codeword": null,
+      "coded_bits_per_codeword": null,
+      "padding_bits": 0,
+      "codewords": 0
+    },
+    "original_hex": "43554245"
+  },
+  {
+    "mode": "hamming_15_11",
+    "first_frame": 3,
+    "frames": 3,
+    "metadata": {
+      "mode": "Hamming (15,11)",
+      "input_bits": 32,
+      "output_bits": 45,
+      "data_bits_per_codeword": 11,
+      "coded_bits_per_codeword": 15,
+      "padding_bits": 1,
+      "codewords": 3
+    },
+    "original_hex": "43554245"
+  }
+]

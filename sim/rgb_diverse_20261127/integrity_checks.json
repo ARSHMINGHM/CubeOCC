@@ -1,0 +1,32 @@
+[
+  {
+    "check": "valid reviewed pilot replay",
+    "passed": true,
+    "rows": 236
+  },
+  {
+    "check": "pending geometry",
+    "passed": true,
+    "rejection": "Geometry review pending: MLCAP_001_Baseline_30fps_rgb/frame_00.jpg"
+  },
+  {
+    "check": "changed source hash",
+    "passed": true,
+    "rejection": "Source image changed after review"
+  },
+  {
+    "check": "stale RGB feature CSV",
+    "passed": true,
+    "rejection": "Stored sum differs from current rectified RGB image"
+  },
+  {
+    "check": "pending cell label",
+    "passed": true,
+    "rejection": "Pending/invalid cell label"
+  },
+  {
+    "check": "existing dataset overwrite protection",
+    "passed": true,
+    "output_hashes_unchanged": true
+  }
+]

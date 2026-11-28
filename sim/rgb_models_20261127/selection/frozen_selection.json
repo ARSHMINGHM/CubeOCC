@@ -1,0 +1,598 @@
+{
+  "format": "cubeocc-rgb-frozen-selection-v1",
+  "seed": 42,
+  "candidate_count": 34,
+  "development_cells": 1180,
+  "development_groups": [
+    "MLCAP_001_Baseline_30fps_rgb",
+    "MLCAP_002_Near_30fps_rgb",
+    "MLCAP_010_DarkRoom_30fps_rgb",
+    "MLCAP_013_Screen40_30fps_rgb",
+    "MLCAP_017_SlightDefocus_30fps_rgb"
+  ],
+  "heldout_groups": [
+    "MLCAP_005_Far_30fps_rgb",
+    "MLCAP_009_Angle30_30fps_rgb"
+  ],
+  "winners": {
+    "threshold": {
+      "config": {
+        "family": "threshold",
+        "features": "START_ratio",
+        "degree": 1,
+        "C": null,
+        "candidate_id": "candidate_01"
+      },
+      "OOF": {
+        "cells": 1180,
+        "symbol_errors": 80,
+        "SER": 0.06779661016949153,
+        "confusion_matrix": [
+          [
+            289,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            115,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            1,
+            0,
+            125,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            132,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            110,
+            0,
+            24
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            2,
+            0,
+            153,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            76
+          ]
+        ],
+        "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+        "physical_bits": 3540,
+        "physical_bit_errors": 103,
+        "physical_BER": 0.029096045197740113,
+        "channels_RGB": {
+          "R": {
+            "bits": 1180,
+            "errors": 27,
+            "BER": 0.02288135593220339
+          },
+          "G": {
+            "bits": 1180,
+            "errors": 50,
+            "BER": 0.0423728813559322
+          },
+          "B": {
+            "bits": 1180,
+            "errors": 26,
+            "BER": 0.022033898305084745
+          }
+        },
+        "bit_roles": {
+          "sequence": {
+            "bits": 160,
+            "errors": 2,
+            "BER": 0.0125
+          },
+          "bitstream": {
+            "bits": 3040,
+            "errors": 101,
+            "BER": 0.033223684210526315
+          },
+          "padding": {
+            "bits": 340,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "DATA_frames": 20,
+        "DATA_frames_with_symbol_error": 10
+      },
+      "mean_group_SER": 0.06779661016949153,
+      "worst_group_SER": 0.15677966101694915
+    },
+    "svm_bits": {
+      "config": {
+        "family": "svm_bits",
+        "features": "raw",
+        "degree": 2,
+        "C": 0.1,
+        "candidate_id": "candidate_07"
+      },
+      "OOF": {
+        "cells": 1180,
+        "symbol_errors": 38,
+        "SER": 0.03220338983050847,
+        "confusion_matrix": [
+          [
+            272,
+            3,
+            9,
+            3,
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            119,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            107,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            128,
+            0,
+            0,
+            0,
+            12
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            140,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            136,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            160,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+        "physical_bits": 3540,
+        "physical_bit_errors": 44,
+        "physical_BER": 0.012429378531073447,
+        "channels_RGB": {
+          "R": {
+            "bits": 1180,
+            "errors": 15,
+            "BER": 0.012711864406779662
+          },
+          "G": {
+            "bits": 1180,
+            "errors": 20,
+            "BER": 0.01694915254237288
+          },
+          "B": {
+            "bits": 1180,
+            "errors": 9,
+            "BER": 0.007627118644067797
+          }
+        },
+        "bit_roles": {
+          "sequence": {
+            "bits": 160,
+            "errors": 2,
+            "BER": 0.0125
+          },
+          "bitstream": {
+            "bits": 3040,
+            "errors": 42,
+            "BER": 0.01381578947368421
+          },
+          "padding": {
+            "bits": 340,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "DATA_frames": 20,
+        "DATA_frames_with_symbol_error": 9
+      },
+      "mean_group_SER": 0.03220338983050848,
+      "worst_group_SER": 0.07627118644067797
+    },
+    "svm_8class": {
+      "config": {
+        "family": "svm_8class",
+        "features": "raw",
+        "degree": 1,
+        "C": 0.1,
+        "candidate_id": "candidate_19"
+      },
+      "OOF": {
+        "cells": 1180,
+        "symbol_errors": 9,
+        "SER": 0.007627118644067797,
+        "confusion_matrix": [
+          [
+            286,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            120,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            135,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            140,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            140,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            160,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+        "physical_bits": 3540,
+        "physical_bit_errors": 12,
+        "physical_BER": 0.003389830508474576,
+        "channels_RGB": {
+          "R": {
+            "bits": 1180,
+            "errors": 7,
+            "BER": 0.005932203389830509
+          },
+          "G": {
+            "bits": 1180,
+            "errors": 1,
+            "BER": 0.000847457627118644
+          },
+          "B": {
+            "bits": 1180,
+            "errors": 4,
+            "BER": 0.003389830508474576
+          }
+        },
+        "bit_roles": {
+          "sequence": {
+            "bits": 160,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "bitstream": {
+            "bits": 3040,
+            "errors": 12,
+            "BER": 0.003947368421052632
+          },
+          "padding": {
+            "bits": 340,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "DATA_frames": 20,
+        "DATA_frames_with_symbol_error": 5
+      },
+      "mean_group_SER": 0.007627118644067796,
+      "worst_group_SER": 0.0211864406779661
+    }
+  },
+  "preferred_svm_family": "svm_8class",
+  "model_sha256": {
+    "threshold.joblib": "ca40a963b491703b9ad2772e6785e47a56e9cb039c76505bea71f36a862ab6c6",
+    "threshold_float.json": "4eb29ea5a36dc9f9e61c2bde858f2dfe576dd1bd07ec00d94b197269c5475cf2",
+    "svm_bits.joblib": "221a6f7fde8175190d2b8f260920154e0c45f7f650a508fdcf32462fb2b7b46b",
+    "svm_bits_float.json": "2a80f2a17c50609c6cb2fc6ad86e12faaa767317e10c4cbf4d1672b25b4f3593",
+    "svm_8class.joblib": "23f7b72fc509014a57e69717022da71c47582c86a8025a075064a0b8d9299897",
+    "svm_8class_float.json": "a3f9f9fc052dbe51c45ff98b6424c2017ac285cd119cea11dfc97961d46e59b6"
+  },
+  "input_sha256": {
+    "sim/rgb_diverse_20261127/registry.json": "7917e3ee3f481fc1314ba3f78bf32bf521118a4c8c7c63a56646b97e0d1f118d",
+    "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl": "3fee4b7ec02fad87794d6d883b2ced977cc2082644064ee051819a830b079f44",
+    "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames_manifest.json": "c631569e69b968525a1dff541650da5a27951b1187a3fe5a239609528290ae07",
+    "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_no_ecc.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "sim/rgb_baseline_pilot_20261127/visual_observations.json": "bceab166b27a1d9f66dfdc1911ac4f1cbce2a99f8999a36a9b1cb2493e023fbf",
+    "sim/rgb_baseline_pilot_20261127/manifest.json": "51909d2e9d83763fa4e3727905b959b331e6cc7bebee9f36a55ef29ac07f86a3",
+    "sim/rgb_baseline_pilot_20261127/cell_labels.json": "b0cdaca94fc77d341f4f7de2d283e0b1053d6edec3a4c2bfc8c4d5826ae7fbcb",
+    "sim/rgb_baseline_pilot_20261127/cell_rgb_samples.csv": "487012e9293a0528b7c2282db81069d34ee6cf95df58217af44edf2a8f52f031",
+    "sim/rgb_baseline_pilot_20261127/labeling/labeled_cells.csv": "40682becc2f00377122614a53cf5666db094d8343fec5077ed02177793d71dd8",
+    "sim/rgb_baseline_pilot_20261127/labeling/reference_alignment.json": "f8dbb60db6bbce7c1e54bc4d15ff66e3adc83a671064cb906ee404e7a9a3603e",
+    "sim/rgb_baseline_pilot_20261127/labeling/recovered_reviewed_payload.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_00.jpg": "32a801222254a830e198f3d2c038dde796195d60d6330bb638ba24cec4ae7ba4",
+    "sim/rgb_baseline_pilot_20261127/rgb_160x120/frame_00.png": "e734f84734a4e787aa9edf9e7110fcd822da866a8f7dbde76c99efd5ec93515b",
+    "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_01.jpg": "b9c0a9e371943e4f5c95d6a8daa2fd795355ffac82ee08af14eaa4f88141322f",
+    "sim/rgb_baseline_pilot_20261127/rgb_160x120/frame_01.png": "69dca8fa4f7c28047388b1f346b56ee15411ebc082bea6430d8aea25efeacf1e",
+    "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_02.jpg": "0721292f9659abd85c243d887ddf0730fca6528cff9a28ba549f20f36168e690",
+    "sim/rgb_baseline_pilot_20261127/rgb_160x120/frame_02.png": "a89409408c132aeb86fc0d9346b4415ba14d17eb26fa71f4b2845c24a46037f5",
+    "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_04.jpg": "b6f764cff26d9f00174bdaf2765b35c3422e1aa7dcb697c18f6011fe44410c6f",
+    "sim/rgb_baseline_pilot_20261127/rgb_160x120/frame_04.png": "6927b0be624550a00afdf53adddfddb60ef8f5a4084a5d44ebf2578a842669b2",
+    "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_05.jpg": "b93fdbaa2e1aa30d29bb45c95a477535969051112d57dd87ddd7c70d327fea14",
+    "sim/rgb_baseline_pilot_20261127/rgb_160x120/frame_05.png": "1330da25091c0bfe50e08fff2b91bdf26d428594d217dc1cfd79f95add9ae5f5",
+    "captures_rgb/MLCAP_001_Baseline_30fps_rgb/Screenshot_20260915_224837_Studio.jpg": "839efb1be6b354f86ba88a349e730b1a9f9fbf7a06440a70862bf947c0c53b64",
+    "sim/rgb_baseline_pilot_20261127/rgb_160x120/Screenshot_20260915_224837_Studio.png": "c8ce1060bc1af143612fd88d2df9bbc8aa1eaf6a1f33f3735e6c053f188eebd4",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/visual_observations.json": "52cb773c08bd40a4539fda18a44e8e9faa704b7b7f5bd3f93b0b45f3d7948235",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/manifest.json": "7f45e36c4a9bc0da2e408557d0d605ddefe96681f06d26989094719a4b1e9087",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/cell_labels.json": "5897a121f3c1683522eff7073f8ff9fb4733475a2187d8963496d91d613a347c",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/cell_rgb_samples.csv": "adcedb939d254b444be9261cc9331c02c5e606749af6685ed9127e6c19628295",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/labeling/labeled_cells.csv": "d94b7ee7eb38598ca122685faa8b8e6ef5e2efdb2ff4f9adcc67a6e0bc3d0a0c",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/labeling/reference_alignment.json": "d9c43728dc3b73b4cde1b7b75e8d0c01a301b85c6a9e1b7b2015d1bfeebb3f58",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/labeling/recovered_reviewed_payload.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_00.jpg": "e2a0c67d1303e8385f907baccb3ebc2bf638d3b6b48ed9c04fd634d520a2a1e3",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/rgb_160x120/frame_00.png": "15b9d3f864e0b66fd32190cb47d9e403031bd08aa61cf2fad18ebe515c46da99",
+    "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_01.jpg": "c52a1b74830ceea899d3727eb92407f19d56a3df3150512ee6e18ad96ea21067",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/rgb_160x120/frame_01.png": "458b867eb9d62dfc5bc63fe000deeda14e936e3f459f1c48f0a984a5596d62f9",
+    "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_02.jpg": "5f54310bcef780e61600c9b2135164c8542f65ef02671695c14a5ec692225fb5",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/rgb_160x120/frame_02.png": "adce991c7e3d485d42869ca3d4018ee932091e5ada80ad16c2f8694eeeb856f8",
+    "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_03.jpg": "fd3a225799e2fdae7e2a2dffee8825bcbc2064a3983798e0fa4cf507c65366f6",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/rgb_160x120/frame_03.png": "2101cb0c92b199ea582693abd7c39ff76ec5adc229aec09bea6c5b1a375add89",
+    "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_04.jpg": "5e615fb2cfca5be17edd296bae212cc7a31618cced5d31827f44c7f0b07d580e",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/rgb_160x120/frame_04.png": "13b654d98b635cb83634dd5aab2ae0d5b0d3c71b57bd1a1e27e7458109eb27b0",
+    "captures_rgb/MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg": "a45ac89c614df6a9f1eac8589b5c1c6b9b5b8125a89f92e3fff490711eb10e5e",
+    "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80/rgb_160x120/Screenshot_20260915_224541_Studio.png": "72dd9f022f2e8d35cc2e9878699f90b0bc306c81f065dbc6523aa5d52f439746",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/visual_observations.json": "3b26072db01f9961fa8c053a34debc27c55ab5ca8e7c30d1a0ad02ecb3f8a001",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/manifest.json": "455b05fdfd4b1203eb6abb383e50a9c756f21fa205c1050519cc9d6fdadad853",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/cell_labels.json": "85d69fba018d6312b8fd2202e218c2c863539212785c318f6f97207bb41e3695",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/cell_rgb_samples.csv": "3348937660ddaf5521e1a803d6ad8d43fc7586acf036b4fb796e17811c986b40",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/labeling/labeled_cells.csv": "c5b7584e8a1fa8d9439906daa82bc4325e850f96f4056778f090d47f1f58e9c9",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/labeling/reference_alignment.json": "bba4e7089b78b0166502ede2a6806c60f6517bad7a5053daf61fe82ed62da643",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/labeling/recovered_reviewed_payload.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_00.jpg": "38d72a688ea4c0d17f0ad9935bddb56b9cce2e8a4861f7110d14232fee9eaef8",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/rgb_160x120/frame_00.png": "1e20a0b1eac449a28f751d08e2c9da52eb2a1ae1a9f85e28af8d1e3bfac2a5e3",
+    "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_01.jpg": "a51fd726b10cef33f4277963bc57521f6848120e9064eee852ee37f4276835b0",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/rgb_160x120/frame_01.png": "8abc674291174b63f8ab0bc2a60ed6bd61d960425f661a9d3db548765b9db907",
+    "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_02.jpg": "b24cd036087bb4b3488a275c3126f4e4a64b883be5f41412c4d23317b40f85e8",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/rgb_160x120/frame_02.png": "350c6b2c4a01eca83e9b6b2dd6b4f9e0b165e513a1e123813029916e7ed86691",
+    "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_03.jpg": "a3b17499bab6dfe44f83eb6b54f41d1f3dc787dbf7f54b9d13d5308db24911d7",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/rgb_160x120/frame_03.png": "fa0b942066d8d1651133e8fc5f9d75946f77aa1e35df2bc85d7d830e46c02ef1",
+    "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_04.jpg": "cc79509c40b79d8e6367b28ee304d1fee40bcedf81ae8218c9600df3a26e57ff",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/rgb_160x120/frame_04.png": "8d8b5254cd2723a62b2402f17853c3ef133e5b7428a7f8fb5b9bb4f4ef36e8a8",
+    "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_05.jpg": "524b93d5378a6f825bbf3a08e0941677fa02a63fef054b1be089fe47b4396f80",
+    "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb/rgb_160x120/frame_05.png": "7ad909e4665b8bd9be77533db784fc2df27c317a6f3044bdf94ec962525af671",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/visual_observations.json": "f4f923bd84993b2f58d763bb9c53cad3d1f1efa3c5ac5745cf8f3e76a1a9c284",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/manifest.json": "1ddcd6ad07454e31a9d655cd6c8544c00f93c6ef6e388a2ff10ec14de744c23a",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/cell_labels.json": "0afe16129f744129183447d10452a090371b55d02220415485ecbfc50838e19e",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/cell_rgb_samples.csv": "fbbca8258fae33a1a124f87ef527faba616da6a4309d2f5bf26c8c9e9d6e2f84",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/labeling/labeled_cells.csv": "1309a7bdcce9209323d67cbfd1c950e2eee02a4d22b6033c76005626153f44a8",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/labeling/reference_alignment.json": "4f6a532d6d886b21528db50d732be3f8dac15f3ba220b1fc71d2b22929894d03",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/labeling/recovered_reviewed_payload.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_00.jpg": "8dd5d603f7274c68c7ebf0d9e179d18f408e2b1d8ea9382be76a07c976614dd6",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/rgb_160x120/frame_00.png": "7c2cde1b0c056458bd3f2e148d4bec5c868198a181818a277b5ff527f4390ef2",
+    "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_01.jpg": "1be2a54b2055051dfd4a412cf62053dc748903cf87f8da77c20f3c768243ef46",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/rgb_160x120/frame_01.png": "4d899bf694cdf7805df86dd65300ba71e5d201ad5a0238215a7f9aa2be1540c9",
+    "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_02.jpg": "2490d2d91b16242a5a9b68daf130546b45e1d05e426782160ac066d7be3a1996",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/rgb_160x120/frame_02.png": "3b8adc2bc7b6b2cb5e5e0783bbdaef6b37a2dfb6257ea2cc2ada1471d7d39b9a",
+    "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_03.jpg": "edd79c62a9320c18888ecc80aae04475bcbcda0a3102b6dc4ccf7e423fec242d",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/rgb_160x120/frame_03.png": "584750a733593975da0ed22d0ea3d9cdc6b29b3fe67c6ea79c7804bebc33e4fd",
+    "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_04.jpg": "aa3bc992931e8adf03413392aaf25650318a12e41ba5a7e10aa2f96ebdaeb5df",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/rgb_160x120/frame_04.png": "5804e0c70c98fc8beac7df063d709394a228badd275f9cdf5a7eff9529cf50be",
+    "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_05.jpg": "0f3330da4eec0a22a63a944d80c36d0aa81997ffe203747b5b6458941baa72bf",
+    "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed/rgb_160x120/frame_05.png": "51b0e8123d1bb0f8ae5a6ddf53addcddd91df120126e91c10846aaebc3385f31",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/visual_observations.json": "ef1c86cc640a36344046f4e84baa0ee511dfb7ee7157f56a32f70357090ea8ba",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/manifest.json": "d9ce1616a8224a49ef47015503ab70d0eeae55456d0d012e350f1d1e7e55569b",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/cell_labels.json": "38f30807bb1ffdea0fc388572e7a46226ca23d0803ce9d2b1c5c01519b1de8fb",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/cell_rgb_samples.csv": "d316893699924b3246c218cf4f11d74e6aa451781d54ea86c4fd41718f69a9b2",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/labeling/labeled_cells.csv": "2333de61937d63fbddb69607e24382a3340bd2280850263bc3cfc4b604b1c4c9",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/labeling/reference_alignment.json": "5e07a06e2eb18af4eadab9e616c51f8186036ea426187324e156cad30f29fcc6",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/labeling/recovered_reviewed_payload.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_00.jpg": "46e6bffa2bceb1f344e0c27c2fe7c71963af8abecc4b38a19e9a93e4609633a9",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/rgb_160x120/frame_00.png": "de62783fb7439ec37916e52e0b0f461ecc046336cfdf384091d9224157673bbf",
+    "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_01.jpg": "74b97e5118591560e5b268d858849d6e2ab5390830f91da0c3aad7948ec64eae",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/rgb_160x120/frame_01.png": "f4d4c04f18127d3fae92a8bbbfa577fdab4205a29b5ed132c1bcee7687fa0016",
+    "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_02.jpg": "751e270080f2ae11f089d578e9af83bca4c496ff091dfc1743d21a36aece8586",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/rgb_160x120/frame_02.png": "cb58e4a6ee769205f5ab9fc5d4b2e731c8f3a2f3562944515d00c13b84a63b7b",
+    "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_03.jpg": "bd4cec951503f0788c42ea8b35a68adefc5845c4b958530863f67ff4cdcc1904",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/rgb_160x120/frame_03.png": "41e73a5a97b1a50d95b73f3fe95311cb78d7d228aea18d8857c6f2579fb8e642",
+    "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_04.jpg": "30c46d0322f69ecf2ad422d7240a2006bc426245066867fc049958bb8e58d541",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/rgb_160x120/frame_04.png": "b5a79e8f1fa55a82a0ab1ec14138c7c5e8358ced22eb866f3000c60bc3de9c67",
+    "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_05.jpg": "c6ab259ff9066b977b24ec4058a564135eccc8fd3f8b6d8bc5a1046704a5558b",
+    "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/rgb_160x120/frame_05.png": "bcb8b5ad81acc6f446d1960da7685975f69ac00a376319bbb5c192045bdd01c8",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/visual_observations.json": "add6dc1128a66d192050aadb91f6ffc591687100a396d9ed7a563bc30596a595",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/manifest.json": "df92f062b793f755942295b42711625c992f596abb8868e16e18c552829bc32b",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/cell_labels.json": "420dc4ed8b4ab39d8d5f29714bacdaa811cc846ede1624249a5abbeb1b1c145c",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/cell_rgb_samples.csv": "dd6e2ef3c00e2ad574ed0db98fa8b4866ced55e553a3a6dd9f5a0e7c4fbd2e01",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/labeling/labeled_cells.csv": "91b05abc861b799649df1df304a277fb59e8c2b7dd57352a8df9e978bd63663f",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/labeling/reference_alignment.json": "81e0ff4a21ab4b47ea3be9abae42ff64e54dfb587140a7b40c80d80c5ff70e31",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/labeling/recovered_reviewed_payload.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_00.jpg": "cf7792a05fa5c0e4b96ca5115b7ea9ba1d7185d94306c2ae13822da93b49a73a",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/rgb_160x120/frame_00.png": "f5a9065fbce53f116841ef885f8597dc2c1c209f8f1028c8b9ac6187bda27d9e",
+    "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_01.jpg": "8df7b0bb90d8dfb088a3f18b962f36bde496a0265a4c662cad32aab863636b95",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/rgb_160x120/frame_01.png": "5e3343b7c39132aceaae35775d2e6a680179306db82f0f529d9cf734f16141f7",
+    "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_02.jpg": "7611f12a3869bc4d8fd51bf130c88d5616faf3b119d2e2af34fce371cb7a0287",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/rgb_160x120/frame_02.png": "8256cebdeac6e8eb95197baee49574443c19f8599c5b4bf095cd8bc20800a5db",
+    "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_03.jpg": "62c71628c08a226f1b81b025fceac557b093eb259f37af85c0458c1235693b1b",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/rgb_160x120/frame_03.png": "fd60482f3a9355092248231190fbda17a8cf29feeec49cf8917f43f1df66bd79",
+    "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_04.jpg": "4e188ab09de95e6c524fb8bac2f0181040bf98f6e26735417a9de960b7c349c4",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/rgb_160x120/frame_04.png": "337493ef57d83a24cb80832f9f6285add424d1d15a8cecbd7378dd54484cfb12",
+    "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_05.jpg": "2c5878d7b780ff76bd12dd3cf4ae48d846b149da886f63c6716b21fdd0512afa",
+    "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120/rgb_160x120/frame_05.png": "9081159268de4cfb87b02e3ecb8fa48a0e21a69bd8dc187af9678a41019df6c8",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/visual_observations.json": "3d59130840dc203a280da699c124696ba68631a611b08c657a0500ecde3097e3",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/manifest.json": "62cf304cc6e1d1cf32a746a491c36926e18f91eed3022cf7a8264670815d8a05",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/cell_labels.json": "23db4914d97e7bab1935f045a5420ba704cf2cc3783df86fa4e60ae80c6b3c81",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/cell_rgb_samples.csv": "30f3695ce6849e92f44428036fc68521b0d1d7edb1c40a96b001e5ea78491057",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/labeling/labeled_cells.csv": "faf6103fbbe9fa424961288771befec39219b41147794470c6df4cb4281651e5",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/labeling/reference_alignment.json": "c7d460547c79885fff7f494fd6652393547f49dd0e29221412dcd5fe9f0d5fae",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/labeling/recovered_reviewed_payload.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_00.jpg": "0b9aca4b90da250182892c6feff188be8ae092a2be06b918a039d8956fd0ca81",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/rgb_160x120/frame_00.png": "43da1dd8bc37278d6fa9f2756669cf9bb2eb74f634b07cbb8f0cc1976baf1d69",
+    "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_01.jpg": "cf6f54473b216114a29913d6273d90bc1333487026b074af8ae73ae723daf994",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/rgb_160x120/frame_01.png": "2f643ad31d5d8a123a0d53e57a20366fd5c6c1e4425d493fdb22dde33dbedbb1",
+    "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_02.jpg": "1aec76b497362422a79cb3710d009ba0b18f7674b5a6b730084ea9b826d4e1d2",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/rgb_160x120/frame_02.png": "8736f55d2d4a6f9989244de589639fef501b0863c47f68611f92c56151b8cdee",
+    "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_03.jpg": "563c44e86a76d340811073c882678e36155e84c18da92f50a9783c98fcb8b874",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/rgb_160x120/frame_03.png": "ba6c5b0f91dd76375c2ed36147548675e34a48985bf5d8f3b927120acd8b28a5",
+    "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_04.jpg": "da51d21699a4df1a5879204c425fed73e6e8df4d3d9ed66a0fb14efa147732f1",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/rgb_160x120/frame_04.png": "8448e1959f34a9d3faa8151702be94c526c703efa16a8abcd4388b029303b932",
+    "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_05.jpg": "ebf7a115887ca736e6b448ca7be17f82791c3e60ed3e652d30ba6477a288862f",
+    "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb/rgb_160x120/frame_05.png": "52badb3bcc4ccba0f95ee56250fb436889fa00ecc72f0eba0221ed523c1f068b",
+    "sim/rgb_diverse_20261127/combined/data_features.csv": "9fa8e2f9a20ee854883b31526c74539e413582e21957df7e0bcc6b5ed2909958",
+    "sim/rgb_diverse_20261127/combined/validation.json": "e9e4d27cae46980faef6bc3a8d20d2dc2c0fa8cc3991d567486805aa6aad31a5",
+    "sim/rgb_diverse_20261127/combined/group_split.json": "61bf61913dcc9586885eba33dc9037cc939611cbbf7d3ea9bcc71abad9bfe113",
+    "sim/rgb_diverse_20261127/combined/feature_schema.json": "f8e46666e76a37192c13f3057dd9ac51b2ef2143418e63ce587e2f3af1dfb82f"
+  },
+  "plan_sha256": "219b8d256786ce8605b94dec277af96cd51b56949c70c1591f384e90f8cef4af",
+  "script_sha256": "3fd209e920c147360e3e5e5930798c1f01f7f989eaf3f7cd7461da02337901f0",
+  "dataset_builder_sha256": "6a47744e8fd16c0de3cabc2df13bdc3b2d5e0ce5c4733add9eb1e6ed31b96d5f",
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.5.3"
+  },
+  "heldout_scores_used_for_selection": false,
+  "float_replay_on_development": "exact decisions",
+  "OOF_scope": "Used for tuning; not an unbiased independent generalization estimate"
+}

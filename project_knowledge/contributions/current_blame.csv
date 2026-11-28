@@ -1,0 +1,158 @@
+﻿path,total_lines,mohsen_lines,other_lines,mohsen_percent,mohsen_commit_lines,category
+.gitignore,54,18,36,33.33,"{""0a5a0af"": 18}",build_or_maintenance
+CubeOCC_Obsidian_Vault/00_HOME.md,202,105,97,51.98,"{""0a5a0af"": 105}",documentation
+CubeOCC_Obsidian_Vault/01_CONFIRMED_REQUIREMENTS.md,219,0,219,0.0,{},documentation
+CubeOCC_Obsidian_Vault/02_OPEN_QUESTIONS.md,60,11,49,18.33,"{""168a4a0"": 11}",documentation
+CubeOCC_Obsidian_Vault/03_FRAME_AND_LINK_PROTOCOL.md,134,0,134,0.0,{},documentation
+CubeOCC_Obsidian_Vault/04_CAMERA_ROI_AND_CALIBRATION.md,127,0,127,0.0,{},documentation
+CubeOCC_Obsidian_Vault/05_V1_STREAMING_PIPELINE.md,108,0,108,0.0,{},documentation
+CubeOCC_Obsidian_Vault/06_OPTIONAL_PARALLEL_PIPELINES.md,90,0,90,0.0,{},documentation
+CubeOCC_Obsidian_Vault/07_01_SENDER_BITSTREAM_TOOL.md,128,0,128,0.0,{},documentation
+CubeOCC_Obsidian_Vault/07_02_SENDER_BITSTREAM_TESTING.md,182,0,182,0.0,{},documentation
+CubeOCC_Obsidian_Vault/07_03_SENDER_FRAME_MAPPING.md,178,0,178,0.0,{},documentation
+CubeOCC_Obsidian_Vault/07_04_SENDER_FRAME_PLAYER.md,96,0,96,0.0,{},documentation
+CubeOCC_Obsidian_Vault/07_05_FULL_FRAME_GENERATION_WALKTHROUGH.md,226,0,226,0.0,{},documentation
+CubeOCC_Obsidian_Vault/07_ECC_AND_METRICS.md,133,0,133,0.0,{},documentation
+CubeOCC_Obsidian_Vault/08_SIMULATION_CAMERA_MODEL.md,204,63,141,30.88,"{""d4412db"": 63}",documentation
+CubeOCC_Obsidian_Vault/09_IMAGE_PROCESSING_EXPERIMENTS.md,141,0,141,0.0,{},documentation
+CubeOCC_Obsidian_Vault/10_ADAPTIVE_TRANSMISSION_EXPERIMENT.md,58,0,58,0.0,{},documentation
+CubeOCC_Obsidian_Vault/11_VERIFICATION_CHECKLIST.md,92,0,92,0.0,{},documentation
+CubeOCC_Obsidian_Vault/12_DECISION_LOG.md,255,15,240,5.88,"{""d4412db"": 3, ""1d51a77"": 12}",documentation
+CubeOCC_Obsidian_Vault/13_MONTH_PLAN.md,42,0,42,0.0,{},documentation
+CubeOCC_Obsidian_Vault/14_GLOSSARY.md,53,0,53,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_01_MONITOR_CAPTURE_DATASET_LABELING.md,201,0,201,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_02_ROI_WARP_AND_DEGRADATION_TOOL.md,173,0,173,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_04_MANUAL_ROI_CORNER_REVIEW.md,116,6,110,5.17,"{""0a5a0af"": 6}",documentation
+CubeOCC_Obsidian_Vault/15_05_FPGA_START_ROI_DETECTOR.md,162,0,162,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_06_SOURCES_AND_FPGA_UI.md,159,0,159,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_07_XSIM_RTL_ROI_REVIEW.md,333,0,333,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_08_FPGA_CAMERA2_GRAYSCALE_GRID_REVIEW.md,192,0,192,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md,244,238,6,97.54,"{""076f0f9"": 17, ""0a5a0af"": 22, ""b845371"": 79, ""20818a7"": 80, ""7839f4f"": 27, ""78c0785"": 13}",documentation
+CubeOCC_Obsidian_Vault/15_10_V2_CLASSIFIER_PIPELINE_ARCHITECTURE.md,149,138,11,92.62,"{""0a5a0af"": 138}",documentation
+CubeOCC_Obsidian_Vault/15_11_V2_TRAINING_VALIDATION_COMMANDS.md,348,258,90,74.14,"{""0a5a0af"": 258}",documentation
+CubeOCC_Obsidian_Vault/15_12_V2_WORK_LOG_DECISIONS_AND_REJECTIONS.md,151,147,4,97.35,"{""0a5a0af"": 147}",documentation
+CubeOCC_Obsidian_Vault/15_13_V2_TASK_CHECKLIST.md,289,266,23,92.04,"{""0a5a0af"": 266}",documentation
+CubeOCC_Obsidian_Vault/15_14_V2_SCRIPT_OUTPUTS_LOG.md,760,753,7,99.08,"{""0a5a0af"": 753}",documentation
+CubeOCC_Obsidian_Vault/15_15_V2_NONLINEAR_SVM_SESSION.md,281,281,0,100.0,"{""0a5a0af"": 281}",documentation
+CubeOCC_Obsidian_Vault/15_16_FEATURE_CORRELATION_PCA.md,122,122,0,100.0,"{""0a5a0af"": 122}",documentation
+CubeOCC_Obsidian_Vault/15_17_RECENT_V2_BRANCH_MERGE_SUMMARY.md,612,0,612,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_18_LATEST_GRID_SVM_RETRAIN.md,418,0,418,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_19_SVM_LEAKAGE_FEATURE_FPGA_AUDIT.md,221,0,221,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_20_FEATURE_REDUCTION_PCA_LDA_DECISION.md,189,0,189,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_21_ADDITIONAL_HARDWARE_FEATURE_SEARCH.md,114,0,114,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_22_DIRECTIONAL_NEIGHBOR_FEATURE_SEARCH.md,191,0,191,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_23_DIRECTIONAL_PCA_LDA_STUDY.md,187,0,187,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_24_DUAL_POLYNOMIAL_FPGA_CLASSIFIERS.md,262,0,262,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_25_FPGA_UART_OUTPUT_AND_SIM_DECODER.md,251,0,251,0.0,{},documentation
+CubeOCC_Obsidian_Vault/15_TASK_BACKLOG.md,204,0,204,0.0,{},documentation
+CubeOCC_Obsidian_Vault/16_VERSION_ROADMAP.md,220,0,220,0.0,{},documentation
+CubeOCC_Obsidian_Vault/17_V2_IMAGE_PROCESSING_ANSWERS_FOR_MOHSEN.md,42,0,42,0.0,{},documentation
+CubeOCC_Obsidian_Vault/README.md,32,0,32,0.0,{},documentation
+README.md,121,0,121,0.0,{},documentation
+camera_sim/camera_regs_pkg.sv,26,26,0,100.0,"{""d4412db"": 26}",authored_source_or_test
+camera_sim/dvp_camera_model.sv,153,114,39,74.51,"{""d4412db"": 114}",authored_source_or_test
+camera_sim/image_to_mem.py,46,0,46,0.0,{},authored_source_or_test
+camera_sim/mipi_camera_model.sv,160,160,0,100.0,"{""d4412db"": 160}",authored_source_or_test
+cleanup_sim.sh,45,45,0,100.0,"{""0a5a0af"": 45}",build_or_maintenance
+dataset/ambiguity_report.py,525,525,0,100.0,"{""78c0785"": 107, ""0a5a0af"": 418}",authored_source_or_test
+dataset/audit_svm_pipeline.py,185,0,185,0.0,{},authored_source_or_test
+dataset/cell_error_report.py,190,190,0,100.0,"{""076f0f9"": 164, ""242d8dd"": 26}",authored_source_or_test
+dataset/check_linear_rule_rtl.py,130,128,2,98.46,"{""e3deac6"": 85, ""78c0785"": 24, ""20818a7"": 19}",authored_source_or_test
+dataset/compare_directional_pca_lda.py,282,0,282,0.0,{},authored_source_or_test
+dataset/compare_feature_reduction.py,276,0,276,0.0,{},authored_source_or_test
+dataset/compare_roi_reference.py,367,0,367,0.0,{},authored_source_or_test
+dataset/evaluate_ambiguous_flag.py,109,109,0,100.0,"{""0a5a0af"": 109}",authored_source_or_test
+dataset/explore_directional_neighbors.py,417,0,417,0.0,{},authored_source_or_test
+dataset/explore_hardware_features.py,266,0,266,0.0,{},authored_source_or_test
+dataset/export_directional_dual_rtl.py,260,0,260,0.0,{},authored_source_or_test
+dataset/export_linear_rule.py,196,196,0,100.0,"{""e3deac6"": 150, ""20818a7"": 45, ""78c0785"": 1}",authored_source_or_test
+dataset/extract_frames_grayscale.py,136,136,0,100.0,"{""12208fb"": 136}",authored_source_or_test
+dataset/extract_frames_rgb.py,85,85,0,100.0,"{""12208fb"": 45, ""8323777"": 2, ""8e128e9"": 38}",authored_source_or_test
+dataset/feature_correlation_pca.py,204,204,0,100.0,"{""0a5a0af"": 204}",authored_source_or_test
+dataset/grayscale_grid_review.html,59,0,59,0.0,{},authored_source_or_test
+dataset/prepare_monitor_capture.py,374,0,374,0.0,{},authored_source_or_test
+dataset/preprocess_dashboard.py,111,111,0,100.0,"{""242d8dd"": 111}",authored_source_or_test
+dataset/preprocess_visualize.py,55,55,0,100.0,"{""242d8dd"": 55}",authored_source_or_test
+dataset/roi_comparison_review.html,258,0,258,0.0,{},authored_source_or_test
+dataset/roi_corner_labeler.py,434,0,434,0.0,{},authored_source_or_test
+dataset/roi_rtl_review.html,208,0,208,0.0,{},authored_source_or_test
+dataset/roi_start_detector_model.py,499,0,499,0.0,{},authored_source_or_test
+dataset/run_cubeocc_top_image_sim.py,271,237,34,87.45,"{""c91efc5"": 235, ""be62504"": 1, ""f1b3ce1"": 1}",authored_source_or_test
+dataset/run_grayscale_grid_rtl_sim.py,206,0,206,0.0,{},authored_source_or_test
+dataset/run_roi_rtl_sim.py,272,0,272,0.0,{},authored_source_or_test
+dataset/run_roi_warp_grid_rtl_sim.py,308,0,308,0.0,{},authored_source_or_test
+dataset/serve_grayscale_grid_review.py,28,0,28,0.0,{},authored_source_or_test
+dataset/serve_roi_comparison_review.py,30,0,30,0.0,{},authored_source_or_test
+dataset/serve_roi_rtl_review.py,30,0,30,0.0,{},authored_source_or_test
+dataset/serve_symbols_review.py,28,28,0,100.0,"{""c91efc5"": 28}",authored_source_or_test
+dataset/svm_cv_report.py,342,342,0,100.0,"{""242d8dd"": 116, ""0a5a0af"": 226}",authored_source_or_test
+dataset/symbols_review.html,96,96,0,100.0,"{""c91efc5"": 96}",authored_source_or_test
+dataset/train_v2_svm.py,206,206,0,100.0,"{""242d8dd"": 206}",authored_source_or_test
+dataset/visualize_directional_pca30.py,216,0,216,0.0,{},authored_source_or_test
+fix_hls_export.bat,7,0,7,0.0,{},build_or_maintenance
+fix_hls_export.ps1,25,0,25,0.0,{},build_or_maintenance
+hls/cubeocc_hls.cpp,14,0,14,0.0,{},authored_source_or_test
+hls/cubeocc_hls.h,15,0,15,0.0,{},authored_source_or_test
+hls/cubeocc_hls_tb.cpp,56,0,56,0.0,{},authored_source_or_test
+hls_create_project.tcl,27,0,27,0.0,{},build_or_maintenance
+rtl/camera2_roi_programmer.sv,93,0,93,0.0,{},authored_source_or_test
+rtl/cubeocc_dual_classifier_top.sv,91,0,91,0.0,{},authored_source_or_test
+rtl/cubeocc_top.sv,80,49,31,61.25,"{""72cc050"": 29, ""f1b3ce1"": 17, ""c91efc5"": 3}",authored_source_or_test
+rtl/cubeocc_tx.sv,95,95,0,100.0,"{""76eb2e9"": 95}",authored_source_or_test
+rtl/cubeocc_uart_frame_streamer.sv,110,0,110,0.0,{},authored_source_or_test
+rtl/cubeocc_uart_stream_top.sv,50,0,50,0.0,{},authored_source_or_test
+rtl/directional_dual_polynomial_sampler.sv,295,0,295,0.0,{},authored_source_or_test
+rtl/dvp_to_axis.sv,63,63,0,100.0,"{""1d51a77"": 63}",authored_source_or_test
+rtl/dynamic_threshold_sampler.sv,114,114,0,100.0,"{""72cc050"": 94, ""c91efc5"": 20}",authored_source_or_test
+rtl/generated/dual_directional_coefficients.svh,91,0,91,0.0,{},authored_source_or_test
+rtl/grayscale_grid_8x8.sv,115,0,115,0.0,{},authored_source_or_test
+rtl/grayscale_perspective_grid_8x8.sv,171,0,171,0.0,{},authored_source_or_test
+rtl/grid_corner_frame_guard.sv,181,0,181,0.0,{},authored_source_or_test
+rtl/i2c_master.sv,178,162,16,91.01,"{""1d51a77"": 162}",authored_source_or_test
+rtl/linear_rule_sampler.sv,296,291,5,98.31,"{""43a35b9"": 217, ""20818a7"": 33, ""78c0785"": 41}",authored_source_or_test
+rtl/perspective_warp_160x120.sv,154,0,154,0.0,{},authored_source_or_test
+rtl/projective_warp_160x120.sv,383,0,383,0.0,{},authored_source_or_test
+rtl/roi_start_detector.sv,559,0,559,0.0,{},authored_source_or_test
+rtl/roi_warp_grid_pipeline.sv,117,0,117,0.0,{},authored_source_or_test
+rtl/uart_tx_byte.sv,52,0,52,0.0,{},authored_source_or_test
+run_uart_image_chain_sim.bat,24,0,24,0.0,{},build_or_maintenance
+run_uart_stream_sim.bat,13,0,13,0.0,{},build_or_maintenance
+sender/README.md,207,0,207,0.0,{},documentation
+sender/Testing/README.md,81,0,81,0.0,{},documentation
+sender/Testing/check_frame_mapping.py,207,0,207,0.0,{},authored_source_or_test
+sender/Testing/check_sender_bitstream.py,163,0,163,0.0,{},authored_source_or_test
+sender/cubeocc_frame_mapper.py,724,0,724,0.0,{},authored_source_or_test
+sender/cubeocc_frame_player.py,261,0,261,0.0,{},authored_source_or_test
+sender/cubeocc_sender_gui.py,752,0,752,0.0,{},authored_source_or_test
+tb/axis_cam_tb.sv,176,159,17,90.34,"{""1d51a77"": 159}",authored_source_or_test
+tb/camera2_roi_programmer_tb.sv,42,0,42,0.0,{},authored_source_or_test
+tb/cubeocc_dual_classifier_image_tb.sv,87,0,87,0.0,{},authored_source_or_test
+tb/cubeocc_top_image_tb.sv,161,157,4,97.52,"{""c91efc5"": 112, ""f1b3ce1"": 6, ""0a5a0af"": 6, ""076f0f9"": 33}",authored_source_or_test
+tb/cubeocc_top_tb.sv,98,52,46,53.06,"{""72cc050"": 47, ""c91efc5"": 5}",authored_source_or_test
+tb/cubeocc_tx_tb.sv,79,79,0,100.0,"{""76eb2e9"": 79}",authored_source_or_test
+tb/cubeocc_uart_image_chain_tb.sv,128,0,128,0.0,{},authored_source_or_test
+tb/cubeocc_uart_stream_tb.sv,145,0,145,0.0,{},authored_source_or_test
+tb/directional_dual_polynomial_sampler_tb.sv,127,0,127,0.0,{},authored_source_or_test
+tb/dvp_camera_tb.sv,122,122,0,100.0,"{""d4412db"": 122}",authored_source_or_test
+tb/grayscale_grid_8x8_image_tb.sv,120,0,120,0.0,{},authored_source_or_test
+tb/grayscale_perspective_grid_image_tb.sv,66,0,66,0.0,{},authored_source_or_test
+tb/grid_corner_frame_guard_tb.sv,94,0,94,0.0,{},authored_source_or_test
+tb/i2c_cam_tb.sv,134,117,17,87.31,"{""1d51a77"": 117}",authored_source_or_test
+tb/i2c_camera_slave_model.sv,118,0,118,0.0,{},authored_source_or_test
+tb/image_file_tb.sv,121,0,121,0.0,{},authored_source_or_test
+tb/mipi_camera_tb.sv,123,123,0,100.0,"{""d4412db"": 123}",authored_source_or_test
+tb/roi_start_detector_image_tb.sv,168,0,168,0.0,{},authored_source_or_test
+tb/roi_start_detector_tb.sv,197,0,197,0.0,{},authored_source_or_test
+tb/roi_warp_grid_pipeline_image_tb.sv,156,0,156,0.0,{},authored_source_or_test
+vivado/report_camera2_pipeline_resources.tcl,62,0,62,0.0,{},build_or_maintenance
+vivado/report_dual_classifier_resources.tcl,44,0,44,0.0,{},build_or_maintenance
+vivado/report_roi_start_detector_resources.tcl,29,0,29,0.0,{},build_or_maintenance
+vivado/report_uart_stream_resources.tcl,51,0,51,0.0,{},build_or_maintenance
+vivado/select_directional_model.tcl,45,0,45,0.0,{},build_or_maintenance
+vivado/select_uart_output_model.tcl,44,0,44,0.0,{},build_or_maintenance
+vivado/use_both_directional_models.tcl,3,0,3,0.0,{},build_or_maintenance
+vivado/use_old_poly_model.tcl,4,0,4,0.0,{},build_or_maintenance
+vivado/use_pca30_fused_model.tcl,4,0,4,0.0,{},build_or_maintenance
+vivado/use_uart_old_poly.tcl,2,0,2,0.0,{},build_or_maintenance
+vivado/use_uart_pca30_fused.tcl,2,0,2,0.0,{},build_or_maintenance
+vivado_create_project.tcl,67,0,67,0.0,{},build_or_maintenance

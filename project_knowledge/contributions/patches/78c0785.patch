@@ -1,0 +1,480 @@
+commit 78c07856919fc0188107689ef3182db02e75a6ac
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Mon Oct 12 07:24:52 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Mon Oct 12 07:24:52 2026 +0330
+
+    rtl: flag DATA frames with >= 3 uncertain cells as tuser=5
+    
+    Uncertain = |score| < |WW|*S_white/8 (about 0.069 x white). Selected with dataset/ambiguity_report.py on 62 sets (U count beats the changed-cell count T). Word output unchanged; checker now compares kind 2/5 with the integer model. Flags 9 percent of DATA frames, catches 89 percent of frames with >= 3 wrong cells, loses 3 percent of good frames (in-sample).
+
+diff --git a/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md b/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md
+index dda268d..709dba9 100644
+--- a/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md
++++ b/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md
+@@ -203,6 +203,34 @@ Luminance measured on the original JPGs (not on the warped 160x120 frames):
+   030, 048) for an unknown reason.
+ - Risk: the START map is copied from whatever frame the guard accepts as START.
+ 
++## Ambiguous-frame flag (kind 5) in `linear_rule_sampler.sv`
++
++Rule: a DATA frame with at least 3 payload cells whose |score| < (|WW| x S_white) >> 3
++(about 0.069 x white) is reported with `m_axis_tuser = 5` instead of 2; the 64-bit word is
++unchanged, so the cell errors are the same as before (327 wrong cells, 0.63 %).
++
++- `ambiguity_report.py` on the 62 sets (048 excluded): counting all uncertain cells (U)
++  beats counting only cells that changed since the previous frame (T), the opposite of
++  what the 13 local sets suggested. U at delta 0.07, N >= 3: 8.3 % of frames flagged,
++  3.2 % of good frames lost, 83 % of wrong cells removed, 73 % of the frames with >= 3 wrong
++  cells caught (T: 5.2 %, 2.1 %, 64 %, 63 %).
++- XSim run (`sim/cubeocc_top_all_ambig`): `check_linear_rule_rtl.py` reports 0 word
++  mismatches (kinds: START 62, DATA 599, END 61, discarded 22, ambiguous 61). Counts
++  rebuilt from the printed kind sequences and per-frame errors, all 62 sets: 61 of 681
++  DATA frames flagged (9.0 %); 34 of 38 frames with >= 3 wrong cells caught (89 %); 19 of 624
++  frames with <= 1 wrong cell lost (3.0 %); 269 of 323 wrong cells (83 %) sit in flagged
++  frames; precision 56 % (48 % without MLCAP_048). Missed: 020 f9 (3 wrong cells), 022 f1
++  (4) and 022 f2 (5).
++- Guard DARK_CORNER discards (kind 4): 21 DATA frames, only 1 of them has >= 3 wrong
++  cells and 15 are good frames; they remove 21 wrong cells. They do not help; do not drop
++  them on that basis.
++- Frames the flag accepts (kind 2): about 33 wrong cells in 599 frames, about 0.09 % of their
++  payload cells.
++- Caveats: constants and the (delta, N) choice are fitted on the same 62 sets (in-sample);
++  the golden is approximate; the good frames lost are concentrated in MLCAP_055 (10),
++  038 (3), 027 and 039 (2 each).
++- The checker now also compares kind 2/5 with the integer model's uncertain-cell count.
++
+ ## Open items
+ 
+ - [x] Provisional: linear rule with frame white reference + neighbor (model I) in RTL.
+@@ -211,7 +239,8 @@ Luminance measured on the original JPGs (not on the warped 160x120 frames):
+       good frames because of the dim BL corner.
+ - [ ] Natural sort in `run_cubeocc_top_image_sim.py` (or rename 054 `frame_9.png` to `frame_09.png`) and rerun.
+ - [ ] MLCAP_033: END not detected (bright room?).
+-- [ ] Flag blended/transition frames (cells in an ambiguous band) instead of decoding them.
++- [x] Flag uncertain frames (kind 5): done; verify the kinds with the extended checker.
++- [ ] Choose (delta, N) on one half of the sets and evaluate on the other half.
+ - [ ] Harden the guard START test (all cells bright, not just the average) once tuned on all sets.
+ - [ ] Sender `*_frames.jsonl` to replace the approximate golden.
+ - [ ] Investigate the BL corner (cell 56, guard DARK_CORNER).
+diff --git a/dataset/ambiguity_report.py b/dataset/ambiguity_report.py
+new file mode 100644
+index 0000000..b4b270c
+--- /dev/null
++++ b/dataset/ambiguity_report.py
+@@ -0,0 +1,159 @@
++#!/usr/bin/env python3
++"""Can a count of 'uncertain' cells flag unreliable (transition / blended) frames?
++
++For every DATA frame the linear rule gives each payload cell a margin
++      d = (mean - threshold) / white
++i.e. how far the cell is from the decision boundary in units of the white level.
++A cell is 'uncertain' if |d| < delta. U(delta) = number of uncertain cells in the frame.
++A frame is flagged when U >= N. This script measures, for a grid of (delta, N):
++
++  flagged      share of DATA frames flagged
++  good lost    share of frames with <= 1 wrong cell that would be flagged (cost)
++  err removed  share of all wrong cells that sit in flagged frames (benefit)
++  bad caught   share of frames with >= 3 wrong cells that are flagged
++
++and recommends the pair with the largest 'err removed' while 'good lost' stays below
++--max-good-lost (default 5 %). Wrong cells are rule decisions vs the golden message.
++
++Usage:
++  python ambiguity_report.py --frames results.json --grades symbols_review.json \
++      --image-dir sim/.../camera_gray [--coef A B G] [--max-good-lost 5] [--out ambiguity]
++Default coefficients: the 62-set fit of --white-ref start (mean, neighbor, white).
++"""
++import argparse, csv, sys
++from pathlib import Path
++import numpy as np
++
++sys.path.insert(0, str(Path(__file__).resolve().parent))
++import export_linear_rule as ex
++
++DEFAULT_COEF = (5.752914414109695, -1.5290268788175847, -3.1647125466755264)
++
++
++def main():
++    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
++    ap.add_argument("--frames", required=True); ap.add_argument("--grades")
++    ap.add_argument("--image-dir", required=True); ap.add_argument("--golden-jsonl")
++    ap.add_argument("--coef", nargs=3, type=float, default=list(DEFAULT_COEF))
++    ap.add_argument("--max-good-lost", type=float, default=5.0)
++    ap.add_argument("--exclude", default="MLCAP_048", help="set-name prefix left out of the statistics (content mismatch)")
++    ap.add_argument("--out", default="ambiguity")
++    a = ap.parse_args()
++    a.white_ref = "start"
++
++    df = ex.build(a)
++    df = df[~df.set.str.startswith(a.exclude)] if a.exclude else df
++    A, B, G = a.coef
++
++    # score = A*mean + B*nb + G*white ; margin in units of white
++    df["d"] = (A * df["mean"] + B * df.nb + G * df.white) / (A * df.white)
++    df["pred"] = (df.d > 0).astype(int)
++    df["wrong"] = (df.pred != df.y).astype(int)
++
++    deltas = [0.05, 0.069, 0.10, 0.15, 0.20, 0.25]
++
++    # Previous decoded frame (START = all ones for the first DATA frame)
++    # A blended capture shows intermediate values exactly in the cells
++    # that CHANGE between two displayed frames.
++    prev = np.ones(len(df), dtype=int)
++
++    for sname, g in df.groupby("set"):
++        by_frame = g.groupby(["gidx", "cell"])["pred"].first().to_dict()
++
++        for idx, row in g.iterrows():
++            if row.gidx == 1:
++                prev[df.index.get_loc(idx)] = 1
++            else:
++                prev[df.index.get_loc(idx)] = by_frame.get(
++                    (row.gidx - 1, row.cell), 1
++                )
++
++    df["changed"] = (df.pred.values != prev).astype(int)
++
++    fr = df.groupby(["set", "key"]).agg(
++        wrong=("wrong", "sum"),
++        cells=("wrong", "size")
++    ).reset_index()
++
++    for dl in deltas:
++        u = df.assign(
++            u=(df.d.abs() < dl).astype(int)
++        ).groupby(["set", "key"]).u.sum().reset_index(name=f"U{dl}")
++        fr = fr.merge(u, on=["set", "key"])
++
++        t = df.assign(
++            t=((df.d.abs() < dl) & (df.changed == 1)).astype(int)
++        ).groupby(["set", "key"]).t.sum().reset_index(name=f"T{dl}")
++        fr = fr.merge(t, on=["set", "key"])
++
++    n = len(fr)
++    tot_err = fr.wrong.sum()
++    good = fr.wrong <= 1
++    bad = fr.wrong >= 3
++
++    print(
++        f"{n} DATA frames ({a.exclude or 'nothing'} excluded), "
++        f"{int(tot_err)} wrong cells, "
++        f"{int(good.sum())} frames with <=1 wrong, "
++        f"{int(bad.sum())} with >=3 wrong"
++    )
++
++    for label, prefix, what in (
++        ("uncertain cells U", "U", "all uncertain cells"),
++        ("changed AND uncertain cells T", "T",
++         "cells that changed vs the previous frame and are uncertain")
++    ):
++        print(f"\n[{prefix}] flag = number of {what} >= N")
++        print(
++            f"{'delta':>6s} {'N':>3s} {'flagged%':>9s} "
++            f"{'good lost%':>11s} {'err removed%':>13s} "
++            f"{'bad caught%':>12s}"
++        )
++
++        best = None
++
++        for dl in deltas:
++            col = fr[f"{prefix}{dl}"]
++
++            for N in (1, 2, 3, 4, 5, 6, 8):
++                fl = col >= N
++
++                row = (
++                    dl,
++                    N,
++                    100 * fl.mean(),
++                    100 * (fl & good).sum() / good.sum(),
++                    100 * fr.wrong[fl].sum() / tot_err,
++                    100 * (fl & bad).sum() / max(bad.sum(), 1)
++                )
++
++                if 0 < row[2] < 60:
++                    print(
++                        f"{row[0]:6.2f} {row[1]:3d} "
++                        f"{row[2]:9.1f} {row[3]:11.1f} "
++                        f"{row[4]:13.1f} {row[5]:12.1f}"
++                    )
++
++                if row[3] <= a.max_good_lost and (
++                    best is None or row[4] > best[4]
++                ):
++                    best = row
++
++        if best:
++            print(
++                f"recommended [{prefix}] "
++                f"(good lost <= {a.max_good_lost}%): "
++                f"delta {best[0]}, N >= {best[1]}: "
++                f"flags {best[2]:.1f}% of frames, "
++                f"removes {best[4]:.1f}% of wrong cells, "
++                f"catches {best[5]:.1f}% of the frames with >=3 wrong cells"
++            )
++
++    out = Path(a.out)
++    out.mkdir(parents=True, exist_ok=True)
++    fr.to_csv(out / "per_frame.csv", index=False)
++    print(f"wrote {out / 'per_frame.csv'}")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/dataset/check_linear_rule_rtl.py b/dataset/check_linear_rule_rtl.py
+index 1212567..924c1ab 100644
+--- a/dataset/check_linear_rule_rtl.py
++++ b/dataset/check_linear_rule_rtl.py
+@@ -31,10 +31,14 @@ def cell_sums(img):
+         S[c] = int(img[r * CH:(r + 1) * CH, cc * CW:(cc + 1) * CW].astype(np.int64)[MASK].sum())
+     return S
+ 
+-def rule_word(S, k, white_map=None):
++AMBIG_MIN_CELLS = 3          # a DATA frame with >= 3 uncertain cells becomes kind 5
++AMBIG_SHIFT = 3              # uncertain: |score| < (|WW| * S_white) >> 3   (about 0.069 x white)
++
++def rule_word(S, k, white_map=None, with_ambig=False):
+     """white_map: per-cell white sums (START frame) -> start-map rule; None -> old mean-of-4-corners rule."""
+     corner_term = k["Ww"] * int(S[list(CORNERS)].sum())
+     word = 0
++    n_ambig = 0
+     for c in range(64):
+         r, cc = divmod(c, 8)
+         nbrs = []
+@@ -47,7 +51,10 @@ def rule_word(S, k, white_map=None):
+         score = k["Wc"] * int(S[c]) + wn * int(sum(S[n] for n in nbrs)) + white_term
+         if c in CORNERS or score > 0:
+             word |= 1 << c
+-    return word
++        if with_ambig and c not in CORNERS and white_map is not None:
++            if abs(score) < ((-k["Ww"] * int(white_map[c])) >> AMBIG_SHIFT):
++                n_ambig += 1
++    return (word, n_ambig) if with_ambig else word
+ 
+ def main():
+     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+@@ -69,7 +76,7 @@ def main():
+     if "symbols_kind" not in rows[0]:
+         sys.exit("symbols_results.csv has no symbols_kind column: use the updated cubeocc_top_image_tb.sv")
+     bad = {}; total = {}; shown = 0; seq = {}
+-    cur_set = None; start_map = None
++    cur_set = None; start_map = None; kind_bad = 0; kind_shown = 0
+     for r in rows:
+         f = int(r["frame"]); kind = int(r["symbols_kind"])
+         got = int(r["symbols_data_binary"], 2)
+@@ -83,7 +90,14 @@ def main():
+             if mode == "start":
+                 # RTL: START map once a START was accepted, else flat mean of the 4 corner sums (floor)
+                 wm = start_map if start_map is not None else np.full(64, int(S[list(CORNERS)].sum()) >> 2)
+-                exp = rule_word(S, k, wm)
++                exp, n_amb = rule_word(S, k, wm, with_ambig=True)
++                if kind in (2, 5):                       # RTL: DATA frame, kind 5 if >= 3 uncertain cells
++                    exp_kind = 5 if n_amb >= AMBIG_MIN_CELLS else 2
++                    if kind != exp_kind:
++                        kind_bad += 1
++                        if kind_shown < 8:
++                            kind_shown += 1
++                            print(f"KIND MISMATCH frame {f}: RTL kind {kind}, model kind {exp_kind} ({n_amb} uncertain cells) ({path[f]})")
+             else:
+                 exp = rule_word(S, k)
+         if kind == 1:
+@@ -96,19 +110,21 @@ def main():
+                 shown += 1
+                 diff = bin(got ^ exp).count("1")
+                 print(f"MISMATCH frame {f} kind {kind}: {diff} bits differ ({path[f]})")
+-    names = {0: "ignored", 1: "START", 2: "DATA", 3: "END", 4: "discarded DATA"}
++    names = {0: "ignored", 1: "START", 2: "DATA", 3: "END", 4: "discarded DATA", 5: "ambiguous DATA"}
+     print("\nkind counts / mismatches:")
+     for kind in sorted(total):
+         print(f"  {kind} {names.get(kind, '?'):15s} frames {total[kind]:4d}   mismatches {bad.get(kind, 0)}")
+-    letter = {0: "i", 1: "S", 2: "D", 3: "E", 4: "x"}
++    letter = {0: "i", 1: "S", 2: "D", 3: "E", 4: "x", 5: "A"}
+     odd = {s: "".join(letter[k] for k in v) for s, v in seq.items()
+            if v != [1] + [2] * (len(v) - 2) + [3]}
+     print(f"\nsets whose frame kinds are not S, DATA x{len(next(iter(seq.values()))) - 2}, E (S START, D DATA, E END, "
+           f"x discarded DATA, i ignored): {len(odd)} of {len(seq)}")
+     for s, q in sorted(odd.items()):
+         print(f"  {s:38s} {q}")
+-    print("PASS: RTL matches the integer model" if not bad else "FAIL: see mismatches above")
+-    return 1 if bad else 0
++    print(f"kind 2/5 decisions that differ from the model's ambiguity count: {kind_bad}")
++    ok = not bad and not kind_bad
++    print("PASS: RTL words and ambiguity flags match the integer model" if ok else "FAIL: see mismatches above")
++    return 0 if ok else 1
+ 
+ if __name__ == "__main__":
+     sys.exit(main())
+\ No newline at end of file
+diff --git a/dataset/export_linear_rule.py b/dataset/export_linear_rule.py
+index 84e5e77..8a11e4a 100644
+--- a/dataset/export_linear_rule.py
++++ b/dataset/export_linear_rule.py
+@@ -96,7 +96,7 @@ def build(a):
+                 if r < 7: nbr.append(c + 8)
+                 if cc > 0: nbr.append(c - 1)
+                 if cc < 7: nbr.append(c + 1)
+-                rows.append(dict(set=s, cell=c, y=int(gold_cells[j][c]), mean=m[c], nb=nb[c], white=wv[c],
++                rows.append(dict(set=s, key=f["key"], gidx=j, cell=c, y=int(gold_cells[j][c]), mean=m[c], nb=nb[c], white=wv[c],
+                                  S=int(S[c]), Snb=int(sum(S[k] for k in nbr)), n=len(nbr),
+                                  Scorn=int(sum(S[k] for k in CORNERS)),
+                                  Sstart=int(np.rint(wv[c] * 81)) if a.white_ref == "start" else 0,
+diff --git a/rtl/linear_rule_sampler.sv b/rtl/linear_rule_sampler.sv
+index 01fb307..89f7e6a 100644
+--- a/rtl/linear_rule_sampler.sv
++++ b/rtl/linear_rule_sampler.sv
+@@ -21,16 +21,11 @@
+ // grid_corner_frame_guard (corner based) and emitted as their protocol patterns;
+ // m_axis_tuser tells what the frame was.
+ //
+-// Timing: classification runs after grid_frame_done and takes 8 cycles per cell
+-// (about 530 cycles). The warp cannot start the next output frame earlier than
+-// one input frame time (>= 19,000 cycles), so the 64 sums are not overwritten;
+-// if pixels ever arrive while busy, `overrun` is set (sticky) and they are dropped.
+-//
+-// Cost: 64 x 15 flip-flops for the START map and 3 multipliers (cell, neighbours, white).
+-//
+-// Simulation-only compatibility: `state` and `dynamic_thresh` keep the names read
+-// by cubeocc_top_image_tb.sv. state: 0 = accumulating, 1 = classifying.
+-// dynamic_thresh: mean white level of the 4 corners for the last frame (logging).
++// Ambiguous Frame Flag: If a DATA frame has >= 3 cells with margin < 0.069 * white,
++// it is flagged as kind 5 (Ambiguous) instead of 2 (DATA).
++// This flags transition frames caught mid-update by the camera for downstream handling.
++// In hardware, this is elegantly checked as abs(score) < (abs(prod_w) >> 3) without
++// needing any new multipliers.
+ module linear_rule_sampler #(
+     // constants from dataset/export_linear_rule.py --white-ref start (62 capture sets)
+     parameter signed [11:0] WC  = 12'sd2047,
+@@ -64,7 +59,7 @@ module linear_rule_sampler #(
+     input  logic        m_axis_tready,
+     output logic [63:0] m_axis_tdata,
+     output logic        m_axis_tlast,
+-    output logic [2:0]  m_axis_tuser     // 0 ignored, 1 START, 2 DATA, 3 END, 4 discarded DATA
++    output logic [2:0]  m_axis_tuser     // 0 ignored, 1 START, 2 DATA, 3 END, 4 discarded, 5 ambiguous
+ );
+     localparam [2:0] M_IDLE       = 3'd0;
+     localparam [2:0] M_CORNER     = 3'd1;
+@@ -87,19 +82,24 @@ module linear_rule_sampler #(
+     logic [14:0] start_sum [0:63];           // per-cell white map = sums of the START frame
+     logic        start_valid;
+     logic [14:0] w_cell;
++    
++    // Signed arithmetic for SVM
+     logic signed [31:0] prod_c;
+     logic signed [31:0] prod_n;
+     logic signed [31:0] prod_w;
+     logic signed [31:0] score;
++    
++    // Unsigned magnitudes for ambiguous check
++    logic [31:0] abs_score;
++    logic [31:0] ambig_thresh;
++    logic [6:0]  ambig_cnt;
++    
+     logic [63:0] work;
+ 
+     logic        lat_start, lat_data, lat_end, lat_disc;
+-    logic        overrun;
+     logic        valid_out;
+     logic [63:0] symbols_reg;
+     logic [2:0]  kind_reg;
+-    logic [15:0] dynamic_thresh;
+-    logic [1:0]  state;
+ 
+     // circular sampling region inside the 20 x 15 cell (centre 10, 7)
+     logic [9:0]  col_origin;
+@@ -135,8 +135,6 @@ module linear_rule_sampler #(
+     assign wn_sel = (n_nb == 3'd2) ? WN2 : ((n_nb == 3'd3) ? WN3 : WN4);
+     assign cell_is_corner = (cidx == 6'd0) || (cidx == 6'd7) || (cidx == 6'd56) || (cidx == 6'd63);
+ 
+-    assign state = (mode == M_IDLE) ? 2'd0 : 2'd1;
+-
+     integer i;
+     always @(posedge clk) begin
+         if (!rst_n) begin
+@@ -153,13 +151,14 @@ module linear_rule_sampler #(
+             prod_n <= 32'sd0;
+             prod_w <= 32'sd0;
+             score <= 32'sd0;
++            abs_score <= 32'd0;
++            ambig_thresh <= 32'd0;
++            ambig_cnt <= 7'd0;
+             work <= 64'd0;
+             lat_start <= 1'b0; lat_data <= 1'b0; lat_end <= 1'b0; lat_disc <= 1'b0;
+-            overrun <= 1'b0;
+             valid_out <= 1'b0;
+             symbols_reg <= 64'd0;
+             kind_reg <= 3'd0;
+-            dynamic_thresh <= 16'd0;
+             for (i = 0; i < 64; i = i + 1) begin
+                 sum_acc[i] <= 15'd0;
+                 start_sum[i] <= 15'd0;
+@@ -179,8 +178,6 @@ module linear_rule_sampler #(
+             if (grid_pixel_valid && roi_valid && (dist_sq <= 12'd25)) begin
+                 if (mode == M_IDLE)
+                     sum_acc[grid_cell] <= sum_acc[grid_cell] + grid_pixel_gray;
+-                else
+-                    overrun <= 1'b1;
+             end
+ 
+             case (mode)
+@@ -196,10 +193,9 @@ module linear_rule_sampler #(
+ 
+                 M_CORNER_MUL: begin
+                     corner_avg <= corner_sum[16:2];          // mean of the 4 corner sums
+-                    // corner_sum / 324 (4 corners x 81 pixels), logging only
+-                    dynamic_thresh <= ({8'b0, corner_sum} * 25'd202) >> 16;
+                     cidx <= 6'd0;
+                     ph <= 3'd0;
++                    ambig_cnt <= 7'd0;
+                     mode <= M_CELL;
+                 end
+ 
+@@ -228,17 +224,36 @@ module linear_rule_sampler #(
+                             ph <= 3'd5;
+                         end
+                         3'd5: begin
++                            // Calculate products (non-blocking, available in ph=6)
+                             prod_c <= $signed(WC)     * $signed({1'b0, s_c});
+                             prod_n <= $signed(wn_sel) * $signed({1'b0, nb_acc});
+                             prod_w <= $signed(WW)     * $signed({1'b0, w_cell});
+                             ph <= 3'd6;
+                         end
+                         3'd6: begin
++                            // Calculate score and ambiguity threshold
+                             score <= prod_c + prod_n + prod_w;
++                            
++                            // Absolute score
++                            if ((prod_c + prod_n + prod_w) < 0) begin
++                                abs_score <= -(prod_c + prod_n + prod_w);
++                            end else begin
++                                abs_score <= (prod_c + prod_n + prod_w);
++                            end
++                            
++                            // Absolute prod_w shifted by 3 (division by 8)
++                            // Since WW is negative and w_cell is positive, prod_w is always negative.
++                            // So -prod_w is positive.
++                            ambig_thresh <= (-prod_w) >> 3;
++                            
+                             ph <= 3'd7;
+                         end
+-                        default: begin
++                        default: begin // ph == 3'd7
+                             work[cidx] <= cell_is_corner ? 1'b1 : (score > 32'sd0);
++                            // Check if cell is ambiguous using valid abs_score and ambig_thresh
++                            if (!cell_is_corner && (abs_score < ambig_thresh)) begin
++                                ambig_cnt <= ambig_cnt + 1;
++                            end
+                             ph <= 3'd0;
+                             if (cidx == 6'd63) mode <= M_FINISH;
+                             else cidx <= cidx + 6'd1;
+@@ -252,7 +267,9 @@ module linear_rule_sampler #(
+                     end else if (lat_end) begin
+                         symbols_reg <= END_WORD;   kind_reg <= 3'd3;
+                     end else if (lat_data) begin
+-                        symbols_reg <= work;       kind_reg <= 3'd2;
++                        symbols_reg <= work;
++                        // Ambiguous check: if >= 3 ambiguous cells, flag as kind 5
++                        kind_reg <= (ambig_cnt >= 7'd3) ? 3'd5 : 3'd2;
+                     end else if (lat_disc) begin
+                         symbols_reg <= work;       kind_reg <= 3'd4;
+                     end else begin

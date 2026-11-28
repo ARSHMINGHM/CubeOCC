@@ -1,0 +1,8 @@
+commit 1d6ce6929e91af3334f224e8f2cbe3dea136ffb6
+Merge: 70d3df1 d212eb6 cecf415
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Thu Aug 27 20:01:02 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Thu Aug 27 20:01:02 2026 +0330
+
+    WIP on hls-draft: 70d3df1 draft: HLS payload extraction and frame detection logic

@@ -1,0 +1,407 @@
+{
+  "date": "2026-11-28",
+  "coverage": {
+    "frames": 360,
+    "pixels": 6912000,
+    "cells": 23040,
+    "scores": 184320,
+    "output_stalls": 13320,
+    "input_blocked": 243402,
+    "source_bubbles": 400614
+  },
+  "RTL_integer_differences": 0,
+  "reference_metric_scope": "Only 42 frames have independent cell annotations; transferred reference metrics for other frames are provisional.",
+  "all_reference_differences": 453,
+  "all_DATA_reference_metrics": {
+    "cells": 14160,
+    "symbol_errors": 411,
+    "SER": 0.02902542372881356,
+    "confusion_matrix": [
+      [
+        3451,
+        5,
+        1,
+        1,
+        8,
+        8,
+        0,
+        6
+      ],
+      [
+        5,
+        1375,
+        0,
+        55,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        1280,
+        10,
+        0,
+        0,
+        14,
+        10
+      ],
+      [
+        30,
+        7,
+        2,
+        1598,
+        0,
+        0,
+        0,
+        43
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        1655,
+        4,
+        17,
+        2
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        1648,
+        0,
+        22
+      ],
+      [
+        33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1795,
+        92
+      ],
+      [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        947
+      ]
+    ],
+    "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+    "physical_bits": 42480,
+    "physical_bit_errors": 543,
+    "physical_BER": 0.012782485875706216,
+    "channels_RGB": {
+      "R": {
+        "bits": 14160,
+        "errors": 152,
+        "BER": 0.010734463276836158
+      },
+      "G": {
+        "bits": 14160,
+        "errors": 193,
+        "BER": 0.013629943502824858
+      },
+      "B": {
+        "bits": 14160,
+        "errors": 198,
+        "BER": 0.013983050847457627
+      }
+    },
+    "bit_roles": {
+      "sequence": {
+        "bits": 1920,
+        "errors": 13,
+        "BER": 0.0067708333333333336
+      },
+      "bitstream": {
+        "bits": 36480,
+        "errors": 520,
+        "BER": 0.01425438596491228
+      },
+      "padding": {
+        "bits": 4080,
+        "errors": 10,
+        "BER": 0.0024509803921568627
+      }
+    },
+    "DATA_frames": 240,
+    "DATA_frames_with_symbol_error": 48
+  },
+  "by_truth_status": {
+    "independent_cell_review": {
+      "cells": 1652,
+      "symbol_errors": 0,
+      "SER": 0.0,
+      "confusion_matrix": [
+        [
+          406,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          168,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          154,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          196,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          196,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          196,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          224,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          112
+        ]
+      ],
+      "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+      "physical_bits": 4956,
+      "physical_bit_errors": 0,
+      "physical_BER": 0.0,
+      "channels_RGB": {
+        "R": {
+          "bits": 1652,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "G": {
+          "bits": 1652,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "B": {
+          "bits": 1652,
+          "errors": 0,
+          "BER": 0.0
+        }
+      },
+      "bit_roles": {
+        "sequence": {
+          "bits": 224,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "bitstream": {
+          "bits": 4256,
+          "errors": 0,
+          "BER": 0.0
+        },
+        "padding": {
+          "bits": 476,
+          "errors": 0,
+          "BER": 0.0
+        }
+      },
+      "DATA_frames": 28,
+      "DATA_frames_with_symbol_error": 0
+    },
+    "provisional_reference_transfer": {
+      "cells": 12508,
+      "symbol_errors": 411,
+      "SER": 0.03285897025903422,
+      "confusion_matrix": [
+        [
+          3045,
+          5,
+          1,
+          1,
+          8,
+          8,
+          0,
+          6
+        ],
+        [
+          5,
+          1207,
+          0,
+          55,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          1126,
+          10,
+          0,
+          0,
+          14,
+          10
+        ],
+        [
+          30,
+          7,
+          2,
+          1402,
+          0,
+          0,
+          0,
+          43
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          1459,
+          4,
+          17,
+          2
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0,
+          1452,
+          0,
+          22
+        ],
+        [
+          33,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1571,
+          92
+        ],
+        [
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          835
+        ]
+      ],
+      "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+      "physical_bits": 37524,
+      "physical_bit_errors": 543,
+      "physical_BER": 0.014470738727214582,
+      "channels_RGB": {
+        "R": {
+          "bits": 12508,
+          "errors": 152,
+          "BER": 0.012152222577550368
+        },
+        "G": {
+          "bits": 12508,
+          "errors": 193,
+          "BER": 0.015430124720179085
+        },
+        "B": {
+          "bits": 12508,
+          "errors": 198,
+          "BER": 0.015829868883914296
+        }
+      },
+      "bit_roles": {
+        "sequence": {
+          "bits": 1696,
+          "errors": 13,
+          "BER": 0.0076650943396226415
+        },
+        "bitstream": {
+          "bits": 32224,
+          "errors": 520,
+          "BER": 0.016137040714995034
+        },
+        "padding": {
+          "bits": 3604,
+          "errors": 10,
+          "BER": 0.002774694783573807
+        }
+      },
+      "DATA_frames": 212,
+      "DATA_frames_with_symbol_error": 48
+    }
+  },
+  "message_matches": 36,
+  "capture_groups": 60,
+  "manifest_sha256": "f7f868d3a6876fdb24e82743c7dcaccf5499a303c4d9968f75d8048397c0cd2e",
+  "source_sha256": {
+    "rtl/rgb_frame_sampler.sv": "dbcb8524930b8e133d704e21451cfdeea78573f3b4a48318475dcf51be0302bc",
+    "rtl/rgb_svm_classifier.sv": "68b61e6b1c3ee51263a461da84fff2bac65cb43d2e8b83e33a2fc25a0aeafd6b",
+    "tb/rgb_frame_sampler_tb.sv": "17ce61d2ec9699be97ec73ee803e8ad36fea11d7caeb2a54e9cf1ff6f6dff587",
+    "dataset/rgb_corpus_sim.py": "7a29844966d8ea98921f85678d68ea7965b1af9261b4489234a333d70b584c05"
+  }
+}

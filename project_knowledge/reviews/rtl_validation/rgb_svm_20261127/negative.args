@@ -1,0 +1,4 @@
+-testplusarg VECTORS=negative.mem
+-testplusarg COUNT=1
+-runall
+-log negative.log

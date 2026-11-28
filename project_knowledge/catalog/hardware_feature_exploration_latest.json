@@ -1,0 +1,1200 @@
+[
+  {
+    "path": "hardware_feature_exploration_latest/feature_candidate_errors.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 1687,
+    "height": 1106,
+    "mode": "RGBA",
+    "pixel_sha256": "1ad44fd7947aa6b1d46ee74b553f6333d5334d4fcc3a1cf37d2f18666863994d"
+  },
+  {
+    "path": "hardware_feature_exploration_latest/feature_cases.csv",
+    "lines": 39,
+    "inspection": "full text decoded; structural extraction only",
+    "header": [
+      "name",
+      "features",
+      "family",
+      "errors",
+      "cells",
+      "error_percent",
+      "host_cv_seconds",
+      "feature_cost"
+    ],
+    "data_rows": 38
+  },
+  {
+    "path": "hardware_feature_exploration_latest/feature_correlation.csv",
+    "lines": 24,
+    "inspection": "full text decoded; structural extraction only",
+    "header": [
+      "",
+      "mean_r3",
+      "mean_r4",
+      "mean_r5",
+      "mean_r6",
+      "ring35",
+      "square5",
+      "core_ring_delta",
+      "trimmed_r5",
+      "var_r5",
+      "range_r5",
+      "grad_x",
+      "grad_y",
+      "bright_fraction_50",
+      "bright_fraction_60",
+      "bright_fraction_70",
+      "bright_fraction_80",
+      "dark_fraction_20",
+      "dark_fraction_25",
+      "dark_fraction_30",
+      "dark_fraction_375",
+      "dark_fraction_40",
+      "dark_fraction_50",
+      "neighbor_r5"
+    ],
+    "data_rows": 23
+  },
+  {
+    "path": "hardware_feature_exploration_latest/feature_correlation_heatmap.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 2510,
+    "height": 2235,
+    "mode": "RGBA",
+    "pixel_sha256": "4fa2d83db9f8234a3974574538e98c6e0f28788485e289b59ebe2fc87037e7af"
+  },
+  {
+    "path": "hardware_feature_exploration_latest/paired_comparison.json",
+    "lines": 394,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "baseline",
+      "candidate",
+      "baseline_wrong_candidate_right",
+      "baseline_right_candidate_wrong",
+      "mcnemar_exact_p",
+      "sets_improved",
+      "sets_worsened",
+      "sets_same",
+      "per_set"
+    ],
+    "entries": 9,
+    "content": {
+      "baseline": {
+        "errors": 336,
+        "cells": 40800,
+        "error_percent": 0.8235294117647058,
+        "host_cv_seconds": 0.998465099837631
+      },
+      "candidate": {
+        "errors": 327,
+        "cells": 40800,
+        "error_percent": 0.8014705882352942,
+        "host_cv_seconds": 1.4233299000188708
+      },
+      "baseline_wrong_candidate_right": 38,
+      "baseline_right_candidate_wrong": 29,
+      "mcnemar_exact_p": 0.3284320626971897,
+      "sets_improved": 12,
+      "sets_worsened": 5,
+      "sets_same": 45,
+      "per_set": [
+        [
+          "MLCAP_001_Baseline_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_002_Near_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_003_MidNear_30fps",
+          2,
+          0,
+          2
+        ],
+        [
+          "MLCAP_004_MidFar_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_005_Far_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_006_AngleNeg30_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_007_AngleNeg15_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_008_Angle15_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_009_Angle30_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_010_DarkRoom_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_011_DimRoom_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_012_BrightRoom_30fps",
+          4,
+          1,
+          3
+        ],
+        [
+          "MLCAP_013_Screen40_30fps",
+          3,
+          5,
+          -2
+        ],
+        [
+          "MLCAP_014_Screen55_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_015_Screen85_30fps",
+          15,
+          15,
+          0
+        ],
+        [
+          "MLCAP_016_Screen100_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_017_SlightDefocus_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_018_MediumDefocus_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_019_MildReflection_30fps",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_020_StrongReflection_30fps",
+          15,
+          15,
+          0
+        ],
+        [
+          "MLCAP_021_LockedExposureBase",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_022_Near_Angle15",
+          16,
+          13,
+          3
+        ],
+        [
+          "MLCAP_023_Near_Angle30",
+          5,
+          2,
+          3
+        ],
+        [
+          "MLCAP_024_Far_Angle15",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_025_Far_Angle30",
+          3,
+          1,
+          2
+        ],
+        [
+          "MLCAP_026_Dark_Screen100",
+          48,
+          48,
+          0
+        ],
+        [
+          "MLCAP_027_Dark_Screen40",
+          1,
+          3,
+          -2
+        ],
+        [
+          "MLCAP_028_Bright_Screen100",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_029_Bright_Screen40",
+          7,
+          3,
+          4
+        ],
+        [
+          "MLCAP_030_Dim_Angle15",
+          8,
+          7,
+          1
+        ],
+        [
+          "MLCAP_031_Dim_Angle30",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_032_Bright_Angle15",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_033_Bright_Angle30",
+          23,
+          25,
+          -2
+        ],
+        [
+          "MLCAP_034_Near_SlightDefocus",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_035_Far_SlightDefocus",
+          2,
+          1,
+          1
+        ],
+        [
+          "MLCAP_036_Angle15_SlightDefocus",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_037_Angle30_SlightDefocus",
+          17,
+          18,
+          -1
+        ],
+        [
+          "MLCAP_038_Dark_SlightDefocus",
+          49,
+          46,
+          3
+        ],
+        [
+          "MLCAP_039_Bright_SlightDefocus",
+          22,
+          22,
+          0
+        ],
+        [
+          "MLCAP_040_Angle15_MildReflection",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_041_Angle30_MildReflection",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_042_Dark_MildReflection",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_043_Bright_MildReflection",
+          3,
+          2,
+          1
+        ],
+        [
+          "MLCAP_044_Near_MildReflection",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_045_Far_MildReflection",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_046_Cam60_Opt30",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_047_Cam60_Opt60",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_048_Cam30_Opt60",
+          64,
+          62,
+          2
+        ],
+        [
+          "MLCAP_049_Cam60_Angle15_Opt60",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_050_Cam60_Angle30_Opt60",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_051_Cam60_Dark_Opt60",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_052_Cam60_Bright_Opt60",
+          1,
+          0,
+          1
+        ],
+        [
+          "MLCAP_053_Cam60_Screen40_Opt60",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_054_Cam60_Screen100_Opt60",
+          9,
+          9,
+          0
+        ],
+        [
+          "MLCAP_055_Cam60_Defocus_Opt60",
+          12,
+          22,
+          -10
+        ],
+        [
+          "MLCAP_056_Cam60_Reflection_Opt60",
+          7,
+          7,
+          0
+        ],
+        [
+          "MLCAP_057_Locked_Near",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_058_Locked_Far",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_059_Locked_Dark",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_060_Locked_Bright",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_061_Locked_Angle15",
+          0,
+          0,
+          0
+        ],
+        [
+          "MLCAP_062_Locked_Angle30",
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "path": "hardware_feature_exploration_latest/summary.json",
+    "lines": 705,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "cells",
+      "capture_sets",
+      "golden_source",
+      "feature_cost",
+      "cases",
+      "warning"
+    ],
+    "entries": 6,
+    "content": {
+      "cells": 40800,
+      "capture_sets": 62,
+      "golden_source": "all-set majority vote",
+      "feature_cost": {
+        "mean_r3": "one alternate circle sum",
+        "mean_r4": "one alternate circle sum",
+        "mean_r5": "existing cell sum",
+        "mean_r6": "one larger circle sum",
+        "ring35": "r5 sum minus r3 sum",
+        "square5": "one 5x5 box sum",
+        "core_ring_delta": "r3 and ring sums plus subtract",
+        "trimmed_r5": "existing sum plus min/max trackers",
+        "var_r5": "sum of squares plus square arithmetic",
+        "range_r5": "min/max trackers",
+        "grad_x": "adjacent absolute differences",
+        "grad_y": "line delay plus absolute differences",
+        "bright_fraction_50": "compare to 50% START threshold plus counter",
+        "bright_fraction_60": "compare to 60% START threshold plus counter",
+        "bright_fraction_70": "compare to 70% START threshold plus counter",
+        "bright_fraction_80": "compare to 80% START threshold plus counter",
+        "dark_fraction_20": "compare to 20% START threshold plus counter",
+        "dark_fraction_25": "compare to 25% START threshold plus counter (shift only)",
+        "dark_fraction_30": "compare to 30% START threshold plus counter",
+        "dark_fraction_375": "compare to 37.5% START threshold plus counter (shift/add)",
+        "dark_fraction_40": "compare to 40% START threshold plus counter",
+        "dark_fraction_50": "compare to 50% START threshold plus counter",
+        "neighbor_r5": "existing neighbor sum"
+      },
+      "cases": [
+        {
+          "name": "baseline mean_r5 + neighbor",
+          "features": [
+            "mean_r5",
+            "neighbor_r5"
+          ],
+          "family": "baseline",
+          "errors": 336,
+          "cells": 40800,
+          "error_percent": 0.8235294117647058,
+          "host_cv_seconds": 1.0274005997925997,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum"
+          ]
+        },
+        {
+          "name": "baseline + mean_r3",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "mean_r3"
+          ],
+          "family": "single_addition",
+          "errors": 342,
+          "cells": 40800,
+          "error_percent": 0.8382352941176471,
+          "host_cv_seconds": 1.0952314999885857,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "one alternate circle sum"
+          ]
+        },
+        {
+          "name": "baseline + mean_r4",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "mean_r4"
+          ],
+          "family": "single_addition",
+          "errors": 338,
+          "cells": 40800,
+          "error_percent": 0.8284313725490197,
+          "host_cv_seconds": 1.0991030996665359,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "one alternate circle sum"
+          ]
+        },
+        {
+          "name": "baseline + mean_r6",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "mean_r6"
+          ],
+          "family": "single_addition",
+          "errors": 339,
+          "cells": 40800,
+          "error_percent": 0.8308823529411765,
+          "host_cv_seconds": 1.0873873997479677,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "one larger circle sum"
+          ]
+        },
+        {
+          "name": "baseline + ring35",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "ring35"
+          ],
+          "family": "single_addition",
+          "errors": 337,
+          "cells": 40800,
+          "error_percent": 0.8259803921568627,
+          "host_cv_seconds": 1.111423300113529,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "r5 sum minus r3 sum"
+          ]
+        },
+        {
+          "name": "baseline + square5",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "square5"
+          ],
+          "family": "single_addition",
+          "errors": 339,
+          "cells": 40800,
+          "error_percent": 0.8308823529411765,
+          "host_cv_seconds": 1.1006959001533687,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "one 5x5 box sum"
+          ]
+        },
+        {
+          "name": "baseline + core_ring_delta",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "core_ring_delta"
+          ],
+          "family": "single_addition",
+          "errors": 340,
+          "cells": 40800,
+          "error_percent": 0.8333333333333334,
+          "host_cv_seconds": 1.1580484001897275,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "r3 and ring sums plus subtract"
+          ]
+        },
+        {
+          "name": "baseline + trimmed_r5",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "trimmed_r5"
+          ],
+          "family": "single_addition",
+          "errors": 336,
+          "cells": 40800,
+          "error_percent": 0.8235294117647058,
+          "host_cv_seconds": 1.093755700159818,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "existing sum plus min/max trackers"
+          ]
+        },
+        {
+          "name": "baseline + var_r5",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "var_r5"
+          ],
+          "family": "single_addition",
+          "errors": 335,
+          "cells": 40800,
+          "error_percent": 0.821078431372549,
+          "host_cv_seconds": 1.1116284998133779,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "sum of squares plus square arithmetic"
+          ]
+        },
+        {
+          "name": "baseline + range_r5",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "range_r5"
+          ],
+          "family": "single_addition",
+          "errors": 343,
+          "cells": 40800,
+          "error_percent": 0.8406862745098039,
+          "host_cv_seconds": 1.09886429971084,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "min/max trackers"
+          ]
+        },
+        {
+          "name": "baseline + grad_x",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "grad_x"
+          ],
+          "family": "single_addition",
+          "errors": 338,
+          "cells": 40800,
+          "error_percent": 0.8284313725490197,
+          "host_cv_seconds": 1.1062171999365091,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "adjacent absolute differences"
+          ]
+        },
+        {
+          "name": "baseline + grad_y",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "grad_y"
+          ],
+          "family": "single_addition",
+          "errors": 340,
+          "cells": 40800,
+          "error_percent": 0.8333333333333334,
+          "host_cv_seconds": 1.1060429001227021,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "line delay plus absolute differences"
+          ]
+        },
+        {
+          "name": "baseline + bright_fraction_50",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "bright_fraction_50"
+          ],
+          "family": "single_addition",
+          "errors": 340,
+          "cells": 40800,
+          "error_percent": 0.8333333333333334,
+          "host_cv_seconds": 1.1010205000638962,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 50% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + bright_fraction_60",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "bright_fraction_60"
+          ],
+          "family": "single_addition",
+          "errors": 348,
+          "cells": 40800,
+          "error_percent": 0.8529411764705882,
+          "host_cv_seconds": 1.126919100061059,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 60% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + bright_fraction_70",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "bright_fraction_70"
+          ],
+          "family": "single_addition",
+          "errors": 379,
+          "cells": 40800,
+          "error_percent": 0.928921568627451,
+          "host_cv_seconds": 1.1441557998768985,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 70% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + bright_fraction_80",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "bright_fraction_80"
+          ],
+          "family": "single_addition",
+          "errors": 379,
+          "cells": 40800,
+          "error_percent": 0.928921568627451,
+          "host_cv_seconds": 1.1092790002003312,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 80% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_20",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_20"
+          ],
+          "family": "single_addition",
+          "errors": 331,
+          "cells": 40800,
+          "error_percent": 0.8112745098039216,
+          "host_cv_seconds": 1.142872499767691,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 20% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_25",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_25"
+          ],
+          "family": "single_addition",
+          "errors": 337,
+          "cells": 40800,
+          "error_percent": 0.8259803921568627,
+          "host_cv_seconds": 1.1707946001552045,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 25% START threshold plus counter (shift only)"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_30",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_30"
+          ],
+          "family": "single_addition",
+          "errors": 333,
+          "cells": 40800,
+          "error_percent": 0.8161764705882353,
+          "host_cv_seconds": 1.1952502997592092,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 30% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_375",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_375"
+          ],
+          "family": "single_addition",
+          "errors": 330,
+          "cells": 40800,
+          "error_percent": 0.8088235294117647,
+          "host_cv_seconds": 1.1260803998447955,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 37.5% START threshold plus counter (shift/add)"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_40",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_40"
+          ],
+          "family": "single_addition",
+          "errors": 331,
+          "cells": 40800,
+          "error_percent": 0.8112745098039216,
+          "host_cv_seconds": 1.1220488999970257,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 40% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_50",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_50"
+          ],
+          "family": "single_addition",
+          "errors": 340,
+          "cells": 40800,
+          "error_percent": 0.8333333333333334,
+          "host_cv_seconds": 1.1225916002877057,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 50% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "mean_r3 only",
+          "features": [
+            "mean_r3"
+          ],
+          "family": "single_radius",
+          "errors": 379,
+          "cells": 40800,
+          "error_percent": 0.928921568627451,
+          "host_cv_seconds": 0.7426012000069022,
+          "feature_cost": [
+            "one alternate circle sum"
+          ]
+        },
+        {
+          "name": "mean_r3 + neighbor",
+          "features": [
+            "mean_r3",
+            "neighbor_r5"
+          ],
+          "family": "radius_neighbor",
+          "errors": 339,
+          "cells": 40800,
+          "error_percent": 0.8308823529411765,
+          "host_cv_seconds": 1.0199300004169345,
+          "feature_cost": [
+            "one alternate circle sum",
+            "existing neighbor sum"
+          ]
+        },
+        {
+          "name": "mean_r4 only",
+          "features": [
+            "mean_r4"
+          ],
+          "family": "single_radius",
+          "errors": 387,
+          "cells": 40800,
+          "error_percent": 0.9485294117647058,
+          "host_cv_seconds": 0.7595424996688962,
+          "feature_cost": [
+            "one alternate circle sum"
+          ]
+        },
+        {
+          "name": "mean_r4 + neighbor",
+          "features": [
+            "mean_r4",
+            "neighbor_r5"
+          ],
+          "family": "radius_neighbor",
+          "errors": 335,
+          "cells": 40800,
+          "error_percent": 0.821078431372549,
+          "host_cv_seconds": 1.0111610000021756,
+          "feature_cost": [
+            "one alternate circle sum",
+            "existing neighbor sum"
+          ]
+        },
+        {
+          "name": "mean_r5 only",
+          "features": [
+            "mean_r5"
+          ],
+          "family": "single_radius",
+          "errors": 402,
+          "cells": 40800,
+          "error_percent": 0.9852941176470589,
+          "host_cv_seconds": 0.7365777003578842,
+          "feature_cost": [
+            "existing cell sum"
+          ]
+        },
+        {
+          "name": "mean_r5 + neighbor",
+          "features": [
+            "mean_r5",
+            "neighbor_r5"
+          ],
+          "family": "radius_neighbor",
+          "errors": 336,
+          "cells": 40800,
+          "error_percent": 0.8235294117647058,
+          "host_cv_seconds": 1.0081864004023373,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum"
+          ]
+        },
+        {
+          "name": "mean_r6 only",
+          "features": [
+            "mean_r6"
+          ],
+          "family": "single_radius",
+          "errors": 413,
+          "cells": 40800,
+          "error_percent": 1.0122549019607843,
+          "host_cv_seconds": 0.7171120001003146,
+          "feature_cost": [
+            "one larger circle sum"
+          ]
+        },
+        {
+          "name": "mean_r6 + neighbor",
+          "features": [
+            "mean_r6",
+            "neighbor_r5"
+          ],
+          "family": "radius_neighbor",
+          "errors": 342,
+          "cells": 40800,
+          "error_percent": 0.8382352941176471,
+          "host_cv_seconds": 1.0088455001823604,
+          "feature_cost": [
+            "one larger circle sum",
+            "existing neighbor sum"
+          ]
+        },
+        {
+          "name": "square5 only",
+          "features": [
+            "square5"
+          ],
+          "family": "single_radius",
+          "errors": 385,
+          "cells": 40800,
+          "error_percent": 0.9436274509803921,
+          "host_cv_seconds": 0.7214833996258676,
+          "feature_cost": [
+            "one 5x5 box sum"
+          ]
+        },
+        {
+          "name": "square5 + neighbor",
+          "features": [
+            "square5",
+            "neighbor_r5"
+          ],
+          "family": "radius_neighbor",
+          "errors": 342,
+          "cells": 40800,
+          "error_percent": 0.8382352941176471,
+          "host_cv_seconds": 1.0143325999379158,
+          "feature_cost": [
+            "one 5x5 box sum",
+            "existing neighbor sum"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_20 + dark_fraction_30",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_20",
+            "dark_fraction_30"
+          ],
+          "family": "dark_histogram",
+          "errors": 329,
+          "cells": 40800,
+          "error_percent": 0.8063725490196079,
+          "host_cv_seconds": 1.3057054001837969,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 20% START threshold plus counter",
+            "compare to 30% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_20 + dark_fraction_30 + trimmed_r5",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_20",
+            "dark_fraction_30",
+            "trimmed_r5"
+          ],
+          "family": "dark_histogram",
+          "errors": 327,
+          "cells": 40800,
+          "error_percent": 0.8014705882352942,
+          "host_cv_seconds": 1.4310790002346039,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 20% START threshold plus counter",
+            "compare to 30% START threshold plus counter",
+            "existing sum plus min/max trackers"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_20 + dark_fraction_30 + dark_fraction_40",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_20",
+            "dark_fraction_30",
+            "dark_fraction_40"
+          ],
+          "family": "dark_histogram",
+          "errors": 336,
+          "cells": 40800,
+          "error_percent": 0.8235294117647058,
+          "host_cv_seconds": 1.48811149969697,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 20% START threshold plus counter",
+            "compare to 30% START threshold plus counter",
+            "compare to 40% START threshold plus counter"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_20 + dark_fraction_30 + dark_fraction_375",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_20",
+            "dark_fraction_30",
+            "dark_fraction_375"
+          ],
+          "family": "dark_histogram",
+          "errors": 335,
+          "cells": 40800,
+          "error_percent": 0.821078431372549,
+          "host_cv_seconds": 1.4726908998563886,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 20% START threshold plus counter",
+            "compare to 30% START threshold plus counter",
+            "compare to 37.5% START threshold plus counter (shift/add)"
+          ]
+        },
+        {
+          "name": "baseline + dark_fraction_20 + dark_fraction_30 + dark_fraction_40 + trimmed_r5",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_20",
+            "dark_fraction_30",
+            "dark_fraction_40",
+            "trimmed_r5"
+          ],
+          "family": "dark_histogram",
+          "errors": 337,
+          "cells": 40800,
+          "error_percent": 0.8259803921568627,
+          "host_cv_seconds": 1.6305615999735892,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 20% START threshold plus counter",
+            "compare to 30% START threshold plus counter",
+            "compare to 40% START threshold plus counter",
+            "existing sum plus min/max trackers"
+          ]
+        },
+        {
+          "name": "greedy step 1: mean_r5 + neighbor_r5 + dark_fraction_375",
+          "features": [
+            "mean_r5",
+            "neighbor_r5",
+            "dark_fraction_375"
+          ],
+          "family": "greedy",
+          "errors": 330,
+          "cells": 40800,
+          "error_percent": 0.8088235294117647,
+          "host_cv_seconds": 1.100617399904877,
+          "feature_cost": [
+            "existing cell sum",
+            "existing neighbor sum",
+            "compare to 37.5% START threshold plus counter (shift/add)"
+          ]
+        }
+      ],
+      "warning": "Exploratory feature selection on the existing corpus; confirm once on untouched exact truth."
+    }
+  }
+]

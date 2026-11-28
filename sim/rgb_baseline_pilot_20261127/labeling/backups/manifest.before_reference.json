@@ -1,0 +1,1214 @@
+{
+  "format": "cubeocc-rgb-preprocessing-v1",
+  "input_dir": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_001_Baseline_30fps_rgb",
+  "output_size": [
+    160,
+    120
+  ],
+  "channel_order": "RGB",
+  "grid": [
+    8,
+    8
+  ],
+  "interpolation": "Pillow bicubic, one shared inverse homography for RGB",
+  "color_correction": "none",
+  "denoise": "bypass",
+  "sample_pixels_per_cell": 81,
+  "optical_order_verified": false,
+  "truth_source": null,
+  "script_sha256": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+  "geometry_source_sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+  "frames": [
+    {
+      "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_00.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_001_Baseline_30fps_rgb\\frame_00.jpg",
+      "source_sha256": "32a801222254a830e198f3d2c038dde796195d60d6330bb638ba24cec4ae7ba4",
+      "source_size": [
+        776,
+        485
+      ],
+      "output_id": "frame_00",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          170.0,
+          33.0
+        ],
+        "tr": [
+          591.0,
+          36.0
+        ],
+        "br": [
+          584.0,
+          456.0
+        ],
+        "bl": [
+          169.0,
+          452.0
+        ]
+      },
+      "geometry_review": "assistant_visual_checked",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 376,
+        "components": [
+          {
+            "box": [
+              169,
+              33,
+              423,
+              424
+            ],
+            "area": 175616,
+            "vertices": [
+              [
+                170,
+                33
+              ],
+              [
+                591,
+                36
+              ],
+              [
+                584,
+                456
+              ],
+              [
+                169,
+                452
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            170,
+            33
+          ],
+          [
+            591,
+            36
+          ],
+          [
+            584,
+            456
+          ],
+          [
+            169,
+            452
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 3136,
+      "geometry_review_evidence": [
+        "qa/source_overlays_contact_sheet.png",
+        "qa/grid_overlays_contact_sheet.png"
+      ]
+    },
+    {
+      "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_01.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_001_Baseline_30fps_rgb\\frame_01.jpg",
+      "source_sha256": "b9c0a9e371943e4f5c95d6a8daa2fd795355ffac82ee08af14eaa4f88141322f",
+      "source_size": [
+        773,
+        477
+      ],
+      "output_id": "frame_01",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          173.0,
+          24.0
+        ],
+        "tr": [
+          595.0,
+          28.0
+        ],
+        "br": [
+          589.0,
+          446.0
+        ],
+        "bl": [
+          173.0,
+          443.0
+        ]
+      },
+      "geometry_review": "assistant_visual_checked",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 368,
+        "components": [
+          {
+            "box": [
+              173,
+              24,
+              59,
+              57
+            ],
+            "area": 2817,
+            "vertices": [
+              [
+                225,
+                24
+              ],
+              [
+                231,
+                78
+              ],
+              [
+                174,
+                76
+              ],
+              [
+                173,
+                24
+              ]
+            ]
+          },
+          {
+            "box": [
+              489,
+              27,
+              107,
+              105
+            ],
+            "area": 5388,
+            "vertices": [
+              [
+                595,
+                28
+              ],
+              [
+                593,
+                80
+              ],
+              [
+                539,
+                131
+              ],
+              [
+                489,
+                129
+              ],
+              [
+                490,
+                80
+              ],
+              [
+                544,
+                27
+              ]
+            ]
+          },
+          {
+            "box": [
+              278,
+              131,
+              52,
+              53
+            ],
+            "area": 2702,
+            "vertices": [
+              [
+                329,
+                131
+              ],
+              [
+                329,
+                183
+              ],
+              [
+                279,
+                182
+              ],
+              [
+                278,
+                131
+              ]
+            ]
+          },
+          {
+            "box": [
+              486,
+              290,
+              53,
+              52
+            ],
+            "area": 2649,
+            "vertices": [
+              [
+                538,
+                292
+              ],
+              [
+                536,
+                341
+              ],
+              [
+                487,
+                341
+              ],
+              [
+                488,
+                290
+              ]
+            ]
+          },
+          {
+            "box": [
+              277,
+              341,
+              53,
+              52
+            ],
+            "area": 2684,
+            "vertices": [
+              [
+                329,
+                342
+              ],
+              [
+                329,
+                392
+              ],
+              [
+                277,
+                392
+              ],
+              [
+                277,
+                341
+              ]
+            ]
+          },
+          {
+            "box": [
+              172,
+              393,
+              53,
+              51
+            ],
+            "area": 2611,
+            "vertices": [
+              [
+                224,
+                393
+              ],
+              [
+                223,
+                443
+              ],
+              [
+                173,
+                443
+              ],
+              [
+                173,
+                393
+              ]
+            ]
+          },
+          {
+            "box": [
+              538,
+              396,
+              52,
+              51
+            ],
+            "area": 2631,
+            "vertices": [
+              [
+                589,
+                396
+              ],
+              [
+                589,
+                446
+              ],
+              [
+                538,
+                445
+              ],
+              [
+                539,
+                396
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            595,
+            28
+          ],
+          [
+            589,
+            446
+          ],
+          [
+            173,
+            443
+          ],
+          [
+            173,
+            24
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 15969,
+      "geometry_review_evidence": [
+        "qa/source_overlays_contact_sheet.png",
+        "qa/grid_overlays_contact_sheet.png"
+      ]
+    },
+    {
+      "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_02.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_001_Baseline_30fps_rgb\\frame_02.jpg",
+      "source_sha256": "0721292f9659abd85c243d887ddf0730fca6528cff9a28ba549f20f36168e690",
+      "source_size": [
+        765,
+        481
+      ],
+      "output_id": "frame_02",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          169.0,
+          28.0
+        ],
+        "tr": [
+          589.0,
+          32.0
+        ],
+        "br": [
+          583.0,
+          451.0
+        ],
+        "bl": [
+          167.0,
+          447.0
+        ]
+      },
+      "geometry_review": "assistant_visual_checked",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 367,
+        "components": [
+          {
+            "box": [
+              168,
+              28,
+              106,
+              55
+            ],
+            "area": 5564,
+            "vertices": [
+              [
+                168,
+                29
+              ],
+              [
+                273,
+                30
+              ],
+              [
+                273,
+                82
+              ],
+              [
+                168,
+                80
+              ]
+            ]
+          },
+          {
+            "box": [
+              537,
+              32,
+              53,
+              53
+            ],
+            "area": 2750,
+            "vertices": [
+              [
+                589,
+                32
+              ],
+              [
+                588,
+                84
+              ],
+              [
+                537,
+                84
+              ],
+              [
+                538,
+                32
+              ]
+            ]
+          },
+          {
+            "box": [
+              378,
+              187,
+              54,
+              159
+            ],
+            "area": 2854,
+            "vertices": [
+              [
+                381,
+                190
+              ],
+              [
+                430,
+                187
+              ],
+              [
+                431,
+                345
+              ],
+              [
+                378,
+                241
+              ]
+            ]
+          },
+          {
+            "box": [
+              529,
+              294,
+              57,
+              54
+            ],
+            "area": 2739,
+            "vertices": [
+              [
+                585,
+                296
+              ],
+              [
+                585,
+                347
+              ],
+              [
+                532,
+                346
+              ],
+              [
+                529,
+                295
+              ]
+            ]
+          },
+          {
+            "box": [
+              377,
+              346,
+              52,
+              54
+            ],
+            "area": 2553,
+            "vertices": [
+              [
+                427,
+                399
+              ],
+              [
+                378,
+                395
+              ],
+              [
+                377,
+                347
+              ],
+              [
+                428,
+                346
+              ]
+            ]
+          },
+          {
+            "box": [
+              167,
+              397,
+              52,
+              52
+            ],
+            "area": 2646,
+            "vertices": [
+              [
+                216,
+                398
+              ],
+              [
+                218,
+                448
+              ],
+              [
+                168,
+                448
+              ],
+              [
+                168,
+                397
+              ]
+            ]
+          },
+          {
+            "box": [
+              533,
+              400,
+              52,
+              52
+            ],
+            "area": 2652,
+            "vertices": [
+              [
+                533,
+                400
+              ],
+              [
+                584,
+                401
+              ],
+              [
+                584,
+                450
+              ],
+              [
+                533,
+                450
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            589,
+            32
+          ],
+          [
+            583,
+            451
+          ],
+          [
+            167,
+            447
+          ],
+          [
+            169,
+            28
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 17663,
+      "geometry_review_evidence": [
+        "qa/source_overlays_contact_sheet.png",
+        "qa/grid_overlays_contact_sheet.png"
+      ]
+    },
+    {
+      "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_04.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_001_Baseline_30fps_rgb\\frame_04.jpg",
+      "source_sha256": "b6f764cff26d9f00174bdaf2765b35c3422e1aa7dcb697c18f6011fe44410c6f",
+      "source_size": [
+        745,
+        471
+      ],
+      "output_id": "frame_04",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          155.0,
+          18.0
+        ],
+        "tr": [
+          576.0,
+          23.0
+        ],
+        "br": [
+          570.0,
+          441.0
+        ],
+        "bl": [
+          154.0,
+          438.0
+        ]
+      },
+      "geometry_review": "assistant_visual_checked",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 350,
+        "components": [
+          {
+            "box": [
+              154,
+              18,
+              106,
+              160
+            ],
+            "area": 9836,
+            "vertices": [
+              [
+                155,
+                18
+              ],
+              [
+                258,
+                20
+              ],
+              [
+                258,
+                177
+              ],
+              [
+                207,
+                175
+              ],
+              [
+                155,
+                71
+              ]
+            ]
+          },
+          {
+            "box": [
+              523,
+              22,
+              54,
+              54
+            ],
+            "area": 2800,
+            "vertices": [
+              [
+                576,
+                23
+              ],
+              [
+                574,
+                75
+              ],
+              [
+                523,
+                74
+              ],
+              [
+                524,
+                22
+              ]
+            ]
+          },
+          {
+            "box": [
+              418,
+              30,
+              52,
+              97
+            ],
+            "area": 4166,
+            "vertices": [
+              [
+                469,
+                30
+              ],
+              [
+                468,
+                126
+              ],
+              [
+                418,
+                124
+              ],
+              [
+                420,
+                41
+              ]
+            ]
+          },
+          {
+            "box": [
+              468,
+              234,
+              53,
+              51
+            ],
+            "area": 2603,
+            "vertices": [
+              [
+                519,
+                234
+              ],
+              [
+                519,
+                284
+              ],
+              [
+                468,
+                283
+              ],
+              [
+                470,
+                234
+              ]
+            ]
+          },
+          {
+            "box": [
+              154,
+              387,
+              52,
+              52
+            ],
+            "area": 2697,
+            "vertices": [
+              [
+                205,
+                388
+              ],
+              [
+                205,
+                438
+              ],
+              [
+                154,
+                438
+              ],
+              [
+                155,
+                387
+              ]
+            ]
+          },
+          {
+            "box": [
+              519,
+              390,
+              52,
+              52
+            ],
+            "area": 2662,
+            "vertices": [
+              [
+                519,
+                391
+              ],
+              [
+                570,
+                391
+              ],
+              [
+                570,
+                441
+              ],
+              [
+                520,
+                441
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            576,
+            23
+          ],
+          [
+            570,
+            441
+          ],
+          [
+            154,
+            438
+          ],
+          [
+            155,
+            18
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 10314,
+      "geometry_review_evidence": [
+        "qa/source_overlays_contact_sheet.png",
+        "qa/grid_overlays_contact_sheet.png"
+      ]
+    },
+    {
+      "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_05.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_001_Baseline_30fps_rgb\\frame_05.jpg",
+      "source_sha256": "b93fdbaa2e1aa30d29bb45c95a477535969051112d57dd87ddd7c70d327fea14",
+      "source_size": [
+        774,
+        473
+      ],
+      "output_id": "frame_05",
+      "geometry_method": "three_white_corner_squares_inferred_BR",
+      "outer_corners": {
+        "tl": [
+          176.75548891173,
+          17.11466276635282
+        ],
+        "tr": [
+          598.0630242365489,
+          20.559244028341492
+        ],
+        "br": [
+          590.9737904913923,
+          438.058859911043
+        ],
+        "bl": [
+          175.83883168499457,
+          436.61228457184984
+        ]
+      },
+      "geometry_review": "assistant_visual_checked_inferred_BR",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 366,
+        "components": [
+          {
+            "box": [
+              177,
+              17,
+              53,
+              54
+            ],
+            "area": 2810,
+            "vertices": [
+              [
+                177,
+                17
+              ],
+              [
+                229,
+                19
+              ],
+              [
+                229,
+                70
+              ],
+              [
+                177,
+                69
+              ]
+            ]
+          },
+          {
+            "box": [
+              545,
+              21,
+              54,
+              53
+            ],
+            "area": 2808,
+            "vertices": [
+              [
+                598,
+                21
+              ],
+              [
+                597,
+                73
+              ],
+              [
+                545,
+                72
+              ],
+              [
+                546,
+                21
+              ]
+            ]
+          },
+          {
+            "box": [
+              176,
+              386,
+              53,
+              51
+            ],
+            "area": 2673,
+            "vertices": [
+              [
+                228,
+                386
+              ],
+              [
+                227,
+                436
+              ],
+              [
+                176,
+                436
+              ],
+              [
+                177,
+                386
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            598,
+            21
+          ],
+          [
+            597,
+            73
+          ],
+          [
+            227,
+            436
+          ],
+          [
+            176,
+            436
+          ],
+          [
+            177,
+            17
+          ]
+        ],
+        "marker_vertex_rms_pixels": 1.0192235588710898,
+        "marker_vertex_max_error_pixels": 1.5864582215374323
+      },
+      "non_grayscale_pixels": 127,
+      "geometry_review_evidence": [
+        "qa/source_overlays_contact_sheet.png",
+        "qa/grid_overlays_contact_sheet.png"
+      ]
+    },
+    {
+      "source_key": "MLCAP_001_Baseline_30fps_rgb/Screenshot_20260915_224837_Studio.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_001_Baseline_30fps_rgb\\Screenshot_20260915_224837_Studio.jpg",
+      "source_sha256": "839efb1be6b354f86ba88a349e730b1a9f9fbf7a06440a70862bf947c0c53b64",
+      "source_size": [
+        763,
+        482
+      ],
+      "output_id": "Screenshot_20260915_224837_Studio",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          168.0,
+          26.0
+        ],
+        "tr": [
+          590.0,
+          31.0
+        ],
+        "br": [
+          583.0,
+          449.0
+        ],
+        "bl": [
+          167.0,
+          444.0
+        ]
+      },
+      "geometry_review": "assistant_visual_checked",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 367,
+        "components": [
+          {
+            "box": [
+              168,
+              26,
+              53,
+              54
+            ],
+            "area": 2768,
+            "vertices": [
+              [
+                220,
+                27
+              ],
+              [
+                220,
+                79
+              ],
+              [
+                169,
+                78
+              ],
+              [
+                168,
+                26
+              ]
+            ]
+          },
+          {
+            "box": [
+              537,
+              30,
+              54,
+              53
+            ],
+            "area": 2763,
+            "vertices": [
+              [
+                590,
+                31
+              ],
+              [
+                589,
+                82
+              ],
+              [
+                537,
+                81
+              ],
+              [
+                539,
+                30
+              ]
+            ]
+          },
+          {
+            "box": [
+              222,
+              80,
+              55,
+              106
+            ],
+            "area": 5432,
+            "vertices": [
+              [
+                222,
+                80
+              ],
+              [
+                273,
+                81
+              ],
+              [
+                274,
+                185
+              ],
+              [
+                222,
+                184
+              ]
+            ]
+          },
+          {
+            "box": [
+              315,
+              233,
+              114,
+              112
+            ],
+            "area": 5449,
+            "vertices": [
+              [
+                326,
+                233
+              ],
+              [
+                377,
+                239
+              ],
+              [
+                428,
+                293
+              ],
+              [
+                427,
+                344
+              ],
+              [
+                377,
+                342
+              ],
+              [
+                315,
+                289
+              ]
+            ]
+          },
+          {
+            "box": [
+              167,
+              395,
+              53,
+              51
+            ],
+            "area": 2628,
+            "vertices": [
+              [
+                219,
+                396
+              ],
+              [
+                218,
+                445
+              ],
+              [
+                167,
+                444
+              ],
+              [
+                168,
+                395
+              ]
+            ]
+          },
+          {
+            "box": [
+              533,
+              398,
+              53,
+              52
+            ],
+            "area": 2634,
+            "vertices": [
+              [
+                584,
+                398
+              ],
+              [
+                583,
+                449
+              ],
+              [
+                533,
+                448
+              ],
+              [
+                533,
+                398
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            590,
+            31
+          ],
+          [
+            583,
+            449
+          ],
+          [
+            167,
+            444
+          ],
+          [
+            168,
+            26
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 15226,
+      "geometry_review_evidence": [
+        "qa/source_overlays_contact_sheet.png",
+        "qa/grid_overlays_contact_sheet.png"
+      ]
+    }
+  ],
+  "errors": []
+}

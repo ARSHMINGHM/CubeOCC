@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-28",
+  "simulator": "Vivado XSim 2019.1",
+  "result": "PASS",
+  "coverage": {
+    "frames": 46,
+    "pixels": 883200,
+    "cells": 2944,
+    "scores": 23552,
+    "output_stalls": 1702,
+    "input_blocked": 30510,
+    "source_bubbles": 51190
+  },
+  "real_frames": 42,
+  "synthetic_frames": {
+    "synthetic/black": {
+      "cells": 64,
+      "symbol_counts": {
+        "0": 64
+      }
+    },
+    "synthetic/white": {
+      "cells": 64,
+      "symbol_counts": {
+        "7": 64
+      }
+    },
+    "synthetic/eight_colors": {
+      "cells": 64,
+      "symbol_counts": {
+        "0": 8,
+        "1": 8,
+        "2": 8,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 8,
+        "7": 8
+      }
+    },
+    "synthetic/pixel_ramp": {
+      "cells": 64,
+      "symbol_counts": {
+        "0": 19,
+        "1": 9,
+        "4": 11,
+        "5": 18,
+        "7": 7
+      }
+    }
+  },
+  "RTL_integer_sum_score_symbol_differences": 0,
+  "all_real_label_errors": 2,
+  "label_counts_by_frame_role": {
+    "START": {
+      "cells": 448,
+      "symbol_errors": 0
+    },
+    "DATA": {
+      "cells": 1792,
+      "symbol_errors": 2
+    },
+    "END": {
+      "cells": 448,
+      "symbol_errors": 0
+    }
+  },
+  "real_DATA_metrics": {
+    "cells": 1652,
+    "symbol_errors": 0,
+    "SER": 0.0,
+    "confusion_matrix": [
+      [
+        406,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        168,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        154,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        196,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        196,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        196,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        224,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        112
+      ]
+    ],
+    "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+    "physical_bits": 4956,
+    "physical_bit_errors": 0,
+    "physical_BER": 0.0,
+    "channels_RGB": {
+      "R": {
+        "bits": 1652,
+        "errors": 0,
+        "BER": 0.0
+      },
+      "G": {
+        "bits": 1652,
+        "errors": 0,
+        "BER": 0.0
+      },
+      "B": {
+        "bits": 1652,
+        "errors": 0,
+        "BER": 0.0
+      }
+    },
+    "bit_roles": {
+      "sequence": {
+        "bits": 224,
+        "errors": 0,
+        "BER": 0.0
+      },
+      "bitstream": {
+        "bits": 4256,
+        "errors": 0,
+        "BER": 0.0
+      },
+      "padding": {
+        "bits": 476,
+        "errors": 0,
+        "BER": 0.0
+      }
+    },
+    "DATA_frames": 28,
+    "DATA_frames_with_symbol_error": 0
+  },
+  "recovered_groups": 7,
+  "payload_bytes_per_group": 76,
+  "reset_coverage": [
+    "partial raster at pixel 1131",
+    "classification in progress",
+    "completed stalled output"
+  ],
+  "packing": "cell k occupies bits 3*k +:3 in a 192-bit word",
+  "source_sha256": {
+    "rtl/rgb_frame_sampler.sv": "dbcb8524930b8e133d704e21451cfdeea78573f3b4a48318475dcf51be0302bc",
+    "rtl/rgb_svm_classifier.sv": "68b61e6b1c3ee51263a461da84fff2bac65cb43d2e8b83e33a2fc25a0aeafd6b",
+    "tb/rgb_frame_sampler_tb.sv": "537408872f494b8549a52284347a9c2331a23ed6a27c052ef34614274ca66b68",
+    "dataset/check_rgb_frame_results.py": "ef4974a7f3efa6ccb0d13fa2887194e68498ad18b95186607b431103a49467ab",
+    "dataset/prepare_rgb_frame_vectors.py": "83f5cff056eb20b27066420a854bec6e7640a9f08a4623818cb8e6536ca143fe"
+  },
+  "fixture_manifest_sha256": "1e106b4e4237245c4dcfdc683d77a8e9720ef48dbd902d2ef0457bc75fd49bbb",
+  "result_file_sha256": {
+    "full_run.log": "133bf353ccbea0493aa02a4fc4ac20c5f55be87db1545636ce511a4ca8fb53b2",
+    "rtl_cells.csv": "5c7a7dddfedbc4fc76220361fc8b15c215997f4617f33c2d5dbaf22d0a5f7112",
+    "rtl_frames.csv": "4035d5785996fb55c166c0caa16422c6b2984a1a1db0c100c2602067c648d57a"
+  }
+}

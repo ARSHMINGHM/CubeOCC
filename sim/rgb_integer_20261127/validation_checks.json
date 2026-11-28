@@ -1,0 +1,42 @@
+[
+  {
+    "check": "all vector lines independently decoded and recomputed with Python integers",
+    "passed": true,
+    "vectors": 116755
+  },
+  {
+    "check": "SystemVerilog coefficient literal values and signed widths",
+    "passed": true,
+    "literals": 32,
+    "compiled_in_HDL_simulator": false
+  },
+  {
+    "check": "exact integer prefix range extrema independently recomputed at every cube vertex",
+    "passed": true
+  },
+  {
+    "check": "integer payload files equal verified sender raw bytes",
+    "passed": true,
+    "bytes_each": 76
+  },
+  {
+    "check": "all real DATA float decisions agree with integer and pass score-margin certificate",
+    "passed": true,
+    "cells": 1652
+  },
+  {
+    "check": "integer parameter modification",
+    "passed": true,
+    "rejection": "Integer parameters changed after precision selection"
+  },
+  {
+    "check": "precision plan modification",
+    "passed": true,
+    "rejection": "Integer code/plan changed after precision selection"
+  },
+  {
+    "check": "post-selection input fingerprint drift",
+    "passed": true,
+    "rejection": "Input data/model changed after precision selection"
+  }
+]

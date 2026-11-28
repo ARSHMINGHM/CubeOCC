@@ -1,0 +1,10 @@
+{
+  "sim/cubeocc_top_all/symbols_review/symbols_review.json": "8e37e6848c1ebaa928a3b8587153d3e877ff4cb280dd8abfec20aced842faefa",
+  "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_no_ecc_8x8_grayscale_clk_frames.jsonl": "28b7f5890c11134d7bc2892b9917aaff1a645199b9c60e8e77547da652c5f06b",
+  "sim/cubeocc_top_all_guard/results.json": "7ef5e601a755f6f3578dea1f767ca79c2dcb8a1d98c8da96a6174478cfb1f4f1",
+  "sim/cubeocc_top_all_guard/xsim_build/symbols_results.csv": "ae25782feafe3c9a9a3a7e3ea1d223f8fe9ae9f6cbe3d33a843a7791bf248484",
+  "sim/cubeocc_top_all_start_v2/results.json": "508cafcd3c749cb145d4411f30c0f8ab0a322c224e14756b9182d7d56068abbb",
+  "linear_rule/rule.json": "613b3988d861aed1eb183840c39501496e19a2dc88a965600c67d26620fbbcd3",
+  "linear_rule_bilinear/rule.json": "e43e312dfde14aeb2076712a9ae27231cf3412e55f27ca3434e1ad8b85c0056b",
+  "linear_rule_start/rule.json": "8f8bf223ab0cfab52c09684abbee72fb74173fb9bc488914dcacbaba200bc33d"
+}

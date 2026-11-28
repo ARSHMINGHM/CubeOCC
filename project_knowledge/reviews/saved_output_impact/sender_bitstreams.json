@@ -1,0 +1,146 @@
+[
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_no_ecc.bin",
+    "matches_reencoded_HEAD_input": false,
+    "expected_bytes": 1466,
+    "actual_bytes": 1520
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_hamming_7_4.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 2566,
+    "actual_bytes": 2566
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_hamming_15_11.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 2001,
+    "actual_bytes": 2001
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_hamming_31_26.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 1752,
+    "actual_bytes": 1752
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_extended_hamming_8_4.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 2932,
+    "actual_bytes": 2932
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_extended_hamming_16_11.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 2134,
+    "actual_bytes": 2134
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_extended_hamming_32_26.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 1808,
+    "actual_bytes": 1808
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_15_7_5.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 3143,
+    "actual_bytes": 3143
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_15_5_7.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 4399,
+    "actual_bytes": 4399
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_31_21_5.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 2167,
+    "actual_bytes": 2167
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_31_16_7.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 2841,
+    "actual_bytes": 2841
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Long/typed_text_20260831_191915_bch_31_11_11.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 4135,
+    "actual_bytes": 4135
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_no_ecc.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 76,
+    "actual_bytes": 76
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_hamming_7_4.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 133,
+    "actual_bytes": 133
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_hamming_15_11.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 105,
+    "actual_bytes": 105
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_hamming_31_26.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 93,
+    "actual_bytes": 93
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_extended_hamming_8_4.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 152,
+    "actual_bytes": 152
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_extended_hamming_16_11.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 112,
+    "actual_bytes": 112
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_extended_hamming_32_26.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 96,
+    "actual_bytes": 96
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_15_7_5.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 164,
+    "actual_bytes": 164
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_15_5_7.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 229,
+    "actual_bytes": 229
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_31_21_5.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 113,
+    "actual_bytes": 113
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_31_16_7.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 148,
+    "actual_bytes": 148
+  },
+  {
+    "file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_bch_31_11_11.bin",
+    "matches_reencoded_HEAD_input": true,
+    "expected_bytes": 217,
+    "actual_bytes": 217
+  }
+]

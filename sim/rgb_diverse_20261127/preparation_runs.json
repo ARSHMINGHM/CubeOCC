@@ -1,0 +1,44 @@
+[
+  {
+    "capture_set": "MLCAP_002_Near_30fps_rgb",
+    "reason": "near distance",
+    "exit_code": 1,
+    "stdout": "frame_00.jpg white_support_outer_hull\nERROR frame_01.jpg No usable white ROI support\nERROR frame_02.jpg Unsupported white geometry: provide reviewed outer corners\nERROR frame_03.jpg Unsupported white geometry: provide reviewed outer corners\nERROR frame_04.jpg Unsupported white geometry: provide reviewed outer corners\nScreenshot_20260915_224541_Studio.jpg white_support_outer_hull\n",
+    "stderr": ""
+  },
+  {
+    "capture_set": "MLCAP_005_Far_30fps_rgb",
+    "reason": "far distance",
+    "exit_code": 0,
+    "stdout": "frame_00.jpg white_support_outer_hull\nframe_01.jpg white_support_outer_hull\nframe_02.jpg white_support_outer_hull\nframe_03.jpg white_support_outer_hull\nframe_04.jpg white_support_outer_hull\nframe_05.jpg three_white_corner_squares_inferred_BR\n",
+    "stderr": ""
+  },
+  {
+    "capture_set": "MLCAP_009_Angle30_30fps_rgb",
+    "reason": "30 degree angle",
+    "exit_code": 0,
+    "stdout": "frame_00.jpg white_support_outer_hull\nframe_01.jpg white_support_outer_hull\nframe_02.jpg white_support_outer_hull\nframe_03.jpg white_support_outer_hull\nframe_04.jpg white_support_outer_hull\nframe_05.jpg white_support_outer_hull\n",
+    "stderr": ""
+  },
+  {
+    "capture_set": "MLCAP_010_DarkRoom_30fps_rgb",
+    "reason": "dark room",
+    "exit_code": 0,
+    "stdout": "frame_00.jpg white_support_outer_hull\nframe_01.jpg white_support_outer_hull\nframe_02.jpg white_support_outer_hull\nframe_03.jpg white_support_outer_hull\nframe_04.jpg white_support_outer_hull\nframe_05.jpg three_white_corner_squares_inferred_BR\n",
+    "stderr": ""
+  },
+  {
+    "capture_set": "MLCAP_013_Screen40_30fps_rgb",
+    "reason": "low screen brightness",
+    "exit_code": 1,
+    "stdout": "frame_00.jpg white_support_outer_hull\nERROR frame_01.jpg No usable white ROI support\nERROR frame_02.jpg No usable white ROI support\nERROR frame_03.jpg No usable white ROI support\nERROR frame_04.jpg No usable white ROI support\nERROR frame_05.jpg No usable white ROI support\n",
+    "stderr": ""
+  },
+  {
+    "capture_set": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "reason": "slight defocus",
+    "exit_code": 0,
+    "stdout": "frame_00.jpg white_support_outer_hull\nframe_01.jpg white_support_outer_hull\nframe_02.jpg white_support_outer_hull\nframe_03.jpg white_support_outer_hull\nframe_04.jpg white_support_outer_hull\nframe_05.jpg three_white_corner_squares_inferred_BR\n",
+    "stderr": ""
+  }
+]

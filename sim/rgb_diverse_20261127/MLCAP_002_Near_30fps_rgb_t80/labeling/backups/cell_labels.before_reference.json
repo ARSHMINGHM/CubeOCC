@@ -1,0 +1,1968 @@
+{
+  "format": "cubeocc-rgb-cell-labels-v1",
+  "ground_truth_status": "unlabeled",
+  "frames": {
+    "MLCAP_002_Near_30fps_rgb/frame_00.jpg": {
+      "source_sha256": "e2a0c67d1303e8385f907baccb3ebc2bf638d3b6b48ed9c04fd634d520a2a1e3",
+      "optical_frame_index": null,
+      "frame_role": null,
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 1,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 2,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 3,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 4,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 5,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 6,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 7,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 8,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 9,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 10,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 11,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 12,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 13,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 14,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 15,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 16,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 17,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 18,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 19,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 20,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 21,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 22,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 23,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 24,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 25,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 26,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 27,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 28,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 29,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 30,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 31,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 32,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 33,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 34,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 35,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 36,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 37,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 38,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 39,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 40,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 41,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 42,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 43,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 44,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 45,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 46,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 47,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 48,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 49,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 50,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 51,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 52,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 53,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 54,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 55,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 56,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 57,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 58,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 59,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 60,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 61,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 62,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 63,
+          "true_symbol": null,
+          "status": "unlabeled"
+        }
+      ]
+    },
+    "MLCAP_002_Near_30fps_rgb/frame_01.jpg": {
+      "source_sha256": "c52a1b74830ceea899d3727eb92407f19d56a3df3150512ee6e18ad96ea21067",
+      "optical_frame_index": null,
+      "frame_role": null,
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 1,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 2,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 3,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 4,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 5,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 6,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 7,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 8,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 9,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 10,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 11,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 12,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 13,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 14,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 15,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 16,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 17,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 18,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 19,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 20,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 21,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 22,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 23,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 24,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 25,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 26,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 27,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 28,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 29,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 30,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 31,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 32,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 33,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 34,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 35,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 36,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 37,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 38,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 39,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 40,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 41,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 42,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 43,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 44,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 45,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 46,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 47,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 48,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 49,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 50,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 51,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 52,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 53,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 54,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 55,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 56,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 57,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 58,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 59,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 60,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 61,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 62,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 63,
+          "true_symbol": null,
+          "status": "unlabeled"
+        }
+      ]
+    },
+    "MLCAP_002_Near_30fps_rgb/frame_02.jpg": {
+      "source_sha256": "5f54310bcef780e61600c9b2135164c8542f65ef02671695c14a5ec692225fb5",
+      "optical_frame_index": null,
+      "frame_role": null,
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 1,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 2,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 3,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 4,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 5,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 6,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 7,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 8,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 9,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 10,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 11,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 12,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 13,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 14,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 15,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 16,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 17,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 18,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 19,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 20,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 21,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 22,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 23,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 24,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 25,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 26,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 27,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 28,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 29,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 30,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 31,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 32,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 33,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 34,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 35,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 36,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 37,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 38,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 39,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 40,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 41,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 42,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 43,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 44,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 45,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 46,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 47,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 48,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 49,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 50,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 51,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 52,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 53,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 54,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 55,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 56,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 57,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 58,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 59,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 60,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 61,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 62,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 63,
+          "true_symbol": null,
+          "status": "unlabeled"
+        }
+      ]
+    },
+    "MLCAP_002_Near_30fps_rgb/frame_03.jpg": {
+      "source_sha256": "fd3a225799e2fdae7e2a2dffee8825bcbc2064a3983798e0fa4cf507c65366f6",
+      "optical_frame_index": null,
+      "frame_role": null,
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 1,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 2,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 3,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 4,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 5,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 6,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 7,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 8,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 9,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 10,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 11,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 12,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 13,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 14,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 15,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 16,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 17,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 18,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 19,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 20,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 21,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 22,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 23,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 24,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 25,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 26,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 27,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 28,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 29,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 30,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 31,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 32,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 33,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 34,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 35,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 36,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 37,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 38,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 39,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 40,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 41,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 42,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 43,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 44,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 45,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 46,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 47,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 48,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 49,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 50,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 51,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 52,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 53,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 54,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 55,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 56,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 57,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 58,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 59,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 60,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 61,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 62,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 63,
+          "true_symbol": null,
+          "status": "unlabeled"
+        }
+      ]
+    },
+    "MLCAP_002_Near_30fps_rgb/frame_04.jpg": {
+      "source_sha256": "5e615fb2cfca5be17edd296bae212cc7a31618cced5d31827f44c7f0b07d580e",
+      "optical_frame_index": null,
+      "frame_role": null,
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 1,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 2,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 3,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 4,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 5,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 6,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 7,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 8,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 9,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 10,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 11,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 12,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 13,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 14,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 15,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 16,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 17,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 18,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 19,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 20,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 21,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 22,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 23,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 24,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 25,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 26,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 27,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 28,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 29,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 30,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 31,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 32,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 33,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 34,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 35,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 36,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 37,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 38,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 39,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 40,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 41,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 42,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 43,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 44,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 45,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 46,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 47,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 48,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 49,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 50,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 51,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 52,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 53,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 54,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 55,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 56,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 57,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 58,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 59,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 60,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 61,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 62,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 63,
+          "true_symbol": null,
+          "status": "unlabeled"
+        }
+      ]
+    },
+    "MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg": {
+      "source_sha256": "a45ac89c614df6a9f1eac8589b5c1c6b9b5b8125a89f92e3fff490711eb10e5e",
+      "optical_frame_index": null,
+      "frame_role": null,
+      "cells": [
+        {
+          "cell": 0,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 1,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 2,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 3,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 4,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 5,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 6,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 7,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 8,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 9,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 10,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 11,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 12,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 13,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 14,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 15,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 16,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 17,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 18,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 19,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 20,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 21,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 22,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 23,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 24,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 25,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 26,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 27,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 28,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 29,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 30,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 31,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 32,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 33,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 34,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 35,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 36,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 37,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 38,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 39,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 40,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 41,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 42,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 43,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 44,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 45,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 46,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 47,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 48,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 49,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 50,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 51,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 52,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 53,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 54,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 55,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 56,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 57,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 58,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 59,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 60,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 61,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 62,
+          "true_symbol": null,
+          "status": "unlabeled"
+        },
+        {
+          "cell": 63,
+          "true_symbol": null,
+          "status": "unlabeled"
+        }
+      ]
+    }
+  }
+}

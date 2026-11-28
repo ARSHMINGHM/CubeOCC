@@ -1,0 +1,28 @@
+{
+  "format": "cubeocc-rgb-integer-artifact-hashes-v1",
+  "sha256": {
+    "EXPERIMENT_PLAN.md": "ad0ca77effd7d561de3272bac8b765c260c3844aa106a992ca2669da69e90464",
+    "README.md": "00d8f9792bd3928780c50959d14e4c7d20ca1cfbbabac6c21f1291ec1b75d4fe",
+    "selection/folded_float.json": "3aefa6672801d60e7375d1a92d8c22275152cca866d264bbb42114f4a40c696f",
+    "selection/frozen_integer_selection.json": "e47ee26980bd9361fcb9db5c3a81f13001172fc13139b17131f5fbdc63de826c",
+    "selection/integer_model.json": "763e4ddcc3b56d57140380358dff2c57c4247d9530f1db1744b0f3aa622bcfbe",
+    "selection/precision_sweep.csv": "a49e729153f7881bd5ba0ac8f00725acb94e6445d1b89194ab7a870369ef316a",
+    "tests.json": "c8b2d8e1a005d5e03fa3c272c37a9b92b440789389d9fae4484eaddd7c52f795",
+    "validation/all_float_integer_disagreements.csv": "ddf0167d5ac7ed1d26fe188fc629c3caddc8812bc71fe57bbc202a68ff781634",
+    "validation/payload_recovery.json": "816e232c97c4dbafb6ab84357f8d0b15c1649528021afe53d87e455b7e63c655",
+    "validation/real_predictions.csv": "a0c1a6b795b764883a246c700b576a167e36de107320a3985c9f8766373797d6",
+    "validation/recovered_payloads/integer__MLCAP_005_Far_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "validation/recovered_payloads/integer__MLCAP_009_Angle30_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "validation/rgb_svm_integer_params.svh": "80e5f6379e8afbe682c5ad136fce9691c7d4cf51131535c85a1c8d790fe658c5",
+    "validation/summary.json": "2208a425316b68aa1b6de089d6c653f6bfb964f0c47b8716981116e17a985d6c",
+    "validation/test_vectors.mem": "685419b9e78901c2aa0f179b519265637e0509d0031e9c8c6dc0f4c3b899bb18",
+    "validation/vector_schema.json": "daf3e0bed64c44820c7f98093a83711cbb92472c5c9b908b79fee86b146d60af",
+    "validation_checks.json": "571740d5dbad5c31e574cbf8c2f5184570f12b76321d54328c632440f8192f88"
+  },
+  "source_sha256": {
+    "dataset/export_rgb_integer.py": "3e6692576d6cfb99a29c6e1870fbc9f035a017f36e033deba09788753d5ced05",
+    "dataset/test_export_rgb_integer.py": "e776f7d6da3d2ff653661bfbce9253cf7cd2434692fd4e562986051dc07f7e7c",
+    "dataset/train_rgb_models.py": "3fd209e920c147360e3e5e5930798c1f01f7f989eaf3f7cd7461da02337901f0",
+    "dataset/build_rgb_dataset.py": "6a47744e8fd16c0de3cabc2df13bdc3b2d5e0ce5c4733add9eb1e6ed31b96d5f"
+  }
+}

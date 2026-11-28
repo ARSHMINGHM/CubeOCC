@@ -1,0 +1,5 @@
+-testplusarg PIXELS=negative_pixels.mem
+-testplusarg CELLS=negative_cells.mem
+-testplusarg FRAMES=1
+-runall
+-log negative.log

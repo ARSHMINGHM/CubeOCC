@@ -52,3 +52,15 @@ dataset/test_svm_eval.py
 dataset/train_v2_svm.py
 dataset/export_svm_weights.py
 dataset/find_missed_bads.py
+
+# Regenerable full-text knowledge cache (summaries and index remain tracked).
+/project_knowledge/text_archive/
+
+# Generated validation builds; retain Markdown reports, test sources and JSON evidence.
+/project_knowledge/reviews/rtl_validation/**/xsim.dir/
+/project_knowledge/reviews/rtl_validation/**/.Xil/
+/project_knowledge/reviews/rtl_validation/**/*.wdb
+/project_knowledge/reviews/.Xil/
+/project_knowledge/**/__pycache__/
+/sender/__pycache__/
+/sender/Testing/__pycache__/

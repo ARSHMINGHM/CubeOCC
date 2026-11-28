@@ -1,0 +1,149 @@
+{
+  "RTL": [
+    [
+      "axis_cam_tb",
+      "completed"
+    ],
+    [
+      "axis_stall_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "blackout_recovery_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "camera2_roi_programmer_tb",
+      "completed"
+    ],
+    [
+      "cubeocc_dual_classifier_image_tb",
+      "completed"
+    ],
+    [
+      "cubeocc_top_image_tb",
+      "completed"
+    ],
+    [
+      "cubeocc_tx_tb",
+      "visual_smoke_only"
+    ],
+    [
+      "cubeocc_uart_image_chain_tb",
+      "completed"
+    ],
+    [
+      "cubeocc_uart_stream_tb",
+      "completed"
+    ],
+    [
+      "directional_dual_polynomial_sampler_tb",
+      "completed"
+    ],
+    [
+      "divider_validation_tb",
+      "completed"
+    ],
+    [
+      "dual_stall_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "grid_corner_frame_guard_tb",
+      "completed"
+    ],
+    [
+      "guard_end_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "guard_start_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "i2c_ack_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "i2c_cam_tb",
+      "completed"
+    ],
+    [
+      "i2c_frequency_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "ideal_file_link_tb",
+      "completed"
+    ],
+    [
+      "linear_stall_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "roi_start_detector_tb",
+      "completed"
+    ],
+    [
+      "uart_stress_tb",
+      "completed"
+    ],
+    [
+      "warp_identity_tb",
+      "completed"
+    ],
+    [
+      "warp_sof_negative_tb",
+      "bug_reproduced"
+    ],
+    [
+      "warp_stream_negative_tb",
+      "bug_reproduced"
+    ]
+  ],
+  "inference": {
+    "linear_from_actual_warp_pixels": {
+      "frames": 13,
+      "mismatches": [],
+      "scope": "RTL vs existing independent Python arithmetic; not accuracy on unseen captures"
+    },
+    "B08_logged_guard_pulses": {
+      "all_zero": true,
+      "emitted_kinds": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "dual_PCA_vs_frozen_UART_words": {
+      "frames": 13,
+      "mismatches": []
+    },
+    "ideal_file_recovery": [
+      {
+        "mode": "no_ecc",
+        "recovered_hex": "43554245",
+        "expected_hex": "43554245",
+        "match": true,
+        "scope": "fresh mapper-generated ideal DVP -> PCA UART -> external clean Hamming extraction; no noisy channel"
+      },
+      {
+        "mode": "hamming_15_11",
+        "recovered_hex": "43554245",
+        "expected_hex": "43554245",
+        "match": true,
+        "scope": "fresh mapper-generated ideal DVP -> PCA UART -> external clean Hamming extraction; no noisy channel"
+      }
+    ]
+  }
+}

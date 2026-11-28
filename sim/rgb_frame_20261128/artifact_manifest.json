@@ -1,0 +1,32 @@
+{
+  "format": "cubeocc-rgb-frame-artifact-hashes-v1",
+  "sha256": {
+    "checked/label_errors.csv": "877f2d33502e3bf8c0f7c11683c901b4dffe540343ed84fa747363940b5b0cc8",
+    "checked/payload_recovery.json": "34758a3748f37e1bf0354e12313fc49b7c95694e7865978335f8cd88395a52fa",
+    "checked/recovered_payloads/rtl_frame__MLCAP_001_Baseline_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "checked/recovered_payloads/rtl_frame__MLCAP_002_Near_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "checked/recovered_payloads/rtl_frame__MLCAP_005_Far_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "checked/recovered_payloads/rtl_frame__MLCAP_009_Angle30_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "checked/recovered_payloads/rtl_frame__MLCAP_010_DarkRoom_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "checked/recovered_payloads/rtl_frame__MLCAP_013_Screen40_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "checked/recovered_payloads/rtl_frame__MLCAP_017_SlightDefocus_30fps_rgb.bin": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "checked/result.json": "a34e24d6002fd43ab4eee1d698ec3c363052162f58b616e66b7be48373915cc4",
+    "full_run.log": "133bf353ccbea0493aa02a4fc4ac20c5f55be87db1545636ce511a4ca8fb53b2",
+    "negative.log": "10a19cb61c95d8ef9221d8b249c28460a70251f20638e2e9ab1cb310ff3b02d3",
+    "README.md": "3dd3e57d2317f7ec29ed2aca4783bc338244c18296f015ac901d832e9eaf6110",
+    "rtl_cells.csv": "5c7a7dddfedbc4fc76220361fc8b15c215997f4617f33c2d5dbaf22d0a5f7112",
+    "rtl_frames.csv": "4035d5785996fb55c166c0caa16422c6b2984a1a1db0c100c2602067c648d57a",
+    "validation_checks.json": "5e65bec70093eb3816e1cc0e37f455fd48d98b1ef841aada870f248c1fc64f0a",
+    "vectors/cells.mem": "4065a52880c942dc2408a8cc42518b92ae6075097ac6dcb777330db88255eeb9",
+    "vectors/manifest.json": "1e106b4e4237245c4dcfdc683d77a8e9720ef48dbd902d2ef0457bc75fd49bbb",
+    "vectors/pixels.mem": "32b14bc2a832f906028e455db74a71c57f442940984a31d537abb37b32c325ee",
+    "xelab.log": "e1cdd912f1abccd4840fd2cc3b82dadbb95d627d9cf4a6fea4a1fb21eae1fca2",
+    "xvlog.log": "14b68682703d35ec5121a893320bdf924abc5890bb8187226d1d3cbf62a3038e"
+  },
+  "source_sha256": {
+    "rtl/rgb_frame_sampler.sv": "dbcb8524930b8e133d704e21451cfdeea78573f3b4a48318475dcf51be0302bc",
+    "tb/rgb_frame_sampler_tb.sv": "537408872f494b8549a52284347a9c2331a23ed6a27c052ef34614274ca66b68",
+    "dataset/prepare_rgb_frame_vectors.py": "83f5cff056eb20b27066420a854bec6e7640a9f08a4623818cb8e6536ca143fe",
+    "dataset/check_rgb_frame_results.py": "ef4974a7f3efa6ccb0d13fa2887194e68498ad18b95186607b431103a49467ab"
+  }
+}

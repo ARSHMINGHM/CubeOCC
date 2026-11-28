@@ -1,0 +1,38 @@
+{
+  "tool": "Vivado 2019.1",
+  "top": "cubeocc_uart_stream_top",
+  "classifier_model": 2,
+  "part": "xc7a35tcpg236-1",
+  "clock_period_ns": 10.0,
+  "flow_completed": true,
+  "setup_timing_passed": false,
+  "routed_setup_wns_ns": -12.167,
+  "routed_setup_tns_ns": -9839.541,
+  "setup_failing_endpoints": 4393,
+  "routed_hold_whs_ns": 0.098,
+  "hold_failing_endpoints": 0,
+  "critical_data_path_ns": 22.114,
+  "critical_logic_levels": 40,
+  "critical_path": "warp/a_q_reg[0]_replica -> warp/a_step_q_reg[31]",
+  "resources": {
+    "LUT": 9686,
+    "registers": 5412,
+    "BRAM_tiles": 8,
+    "DSP": 16
+  },
+  "DRC_reported_warnings": 144,
+  "limitations": [
+    "OOC implementation; no physical board",
+    "No input/output delays",
+    "HD.CLK_SRC unset",
+    "REQP-1839 reporting capped at 20"
+  ],
+  "report_hashes": {
+    "clock_checks.rpt": "ecfbdd64789253c5913ca277fcd3838e2a58c86d00162bbc0f1e9f66587d5812",
+    "routed_drc.rpt": "8979ffd70acde22ef1a445068e11f2ebfc26c6545c21a61d4ab42b242d2ff283",
+    "routed_timing.rpt": "be6b2c7ae1b7f31b80d674849f3550d6c633c9b7f043acb2190cf6e0ed921a3d",
+    "routed_utilization.rpt": "902e90896894061c8d55393ff4dd7fb5f2f42c6bc5281fddc8f8ffb3d6ebecc1",
+    "synthesized_timing.rpt": "761ed4d0c0133aae5202b555432152995571666e67e30b031ccc229c87d30528",
+    "synthesized_utilization.rpt": "7b102482bca8b4e90b09247e8d50455efcfb4171c19bbac4f6a004833b5ab34b"
+  }
+}

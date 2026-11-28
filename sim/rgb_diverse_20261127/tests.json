@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "command": "python -m unittest discover -s dataset -p 'test_*rgb*.py' -v",
+  "exit_code": 0,
+  "passed_tests": 15,
+  "groups": {
+    "geometry": 5,
+    "reference_labeling": 6,
+    "dataset_integrity": 4
+  },
+  "source_sha256": {
+    "dataset/prepare_rgb_pilot.py": "74b69c73b518211d18ce4780e497f675f8d5f06a34e2b2719dc17ab82fe48406",
+    "dataset/test_prepare_rgb_pilot.py": "db154cfd040f9371f66f1c3611c0e62a6433c23fc263f79e5fe465fcf7de888c",
+    "dataset/label_rgb_pilot.py": "76291e95cc50ee4aeebad8f916508984d8faa96fe8f3a2eb2aff9ad84121b10d",
+    "dataset/test_label_rgb_pilot.py": "8a6cc926bcbd0a764abec7e1bfc60bd9414e37768f8ea0eee675ac0efcbcac84",
+    "dataset/build_rgb_dataset.py": "6a47744e8fd16c0de3cabc2df13bdc3b2d5e0ce5c4733add9eb1e6ed31b96d5f",
+    "dataset/test_build_rgb_dataset.py": "3ec401617ccd9689131a7782321e3b3cf4bb842965e3fd0e676f03ccbe9068a1"
+  },
+  "real_assembly": "combined/validation.json",
+  "mutation_checks": "integrity_checks.json"
+}

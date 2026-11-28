@@ -1,0 +1,29 @@
+{
+  "raw_feature_columns": [
+    "mean_R",
+    "mean_G",
+    "mean_B"
+  ],
+  "optional_START_ratio_columns": [
+    "ratio_to_START_R",
+    "ratio_to_START_G",
+    "ratio_to_START_B"
+  ],
+  "raw_integer_columns": [
+    "sum_R",
+    "sum_G",
+    "sum_B"
+  ],
+  "sum_contract": "81 samples, center (10,7), radius 5 in each 20x15 cell; three shared RGB coordinates.",
+  "calibration_contract": "Same capture START, same cell, per-channel mean; no clipping or fit across groups.",
+  "target": "true_symbol",
+  "binary_targets": [
+    "true_R",
+    "true_G",
+    "true_B"
+  ],
+  "group_column": "capture_group",
+  "split_column": "split",
+  "metadata_warning": "Use only declared features. IDs, cell/row/col, frame index, sequence, roles, labels and reference fields must not be classifier inputs: every capture repeats one message.",
+  "model_status": "Not trained; scaling/model selection must use development groups only."
+}

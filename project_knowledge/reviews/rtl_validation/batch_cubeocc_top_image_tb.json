@@ -1,0 +1,24 @@
+[
+  {
+    "top": "cubeocc_top_image_tb",
+    "source": "tb\\cubeocc_top_image_tb.sv",
+    "source_sha256": "adf921e00b795d4301e4ebcefdf46fa50311b87a3723cd9fa190a6cc8486c102",
+    "steps": [
+      {
+        "command": [
+          "xsim.bat",
+          "review_snapshot",
+          "-tclbatch",
+          "run.tcl"
+        ],
+        "exit_code": 0,
+        "seconds": 235.02,
+        "log": "project_knowledge\\reviews\\rtl_validation\\cubeocc_top_image_tb\\simulate.log"
+      }
+    ],
+    "markers": [
+      "$finish called at time : 35067566 ns : File \"D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/cubeocc_top_image_tb/cubeocc_top_image_tb.sv\" Line 159"
+    ],
+    "status": "completed_check_markers"
+  }
+]

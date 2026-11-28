@@ -1,0 +1,634 @@
+[
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_bch_15_5_7_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (597 DATA frames, 35190 bits)",
+    "expected_pngs": 599,
+    "actual_pngs": 599,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_bch_15_7_5_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (427 DATA frames, 25140 bits)",
+    "expected_pngs": 429,
+    "actual_pngs": 429,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_bch_31_11_11_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (561 DATA frames, 33077 bits)",
+    "expected_pngs": 563,
+    "actual_pngs": 563,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_bch_31_16_7_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (386 DATA frames, 22723 bits)",
+    "expected_pngs": 388,
+    "actual_pngs": 388,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_bch_31_21_5_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (294 DATA frames, 17329 bits)",
+    "expected_pngs": 296,
+    "actual_pngs": 296,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_extended_hamming_16_11_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (290 DATA frames, 17072 bits)",
+    "expected_pngs": 292,
+    "actual_pngs": 292,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_extended_hamming_32_26_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (246 DATA frames, 14464 bits)",
+    "expected_pngs": 248,
+    "actual_pngs": 248,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_extended_hamming_8_4_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (398 DATA frames, 23456 bits)",
+    "expected_pngs": 400,
+    "actual_pngs": 400,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_hamming_15_11_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (272 DATA frames, 16005 bits)",
+    "expected_pngs": 274,
+    "actual_pngs": 274,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_hamming_31_26_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (238 DATA frames, 14012 bits)",
+    "expected_pngs": 240,
+    "actual_pngs": 240,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_hamming_7_4_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (348 DATA frames, 20524 bits)",
+    "expected_pngs": 350,
+    "actual_pngs": 350,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_grayscale_clk/typed_text_20260831_191915_no_ecc_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": false,
+    "message": "reconstructed frame payload does not match source bitstream",
+    "expected_pngs": 201,
+    "actual_pngs": 201,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    },
+    "mapping_pass_against_HEAD_reference": true,
+    "HEAD_reference_message": "frame mapping matches source bitstream (199 DATA frames, 11728 bits)"
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_15_5_7_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (209 DATA frames, 35190 bits)",
+    "expected_pngs": 211,
+    "actual_pngs": 211,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_15_7_5_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (149 DATA frames, 25140 bits)",
+    "expected_pngs": 151,
+    "actual_pngs": 151,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_11_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (196 DATA frames, 33077 bits)",
+    "expected_pngs": 198,
+    "actual_pngs": 198,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_16_7_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (135 DATA frames, 22723 bits)",
+    "expected_pngs": 137,
+    "actual_pngs": 137,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_bch_31_21_5_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (103 DATA frames, 17329 bits)",
+    "expected_pngs": 105,
+    "actual_pngs": 105,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_16_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (102 DATA frames, 17072 bits)",
+    "expected_pngs": 104,
+    "actual_pngs": 104,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_32_26_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (86 DATA frames, 14464 bits)",
+    "expected_pngs": 88,
+    "actual_pngs": 88,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_extended_hamming_8_4_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (139 DATA frames, 23456 bits)",
+    "expected_pngs": 141,
+    "actual_pngs": 141,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_15_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (95 DATA frames, 16005 bits)",
+    "expected_pngs": 97,
+    "actual_pngs": 97,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_31_26_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (83 DATA frames, 14012 bits)",
+    "expected_pngs": 85,
+    "actual_pngs": 85,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_hamming_7_4_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (122 DATA frames, 20524 bits)",
+    "expected_pngs": 124,
+    "actual_pngs": 124,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Long/8x8_rgb_clk_sequence_seq8/typed_text_20260831_191915_no_ecc_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": false,
+    "message": "reconstructed frame payload does not match source bitstream",
+    "expected_pngs": 72,
+    "actual_pngs": 72,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    },
+    "mapping_pass_against_HEAD_reference": true,
+    "HEAD_reference_message": "frame mapping matches source bitstream (70 DATA frames, 11728 bits)"
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_bch_15_5_7_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (32 DATA frames, 1830 bits)",
+    "expected_pngs": 34,
+    "actual_pngs": 34,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_bch_15_7_5_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (23 DATA frames, 1305 bits)",
+    "expected_pngs": 25,
+    "actual_pngs": 25,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_bch_31_11_11_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (30 DATA frames, 1736 bits)",
+    "expected_pngs": 32,
+    "actual_pngs": 32,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_bch_31_16_7_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (20 DATA frames, 1178 bits)",
+    "expected_pngs": 22,
+    "actual_pngs": 22,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_bch_31_21_5_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (16 DATA frames, 899 bits)",
+    "expected_pngs": 18,
+    "actual_pngs": 18,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_extended_hamming_16_11_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (16 DATA frames, 896 bits)",
+    "expected_pngs": 18,
+    "actual_pngs": 18,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_extended_hamming_32_26_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (14 DATA frames, 768 bits)",
+    "expected_pngs": 16,
+    "actual_pngs": 16,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_extended_hamming_8_4_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (21 DATA frames, 1216 bits)",
+    "expected_pngs": 23,
+    "actual_pngs": 23,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_hamming_15_11_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (15 DATA frames, 840 bits)",
+    "expected_pngs": 17,
+    "actual_pngs": 17,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_hamming_31_26_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (13 DATA frames, 744 bits)",
+    "expected_pngs": 15,
+    "actual_pngs": 15,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_hamming_7_4_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (19 DATA frames, 1064 bits)",
+    "expected_pngs": 21,
+    "actual_pngs": 21,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_grayscale_clk/typed_text_20260831_192859_no_ecc_8x8_grayscale_clk_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (11 DATA frames, 608 bits)",
+    "expected_pngs": 13,
+    "actual_pngs": 13,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    },
+    "mapping_pass_against_HEAD_reference": true,
+    "HEAD_reference_message": "frame mapping matches source bitstream (11 DATA frames, 608 bits)"
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_15_5_7_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (11 DATA frames, 1830 bits)",
+    "expected_pngs": 13,
+    "actual_pngs": 13,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_15_7_5_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (8 DATA frames, 1305 bits)",
+    "expected_pngs": 10,
+    "actual_pngs": 10,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_11_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (11 DATA frames, 1736 bits)",
+    "expected_pngs": 13,
+    "actual_pngs": 13,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_16_7_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (7 DATA frames, 1178 bits)",
+    "expected_pngs": 9,
+    "actual_pngs": 9,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_bch_31_21_5_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (6 DATA frames, 899 bits)",
+    "expected_pngs": 8,
+    "actual_pngs": 8,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_16_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (6 DATA frames, 896 bits)",
+    "expected_pngs": 8,
+    "actual_pngs": 8,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_32_26_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (5 DATA frames, 768 bits)",
+    "expected_pngs": 7,
+    "actual_pngs": 7,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_extended_hamming_8_4_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (8 DATA frames, 1216 bits)",
+    "expected_pngs": 10,
+    "actual_pngs": 10,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_15_11_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (5 DATA frames, 840 bits)",
+    "expected_pngs": 7,
+    "actual_pngs": 7,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_31_26_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (5 DATA frames, 744 bits)",
+    "expected_pngs": 7,
+    "actual_pngs": 7,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_hamming_7_4_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (7 DATA frames, 1064 bits)",
+    "expected_pngs": 9,
+    "actual_pngs": 9,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  {
+    "manifest": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "mapping_pass": true,
+    "message": "frame mapping matches source bitstream (4 DATA frames, 608 bits)",
+    "expected_pngs": 6,
+    "actual_pngs": 6,
+    "extra_pngs": [],
+    "missing_pngs": [],
+    "CLK": {
+      "row": 0,
+      "col": 1
+    },
+    "mapping_pass_against_HEAD_reference": true,
+    "HEAD_reference_message": "frame mapping matches source bitstream (4 DATA frames, 608 bits)"
+  }
+]

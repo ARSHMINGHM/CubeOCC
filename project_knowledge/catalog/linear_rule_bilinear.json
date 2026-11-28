@@ -1,0 +1,31 @@
+[
+  {
+    "path": "linear_rule_bilinear/rule.json",
+    "lines": 16,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "white_ref",
+      "float_coef_mean_nb_white",
+      "int_bits",
+      "int_constants"
+    ],
+    "entries": 4,
+    "content": {
+      "white_ref": "bilinear",
+      "float_coef_mean_nb_white": [
+        3.709830914287543,
+        -1.3830328873531206,
+        -1.7889122191127917
+      ],
+      "int_bits": 12,
+      "int_constants": {
+        "Wc": 2047,
+        "Wn2": -382,
+        "Wn3": -254,
+        "Wn4": -191,
+        "Ww": -247
+      }
+    }
+  }
+]

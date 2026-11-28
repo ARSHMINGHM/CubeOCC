@@ -1,0 +1,7 @@
+key,cell_errors,symbols_hex,csv_frame
+MLCAP_002_Near_30fps/frame_01.png,0,cb327724f530b1a9,14
+MLCAP_012_BrightRoom_30fps/frame_04.png,1,b21a9adbdb3810af,147
+MLCAP_022_Near_Angle15/frame_10.png,1,ec96162ea6b6f6e7,283
+MLCAP_022_Near_Angle15/frame_11.png,1,80000000000e9ce5,284
+MLCAP_023_Near_Angle30/frame_07.png,1,d85c085d5dec08a5,293
+MLCAP_025_Far_Angle30/frame_08.png,1,731dbd898127a9c3,320

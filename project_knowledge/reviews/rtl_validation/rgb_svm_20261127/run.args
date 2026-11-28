@@ -1,0 +1,3 @@
+-testplusarg VECTORS=D:/occ_project/CubeOCC/sim/rgb_integer_20261127/validation/test_vectors.mem
+-testplusarg COUNT=116755
+-runall

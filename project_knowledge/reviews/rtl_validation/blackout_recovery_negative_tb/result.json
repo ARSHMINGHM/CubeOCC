@@ -1,0 +1,69 @@
+{
+  "top": "blackout_recovery_negative_tb",
+  "source": "project_knowledge\\reviews\\rtl_tests\\blackout_recovery_negative_tb.sv",
+  "source_sha256": "1a18049cd4d3fbcbc083713c725c9aa9abcf52198a50e5999c724f69b03df407",
+  "steps": [
+    {
+      "command": [
+        "xvlog.bat",
+        "-sv",
+        "-i",
+        "D:\\occ_project\\CubeOCC\\rtl",
+        "D:\\occ_project\\CubeOCC\\camera_sim\\camera_regs_pkg.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\camera2_roi_programmer.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_dual_classifier_top.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_top.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_tx.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_uart_frame_streamer.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\cubeocc_uart_stream_top.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\directional_dual_polynomial_sampler.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\dvp_to_axis.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\dynamic_threshold_sampler.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\grayscale_grid_8x8.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\grayscale_perspective_grid_8x8.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\grid_corner_frame_guard.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\i2c_master.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\linear_rule_sampler.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\perspective_warp_160x120.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\projective_warp_160x120.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\roi_start_detector.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\roi_warp_grid_pipeline.sv",
+        "D:\\occ_project\\CubeOCC\\rtl\\uart_tx_byte.sv",
+        "D:\\occ_project\\CubeOCC\\camera_sim\\dvp_camera_model.sv",
+        "D:\\occ_project\\CubeOCC\\camera_sim\\mipi_camera_model.sv",
+        "D:\\occ_project\\CubeOCC\\tb\\i2c_camera_slave_model.sv",
+        "D:\\occ_project\\CubeOCC\\project_knowledge\\reviews\\rtl_validation\\blackout_recovery_negative_tb\\blackout_recovery_negative_tb.sv"
+      ],
+      "exit_code": 0,
+      "seconds": 6.16,
+      "log": "project_knowledge\\reviews\\rtl_validation\\blackout_recovery_negative_tb\\compile.log"
+    },
+    {
+      "command": [
+        "xelab.bat",
+        "blackout_recovery_negative_tb",
+        "-s",
+        "review_snapshot"
+      ],
+      "exit_code": 0,
+      "seconds": 133.75,
+      "log": "project_knowledge\\reviews\\rtl_validation\\blackout_recovery_negative_tb\\elaborate.log"
+    },
+    {
+      "command": [
+        "xsim.bat",
+        "review_snapshot",
+        "-tclbatch",
+        "run.tcl"
+      ],
+      "exit_code": 0,
+      "seconds": 138.33,
+      "log": "project_knowledge\\reviews\\rtl_validation\\blackout_recovery_negative_tb\\simulate.log"
+    }
+  ],
+  "markers": [
+    "Fatal: RECOVERY REPRODUCED: new START after blackout emitted kind=2 active=1",
+    "$finish called at time : 5588286 ns"
+  ],
+  "status": "assertion_failed"
+}

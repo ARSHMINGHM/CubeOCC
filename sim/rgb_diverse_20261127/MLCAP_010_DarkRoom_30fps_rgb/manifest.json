@@ -1,0 +1,1284 @@
+{
+  "format": "cubeocc-rgb-preprocessing-v1",
+  "input_dir": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_010_DarkRoom_30fps_rgb",
+  "output_size": [
+    160,
+    120
+  ],
+  "channel_order": "RGB",
+  "grid": [
+    8,
+    8
+  ],
+  "interpolation": "Pillow bicubic, one shared inverse homography for RGB",
+  "color_correction": "none",
+  "denoise": "bypass",
+  "sample_pixels_per_cell": 81,
+  "optical_order_verified": false,
+  "truth_source": {
+    "reference_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames.jsonl",
+    "reference_sha256": "3fee4b7ec02fad87794d6d883b2ced977cc2082644064ee051819a830b079f44",
+    "reference_manifest_file": "sim/sender_frames_Text_01_Short/8x8_rgb_clk_sequence_seq8/typed_text_20260831_192859_no_ecc_8x8_rgb_clk_sequence_seq8_frames_manifest.json",
+    "reference_manifest_sha256": "c631569e69b968525a1dff541650da5a27951b1187a3fe5a239609528290ae07",
+    "source_bitstream_file": "sim/sender_bitstreams_Text_01_Short/typed_text_20260831_192859_no_ecc.bin",
+    "source_bitstream_sha256": "ab56b20214f7d75f2d03870cee458075bb11763e7870b6aefd78afa21f12bdb0",
+    "observations_file": "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb/visual_observations.json",
+    "observations_sha256": "ef1c86cc640a36344046f4e84baa0ee511dfb7ee7157f56a32f70357090ea8ba",
+    "method": "Unique exact sender-pattern match plus assistant visual review of all cells",
+    "capture_timestamps_available": false
+  },
+  "script_sha256": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+  "geometry_source_sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+  "frames": [
+    {
+      "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_00.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_010_DarkRoom_30fps_rgb\\frame_00.jpg",
+      "source_sha256": "46e6bffa2bceb1f344e0c27c2fe7c71963af8abecc4b38a19e9a93e4609633a9",
+      "source_size": [
+        1080,
+        690
+      ],
+      "output_id": "frame_00",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          244.0,
+          37.0
+        ],
+        "tr": [
+          846.0,
+          53.0
+        ],
+        "br": [
+          836.0,
+          655.0
+        ],
+        "bl": [
+          229.0,
+          646.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 745,
+        "components": [
+          {
+            "box": [
+              229,
+              37,
+              619,
+              619
+            ],
+            "area": 366439,
+            "vertices": [
+              [
+                244,
+                37
+              ],
+              [
+                846,
+                53
+              ],
+              [
+                836,
+                655
+              ],
+              [
+                229,
+                646
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            244,
+            37
+          ],
+          [
+            846,
+            53
+          ],
+          [
+            836,
+            655
+          ],
+          [
+            229,
+            646
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 27,
+      "geometry_review_notes": "DarkRoom: all six grids and source overlays reviewed; black cells retain ambient texture, colors remain identifiable.",
+      "reference_frame_index": 0,
+      "reference_frame_role": "START",
+      "reference_pattern_match": "64/64 reviewed symbols"
+    },
+    {
+      "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_01.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_010_DarkRoom_30fps_rgb\\frame_01.jpg",
+      "source_sha256": "74b97e5118591560e5b268d858849d6e2ab5390830f91da0c3aad7948ec64eae",
+      "source_size": [
+        1080,
+        676
+      ],
+      "output_id": "frame_01",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          244.0,
+          21.0
+        ],
+        "tr": [
+          847.0,
+          37.0
+        ],
+        "br": [
+          835.0,
+          639.0
+        ],
+        "bl": [
+          229.0,
+          629.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 730,
+        "components": [
+          {
+            "box": [
+              242,
+              21,
+              228,
+              233
+            ],
+            "area": 17309,
+            "vertices": [
+              [
+                244,
+                21
+              ],
+              [
+                319,
+                23
+              ],
+              [
+                469,
+                178
+              ],
+              [
+                467,
+                252
+              ],
+              [
+                392,
+                250
+              ],
+              [
+                242,
+                95
+              ]
+            ]
+          },
+          {
+            "box": [
+              622,
+              35,
+              226,
+              150
+            ],
+            "area": 14180,
+            "vertices": [
+              [
+                847,
+                37
+              ],
+              [
+                846,
+                110
+              ],
+              [
+                766,
+                184
+              ],
+              [
+                696,
+                182
+              ],
+              [
+                622,
+                107
+              ],
+              [
+                624,
+                39
+              ]
+            ]
+          },
+          {
+            "box": [
+              531,
+              179,
+              14,
+              228
+            ],
+            "area": 896,
+            "vertices": [
+              [
+                544,
+                179
+              ],
+              [
+                538,
+                406
+              ]
+            ]
+          },
+          {
+            "box": [
+              229,
+              326,
+              308,
+              308
+            ],
+            "area": 33795,
+            "vertices": [
+              [
+                238,
+                326
+              ],
+              [
+                311,
+                327
+              ],
+              [
+                536,
+                558
+              ],
+              [
+                536,
+                632
+              ],
+              [
+                229,
+                629
+              ]
+            ]
+          },
+          {
+            "box": [
+              689,
+              407,
+              75,
+              79
+            ],
+            "area": 5730,
+            "vertices": [
+              [
+                690,
+                408
+              ],
+              [
+                763,
+                410
+              ],
+              [
+                760,
+                485
+              ],
+              [
+                689,
+                483
+              ]
+            ]
+          },
+          {
+            "box": [
+              761,
+              563,
+              77,
+              77
+            ],
+            "area": 5702,
+            "vertices": [
+              [
+                764,
+                563
+              ],
+              [
+                837,
+                565
+              ],
+              [
+                835,
+                639
+              ],
+              [
+                761,
+                637
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            847,
+            37
+          ],
+          [
+            835,
+            639
+          ],
+          [
+            229,
+            629
+          ],
+          [
+            244,
+            21
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 16416,
+      "geometry_review_notes": "DarkRoom: all six grids and source overlays reviewed; black cells retain ambient texture, colors remain identifiable.",
+      "reference_frame_index": 1,
+      "reference_frame_role": "DATA",
+      "reference_pattern_match": "64/64 reviewed symbols"
+    },
+    {
+      "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_02.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_010_DarkRoom_30fps_rgb\\frame_02.jpg",
+      "source_sha256": "751e270080f2ae11f089d578e9af83bca4c496ff091dfc1743d21a36aece8586",
+      "source_size": [
+        1080,
+        708
+      ],
+      "output_id": "frame_02",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          242.0,
+          38.0
+        ],
+        "tr": [
+          844.0,
+          55.0
+        ],
+        "br": [
+          832.0,
+          656.0
+        ],
+        "bl": [
+          228.0,
+          646.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 764,
+        "components": [
+          {
+            "box": [
+              240,
+              38,
+              155,
+              81
+            ],
+            "area": 11533,
+            "vertices": [
+              [
+                241,
+                39
+              ],
+              [
+                392,
+                43
+              ],
+              [
+                392,
+                117
+              ],
+              [
+                241,
+                115
+              ]
+            ]
+          },
+          {
+            "box": [
+              768,
+              53,
+              77,
+              80
+            ],
+            "area": 5591,
+            "vertices": [
+              [
+                772,
+                53
+              ],
+              [
+                844,
+                55
+              ],
+              [
+                843,
+                130
+              ],
+              [
+                768,
+                132
+              ]
+            ]
+          },
+          {
+            "box": [
+              766,
+              175,
+              76,
+              103
+            ],
+            "area": 5245,
+            "vertices": [
+              [
+                841,
+                202
+              ],
+              [
+                838,
+                277
+              ],
+              [
+                767,
+                276
+              ],
+              [
+                767,
+                175
+              ]
+            ]
+          },
+          {
+            "box": [
+              534,
+              184,
+              305,
+              403
+            ],
+            "area": 53605,
+            "vertices": [
+              [
+                693,
+                184
+              ],
+              [
+                838,
+                355
+              ],
+              [
+                836,
+                503
+              ],
+              [
+                610,
+                586
+              ],
+              [
+                535,
+                574
+              ],
+              [
+                540,
+                273
+              ],
+              [
+                617,
+                199
+              ]
+            ]
+          },
+          {
+            "box": [
+              228,
+              568,
+              78,
+              80
+            ],
+            "area": 5899,
+            "vertices": [
+              [
+                305,
+                571
+              ],
+              [
+                303,
+                647
+              ],
+              [
+                228,
+                646
+              ],
+              [
+                231,
+                568
+              ]
+            ]
+          },
+          {
+            "box": [
+              758,
+              579,
+              77,
+              78
+            ],
+            "area": 5668,
+            "vertices": [
+              [
+                760,
+                579
+              ],
+              [
+                834,
+                582
+              ],
+              [
+                832,
+                656
+              ],
+              [
+                758,
+                653
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            844,
+            55
+          ],
+          [
+            832,
+            656
+          ],
+          [
+            228,
+            646
+          ],
+          [
+            242,
+            38
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 16783,
+      "geometry_review_notes": "DarkRoom: all six grids and source overlays reviewed; black cells retain ambient texture, colors remain identifiable.",
+      "reference_frame_index": 2,
+      "reference_frame_role": "DATA",
+      "reference_pattern_match": "64/64 reviewed symbols"
+    },
+    {
+      "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_03.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_010_DarkRoom_30fps_rgb\\frame_03.jpg",
+      "source_sha256": "bd4cec951503f0788c42ea8b35a68adefc5845c4b958530863f67ff4cdcc1904",
+      "source_size": [
+        1080,
+        683
+      ],
+      "output_id": "frame_03",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          242.0,
+          25.0
+        ],
+        "tr": [
+          844.0,
+          41.0
+        ],
+        "br": [
+          833.0,
+          642.0
+        ],
+        "bl": [
+          227.0,
+          632.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 737,
+        "components": [
+          {
+            "box": [
+              241,
+              25,
+              227,
+              233
+            ],
+            "area": 22876,
+            "vertices": [
+              [
+                242,
+                25
+              ],
+              [
+                317,
+                27
+              ],
+              [
+                467,
+                184
+              ],
+              [
+                465,
+                257
+              ],
+              [
+                314,
+                252
+              ],
+              [
+                241,
+                98
+              ]
+            ]
+          },
+          {
+            "box": [
+              545,
+              37,
+              75,
+              73
+            ],
+            "area": 2597,
+            "vertices": [
+              [
+                619,
+                37
+              ],
+              [
+                618,
+                109
+              ],
+              [
+                546,
+                107
+              ],
+              [
+                547,
+                40
+              ]
+            ]
+          },
+          {
+            "box": [
+              768,
+              40,
+              77,
+              75
+            ],
+            "area": 5523,
+            "vertices": [
+              [
+                844,
+                41
+              ],
+              [
+                843,
+                114
+              ],
+              [
+                768,
+                112
+              ],
+              [
+                771,
+                40
+              ]
+            ]
+          },
+          {
+            "box": [
+              541,
+              184,
+              77,
+              151
+            ],
+            "area": 5728,
+            "vertices": [
+              [
+                542,
+                184
+              ],
+              [
+                616,
+                186
+              ],
+              [
+                615,
+                334
+              ],
+              [
+                541,
+                255
+              ]
+            ]
+          },
+          {
+            "box": [
+              688,
+              188,
+              78,
+              77
+            ],
+            "area": 5268,
+            "vertices": [
+              [
+                691,
+                188
+              ],
+              [
+                765,
+                190
+              ],
+              [
+                764,
+                264
+              ],
+              [
+                689,
+                261
+              ]
+            ]
+          },
+          {
+            "box": [
+              376,
+              263,
+              240,
+              366
+            ],
+            "area": 34572,
+            "vertices": [
+              [
+                465,
+                263
+              ],
+              [
+                615,
+                414
+              ],
+              [
+                607,
+                627
+              ],
+              [
+                381,
+                622
+              ],
+              [
+                387,
+                332
+              ]
+            ]
+          },
+          {
+            "box": [
+              227,
+              556,
+              80,
+              78
+            ],
+            "area": 5874,
+            "vertices": [
+              [
+                230,
+                556
+              ],
+              [
+                306,
+                558
+              ],
+              [
+                302,
+                633
+              ],
+              [
+                227,
+                632
+              ]
+            ]
+          },
+          {
+            "box": [
+              757,
+              566,
+              78,
+              77
+            ],
+            "area": 5755,
+            "vertices": [
+              [
+                759,
+                566
+              ],
+              [
+                834,
+                568
+              ],
+              [
+                833,
+                642
+              ],
+              [
+                757,
+                640
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            844,
+            41
+          ],
+          [
+            833,
+            642
+          ],
+          [
+            227,
+            632
+          ],
+          [
+            242,
+            25
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 16343,
+      "geometry_review_notes": "DarkRoom: all six grids and source overlays reviewed; black cells retain ambient texture, colors remain identifiable.",
+      "reference_frame_index": 3,
+      "reference_frame_role": "DATA",
+      "reference_pattern_match": "64/64 reviewed symbols"
+    },
+    {
+      "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_04.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_010_DarkRoom_30fps_rgb\\frame_04.jpg",
+      "source_sha256": "30c46d0322f69ecf2ad422d7240a2006bc426245066867fc049958bb8e58d541",
+      "source_size": [
+        1080,
+        698
+      ],
+      "output_id": "frame_04",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          244.0,
+          34.0
+        ],
+        "tr": [
+          846.0,
+          50.0
+        ],
+        "br": [
+          835.0,
+          652.0
+        ],
+        "bl": [
+          229.0,
+          643.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 753,
+        "components": [
+          {
+            "box": [
+              242,
+              34,
+              154,
+              232
+            ],
+            "area": 22969,
+            "vertices": [
+              [
+                244,
+                34
+              ],
+              [
+                395,
+                40
+              ],
+              [
+                391,
+                265
+              ],
+              [
+                307,
+                260
+              ],
+              [
+                242,
+                109
+              ]
+            ]
+          },
+          {
+            "box": [
+              620,
+              46,
+              78,
+              150
+            ],
+            "area": 10947,
+            "vertices": [
+              [
+                624,
+                46
+              ],
+              [
+                696,
+                47
+              ],
+              [
+                693,
+                195
+              ],
+              [
+                620,
+                192
+              ]
+            ]
+          },
+          {
+            "box": [
+              770,
+              49,
+              77,
+              78
+            ],
+            "area": 5798,
+            "vertices": [
+              [
+                846,
+                50
+              ],
+              [
+                844,
+                126
+              ],
+              [
+                771,
+                124
+              ],
+              [
+                772,
+                49
+              ]
+            ]
+          },
+          {
+            "box": [
+              237,
+              338,
+              75,
+              77
+            ],
+            "area": 2967,
+            "vertices": [
+              [
+                311,
+                341
+              ],
+              [
+                311,
+                414
+              ],
+              [
+                237,
+                413
+              ],
+              [
+                238,
+                338
+              ]
+            ]
+          },
+          {
+            "box": [
+              688,
+              348,
+              78,
+              77
+            ],
+            "area": 5634,
+            "vertices": [
+              [
+                693,
+                348
+              ],
+              [
+                765,
+                349
+              ],
+              [
+                763,
+                424
+              ],
+              [
+                688,
+                421
+              ]
+            ]
+          },
+          {
+            "box": [
+              229,
+              568,
+              80,
+              77
+            ],
+            "area": 5956,
+            "vertices": [
+              [
+                307,
+                568
+              ],
+              [
+                304,
+                644
+              ],
+              [
+                229,
+                643
+              ],
+              [
+                231,
+                568
+              ]
+            ]
+          },
+          {
+            "box": [
+              761,
+              576,
+              77,
+              77
+            ],
+            "area": 5691,
+            "vertices": [
+              [
+                763,
+                576
+              ],
+              [
+                837,
+                578
+              ],
+              [
+                835,
+                652
+              ],
+              [
+                761,
+                649
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            846,
+            50
+          ],
+          [
+            835,
+            652
+          ],
+          [
+            229,
+            643
+          ],
+          [
+            244,
+            34
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 10809,
+      "geometry_review_notes": "DarkRoom: all six grids and source overlays reviewed; black cells retain ambient texture, colors remain identifiable.",
+      "reference_frame_index": 4,
+      "reference_frame_role": "DATA",
+      "reference_pattern_match": "64/64 reviewed symbols"
+    },
+    {
+      "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_05.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_010_DarkRoom_30fps_rgb\\frame_05.jpg",
+      "source_sha256": "c6ab259ff9066b977b24ec4058a564135eccc8fd3f8b6d8bc5a1046704a5558b",
+      "source_size": [
+        1078,
+        719
+      ],
+      "output_id": "frame_05",
+      "geometry_method": "three_white_corner_squares_inferred_BR",
+      "outer_corners": {
+        "tl": [
+          241.22910282506564,
+          38.057879337129485
+        ],
+        "tr": [
+          844.2524855343914,
+          54.744307321324435
+        ],
+        "br": [
+          831.5674249494975,
+          652.1808725384228
+        ],
+        "bl": [
+          226.88461995029004,
+          646.9266810066757
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 775,
+        "components": [
+          {
+            "box": [
+              240,
+              38,
+              78,
+              79
+            ],
+            "area": 5865,
+            "vertices": [
+              [
+                242,
+                38
+              ],
+              [
+                317,
+                41
+              ],
+              [
+                315,
+                116
+              ],
+              [
+                240,
+                113
+              ]
+            ]
+          },
+          {
+            "box": [
+              769,
+              53,
+              76,
+              77
+            ],
+            "area": 5641,
+            "vertices": [
+              [
+                771,
+                53
+              ],
+              [
+                844,
+                55
+              ],
+              [
+                842,
+                129
+              ],
+              [
+                769,
+                127
+              ]
+            ]
+          },
+          {
+            "box": [
+              227,
+              570,
+              80,
+              78
+            ],
+            "area": 5994,
+            "vertices": [
+              [
+                229,
+                571
+              ],
+              [
+                306,
+                572
+              ],
+              [
+                303,
+                647
+              ],
+              [
+                227,
+                647
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            844,
+            55
+          ],
+          [
+            842,
+            129
+          ],
+          [
+            303,
+            647
+          ],
+          [
+            227,
+            647
+          ],
+          [
+            242,
+            38
+          ]
+        ],
+        "marker_vertex_rms_pixels": 0.8225975298960108,
+        "marker_vertex_max_error_pixels": 1.194675467487285
+      },
+      "non_grayscale_pixels": 6,
+      "geometry_review_notes": "DarkRoom: all six grids and source overlays reviewed; black cells retain ambient texture, colors remain identifiable.",
+      "reference_frame_index": 5,
+      "reference_frame_role": "END",
+      "reference_pattern_match": "64/64 reviewed symbols"
+    }
+  ],
+  "errors": [],
+  "geometry_review_date": "2026-11-27",
+  "reference_order_verified": true,
+  "capture_timestamps_available": false,
+  "reference_order": [
+    "MLCAP_010_DarkRoom_30fps_rgb/frame_00.jpg",
+    "MLCAP_010_DarkRoom_30fps_rgb/frame_01.jpg",
+    "MLCAP_010_DarkRoom_30fps_rgb/frame_02.jpg",
+    "MLCAP_010_DarkRoom_30fps_rgb/frame_03.jpg",
+    "MLCAP_010_DarkRoom_30fps_rgb/frame_04.jpg",
+    "MLCAP_010_DarkRoom_30fps_rgb/frame_05.jpg"
+  ],
+  "labeling_report": "labeling/reference_alignment.json"
+}

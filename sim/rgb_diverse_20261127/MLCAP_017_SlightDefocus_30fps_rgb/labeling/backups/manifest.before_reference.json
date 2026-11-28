@@ -1,0 +1,1216 @@
+{
+  "format": "cubeocc-rgb-preprocessing-v1",
+  "input_dir": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_017_SlightDefocus_30fps_rgb",
+  "output_size": [
+    160,
+    120
+  ],
+  "channel_order": "RGB",
+  "grid": [
+    8,
+    8
+  ],
+  "interpolation": "Pillow bicubic, one shared inverse homography for RGB",
+  "color_correction": "none",
+  "denoise": "bypass",
+  "sample_pixels_per_cell": 81,
+  "optical_order_verified": false,
+  "truth_source": null,
+  "script_sha256": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+  "geometry_source_sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+  "frames": [
+    {
+      "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_00.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_017_SlightDefocus_30fps_rgb\\frame_00.jpg",
+      "source_sha256": "0b9aca4b90da250182892c6feff188be8ae092a2be06b918a039d8956fd0ca81",
+      "source_size": [
+        1080,
+        646
+      ],
+      "output_id": "frame_00",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          259.0,
+          18.0
+        ],
+        "tr": [
+          853.0,
+          23.0
+        ],
+        "br": [
+          845.0,
+          611.0
+        ],
+        "bl": [
+          260.0,
+          607.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 697,
+        "components": [
+          {
+            "box": [
+              259,
+              18,
+              595,
+              594
+            ],
+            "area": 347298,
+            "vertices": [
+              [
+                259,
+                18
+              ],
+              [
+                853,
+                23
+              ],
+              [
+                845,
+                611
+              ],
+              [
+                260,
+                607
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            259,
+            18
+          ],
+          [
+            853,
+            23
+          ],
+          [
+            845,
+            611
+          ],
+          [
+            260,
+            607
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 789,
+      "geometry_review_notes": "SlightDefocus: all six grids reviewed, colored bloom in dark cells retained; intended symbols identifiable across the complete patterns."
+    },
+    {
+      "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_01.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_017_SlightDefocus_30fps_rgb\\frame_01.jpg",
+      "source_sha256": "cf6f54473b216114a29913d6273d90bc1333487026b074af8ae73ae723daf994",
+      "source_size": [
+        1080,
+        636
+      ],
+      "output_id": "frame_01",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          259.0,
+          17.0
+        ],
+        "tr": [
+          853.0,
+          22.0
+        ],
+        "br": [
+          845.0,
+          609.0
+        ],
+        "bl": [
+          261.0,
+          606.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 686,
+        "components": [
+          {
+            "box": [
+              259,
+              17,
+              74,
+              75
+            ],
+            "area": 5472,
+            "vertices": [
+              [
+                332,
+                18
+              ],
+              [
+                332,
+                91
+              ],
+              [
+                259,
+                89
+              ],
+              [
+                259,
+                17
+              ]
+            ]
+          },
+          {
+            "box": [
+              780,
+              21,
+              74,
+              74
+            ],
+            "area": 5313,
+            "vertices": [
+              [
+                853,
+                22
+              ],
+              [
+                851,
+                94
+              ],
+              [
+                780,
+                93
+              ],
+              [
+                782,
+                21
+              ]
+            ]
+          },
+          {
+            "box": [
+              705,
+              96,
+              73,
+              72
+            ],
+            "area": 5207,
+            "vertices": [
+              [
+                777,
+                96
+              ],
+              [
+                774,
+                167
+              ],
+              [
+                705,
+                166
+              ],
+              [
+                705,
+                96
+              ]
+            ]
+          },
+          {
+            "box": [
+              408,
+              168,
+              73,
+              73
+            ],
+            "area": 5263,
+            "vertices": [
+              [
+                480,
+                170
+              ],
+              [
+                479,
+                240
+              ],
+              [
+                408,
+                240
+              ],
+              [
+                408,
+                168
+              ]
+            ]
+          },
+          {
+            "box": [
+              701,
+              390,
+              73,
+              73
+            ],
+            "area": 5069,
+            "vertices": [
+              [
+                703,
+                390
+              ],
+              [
+                772,
+                392
+              ],
+              [
+                769,
+                462
+              ],
+              [
+                702,
+                460
+              ]
+            ]
+          },
+          {
+            "box": [
+              408,
+              462,
+              73,
+              74
+            ],
+            "area": 5282,
+            "vertices": [
+              [
+                408,
+                462
+              ],
+              [
+                480,
+                463
+              ],
+              [
+                480,
+                535
+              ],
+              [
+                408,
+                534
+              ]
+            ]
+          },
+          {
+            "box": [
+              260,
+              536,
+              73,
+              71
+            ],
+            "area": 5171,
+            "vertices": [
+              [
+                332,
+                536
+              ],
+              [
+                331,
+                606
+              ],
+              [
+                261,
+                606
+              ],
+              [
+                261,
+                536
+              ]
+            ]
+          },
+          {
+            "box": [
+              774,
+              538,
+              73,
+              72
+            ],
+            "area": 5032,
+            "vertices": [
+              [
+                775,
+                539
+              ],
+              [
+                846,
+                539
+              ],
+              [
+                845,
+                609
+              ],
+              [
+                775,
+                606
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            853,
+            22
+          ],
+          [
+            845,
+            609
+          ],
+          [
+            261,
+            606
+          ],
+          [
+            259,
+            17
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 17573,
+      "geometry_review_notes": "SlightDefocus: all six grids reviewed, colored bloom in dark cells retained; intended symbols identifiable across the complete patterns."
+    },
+    {
+      "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_02.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_017_SlightDefocus_30fps_rgb\\frame_02.jpg",
+      "source_sha256": "1aec76b497362422a79cb3710d009ba0b18f7674b5a6b730084ea9b826d4e1d2",
+      "source_size": [
+        1080,
+        641
+      ],
+      "output_id": "frame_02",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          260.0,
+          21.0
+        ],
+        "tr": [
+          853.0,
+          25.0
+        ],
+        "br": [
+          845.0,
+          612.0
+        ],
+        "bl": [
+          261.0,
+          609.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 692,
+        "components": [
+          {
+            "box": [
+              259,
+              20,
+              149,
+              76
+            ],
+            "area": 10643,
+            "vertices": [
+              [
+                407,
+                23
+              ],
+              [
+                407,
+                95
+              ],
+              [
+                260,
+                91
+              ],
+              [
+                260,
+                21
+              ]
+            ]
+          },
+          {
+            "box": [
+              779,
+              24,
+              75,
+              75
+            ],
+            "area": 5319,
+            "vertices": [
+              [
+                852,
+                24
+              ],
+              [
+                851,
+                97
+              ],
+              [
+                779,
+                98
+              ],
+              [
+                781,
+                25
+              ]
+            ]
+          },
+          {
+            "box": [
+              556,
+              243,
+              73,
+              82
+            ],
+            "area": 5251,
+            "vertices": [
+              [
+                628,
+                324
+              ],
+              [
+                556,
+                318
+              ],
+              [
+                558,
+                247
+              ],
+              [
+                628,
+                243
+              ]
+            ]
+          },
+          {
+            "box": [
+              702,
+              389,
+              146,
+              79
+            ],
+            "area": 5385,
+            "vertices": [
+              [
+                702,
+                389
+              ],
+              [
+                847,
+                395
+              ],
+              [
+                846,
+                467
+              ],
+              [
+                775,
+                466
+              ]
+            ]
+          },
+          {
+            "box": [
+              555,
+              467,
+              72,
+              72
+            ],
+            "area": 4904,
+            "vertices": [
+              [
+                626,
+                467
+              ],
+              [
+                625,
+                538
+              ],
+              [
+                556,
+                534
+              ],
+              [
+                556,
+                467
+              ]
+            ]
+          },
+          {
+            "box": [
+              261,
+              539,
+              72,
+              72
+            ],
+            "area": 4861,
+            "vertices": [
+              [
+                331,
+                540
+              ],
+              [
+                328,
+                609
+              ],
+              [
+                262,
+                610
+              ],
+              [
+                261,
+                539
+              ]
+            ]
+          },
+          {
+            "box": [
+              774,
+              541,
+              73,
+              72
+            ],
+            "area": 5155,
+            "vertices": [
+              [
+                774,
+                542
+              ],
+              [
+                845,
+                542
+              ],
+              [
+                845,
+                612
+              ],
+              [
+                774,
+                611
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            853,
+            25
+          ],
+          [
+            845,
+            612
+          ],
+          [
+            261,
+            609
+          ],
+          [
+            260,
+            21
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 17543,
+      "geometry_review_notes": "SlightDefocus: all six grids reviewed, colored bloom in dark cells retained; intended symbols identifiable across the complete patterns."
+    },
+    {
+      "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_03.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_017_SlightDefocus_30fps_rgb\\frame_03.jpg",
+      "source_sha256": "563c44e86a76d340811073c882678e36155e84c18da92f50a9783c98fcb8b874",
+      "source_size": [
+        1080,
+        639
+      ],
+      "output_id": "frame_03",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          260.0,
+          20.0
+        ],
+        "tr": [
+          853.0,
+          26.0
+        ],
+        "br": [
+          845.0,
+          613.0
+        ],
+        "bl": [
+          261.0,
+          610.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 690,
+        "components": [
+          {
+            "box": [
+              259,
+              20,
+              74,
+              76
+            ],
+            "area": 5313,
+            "vertices": [
+              [
+                260,
+                20
+              ],
+              [
+                332,
+                22
+              ],
+              [
+                332,
+                95
+              ],
+              [
+                259,
+                90
+              ]
+            ]
+          },
+          {
+            "box": [
+              780,
+              24,
+              74,
+              74
+            ],
+            "area": 5286,
+            "vertices": [
+              [
+                853,
+                26
+              ],
+              [
+                851,
+                97
+              ],
+              [
+                780,
+                97
+              ],
+              [
+                783,
+                24
+              ]
+            ]
+          },
+          {
+            "box": [
+              335,
+              96,
+              73,
+              148
+            ],
+            "area": 10706,
+            "vertices": [
+              [
+                406,
+                97
+              ],
+              [
+                407,
+                243
+              ],
+              [
+                336,
+                242
+              ],
+              [
+                335,
+                96
+              ]
+            ]
+          },
+          {
+            "box": [
+              481,
+              317,
+              146,
+              150
+            ],
+            "area": 10530,
+            "vertices": [
+              [
+                482,
+                317
+              ],
+              [
+                554,
+                319
+              ],
+              [
+                626,
+                395
+              ],
+              [
+                626,
+                466
+              ],
+              [
+                554,
+                465
+              ],
+              [
+                481,
+                391
+              ]
+            ]
+          },
+          {
+            "box": [
+              260,
+              539,
+              72,
+              72
+            ],
+            "area": 4902,
+            "vertices": [
+              [
+                261,
+                539
+              ],
+              [
+                331,
+                540
+              ],
+              [
+                328,
+                609
+              ],
+              [
+                261,
+                610
+              ]
+            ]
+          },
+          {
+            "box": [
+              774,
+              542,
+              73,
+              72
+            ],
+            "area": 5038,
+            "vertices": [
+              [
+                845,
+                542
+              ],
+              [
+                845,
+                613
+              ],
+              [
+                777,
+                611
+              ],
+              [
+                775,
+                542
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            853,
+            26
+          ],
+          [
+            845,
+            613
+          ],
+          [
+            261,
+            610
+          ],
+          [
+            260,
+            20
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 17597,
+      "geometry_review_notes": "SlightDefocus: all six grids reviewed, colored bloom in dark cells retained; intended symbols identifiable across the complete patterns."
+    },
+    {
+      "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_04.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_017_SlightDefocus_30fps_rgb\\frame_04.jpg",
+      "source_sha256": "da51d21699a4df1a5879204c425fed73e6e8df4d3d9ed66a0fb14efa147732f1",
+      "source_size": [
+        1080,
+        658
+      ],
+      "output_id": "frame_04",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          260.0,
+          23.0
+        ],
+        "tr": [
+          853.0,
+          28.0
+        ],
+        "br": [
+          845.0,
+          616.0
+        ],
+        "bl": [
+          261.0,
+          612.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 710,
+        "components": [
+          {
+            "box": [
+              259,
+              23,
+              149,
+              225
+            ],
+            "area": 21575,
+            "vertices": [
+              [
+                260,
+                23
+              ],
+              [
+                406,
+                25
+              ],
+              [
+                406,
+                247
+              ],
+              [
+                334,
+                245
+              ],
+              [
+                260,
+                96
+              ]
+            ]
+          },
+          {
+            "box": [
+              630,
+              27,
+              75,
+              149
+            ],
+            "area": 10585,
+            "vertices": [
+              [
+                703,
+                27
+              ],
+              [
+                702,
+                175
+              ],
+              [
+                631,
+                172
+              ],
+              [
+                634,
+                27
+              ]
+            ]
+          },
+          {
+            "box": [
+              779,
+              27,
+              75,
+              75
+            ],
+            "area": 5501,
+            "vertices": [
+              [
+                852,
+                27
+              ],
+              [
+                852,
+                101
+              ],
+              [
+                780,
+                101
+              ],
+              [
+                781,
+                27
+              ]
+            ]
+          },
+          {
+            "box": [
+              703,
+              325,
+              73,
+              72
+            ],
+            "area": 5177,
+            "vertices": [
+              [
+                775,
+                325
+              ],
+              [
+                774,
+                396
+              ],
+              [
+                703,
+                395
+              ],
+              [
+                704,
+                325
+              ]
+            ]
+          },
+          {
+            "box": [
+              260,
+              542,
+              74,
+              71
+            ],
+            "area": 5065,
+            "vertices": [
+              [
+                333,
+                543
+              ],
+              [
+                332,
+                612
+              ],
+              [
+                261,
+                612
+              ],
+              [
+                261,
+                542
+              ]
+            ]
+          },
+          {
+            "box": [
+              774,
+              545,
+              73,
+              72
+            ],
+            "area": 5054,
+            "vertices": [
+              [
+                846,
+                545
+              ],
+              [
+                845,
+                616
+              ],
+              [
+                774,
+                614
+              ],
+              [
+                774,
+                545
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            853,
+            28
+          ],
+          [
+            845,
+            616
+          ],
+          [
+            261,
+            612
+          ],
+          [
+            260,
+            23
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 13310,
+      "geometry_review_notes": "SlightDefocus: all six grids reviewed, colored bloom in dark cells retained; intended symbols identifiable across the complete patterns."
+    },
+    {
+      "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_05.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_017_SlightDefocus_30fps_rgb\\frame_05.jpg",
+      "source_sha256": "ebf7a115887ca736e6b448ca7be17f82791c3e60ed3e652d30ba6477a288862f",
+      "source_size": [
+        1080,
+        671
+      ],
+      "output_id": "frame_05",
+      "geometry_method": "three_white_corner_squares_inferred_BR",
+      "outer_corners": {
+        "tl": [
+          258.2187275578253,
+          24.200029448523093
+        ],
+        "tr": [
+          853.0175966255185,
+          28.30603169678234
+        ],
+        "br": [
+          842.1394155499834,
+          616.5407254199271
+        ],
+        "bl": [
+          259.80491995216835,
+          613.7435864264128
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 724,
+        "components": [
+          {
+            "box": [
+              259,
+              25,
+              74,
+              75
+            ],
+            "area": 5314,
+            "vertices": [
+              [
+                259,
+                25
+              ],
+              [
+                332,
+                26
+              ],
+              [
+                331,
+                99
+              ],
+              [
+                259,
+                97
+              ]
+            ]
+          },
+          {
+            "box": [
+              779,
+              29,
+              74,
+              74
+            ],
+            "area": 4386,
+            "vertices": [
+              [
+                852,
+                29
+              ],
+              [
+                851,
+                102
+              ],
+              [
+                779,
+                102
+              ],
+              [
+                780,
+                29
+              ]
+            ]
+          },
+          {
+            "box": [
+              260,
+              543,
+              73,
+              71
+            ],
+            "area": 4702,
+            "vertices": [
+              [
+                332,
+                543
+              ],
+              [
+                331,
+                613
+              ],
+              [
+                261,
+                613
+              ],
+              [
+                261,
+                543
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            852,
+            29
+          ],
+          [
+            851,
+            102
+          ],
+          [
+            331,
+            613
+          ],
+          [
+            261,
+            613
+          ],
+          [
+            259,
+            25
+          ]
+        ],
+        "marker_vertex_rms_pixels": 1.6769462561579096,
+        "marker_vertex_max_error_pixels": 2.3446900241182385
+      },
+      "non_grayscale_pixels": 160,
+      "geometry_review_notes": "SlightDefocus: all six grids reviewed, colored bloom in dark cells retained; intended symbols identifiable across the complete patterns."
+    }
+  ],
+  "errors": [],
+  "geometry_review_date": "2026-11-27"
+}

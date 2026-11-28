@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/occ_project/CubeOCC/rtl/rgb_svm_classifier.sv" into library work
+INFO: [VRFC 10-311] analyzing module rgb_svm_classifier
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/occ_project/CubeOCC/tb/rgb_svm_classifier_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module rgb_svm_classifier_tb

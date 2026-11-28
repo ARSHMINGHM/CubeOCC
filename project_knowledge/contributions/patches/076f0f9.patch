@@ -1,0 +1,343 @@
+commit 076f0f9d1aecf5ebf1657e9025c734ccf653af5e
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Wed Oct 7 20:48:26 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Wed Oct 7 20:48:26 2026 +0330
+
+    Add cell-level error baseline and guard logging testbench
+    
+    - Modified tb/cubeocc_top_image_tb.sv to log guard outputs and threshold actually used.
+    - Added dataset/cell_error_report.py to automatically align frames and calculate cell error rate.
+    - Added Obsidian notes for V2 dynamic threshold baseline findings.
+
+diff --git a/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md b/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md
+new file mode 100644
+index 0000000..0d109a0
+--- /dev/null
++++ b/CubeOCC_Obsidian_Vault/15_09_V2_DYNAMIC_THRESHOLD_BASELINE_FINDINGS.md
+@@ -0,0 +1,74 @@
++---
++project: CubeOCC
++type: working-notes
++status: working-notes (not source-of-truth; does not change 01_CONFIRMED_REQUIREMENTS)
++last_reviewed: 2026-10-07
++---
++
++# V2 dynamic_threshold_sampler: baseline findings (working notes)
++
++Purpose: let anyone retrace how the first cell-level baseline of
++`dynamic_threshold_sampler.sv` was obtained and what is still unverified.
++No RTL was changed in this step.
++
++## Data
++
++- 62 capture sets, 807 grayscale frames (61 sets x 13 frames, one set x 14).
++- Manual frame-level labels (`symbols_review.json`): true 669, mid 19, false 119.
++  A few labels are known to be wrong (the review tool has no undo).
++- Golden message per frame index is **approximate**: per-index majority of
++  frames graded `true`. It is consistent with the sender mapper (START all 1,
++  4 white corners in DATA, CLK cell at row 0 / col 1 toggling 0,1,0,1..., END with
++  BR and CLK off). The sender `*_frames.jsonl` was not available yet; replace the
++  golden with it via `--golden-jsonl` as soon as it is found.
++
++## Cell-level baseline (`dataset/cell_error_report.py`, approximate golden)
++
++- 51,648 cells, 1,926 errors = 3.73 %.
++- 1,883 black-read-as-white vs 43 white-read-as-black (98 % one direction).
++- 28 of 62 sets have zero errors; the 10 worst sets hold 84 % of the errors.
++- Worst sets: 055, 038, 039, 037, 026 (28-34 %), 048 (16 %), 020 (6.4 %),
++  022, 054, 044.
++- Frame alignment uses a monotonic DP. Six false-labeled frames in 026/038/039
++  may be mis-aligned (nearly all cells read white); do not trust them until the
++  sender golden is available.
++
++## Observations about the sampler (from RTL reading + Python replay of results.json)
++
++1. Threshold = (mean of the 4 corner **full-cell** averages of the first valid
++   frame after reset) / 2, then frozen. Assumes black level = 0.
++2. The learning (START) frame is classified with the reset threshold (128),
++   not the learned one (non-blocking update). Seen on `MLCAP_002` (learned 65,
++   START read as 63 ones). To be confirmed with the new `thresh_used` column.
++3. `sampler_state` / `dynamic_thresh` in `results.json` are logged after the
++   update, so the learning frame shows state 2; the note in
++   `run_cubeocc_top_image_sim.py` is misleading.
++4. `grid_corner_frame_guard` already learns white from START (5/8 of the weakest
++   corner) and flags START/DATA/END, but `dynamic_threshold_sampler` does not use it.
++5. Failure modes in the worst sets (replayed from the warped PNGs):
++   - strong bloom in 026/037/038/039/055: black cells read ~50-65 % of white and
++     overlap with white cells, so no global threshold separates them;
++   - fixed glare patch in 020 at cells 27, 28, 35, 36, 59;
++   - 048 is Cam30/Opt60 (frame-rate/content mismatch), not a threshold problem.
++6. Threshold schemes tried offline on 14 sets (77 DATA frames each group, corner
++   cells excluded, approximate golden), bad bits:
++
++   | scheme | sets 001-007 | worst sets (020,026,037,038,039,048,055) |
++   |---|---|---|
++   | current (START/2, frozen) | 52 | 1618 |
++   | 5/8 of weakest START corner, frozen (guard style) | 34 | 1362 |
++   | per-frame (min+max)/2 of data cells | 41 | 472 |
++   | per-frame 2-means of data cells | 42 | 380 |
++
++   A per-frame threshold helps most; a linear neighbor-bloom model on top of it
++   added little (ceiling with true bits still left 54 of 77 frames wrong).
++   Not validated on all 62 sets.
++
++## Open items
++
++- [ ] Sender `*_frames.jsonl` to replace the approximate golden.
++- [ ] Run the extended testbench (guard columns, `thresh_used`) and confirm item 2.
++- [ ] Armin/Mohsen: Defocus sets (037, 038, 039, 055) dropped from training or kept
++      as hard test. Current lean: keep as hard test.
++- [ ] Feature choice for the SVM stays with the feature document; compare on all
++      sets, split by capture set.
+diff --git a/dataset/cell_error_report.py b/dataset/cell_error_report.py
+new file mode 100644
+index 0000000..d4c4aa4
+--- /dev/null
++++ b/dataset/cell_error_report.py
+@@ -0,0 +1,171 @@
++#!/usr/bin/env python3
++"""Automatic cell-level error baseline for the CubeOCC grayscale sampler.
++
++No manual per-cell labeling needed. For every capture set the 64-bit symbol
++words from the sampler are aligned (monotonic DP, tolerant of duplicated or
++skipped optical frames) to a golden 13-frame message, then compared cell by
++cell.
++
++Golden message, in order of preference:
++  1. --golden-jsonl  : the sender's *_frames.jsonl (exact truth)
++  2. fallback        : per-frame-index majority vote of frames you graded
++                       "true" in symbols_review.json (approximate truth)
++
++Input frames: symbols_review.json (has grades) or results.json.
++Cell index = row*8+col, bit string is MSB..LSB (bit[i] at char 63-i), the
++same convention as run_cubeocc_top_image_sim.py.
++
++Usage:
++  python cell_error_report.py --frames symbols_review.json [--golden-jsonl X.jsonl] [--out cell_errors]
++"""
++import argparse, collections, csv, json, sys
++from pathlib import Path
++
++N = 64
++
++def ham(a, b):
++    return sum(x != y for x, y in zip(a, b))
++
++def align_cost(captured, golden, down_weight=3):
++    """Alignment cost. Bloom/glare turns black cells white (golden 0 -> read 1),
++    which can make a corrupted frame look closer to the wrong golden frame under
++    plain Hamming distance. White cells read as black (golden 1 -> read 0) are
++    rare, so they weigh more: the true golden frame is the one that explains
++    every white cell."""
++    up = sum(1 for g, c in zip(golden, captured) if g == "0" and c == "1")
++    down = sum(1 for g, c in zip(golden, captured) if g == "1" and c == "0")
++    return up + down_weight * down
++
++def load_frames(path):
++    d = json.loads(Path(path).read_text(encoding="utf-8"))
++    frames = d["frames"]
++    rows = []
++    if isinstance(frames, dict):               # symbols_review.json
++        for key, v in frames.items():
++            rows.append({"key": key, "set": v["capture_set"], "bits": v["symbols_bits"], "grade": v.get("grade")})
++    else:                                       # results.json
++        for v in frames:
++            rows.append({"key": v["relative_path"], "set": v["capture_set"], "bits": v["symbols_bits"], "grade": None})
++    by = collections.OrderedDict()
++    for r in rows:
++        by.setdefault(r["set"], []).append(r)
++    return by
++
++def to_cellstr(cells):
++    # sender 'cells' string is row-major cell 0..63; sampler string is MSB..LSB -> reverse
++    return cells[::-1]
++
++def golden_from_jsonl(path):
++    recs = [json.loads(l) for l in Path(path).read_text(encoding="ascii").splitlines() if l.strip()]
++    recs.sort(key=lambda r: r["index"])
++    out = []
++    for r in recs:
++        c = r["cells"]
++        if len(c) != N or set(c) - set("01"):
++            raise SystemExit("jsonl is not an 8x8 grayscale mapping (cells must be 64 chars of 0/1)")
++        out.append(to_cellstr(c))
++    return out
++
++def golden_from_votes(by, length=13, min_votes=3):
++    gold = []
++    for i in range(length):
++        c = collections.Counter(l[i]["bits"] for l in by.values() if len(l) > i and l[i]["grade"] == "true")
++        if not c or c.most_common(1)[0][1] < min_votes:
++            raise SystemExit(f"not enough 'true' frames to vote golden frame {i}")
++        gold.append(c.most_common(1)[0][0])
++    return gold
++
++def align(frames, gold, step_penalty=14):
++    """Monotonic DP: captured frame i -> golden index j(i), j non-decreasing,
++    step 0 (repeat), 1 (normal) or 2 (skip). Non-unit steps cost step_penalty."""
++    n, m = len(frames), len(gold)
++    INF = 10**9
++    cost = [[align_cost(f["bits"], g) for g in gold] for f in frames]
++    dp = [[INF] * m for _ in range(n)]
++    back = [[-1] * m for _ in range(n)]
++    for j in range(m):
++        dp[0][j] = cost[0][j] + 2 * j            # mild prior: sets start near frame 0
++    for i in range(1, n):
++        for j in range(m):
++            for step in (0, 1, 2):
++                pj = j - step
++                if pj < 0 or dp[i - 1][pj] >= INF:
++                    continue
++                v = dp[i - 1][pj] + cost[i][j] + (0 if step == 1 else step_penalty)
++                if v < dp[i][j]:
++                    dp[i][j] = v; back[i][j] = pj
++    j = min(range(m), key=lambda x: dp[n - 1][x])
++    path = [0] * n
++    for i in range(n - 1, -1, -1):
++        path[i] = j
++        j = back[i][j] if i else j
++    return path
++
++def main():
++    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
++    ap.add_argument("--frames", required=True)
++    ap.add_argument("--golden-jsonl")
++    ap.add_argument("--out", default="cell_errors")
++    ap.add_argument("--step-penalty", type=int, default=14)
++    a = ap.parse_args()
++
++    by = load_frames(a.frames)
++    gold = golden_from_jsonl(a.golden_jsonl) if a.golden_jsonl else golden_from_votes(by)
++    src = "sender jsonl" if a.golden_jsonl else "majority of 'true' frames (approximate)"
++    print(f"golden: {len(gold)} frames from {src}")
++
++    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
++    cell_err = [0] * N; cell_n = [0] * N
++    tot = collections.Counter(); per_set = {}
++    with (out / "per_frame.csv").open("w", newline="", encoding="utf-8") as fh:
++        w = csv.writer(fh)
++        w.writerow(["set", "frame", "key", "grade", "golden_index", "aligned_shift", "cell_errors", "black_as_white", "white_as_black", "wrong_cells"])
++        for s, frames in by.items():
++            path = align(frames, gold, a.step_penalty)
++            e_set = 0; shifted = 0; raw_set = 0
++            for i, (f, j) in enumerate(zip(frames, path)):
++                g = gold[j]; b = f["bits"]
++                up = dn = 0; wrong = []
++                for c in range(N):
++                    gb, bb = g[63 - c], b[63 - c]
++                    cell_n[c] += 1
++                    if gb != bb:
++                        cell_err[c] += 1; wrong.append(c)
++                        if gb == "0": up += 1
++                        else: dn += 1
++                e = up + dn; e_set += e; tot["up"] += up; tot["down"] += dn
++                raw_set += ham(gold[min(i, len(gold) - 1)], b)
++                tot["cells"] += N; tot["frames"] += 1
++                tot["frames_bad"] += e > 0
++                sh = j - min(i, len(gold) - 1)
++                shifted += sh != 0
++                w.writerow([s, i, f["key"], f["grade"], j, sh, e, up, dn, " ".join(map(str, wrong))])
++            per_set[s] = {"frames": len(frames), "cell_error_rate": e_set / (len(frames) * N),
++                          "index_based_error_rate": raw_set / (len(frames) * N), "shifted_frames": shifted}
++            tot["shifted"] += shifted
++
++    errs = tot["up"] + tot["down"]
++    print(f"frames {tot['frames']}  cells {tot['cells']}  cell errors {errs}  rate {100*errs/tot['cells']:.2f}%")
++    print(f"black read as white: {tot['up']}   white read as black: {tot['down']}   frames with >=1 wrong cell: {tot['frames_bad']}")
++    print(f"frames aligned to a different golden index than their position: {tot['shifted']}")
++    ranked = sorted(per_set.items(), key=lambda kv: -kv[1]["cell_error_rate"])
++    tot_err_sets = sum(v["cell_error_rate"] * v["frames"] * N for v in per_set.values())
++    top10 = sum(v["cell_error_rate"] * v["frames"] * N for _, v in ranked[:10])
++    print(f"sets with zero errors: {sum(1 for v in per_set.values() if v['cell_error_rate']==0)}/{len(per_set)};"
++          f" worst 10 sets hold {100*top10/max(tot_err_sets,1):.0f}% of errors")
++    print("worst sets:")
++    for s, v in ranked[:12]:
++        print(f"  {s:38s} cell error {100*v['cell_error_rate']:5.1f}%  (by index only {100*v['index_based_error_rate']:5.1f}%)  shifted frames {v['shifted_frames']}")
++    print("per-cell error rate by grid position (%, rows top->bottom):")
++    for r in range(8):
++        print("  " + " ".join(f"{100*cell_err[r*8+c]/max(cell_n[r*8+c],1):5.1f}" for c in range(8)))
++    (out / "summary.json").write_text(json.dumps({
++        "golden_source": src, "totals": dict(tot),
++        "cell_error_rate_overall": errs / tot["cells"],
++        "per_set": per_set,
++        "per_cell_error_rate": [cell_err[c] / max(cell_n[c], 1) for c in range(N)],
++    }, indent=2), encoding="utf-8")
++    print(f"wrote {out/'per_frame.csv'} and {out/'summary.json'}")
++
++if __name__ == "__main__":
++    sys.exit(main())
+\ No newline at end of file
+diff --git a/tb/cubeocc_top_image_tb.sv b/tb/cubeocc_top_image_tb.sv
+index bb68580..50a63c1 100644
+--- a/tb/cubeocc_top_image_tb.sv
++++ b/tb/cubeocc_top_image_tb.sv
+@@ -50,6 +50,36 @@ module cubeocc_top_image_tb;
+     wire [15:0] dynamic_thresh_tap      = dut.u_sampler.dynamic_thresh;
+     wire [1:0]  sampler_state_tap       = dut.u_sampler.state;
+ 
++    // grid_corner_frame_guard outputs (already instantiated inside
++    // roi_warp_grid_pipeline, currently not consumed by the sampler).
++    wire        g_transfer_active_tap = dut.u_pipeline.guard_transfer_active;
++    wire        g_start_learned_tap   = dut.u_pipeline.guard_start_learned;
++    wire        g_data_valid_tap      = dut.u_pipeline.guard_data_valid;
++    wire        g_discarded_tap       = dut.u_pipeline.guard_frame_discarded;
++    wire        g_end_detected_tap    = dut.u_pipeline.guard_end_detected;
++    wire        g_ignored_tap         = dut.u_pipeline.guard_frame_ignored;
++    wire [2:0]  g_discard_reason_tap  = dut.u_pipeline.guard_discard_reason;
++    wire [7:0]  g_learned_white_tap   = dut.u_pipeline.guard_learned_white;
++    wire [7:0]  g_white_thresh_tap    = dut.u_pipeline.guard_white_threshold;
++    wire [7:0]  g_tl_tap              = dut.u_pipeline.guard_tl_average;
++    wire [7:0]  g_tr_tap              = dut.u_pipeline.guard_tr_average;
++    wire [7:0]  g_bl_tap              = dut.u_pipeline.guard_bl_average;
++    wire [7:0]  g_br_tap              = dut.u_pipeline.guard_br_average;
++
++    // Threshold/state the sampler actually used to classify the frame.
++    // Sampled on the same edge where the sampler sees grid_frame_done, i.e.
++    // before its non-blocking update of dynamic_thresh/state. The
++    // dynamic_thresh/state columns logged after symbols_valid are the values
++    // AFTER that update, so on the learning frame they differ from these.
++    logic [15:0] thresh_used = 16'd0;
++    logic [1:0]  state_used  = 2'd0;
++    always @(posedge pclk) begin
++        if (dut.u_pipeline.grid_frame_done) begin
++            thresh_used <= dut.u_sampler.dynamic_thresh;
++            state_used  <= dut.u_sampler.state;
++        end
++    end
++
+     // Dump the rectified 160x120 warped stream, same convention as
+     // roi_warp_grid_pipeline_image_tb.sv, so frames can be turned back into
+     // PNGs for visual review.
+@@ -83,8 +113,15 @@ module cubeocc_top_image_tb;
+ 
+             if (roi_valid) begin
+                 @(posedge symbols_valid); #1;
+-                $fwrite(symbols_file, "%0d,%0d,%0d,%b\n",
+-                    frame_index, sampler_state_tap, dynamic_thresh_tap, symbols_data);
++                // Guard pulses/levels are registered on the same grid_frame_done
++                // edge as symbols_valid, so they are stable here.
++                $fwrite(symbols_file, "%0d,%0d,%0d,%b,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d\n",
++                    frame_index, sampler_state_tap, dynamic_thresh_tap, symbols_data,
++                    state_used, thresh_used,
++                    g_transfer_active_tap, g_start_learned_tap, g_data_valid_tap,
++                    g_discarded_tap, g_end_detected_tap, g_ignored_tap,
++                    g_discard_reason_tap, g_learned_white_tap, g_white_thresh_tap,
++                    g_tl_tap, g_tr_tap, g_bl_tap, g_br_tap);
+                 emitted_index = emitted_index + 1;
+             end
+         end
+@@ -99,8 +136,11 @@ module cubeocc_top_image_tb;
+             $fatal(1, "Cannot open cubeocc_top_image_tb output files");
+ 
+         $fwrite(frame_file, "frame,roi_valid,tracking_active,roi_x,roi_y,roi_width,roi_height\n");
+-        // sampler_state: 0=IDLE, 1=LEARNING (this frame calibrated dynamic_thresh), 2=PROCESSING
+-        $fwrite(symbols_file, "frame,sampler_state,dynamic_thresh,symbols_data_binary\n");
++        // sampler_state / dynamic_thresh: values AFTER the sampler's frame_done update
++        //   (state 0=IDLE, 1=LEARNING, 2=PROCESSING; the learning frame already shows 2).
++        // state_used / thresh_used: values the sampler really classified this frame with.
++        // g_*: grid_corner_frame_guard outputs for the same frame.
++        $fwrite(symbols_file, "frame,sampler_state,dynamic_thresh,symbols_data_binary,state_used,thresh_used,g_transfer_active,g_start_learned,g_data_valid,g_discarded,g_end_detected,g_ignored,g_discard_reason,g_learned_white,g_white_threshold,g_tl,g_tr,g_bl,g_br\n");
+ 
+         reset_pipeline(); frame_index = 0; emitted_index = 0;
+         while (!$feof(list_file)) begin

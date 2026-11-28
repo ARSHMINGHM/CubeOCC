@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-28",
+  "reviewer": "assistant",
+  "frames": 360,
+  "new_groups_geometry_reviewed": 53,
+  "previously_reviewed_groups": 7,
+  "panels": "All 53 new six-frame source-overlay and rectified pattern contact sheets inspected; 28 threshold-180 correction alternatives and four special corrected panels inspected.",
+  "geometry_overrides": 32,
+  "independent_cell_annotation_images": 42,
+  "provisional_reference_transfer_images": 318,
+  "uncertain_photometry": [
+    "MLCAP_026_Dark_Screen100_rgb: saturation reduces distinction between classes",
+    "MLCAP_062_Locked_Angle30_rgb/frame_03.jpg: visible ghost/transition-like color"
+  ],
+  "screenshot_associations": {
+    "Screenshot_20260915_224837_Studio.jpg": 3,
+    "Screenshot_20260915_224541_Studio.jpg": 5,
+    "Screenshot_20260915_211701_Studio.jpg": 4
+  },
+  "model_updated": false,
+  "raw_files_modified": false
+}

@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Sat Nov 28 13:13:52 2026
+# Process ID: 912
+# Current directory: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_full_20261128
+# Command line: xsim.exe -log full_run.log -mode tcl -source {xsim.dir/rgb_full_run/xsim_script.tcl}
+# Log file: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_full_20261128/full_run.log
+# Journal file: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_full_20261128\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/rgb_full_run/xsim_script.tcl
+# xsim {rgb_full_run} -testplusarg PIXELS=D:/occ_project/CubeOCC/sim/rgb_full_20261128/vectors/pixels.mem -testplusarg CELLS=D:/occ_project/CubeOCC/sim/rgb_full_20261128/vectors/cells.mem -testplusarg FRAMES=360 -autoloadwcfg -runall
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+run -all
+PASS rgb_frame_sampler frames=360 pixels=6912000 cells=23040 scores=184320 output_stalls=13320 input_blocked=243402 source_bubbles=400614
+$finish called at time : 76004305 ns : File "D:/occ_project/CubeOCC/tb/rgb_frame_sampler_tb.sv" Line 147
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:26 . Memory (MB): peak = 221.469 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Nov 28 13:14:31 2026...

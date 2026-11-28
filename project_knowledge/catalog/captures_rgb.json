@@ -1,0 +1,3242 @@
+[
+  {
+    "path": "captures_rgb/MLCAP_001_Baseline_30fps_rgb/Screenshot_20260915_224837_Studio.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 763,
+    "height": 482,
+    "mode": "RGB",
+    "pixel_sha256": "e83ea090d2eb24a097881c3ce3399a86d56c10077eab8ae1916cc906c05aac00"
+  },
+  {
+    "path": "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 776,
+    "height": 485,
+    "mode": "RGB",
+    "pixel_sha256": "58f5a7f76065cb955a48f42a1e8ee9e57e6b9543aedb898cecfa82a0e201f132"
+  },
+  {
+    "path": "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 773,
+    "height": 477,
+    "mode": "RGB",
+    "pixel_sha256": "778166225caa255f3bbb5a24a52e2515c499cfe6e86b9137c1036e3acfba349c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 765,
+    "height": 481,
+    "mode": "RGB",
+    "pixel_sha256": "1586e247a12ca728d9eb1c4cb96eaf9b6c5bbd3df462f7968f408be280d789eb"
+  },
+  {
+    "path": "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 745,
+    "height": 471,
+    "mode": "RGB",
+    "pixel_sha256": "a0e0f9dabcbd420b0482aaeafa60565aad82e443971b32b142ad29e0ddcca6f5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 774,
+    "height": 473,
+    "mode": "RGB",
+    "pixel_sha256": "a96bc4109a0e44f7594135e1309a035df82493764168aad9c68c051d765524db"
+  },
+  {
+    "path": "captures_rgb/MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 967,
+    "height": 984,
+    "mode": "RGB",
+    "pixel_sha256": "5773d72ef25190d677ff3201cad58f933c083b3fe2e9fb577db03027df100313"
+  },
+  {
+    "path": "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 965,
+    "height": 999,
+    "mode": "RGB",
+    "pixel_sha256": "e8531c33db08d350db14807f6f2ecd63f88b4492cf1c541578165febff928537"
+  },
+  {
+    "path": "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 987,
+    "height": 963,
+    "mode": "RGB",
+    "pixel_sha256": "1dfbaf9232aa310cded8573ddf8181e5c696ddf2568d47a66b3bfd2590174aed"
+  },
+  {
+    "path": "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 966,
+    "height": 966,
+    "mode": "RGB",
+    "pixel_sha256": "23e8f8bed34a6ee688ad35a6344267e8229acbf0496dc9ca4ea24ed08dec059a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 958,
+    "height": 978,
+    "mode": "RGB",
+    "pixel_sha256": "9a308f8cdb8dc86389c65c06d64caafe37c89546da230c0ce10acaedaea0ca0b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_002_Near_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 951,
+    "height": 976,
+    "mode": "RGB",
+    "pixel_sha256": "1f5f96c0a451648b252b72fbfd9a78eb2985aac059c51639d575330aaab453e9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 827,
+    "height": 502,
+    "mode": "RGB",
+    "pixel_sha256": "023113bbbb95d2994a8a2b41a2ba6cd3ccf725a6b55f189386d596ba7ffe22a1"
+  },
+  {
+    "path": "captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 838,
+    "height": 520,
+    "mode": "RGB",
+    "pixel_sha256": "79b0dcb29c4b8576db9349ccf622461c6c90df8e9cc0f285cc7d04be4f32ba3b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 812,
+    "height": 527,
+    "mode": "RGB",
+    "pixel_sha256": "f787cf8b6f4f3a44270e9219f5c1ea1bb5cab825b5da5e1babf76f0f3904d438"
+  },
+  {
+    "path": "captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 853,
+    "height": 521,
+    "mode": "RGB",
+    "pixel_sha256": "0440da526ef420f3a69aa6ee30cc1f4fe05be09fb25e21d4c05febfe12f5e728"
+  },
+  {
+    "path": "captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 823,
+    "height": 541,
+    "mode": "RGB",
+    "pixel_sha256": "c2fa635201752c1569f0e029a8d258b93514cb1e06a092ec9adbd49f49bbd6b8"
+  },
+  {
+    "path": "captures_rgb/MLCAP_003_MidNear_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 824,
+    "height": 501,
+    "mode": "RGB",
+    "pixel_sha256": "59e3d92849d685da58ee62cc70c8308189bbbd54d80b1749c15d8473ad641dce"
+  },
+  {
+    "path": "captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 637,
+    "mode": "RGB",
+    "pixel_sha256": "4838d3aa725163fc3bbbdfe3a05b44f96d153d3c6f7c7ca7a2ea59cf21d59c95"
+  },
+  {
+    "path": "captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 654,
+    "mode": "RGB",
+    "pixel_sha256": "280c5b393d61faa46c92975d3c0d5bce4dcc3b579e79cacf5b043dfdfde28a28"
+  },
+  {
+    "path": "captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1073,
+    "height": 644,
+    "mode": "RGB",
+    "pixel_sha256": "2ec780f9d04979019533672c11bb2188d63ead019138808c2d422ad540d0d898"
+  },
+  {
+    "path": "captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1079,
+    "height": 647,
+    "mode": "RGB",
+    "pixel_sha256": "8bb8e0a6ec6e474c53e64290e6ce1a6e99aac562183d8909c4f145fd30e2beb5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 656,
+    "mode": "RGB",
+    "pixel_sha256": "1bb9aed25f53134909e42ff2be00ed0bdd15c4351d63bc73bd6562e71b16aab5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_004_MidFar_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 664,
+    "mode": "RGB",
+    "pixel_sha256": "5a634d59114dabb33b0e0f2846a3d0cddb2f30916c15f55f236d9445ac1ef3d1"
+  },
+  {
+    "path": "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 997,
+    "height": 662,
+    "mode": "RGB",
+    "pixel_sha256": "3a565561a8791317e20056a957e09385d88ddb5077341dee90f7155afedcc68e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1041,
+    "height": 665,
+    "mode": "RGB",
+    "pixel_sha256": "9ebbc24ea0ba264fe5002ca86e0bd99737f980fb9dce51c01de8000c3a3589af"
+  },
+  {
+    "path": "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1063,
+    "height": 664,
+    "mode": "RGB",
+    "pixel_sha256": "ac0694e461e83d3c167e6030b554731343a9d95ccc133b76ec0ca44ee1d05b4b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1028,
+    "height": 654,
+    "mode": "RGB",
+    "pixel_sha256": "549524abeb6ca8c497838ab59c0a83810a957129387e08a9778585c9d9d7d541"
+  },
+  {
+    "path": "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 656,
+    "mode": "RGB",
+    "pixel_sha256": "f1bdb547e0b0e2604ec64ee70b90192e06785d637196d6ec002d3b98b43d02dd"
+  },
+  {
+    "path": "captures_rgb/MLCAP_005_Far_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1036,
+    "height": 646,
+    "mode": "RGB",
+    "pixel_sha256": "20abcf0549041c467b2a540cec835b69a43c1afaa431bb6c41659f1d921e6624"
+  },
+  {
+    "path": "captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1068,
+    "height": 847,
+    "mode": "RGB",
+    "pixel_sha256": "cbaf3d52ee6922d5ddaa052c067059da5fad2f65e1d3004a942ec2f7e1ccb9a7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1066,
+    "height": 861,
+    "mode": "RGB",
+    "pixel_sha256": "3c083b831114603ac6d1d601e69c5534fdc71d92a8b71fc01f264ccbeb41f6f1"
+  },
+  {
+    "path": "captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1064,
+    "height": 868,
+    "mode": "RGB",
+    "pixel_sha256": "a17af86475afe642db414fa1ddcc8d915d4b2215af29df0c434264485f5f3034"
+  },
+  {
+    "path": "captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1060,
+    "height": 852,
+    "mode": "RGB",
+    "pixel_sha256": "e187f1e09c0f0c0a3b94fe58ea883ef24a83587657fbd347329f17cf73e3364c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1059,
+    "height": 834,
+    "mode": "RGB",
+    "pixel_sha256": "e8310361d3f013647d81f5ad442382459c2128a9060d774afeefa2eab7f181ed"
+  },
+  {
+    "path": "captures_rgb/MLCAP_006_AngleNeg30_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1056,
+    "height": 833,
+    "mode": "RGB",
+    "pixel_sha256": "9393b70487d861485a5f802ee4a878d4d7fabdce801395d53cf79811457f43f5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 788,
+    "mode": "RGB",
+    "pixel_sha256": "9f9650a823afbf7aca807151ed79e67d4f498d12c2a6709b0df64ab0dbdf0059"
+  },
+  {
+    "path": "captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 801,
+    "mode": "RGB",
+    "pixel_sha256": "8f9797e08fb056c2fbaf8f01dbc41a0613d74c468495f764d49fdf605c8226c0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1073,
+    "height": 791,
+    "mode": "RGB",
+    "pixel_sha256": "1517d8fe1d37215c5975db0341a3356c3083c2190d0d44b2172772bb88ab6b28"
+  },
+  {
+    "path": "captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 767,
+    "mode": "RGB",
+    "pixel_sha256": "d92d32875341deb7663f46af89caffe1ef0265fc9dc5fd5fb8aac9e735e33321"
+  },
+  {
+    "path": "captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1070,
+    "height": 771,
+    "mode": "RGB",
+    "pixel_sha256": "216848d1f17e50e2683ccbd457c38fb764fb6a770b195ba964f3568319a5d1d3"
+  },
+  {
+    "path": "captures_rgb/MLCAP_007_AngleNeg15_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 783,
+    "mode": "RGB",
+    "pixel_sha256": "416fece2360e8a31b40a676bacbfc3a6d044fd3e2ef58877e4ed43cd4796b413"
+  },
+  {
+    "path": "captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 701,
+    "mode": "RGB",
+    "pixel_sha256": "2ec9a92f0958ad4cb1be1de481f179a6e25036ee3a9bfeaac467543f5283d6a4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 685,
+    "mode": "RGB",
+    "pixel_sha256": "bafda41737d0d71305ce3ad7480774f8b9ad5439120455f1ce2017ebaed0b0fd"
+  },
+  {
+    "path": "captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 685,
+    "mode": "RGB",
+    "pixel_sha256": "558077d41cf654f3379cd8918d2769ff02103285f18df7920f03a856f3d3a316"
+  },
+  {
+    "path": "captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 679,
+    "mode": "RGB",
+    "pixel_sha256": "b4c30ba4d2affe065b87ff6cec73e65cfa35a579be09eab2eb107e02bd0d8453"
+  },
+  {
+    "path": "captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 711,
+    "mode": "RGB",
+    "pixel_sha256": "d1629832b7401f677e2f6a24a1d3bc5922dd21f869a82b63c4708147acdf336f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_008_Angle15_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1079,
+    "height": 719,
+    "mode": "RGB",
+    "pixel_sha256": "5ce176302716c1f61efecb3adb029823c3c2687c7b74356cd6bb88f46601a5e9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 839,
+    "mode": "RGB",
+    "pixel_sha256": "3a5b4de47a9c1ea2388b8db49faadc80721138a46411d78f47a5979ecfd6ff9e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 810,
+    "mode": "RGB",
+    "pixel_sha256": "aeccfe2848ffe644d596184e71e0fb0195579356ad85cecb5acc3f1b861ac6de"
+  },
+  {
+    "path": "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 810,
+    "mode": "RGB",
+    "pixel_sha256": "0a72a17879b4a3defbf89763e7b519318884c075c043b5c5c92d68480cda3cfc"
+  },
+  {
+    "path": "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 831,
+    "mode": "RGB",
+    "pixel_sha256": "cd71873197197881b8201c2ce3a1b3b62ab19d472c48b06954dc12c901de8162"
+  },
+  {
+    "path": "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 821,
+    "mode": "RGB",
+    "pixel_sha256": "7c0c58cb96fd9ae7d47f30d97ce51da1b155f9f5b671a9d7756b2842ae18f3a7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_009_Angle30_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 802,
+    "mode": "RGB",
+    "pixel_sha256": "79294623eeedc2ad9515b847bd40bfe1e739d7f246b7ed98159ea10133091ed3"
+  },
+  {
+    "path": "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 690,
+    "mode": "RGB",
+    "pixel_sha256": "591efbb1eca2d8aab3fd31bd611d9bae77628ccefcd4ebbb2f07b0c0fb2c70c3"
+  },
+  {
+    "path": "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 676,
+    "mode": "RGB",
+    "pixel_sha256": "451319610272d157dcdb354edc434a832431e023d2e0b8e2d7b13dc5d8ddfbf6"
+  },
+  {
+    "path": "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 708,
+    "mode": "RGB",
+    "pixel_sha256": "c719c1ea9a1872d905de390046be2dcb34614c0ad17db27690d2a2be7546cabe"
+  },
+  {
+    "path": "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 683,
+    "mode": "RGB",
+    "pixel_sha256": "b0ee0384179bd1b36f90ae44c01d76cdfb9d485a7f0c803e8f4f46ac6ff4a64b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 698,
+    "mode": "RGB",
+    "pixel_sha256": "2ec6aa19349dd7978538819b98b39d0487e6b4694adc653e5c35250d47532886"
+  },
+  {
+    "path": "captures_rgb/MLCAP_010_DarkRoom_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1078,
+    "height": 719,
+    "mode": "RGB",
+    "pixel_sha256": "49b9d5fa30419543536f0ff7dcba3f4eee547ea7fbc50377070bf521d09565fd"
+  },
+  {
+    "path": "captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1079,
+    "height": 770,
+    "mode": "RGB",
+    "pixel_sha256": "7c40a5ae1746e6a5d515aba13a9f4d54f7713fe001749075c50ca19d17731923"
+  },
+  {
+    "path": "captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 735,
+    "mode": "RGB",
+    "pixel_sha256": "5b82bdd3cc7dded512cfb002314d548f0d7f7229259228c7ddb2f77599310c0d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 775,
+    "mode": "RGB",
+    "pixel_sha256": "de7edf6cec67cfc780a56e81db7506f1e2f3e5fc4a788eab15e05ea3cdf7f8b0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 747,
+    "mode": "RGB",
+    "pixel_sha256": "b8660d45641b474bfe4257fc27ced0c44bb6c22cb267bd96c27952141cbdfe06"
+  },
+  {
+    "path": "captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 819,
+    "mode": "RGB",
+    "pixel_sha256": "834f38b26aebd700182a0ce6ced6479e47eb6d261c0c2a1539d5abf9cb5d4ee8"
+  },
+  {
+    "path": "captures_rgb/MLCAP_011_DimRoom_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 765,
+    "mode": "RGB",
+    "pixel_sha256": "7ee26fa1c76048918889b88bfba53de458422c01387e6884a08bdccfde402b50"
+  },
+  {
+    "path": "captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 646,
+    "mode": "RGB",
+    "pixel_sha256": "3127e2c7be4234ec6fc2acda9604643341f960ca1ad044fa2a6cb1a6e2eb0d82"
+  },
+  {
+    "path": "captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 635,
+    "mode": "RGB",
+    "pixel_sha256": "332768cc41f740e4e638bb1679b03715facdc1f4db5ed0664adf0df434e7f3fd"
+  },
+  {
+    "path": "captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 642,
+    "mode": "RGB",
+    "pixel_sha256": "5df596bec5ab633ae7af787e73453f15121950fa3aaf331db73d8237f14e23d2"
+  },
+  {
+    "path": "captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 647,
+    "height": 400,
+    "mode": "RGB",
+    "pixel_sha256": "741b430284125d2b113ee8090e1959c2b1883276e1a9275ce8bc659573c40c49"
+  },
+  {
+    "path": "captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 637,
+    "mode": "RGB",
+    "pixel_sha256": "8f67ee6caeaa9116328eda4c56c19c99e2b0dc37c459fa0d4b724886aab0dca6"
+  },
+  {
+    "path": "captures_rgb/MLCAP_012_BrightRoom_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 644,
+    "mode": "RGB",
+    "pixel_sha256": "a9cb2ea4114fffd25e47408f0da7cede4cffdacc777cc9d044db43ab8adf4d2b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 664,
+    "mode": "RGB",
+    "pixel_sha256": "4e8a79c1166050788ffafa641bceaa02ac8be5c6d224cda96aa58e90247565d6"
+  },
+  {
+    "path": "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 637,
+    "mode": "RGB",
+    "pixel_sha256": "1565bf264362aa133d7262ea4aca7b002ce9efa7c36cc5bf77472368bf446e1e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 640,
+    "mode": "RGB",
+    "pixel_sha256": "db95e928b21a06dfb747109d4ea980210d19b8fc46cf05af8281015ae5fc6930"
+  },
+  {
+    "path": "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 660,
+    "mode": "RGB",
+    "pixel_sha256": "2658fbdb9e0ddf94601afc6e25949bdfc5301614f2a477fa45879a31f38df9c8"
+  },
+  {
+    "path": "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 654,
+    "mode": "RGB",
+    "pixel_sha256": "de5c638cfe57ba858909f187a8f317e588ba900a3131f58c3b36e9ef73e9cd93"
+  },
+  {
+    "path": "captures_rgb/MLCAP_013_Screen40_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 638,
+    "mode": "RGB",
+    "pixel_sha256": "421cb3bc3f35495ec18db1bd40f58459201b1ac3ba9bc622701f08ff8dee7ce7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 644,
+    "mode": "RGB",
+    "pixel_sha256": "acd7fc66d742deed7442afab5c6d8af9509e42c785c902e1a2a0feae6d90e44c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 650,
+    "mode": "RGB",
+    "pixel_sha256": "d38f5e0d302a2cbab27322505fcc2e64ec66d2b81278b2badd0910d16dc92b07"
+  },
+  {
+    "path": "captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 651,
+    "mode": "RGB",
+    "pixel_sha256": "c37d9d228adc63cd4e684be8b21770349cc0b9d1885450e43c53556e0639289d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 661,
+    "mode": "RGB",
+    "pixel_sha256": "7ef48e6fb58656960f20fda8bbaa87f3b56e3206b6fc04243b8b576a209c202d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 639,
+    "mode": "RGB",
+    "pixel_sha256": "15a9b083b4b59e2a80c391df65dc82801f078cf2afc9b8b0352f533e504e303f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_014_Screen55_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1069,
+    "height": 624,
+    "mode": "RGB",
+    "pixel_sha256": "0f4bd38ca67365803748ec1bd7355e9b008a461d7df7de23a4078a2ea2ebb99c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 643,
+    "mode": "RGB",
+    "pixel_sha256": "7522bd1ad1f3a41abe1ac8ab2bc3c330cd1983ad5a2b7a1bcd851a9ac798b9e7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 637,
+    "mode": "RGB",
+    "pixel_sha256": "2bf884305b3d273e3602b26bc011413b37dedf562ca056446c9e6dbe8f0dc6f9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 640,
+    "mode": "RGB",
+    "pixel_sha256": "6c06370385ba8622a19ea1601f912a9ab1025366702bf4d4e4087f4ea6ce2540"
+  },
+  {
+    "path": "captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 646,
+    "mode": "RGB",
+    "pixel_sha256": "7b574b9c5a176d40f4f0b243d2d82e1f401b7ec0d100c757f6f657ac65900a60"
+  },
+  {
+    "path": "captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 645,
+    "mode": "RGB",
+    "pixel_sha256": "c318168aa8bc4c80d4c868f9c03d113dcf88f5ecfce406798199c0c0f5369e4e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_015_Screen85_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 645,
+    "mode": "RGB",
+    "pixel_sha256": "1dde853205e9e1703fefb5874b5a392a6ec8bea32bca1202c3f359a35feabb27"
+  },
+  {
+    "path": "captures_rgb/MLCAP_016_Screen100_30fps_rgb/Screenshot_20260915_211701_Studio.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1070,
+    "height": 645,
+    "mode": "RGB",
+    "pixel_sha256": "3de0a97e16ccf92d2a27f305a1e6adfc6dd35489faf0a4dcd163cedb2610073a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 678,
+    "mode": "RGB",
+    "pixel_sha256": "026bb6aa8dc89447b52ea24ece73851788eb1cb9715ce2ddfbeeb81957a91aff"
+  },
+  {
+    "path": "captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 650,
+    "mode": "RGB",
+    "pixel_sha256": "74833d9d71df64c0937df438cfe5a21017d4a38790fde964b708731c391140ec"
+  },
+  {
+    "path": "captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1079,
+    "height": 647,
+    "mode": "RGB",
+    "pixel_sha256": "b9e28ebf42ee9ea18fbaeec01c90e1125ddbaa9935071e9748553dc24a7c685e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 692,
+    "mode": "RGB",
+    "pixel_sha256": "a33dff269283eb1b877eb872f2a69eacdcad33ffce03a3bcce1b783ddea484f6"
+  },
+  {
+    "path": "captures_rgb/MLCAP_016_Screen100_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 689,
+    "mode": "RGB",
+    "pixel_sha256": "27e3b735d4947e110b69a47f42ae9090bc24f000fd087747095ea112c08948a3"
+  },
+  {
+    "path": "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 646,
+    "mode": "RGB",
+    "pixel_sha256": "bc2bd9ca7dc8af55edc6116f436778fbab1e10eab25fa20fb7d771d02a46b77a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 636,
+    "mode": "RGB",
+    "pixel_sha256": "08b4b91e960d742fc437e10258bd22b4e960d16a513ce8dc6e6d906896144945"
+  },
+  {
+    "path": "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 641,
+    "mode": "RGB",
+    "pixel_sha256": "a896c251387989aea5b5251c5b5637758262dd8d55acfb4a67df5798a5191c6f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 639,
+    "mode": "RGB",
+    "pixel_sha256": "43dc610850f27fa1ef2055ebfc151f5b5dfb66d590878e401b5cfc7b245954f2"
+  },
+  {
+    "path": "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 658,
+    "mode": "RGB",
+    "pixel_sha256": "0053ceb4e6efc76dbdc589615688301631278a5c7cd3cde30eaa5c2183ed23e8"
+  },
+  {
+    "path": "captures_rgb/MLCAP_017_SlightDefocus_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 671,
+    "mode": "RGB",
+    "pixel_sha256": "c5f0aa2765af668bf6368c81da2c5b7c76322e6bea68e297d698084cb931a28f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1074,
+    "height": 676,
+    "mode": "RGB",
+    "pixel_sha256": "de1b255754c2d7fb69b92109841fa74b6b2588c2c2d7a6698d3709746bc71889"
+  },
+  {
+    "path": "captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 659,
+    "mode": "RGB",
+    "pixel_sha256": "6cc6c280464713bbf1d418580fa45064989321b520978f927db2739d74ba2c93"
+  },
+  {
+    "path": "captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 679,
+    "mode": "RGB",
+    "pixel_sha256": "fec2c1502e774d88fdc27bbac1d760430a7b1379644f94af0f6ef3d0c6cb9b05"
+  },
+  {
+    "path": "captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 661,
+    "mode": "RGB",
+    "pixel_sha256": "7d15a6a1e261900b6a5ec197e851acfb8ce54527b08a60041fd021e7abc4250c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 695,
+    "mode": "RGB",
+    "pixel_sha256": "912079ebee8d215aa7d5e8ca7fa9126630010cd7b9c0f817a17c7236affb82a3"
+  },
+  {
+    "path": "captures_rgb/MLCAP_018_MediumDefocus_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 682,
+    "mode": "RGB",
+    "pixel_sha256": "f29df48ce6be9b452b96d2eb6864ba70cd512ae1db8897366b9a1b387603af83"
+  },
+  {
+    "path": "captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 675,
+    "mode": "RGB",
+    "pixel_sha256": "669ed4d323420b6f90aee163f66fff83e95b0a1bed0f6b97183e9325fb3ad67c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 661,
+    "mode": "RGB",
+    "pixel_sha256": "714aa157d8dfec6d94ff8ae509d1f18aec301530f0df78f5fad96b8b49fb7823"
+  },
+  {
+    "path": "captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 645,
+    "mode": "RGB",
+    "pixel_sha256": "dd1b2985074a9515124f4481212388ce30e1cab631b43d1d587c0ed049abad75"
+  },
+  {
+    "path": "captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 648,
+    "mode": "RGB",
+    "pixel_sha256": "9db8686f80857231ff32fec527f2251deebf5faa3f0985eff69fcbe5b7e4ced4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 666,
+    "mode": "RGB",
+    "pixel_sha256": "f299f4256f6c5c5d9988f071cdfd90190e83647deaf68a26db8f74fa70c9c47c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_019_MildReflection_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1037,
+    "height": 652,
+    "mode": "RGB",
+    "pixel_sha256": "e0d868d64dffd9b472ce150c58b7baa17b729180ecd1c01dd25a0dce97809c97"
+  },
+  {
+    "path": "captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 673,
+    "mode": "RGB",
+    "pixel_sha256": "5961c8c9c7b7875912bee9f00fb7e0dd9f30913ca7ccb6d6c0725e516ff9cdbf"
+  },
+  {
+    "path": "captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 670,
+    "mode": "RGB",
+    "pixel_sha256": "2f0ae5b6e47c1ac9435ebc73663df6c68480cafcd66aaaaca4b87c135fea27cf"
+  },
+  {
+    "path": "captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 666,
+    "mode": "RGB",
+    "pixel_sha256": "4382c8d33fbce4f209c7e756418bcb696cff5044a8d75c4618918efc6cbacfdb"
+  },
+  {
+    "path": "captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 662,
+    "mode": "RGB",
+    "pixel_sha256": "6ffa518773d468dbce5c3fdb7fc03e3e4eca2c987b462a07c746b9eb16214257"
+  },
+  {
+    "path": "captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 653,
+    "mode": "RGB",
+    "pixel_sha256": "9b67dd903b10c9915860e5e39e9c1ca759318883890f466a5b47e554f497a19d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_020_StrongReflection_30fps_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 655,
+    "mode": "RGB",
+    "pixel_sha256": "bd698c32f98808f6d4ce607b377d3ab5b9319e24224439b2ea61e07351a516e8"
+  },
+  {
+    "path": "captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 796,
+    "height": 489,
+    "mode": "RGB",
+    "pixel_sha256": "fc7aa38dafec62685f2bb0e10559b2f9b05da05e533f6029cd04e211802ae539"
+  },
+  {
+    "path": "captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 786,
+    "height": 492,
+    "mode": "RGB",
+    "pixel_sha256": "bb315895eefc0259ab84ba3ac92cdf07e972d331edbeaef4ed24d0474a609f1b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 795,
+    "height": 489,
+    "mode": "RGB",
+    "pixel_sha256": "1976bd2b010f91653e74b1daad6e54c9ae5b87c42f8118b7a138a96c686c3ed1"
+  },
+  {
+    "path": "captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 776,
+    "height": 497,
+    "mode": "RGB",
+    "pixel_sha256": "aa88dbf6c732da937b957c96de6ece2484705832792da81f87b5f9c3f6b68d28"
+  },
+  {
+    "path": "captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 786,
+    "height": 493,
+    "mode": "RGB",
+    "pixel_sha256": "047240f33615d28802872b642abdede8de4b7de276866a989a13cd923af0700d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_021_LockedExposureBase_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 795,
+    "height": 505,
+    "mode": "RGB",
+    "pixel_sha256": "adee0e52a15a99c1040a4021eee21c46147842f595debf3b9d86e0b65a423f7a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 975,
+    "mode": "RGB",
+    "pixel_sha256": "0848d92e5511c7fdd8031fcab2da3dcb7bd8d0883b93471eace54061136900d7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 971,
+    "mode": "RGB",
+    "pixel_sha256": "9361fc1e8c57f32aebed0be75cc005c590f687f5c71d9d3c43d2bba220f74df4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 998,
+    "mode": "RGB",
+    "pixel_sha256": "53a650483a4798130c84adf380c123311206b138ecda2713d9db24156049b8de"
+  },
+  {
+    "path": "captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1016,
+    "mode": "RGB",
+    "pixel_sha256": "c25333c0fcf71a6d7f1641af1bdfc2470cdbb18096b248b961adf2fe9f6d6a3f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 994,
+    "mode": "RGB",
+    "pixel_sha256": "1af51f61e801b962f927d96ed6f288ee97b7f1e2c7cb81cf155786bbec0c3489"
+  },
+  {
+    "path": "captures_rgb/MLCAP_022_Near_Angle15_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1003,
+    "mode": "RGB",
+    "pixel_sha256": "2fcdf65e988a4e500d1314e54976f1cb9a78a37dccd52470d42314d3b43b59ee"
+  },
+  {
+    "path": "captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 917,
+    "mode": "RGB",
+    "pixel_sha256": "2b816ed4549c2b3b7fbf5a8456ce32be0a8301deaba7c23aa6151e99fb0b658b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 915,
+    "mode": "RGB",
+    "pixel_sha256": "2d5d654d14b3d018c04652db7203e53dddb5c189b5f687f2acc3b8cad059127f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 930,
+    "mode": "RGB",
+    "pixel_sha256": "75be17fb6624694e1f47d2ec677d21651fed54b276e62c8044bab8b00a114c4f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 902,
+    "mode": "RGB",
+    "pixel_sha256": "7aa2b63deef0f0348c8a83c8079d63aa80efa02d07302313b1d354aca5f6db4e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 900,
+    "mode": "RGB",
+    "pixel_sha256": "007bfbc4d1c36b5cd1a149ea6ede85bc988de052c0d4a022f5022d76e8f617f5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_023_Near_Angle30_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1078,
+    "height": 877,
+    "mode": "RGB",
+    "pixel_sha256": "7805ebc5b6f034f4e025955c8cfc633925d9674af27fd08de9a3a9307a600c47"
+  },
+  {
+    "path": "captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 690,
+    "mode": "RGB",
+    "pixel_sha256": "d6a59138358c1640b6c23095bdd53b202c7cc57e50f693fdffef212e1c98488a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 664,
+    "mode": "RGB",
+    "pixel_sha256": "ed0edd0a8933dd652c0dc5ee545437d89e0749fe7b904890ff929bca4595cf1e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 664,
+    "mode": "RGB",
+    "pixel_sha256": "c82efbe052d12e4f2113cca6e40f5ce0a822e49e6e36f538a650ad14753a0120"
+  },
+  {
+    "path": "captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 698,
+    "mode": "RGB",
+    "pixel_sha256": "f6fe17bc72f2ee2523bb3a11c0c0a688b5489d9c2be96240f38747909b6f0640"
+  },
+  {
+    "path": "captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 661,
+    "mode": "RGB",
+    "pixel_sha256": "0d697c14db7f8b1a0f99cbc0d4a321608d93b1efef5931d68cc4b7472f9edf35"
+  },
+  {
+    "path": "captures_rgb/MLCAP_024_Far_Angle15_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 683,
+    "mode": "RGB",
+    "pixel_sha256": "28ab422f38fdb3b73c45b8b5c177909823b91767ba9e80631075f4e44d7c0694"
+  },
+  {
+    "path": "captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1051,
+    "height": 784,
+    "mode": "RGB",
+    "pixel_sha256": "cdccd8a24969fa06a4c6a5a23e8706519aa7af2c42e380d0cef58e0bab256762"
+  },
+  {
+    "path": "captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 747,
+    "mode": "RGB",
+    "pixel_sha256": "a4ac99ab7f31439ceaee6521b2f11e542459aa8c266ed6027c7ba386f8af8a6b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 784,
+    "mode": "RGB",
+    "pixel_sha256": "ca6acfffbbeb9274b50385912c16d45b64e95b0c1f7749dabd8affb27da9ef73"
+  },
+  {
+    "path": "captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 757,
+    "mode": "RGB",
+    "pixel_sha256": "d7f79e37588a1ffd4adfca64a93292aed37c1f5201982de814df6d8620028df5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 745,
+    "mode": "RGB",
+    "pixel_sha256": "2a39d90a37eee81e2d7d2799ac360e0ef30c04a75fe1d62564170ff854eb2e31"
+  },
+  {
+    "path": "captures_rgb/MLCAP_025_Far_Angle30_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1075,
+    "height": 748,
+    "mode": "RGB",
+    "pixel_sha256": "5b69a950731997d05b9188e15092674592acc2ae74f85b56a5f8af5bbbfc185b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_026_Dark_Screen100_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 668,
+    "mode": "RGB",
+    "pixel_sha256": "acd4ce0795b741d9ee1b8cdb1989bdc9d5e356d5001f06bfc37fb8c87066883e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_026_Dark_Screen100_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 674,
+    "mode": "RGB",
+    "pixel_sha256": "17adec266477b2a0a33f8f5c24eb886dbc0bf39fef91be8cfd1e7cfff8bf838a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_026_Dark_Screen100_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 693,
+    "mode": "RGB",
+    "pixel_sha256": "53e33a456a3c8db9daea1aca47b9eaa13849e73c3fdfc011602f441116dbc8aa"
+  },
+  {
+    "path": "captures_rgb/MLCAP_026_Dark_Screen100_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 587,
+    "height": 394,
+    "mode": "RGB",
+    "pixel_sha256": "50b2f29e30724ff0757028933a51eb08357f3d0ea5266b8091337a60f6843588"
+  },
+  {
+    "path": "captures_rgb/MLCAP_026_Dark_Screen100_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 698,
+    "mode": "RGB",
+    "pixel_sha256": "ff16105d7feaa6945d6518358d7d5071f190051ad466157c7c99ea76e3573b64"
+  },
+  {
+    "path": "captures_rgb/MLCAP_026_Dark_Screen100_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 715,
+    "mode": "RGB",
+    "pixel_sha256": "76405e354948fddc0921b1a432cf193e8874ffe50dbf0a3a8490f26df2a44141"
+  },
+  {
+    "path": "captures_rgb/MLCAP_027_Dark_Screen40_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 668,
+    "mode": "RGB",
+    "pixel_sha256": "09a72970228429e17c9558d1296119bcaf4b11fa3696d28117e971538a406061"
+  },
+  {
+    "path": "captures_rgb/MLCAP_027_Dark_Screen40_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 593,
+    "height": 394,
+    "mode": "RGB",
+    "pixel_sha256": "f75f82d3b98e3feeef13d3b33a99193fbaa895cd27465df2f54b25d6ef398658"
+  },
+  {
+    "path": "captures_rgb/MLCAP_027_Dark_Screen40_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 653,
+    "mode": "RGB",
+    "pixel_sha256": "039f5cefc6e4a56a39a812a3e47802dbad2e4492edf55961eacc3fd1c2bba245"
+  },
+  {
+    "path": "captures_rgb/MLCAP_027_Dark_Screen40_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 650,
+    "mode": "RGB",
+    "pixel_sha256": "e9cbaa891d6e83a74b4b56f70ac6f909f0d888cceedf01a0f1fa3797a662dfa1"
+  },
+  {
+    "path": "captures_rgb/MLCAP_027_Dark_Screen40_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 667,
+    "mode": "RGB",
+    "pixel_sha256": "5878178c6bfa3c00efcfc5dfe2e5d1ec1d7955def8fc3ec8de5879580fbd0050"
+  },
+  {
+    "path": "captures_rgb/MLCAP_027_Dark_Screen40_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 665,
+    "mode": "RGB",
+    "pixel_sha256": "db40c8450ebf52526387e297a02f2e0141473488dd3a59770e43e6a537ad18f9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_028_Bright_Screen100_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 651,
+    "mode": "RGB",
+    "pixel_sha256": "0170cb800f0dd17456b692efa35d959da8ae8719877de3e9557df524635e827a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_028_Bright_Screen100_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 660,
+    "mode": "RGB",
+    "pixel_sha256": "bc97dee2cc840d97d50a8f874c881b33e95aeb8f4c2c99bc46a29090929cd478"
+  },
+  {
+    "path": "captures_rgb/MLCAP_028_Bright_Screen100_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 648,
+    "mode": "RGB",
+    "pixel_sha256": "ed047f36156d493242b22edab000c92bdb75dc07a5a79865b4f0858fa8066ef6"
+  },
+  {
+    "path": "captures_rgb/MLCAP_028_Bright_Screen100_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 633,
+    "height": 389,
+    "mode": "RGB",
+    "pixel_sha256": "1d31eadb8823c6d547feb4d101c946d92a6fa9c9f5d971f772a2e7fe4bda7810"
+  },
+  {
+    "path": "captures_rgb/MLCAP_028_Bright_Screen100_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 646,
+    "mode": "RGB",
+    "pixel_sha256": "e2ce71235eb920721b239e848d876662553cea78837d0ca7935bfca71c903483"
+  },
+  {
+    "path": "captures_rgb/MLCAP_028_Bright_Screen100_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 648,
+    "mode": "RGB",
+    "pixel_sha256": "8bad71c23204c73b73b65f855f9b4987aa93225dbeb9d592305501014e3b2c1c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_029_Bright_Screen40_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 608,
+    "mode": "RGB",
+    "pixel_sha256": "9660e4e32abd93c92a571317474942689486edce350dd4e58cd8abd8959c3a55"
+  },
+  {
+    "path": "captures_rgb/MLCAP_029_Bright_Screen40_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 616,
+    "mode": "RGB",
+    "pixel_sha256": "956809616ee60de77d5b2b9c2cfdaef90d6a0ec3e32140dcaf2b71b7dbab4ffd"
+  },
+  {
+    "path": "captures_rgb/MLCAP_029_Bright_Screen40_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 621,
+    "mode": "RGB",
+    "pixel_sha256": "6ccb08bdcb52387cbc23f62a569dfaef137bd74894308e5a73638a5d1ff262ae"
+  },
+  {
+    "path": "captures_rgb/MLCAP_029_Bright_Screen40_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 624,
+    "mode": "RGB",
+    "pixel_sha256": "137726a0ffc99653162d6253d04d345f697506ac62db02d6724b45d3406661c4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_029_Bright_Screen40_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 616,
+    "mode": "RGB",
+    "pixel_sha256": "38db094a64b37a17d214a9f7874c86eff9a0eac8f9f82ac477591bf9d7ea6b69"
+  },
+  {
+    "path": "captures_rgb/MLCAP_029_Bright_Screen40_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1073,
+    "height": 614,
+    "mode": "RGB",
+    "pixel_sha256": "12c0c6b9881f08ef6de4667bf522448e3870b6a1c25f5f4f218199183cd6f13c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_030_Dim_Angle15_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 713,
+    "mode": "RGB",
+    "pixel_sha256": "1d53f8914db8da830f100641f1b9c9c1ad8cdf74f3770c2e3b878195e69e03b5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_030_Dim_Angle15_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 694,
+    "mode": "RGB",
+    "pixel_sha256": "5dc030cf71c5305f2718534875a297b3c3b8cb2dd7a7dcbcbccee8d060680337"
+  },
+  {
+    "path": "captures_rgb/MLCAP_030_Dim_Angle15_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 695,
+    "mode": "RGB",
+    "pixel_sha256": "cead72bf72f1919816078a1721ffe29e6832c9b7b97983d175824d4f61fead7d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_030_Dim_Angle15_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1075,
+    "height": 705,
+    "mode": "RGB",
+    "pixel_sha256": "52a3c394d1abb43ecbee8cee848ead9ed1cdb0ecd81e04f7c2e529adc6cc8a4e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_030_Dim_Angle15_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 727,
+    "mode": "RGB",
+    "pixel_sha256": "ddc9d5d89a606fb727079ef57ac42b73988c964fd5284dccae61efa6bb64f41e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_030_Dim_Angle15_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 693,
+    "mode": "RGB",
+    "pixel_sha256": "5436b76e8fdc6b09bc6a1778d88cda82a0fab7d87105366546ef1c16427f02dc"
+  },
+  {
+    "path": "captures_rgb/MLCAP_031_Dim_Angle30_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 824,
+    "mode": "RGB",
+    "pixel_sha256": "3cadd75f9578f3ba7adf4ed06616d49f77986b0176fef1c370b6628c29e97ac5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_031_Dim_Angle30_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 832,
+    "mode": "RGB",
+    "pixel_sha256": "7613e252ad4e999312a19b2b4c267ed3dacd54fd58020baf2cb81805fd670a1f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_031_Dim_Angle30_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 829,
+    "mode": "RGB",
+    "pixel_sha256": "4600cce0851c31b701542622082c4e943301e21ebbbe01e7d64b6fb372c60059"
+  },
+  {
+    "path": "captures_rgb/MLCAP_031_Dim_Angle30_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 829,
+    "mode": "RGB",
+    "pixel_sha256": "b8c09f5acfb4aac4fbb0c1ae115d7584a49b9625aabfc7761dfba66ac958951b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_031_Dim_Angle30_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 858,
+    "mode": "RGB",
+    "pixel_sha256": "69cb390a0e55231faff980d67b42802ec79da304aaa9dd0316f522735a9619e4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_031_Dim_Angle30_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 788,
+    "mode": "RGB",
+    "pixel_sha256": "bb57600fa65dad2ba6db5709b79d63068519456a14d989a5bc935a1a4a2d8f08"
+  },
+  {
+    "path": "captures_rgb/MLCAP_032_Bright_Angle15_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 747,
+    "mode": "RGB",
+    "pixel_sha256": "c8d532258189a971cff944c25c3787f6b380687481080e96cabe3d4b0c4fecf7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_032_Bright_Angle15_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 729,
+    "mode": "RGB",
+    "pixel_sha256": "f7bc40c5e7d1669597a0740e88b83b331b9c7091e22d1ca16eeefc5e0f0abe2c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_032_Bright_Angle15_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 754,
+    "mode": "RGB",
+    "pixel_sha256": "90a91a3802583c62fbd88577f16eebb7599c95b369a2dc7297bde11762dcb2b0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_032_Bright_Angle15_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 768,
+    "mode": "RGB",
+    "pixel_sha256": "0438d4bb1fd0db5e8db25660ea99134687bca12135e7573b5d62699649bf9cda"
+  },
+  {
+    "path": "captures_rgb/MLCAP_032_Bright_Angle15_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 763,
+    "mode": "RGB",
+    "pixel_sha256": "e2625f865585c1e5b96763ee4735bcf3bca889555fbddcabf114ef416e6c0d36"
+  },
+  {
+    "path": "captures_rgb/MLCAP_032_Bright_Angle15_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 674,
+    "height": 493,
+    "mode": "RGB",
+    "pixel_sha256": "2975d254a3e749ab63c9d2ce010a83d93658489413bc464db428d51b8fea0283"
+  },
+  {
+    "path": "captures_rgb/MLCAP_033_Bright_Angle30_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 892,
+    "mode": "RGB",
+    "pixel_sha256": "9fc5fa70a4353acee7771140313ce0ebf7f910b5b4dc3db147c4eb7509d44963"
+  },
+  {
+    "path": "captures_rgb/MLCAP_033_Bright_Angle30_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 844,
+    "mode": "RGB",
+    "pixel_sha256": "dd4bda2e2f8f8ce24aa03801c7e0acdecdd14449dbfae256a767f867a752a5f5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_033_Bright_Angle30_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 823,
+    "mode": "RGB",
+    "pixel_sha256": "2c3b30d59510a85b42d73e7f3eaf082758c6707eb1976b6ab47398ca1a363442"
+  },
+  {
+    "path": "captures_rgb/MLCAP_033_Bright_Angle30_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 841,
+    "mode": "RGB",
+    "pixel_sha256": "998fb2210e772c85cd29e1b5e339d47ed783c071b2e39179e8d63a6e1a70b5fc"
+  },
+  {
+    "path": "captures_rgb/MLCAP_033_Bright_Angle30_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 848,
+    "mode": "RGB",
+    "pixel_sha256": "73ec604f19e03137fcae80d2a05844e17b8ae44c9696e085ebae7434987059dc"
+  },
+  {
+    "path": "captures_rgb/MLCAP_033_Bright_Angle30_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1077,
+    "height": 862,
+    "mode": "RGB",
+    "pixel_sha256": "6eebcf2e3a4ef2aee129d4975894b4c90af8d8fa193b8b01f582f8566eed0079"
+  },
+  {
+    "path": "captures_rgb/MLCAP_034_Near_SlightDefocus_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 927,
+    "mode": "RGB",
+    "pixel_sha256": "b23157894b88b355b38946be0a93f59578b39dca9f00c199c9324a684c344240"
+  },
+  {
+    "path": "captures_rgb/MLCAP_034_Near_SlightDefocus_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 926,
+    "mode": "RGB",
+    "pixel_sha256": "a6654633ac8d6cf2656c1854f044cdaf1ca2a6503babf5bf4700569803055560"
+  },
+  {
+    "path": "captures_rgb/MLCAP_034_Near_SlightDefocus_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 922,
+    "mode": "RGB",
+    "pixel_sha256": "e0cc4346e51c13a7e337948e77c8bc005c61922903d46698ffd2c5766731fb4f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_034_Near_SlightDefocus_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 920,
+    "mode": "RGB",
+    "pixel_sha256": "3fc907568ffdb80441a3bb01c662026a3aded0d67894de57614f7256c5f2535f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_034_Near_SlightDefocus_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 930,
+    "mode": "RGB",
+    "pixel_sha256": "1ceb95825bb7a3bd7ec657ced5709e0294c51f0b2835fd77edb57f022319f319"
+  },
+  {
+    "path": "captures_rgb/MLCAP_034_Near_SlightDefocus_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 930,
+    "mode": "RGB",
+    "pixel_sha256": "d38a5ce766ada60ee6dc52f9bbc231858d19e0ba6b9b69fa9040a5cca4d7c48d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_035_Far_SlightDefocus_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 868,
+    "height": 538,
+    "mode": "RGB",
+    "pixel_sha256": "02d5db2fc7467ab571ed58cab827e5f0c34f9d1c08a58678f1670a72ba2c4066"
+  },
+  {
+    "path": "captures_rgb/MLCAP_035_Far_SlightDefocus_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 859,
+    "height": 535,
+    "mode": "RGB",
+    "pixel_sha256": "d7201516a4c2da88449e91d05bcc999dc69d52464c14f5f1ab27d293e1151987"
+  },
+  {
+    "path": "captures_rgb/MLCAP_035_Far_SlightDefocus_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 838,
+    "height": 534,
+    "mode": "RGB",
+    "pixel_sha256": "7c1f0cf95840fac8ef41619d8433103845075cc3eb1ffc80f24a66e543df460e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_035_Far_SlightDefocus_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 839,
+    "height": 541,
+    "mode": "RGB",
+    "pixel_sha256": "02105c1c39521f9a4ec66253b3f7751be5712f7901833d7b7479eb294434584f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_035_Far_SlightDefocus_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 790,
+    "height": 550,
+    "mode": "RGB",
+    "pixel_sha256": "89fa73b3f1327d3d7e3be60b842102aecccb8a5460bd586536f9a75314663c9a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_035_Far_SlightDefocus_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 873,
+    "height": 535,
+    "mode": "RGB",
+    "pixel_sha256": "8c7dfcd6a542ba19d4724b3d11fa9f3aadc5ae4ca21ce11290c7b51ebd2534ac"
+  },
+  {
+    "path": "captures_rgb/MLCAP_036_Angle15_SlightDefocus_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 741,
+    "mode": "RGB",
+    "pixel_sha256": "2a75faf9cfbe3cc2eb076a0f96bd111b69c971b71915063d34b44b0d29a9df79"
+  },
+  {
+    "path": "captures_rgb/MLCAP_036_Angle15_SlightDefocus_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 738,
+    "mode": "RGB",
+    "pixel_sha256": "34789c73533609ffdb64267016c0f7a49d1e770128d21b61a9e0eb12651401bf"
+  },
+  {
+    "path": "captures_rgb/MLCAP_036_Angle15_SlightDefocus_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 730,
+    "mode": "RGB",
+    "pixel_sha256": "da10f65b64421d116c7aab7f78977c48e3689bbb5505be011fbb7d61ba19cb0a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_036_Angle15_SlightDefocus_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 726,
+    "mode": "RGB",
+    "pixel_sha256": "5dd965cc1bba5778c74e725f9554fd89e1fe8eb86693ac14ed5be8727d34a026"
+  },
+  {
+    "path": "captures_rgb/MLCAP_036_Angle15_SlightDefocus_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 742,
+    "mode": "RGB",
+    "pixel_sha256": "5eaf55d181be4c7688b97438b63080b06a88b8bf3c121084d15475d84d71d176"
+  },
+  {
+    "path": "captures_rgb/MLCAP_036_Angle15_SlightDefocus_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 714,
+    "mode": "RGB",
+    "pixel_sha256": "54ea7a6a133a87660bac779f5fa6b4fcd7dab2a6cfbc0712cb31589866bdf6bc"
+  },
+  {
+    "path": "captures_rgb/MLCAP_037_Angle30_SlightDefocus_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 810,
+    "mode": "RGB",
+    "pixel_sha256": "b07757c1718732dd44988b6710fa83d0836eeb4e528f57d7c872aa886138928b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_037_Angle30_SlightDefocus_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 847,
+    "height": 843,
+    "mode": "RGB",
+    "pixel_sha256": "f712d35b8694502839519138ea4f3e575c8a5f68f928df9786e0c060a7121615"
+  },
+  {
+    "path": "captures_rgb/MLCAP_037_Angle30_SlightDefocus_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 910,
+    "height": 813,
+    "mode": "RGB",
+    "pixel_sha256": "ff8a84de448b710d5fac2d8ecd453be996d46c07ec48db62125add2e6ba9f1f2"
+  },
+  {
+    "path": "captures_rgb/MLCAP_037_Angle30_SlightDefocus_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 834,
+    "height": 851,
+    "mode": "RGB",
+    "pixel_sha256": "5338347ad82de4b60d81e8d292b63c4bfee237ff3836c048674a3f822d5a72a0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_037_Angle30_SlightDefocus_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 869,
+    "height": 798,
+    "mode": "RGB",
+    "pixel_sha256": "a518c35a79e663f148afc3746616253fc5b2b4b6cc92d72b1ad501eaada3d7c4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_037_Angle30_SlightDefocus_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 824,
+    "height": 823,
+    "mode": "RGB",
+    "pixel_sha256": "0c7cb9fd6ee806c9954b54c59049cb73834942c2e10732287742136b3b780473"
+  },
+  {
+    "path": "captures_rgb/MLCAP_038_Dark_SlightDefocus_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 676,
+    "mode": "RGB",
+    "pixel_sha256": "c90d007daab3f9cce1e112f85e205a78ae6bc8ae241a259278a62b9ba5a9deb2"
+  },
+  {
+    "path": "captures_rgb/MLCAP_038_Dark_SlightDefocus_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 668,
+    "mode": "RGB",
+    "pixel_sha256": "cbeeb979314003994bdca855fbdc1719e3a9b75ff40004e45b4a4304a847ee86"
+  },
+  {
+    "path": "captures_rgb/MLCAP_038_Dark_SlightDefocus_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 661,
+    "mode": "RGB",
+    "pixel_sha256": "e7fe861f7f453ac01840ca791a55b9eb32559a61bdabfc2e3ca5c86540d95d4e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_038_Dark_SlightDefocus_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 637,
+    "mode": "RGB",
+    "pixel_sha256": "6e6a2f0c92243fcd83398669a27e3591c174b030478b6dd06a66cb2cf7341d91"
+  },
+  {
+    "path": "captures_rgb/MLCAP_038_Dark_SlightDefocus_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 686,
+    "mode": "RGB",
+    "pixel_sha256": "262db9d7246188e3189b1f808eacdc1974ccf7364bf34939eda358429c5530cc"
+  },
+  {
+    "path": "captures_rgb/MLCAP_038_Dark_SlightDefocus_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 674,
+    "mode": "RGB",
+    "pixel_sha256": "50e75f5348f60821180906bd5fcdad080f0cfccfacde099bb2128d32a936a030"
+  },
+  {
+    "path": "captures_rgb/MLCAP_039_Bright_SlightDefocus_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 659,
+    "mode": "RGB",
+    "pixel_sha256": "e23c9bfe4851bfa3fe3e08a4cd8d9bd83e4c5cc2720235bf9f39c2dd3c14fdda"
+  },
+  {
+    "path": "captures_rgb/MLCAP_039_Bright_SlightDefocus_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 670,
+    "mode": "RGB",
+    "pixel_sha256": "fc88253a13e33823658f36df323afce81360c944dd5134318500e58059402f6a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_039_Bright_SlightDefocus_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 654,
+    "mode": "RGB",
+    "pixel_sha256": "85d8ee3eea3020ad749d3570972ec6251d276c33943b20b4920e6a2cdd2ba9a4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_039_Bright_SlightDefocus_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 657,
+    "mode": "RGB",
+    "pixel_sha256": "82cf5dd5f7b2838ff63b30a9c4a167cdbeaf866206a5c776b384ae36d4cc921e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_039_Bright_SlightDefocus_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 646,
+    "mode": "RGB",
+    "pixel_sha256": "524da70acfe75c9ea64bd43932e59dad5a9e4c4ab08fbac69d259b5b59123ea4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_039_Bright_SlightDefocus_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 665,
+    "mode": "RGB",
+    "pixel_sha256": "f4bfb24178e18c389a9dcf4021d070b673175f5d5c50920b7425d9e27b327486"
+  },
+  {
+    "path": "captures_rgb/MLCAP_040_Angle15_MildReflection_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1072,
+    "height": 800,
+    "mode": "RGB",
+    "pixel_sha256": "60791a67c0fb3df0850dd651fb100264d34f7d9c7f0111f3f513a99288dce7ee"
+  },
+  {
+    "path": "captures_rgb/MLCAP_040_Angle15_MildReflection_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1066,
+    "height": 808,
+    "mode": "RGB",
+    "pixel_sha256": "9258be21decee1ca4ab38fbbd639416d6c1d7939a6d0322c93b140ccd1834274"
+  },
+  {
+    "path": "captures_rgb/MLCAP_040_Angle15_MildReflection_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1067,
+    "height": 826,
+    "mode": "RGB",
+    "pixel_sha256": "36bc1a1d8cba44adc0c7bae358285860a7ab8c416faf3dbb47be04a97320ee98"
+  },
+  {
+    "path": "captures_rgb/MLCAP_040_Angle15_MildReflection_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1071,
+    "height": 813,
+    "mode": "RGB",
+    "pixel_sha256": "fd01e002a2ce3ab9840514b009438e2707067f9081429467cfa230d70df5ce17"
+  },
+  {
+    "path": "captures_rgb/MLCAP_040_Angle15_MildReflection_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1061,
+    "height": 844,
+    "mode": "RGB",
+    "pixel_sha256": "d56a75537de27a12a8b427bfdb09bd3f0353d36cbfd1f2314e113315ea13bbcd"
+  },
+  {
+    "path": "captures_rgb/MLCAP_040_Angle15_MildReflection_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1065,
+    "height": 809,
+    "mode": "RGB",
+    "pixel_sha256": "2446db8d872e3e591c43538e5de29ebefb3321f4fcbb3e99c62562ef3ced4685"
+  },
+  {
+    "path": "captures_rgb/MLCAP_041_Angle30_MildReflection_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 942,
+    "mode": "RGB",
+    "pixel_sha256": "226cb5e3d6171ee995b953ea744040f5d2df45ce5d2ec572fad8ca5903bafbf3"
+  },
+  {
+    "path": "captures_rgb/MLCAP_041_Angle30_MildReflection_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 909,
+    "mode": "RGB",
+    "pixel_sha256": "fa04c24155aea34daca9f7fbaf14df66e4db948e426345b8506f4872ca3dd591"
+  },
+  {
+    "path": "captures_rgb/MLCAP_041_Angle30_MildReflection_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 897,
+    "mode": "RGB",
+    "pixel_sha256": "3355ae74d87143af4c5442b74e144ebd0015fb030afe18523a8091b34117dc39"
+  },
+  {
+    "path": "captures_rgb/MLCAP_041_Angle30_MildReflection_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 907,
+    "mode": "RGB",
+    "pixel_sha256": "6d6f0978a684fda57c1e0bfb65ec48f03e779516656a90491a8d85f02916c60c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_041_Angle30_MildReflection_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 890,
+    "mode": "RGB",
+    "pixel_sha256": "96632c2973e18a4e11882303a7d3c444d84e4ef7dde0d9b6b3d7998d9cfa42e9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_041_Angle30_MildReflection_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 933,
+    "mode": "RGB",
+    "pixel_sha256": "4d3cd9ddf40fd6f0203c85d1b00782802249fc7bc5920db36218e128979d34c9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_042_Dark_MildReflection_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 526,
+    "height": 356,
+    "mode": "RGB",
+    "pixel_sha256": "a98cf2db685e4291138c389b183478d50d27885a5da6b6b0f62239d76976a7a0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_042_Dark_MildReflection_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 501,
+    "height": 340,
+    "mode": "RGB",
+    "pixel_sha256": "088b8fb7e20540bd18d1297a46d55c22560b464450ffccc951c65ca7b2200511"
+  },
+  {
+    "path": "captures_rgb/MLCAP_042_Dark_MildReflection_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 508,
+    "height": 346,
+    "mode": "RGB",
+    "pixel_sha256": "e0a477c42c2747dda58d3b6acdb21966f43387450f54adc395114247576d8d05"
+  },
+  {
+    "path": "captures_rgb/MLCAP_042_Dark_MildReflection_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 472,
+    "height": 358,
+    "mode": "RGB",
+    "pixel_sha256": "e4e4802af9daf61d5291e563ab8589a716f6e6e92bc95f420a31f60c74f3f369"
+  },
+  {
+    "path": "captures_rgb/MLCAP_042_Dark_MildReflection_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 381,
+    "height": 346,
+    "mode": "RGB",
+    "pixel_sha256": "7bd74be067a69e98c1331216fe1ad0cde87c8179b68edfd543a21ddaf6311b53"
+  },
+  {
+    "path": "captures_rgb/MLCAP_042_Dark_MildReflection_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 500,
+    "height": 361,
+    "mode": "RGB",
+    "pixel_sha256": "4c9ffc91ac808e40c9f50cbc4f9e4d1caa4a6dd793964056a7f3e3e85d048e56"
+  },
+  {
+    "path": "captures_rgb/MLCAP_043_Bright_MildReflection_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 659,
+    "mode": "RGB",
+    "pixel_sha256": "1a592e6a88981375c7ad4b9ecd6056a91f6205c8f55a024d97351492daa77786"
+  },
+  {
+    "path": "captures_rgb/MLCAP_043_Bright_MildReflection_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1078,
+    "height": 647,
+    "mode": "RGB",
+    "pixel_sha256": "8933ba01bed46518d5272a374380f821b6bb811f612838b7719a19eed4b8ec1e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_043_Bright_MildReflection_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 633,
+    "mode": "RGB",
+    "pixel_sha256": "6e7af0f3fbca99658e7713986f3b69b748936367f8f4815c675b2c1d791675bb"
+  },
+  {
+    "path": "captures_rgb/MLCAP_043_Bright_MildReflection_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 637,
+    "mode": "RGB",
+    "pixel_sha256": "d0cb44bf18d73fe3ad4737c4e03cd04af8a603ab1b7b02b6dd107b57d2ed7797"
+  },
+  {
+    "path": "captures_rgb/MLCAP_043_Bright_MildReflection_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 634,
+    "mode": "RGB",
+    "pixel_sha256": "8675d32f8a6ce62cf4979bebd37058a079be0c2365a3ad8d9e51a3b1e70883f0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_043_Bright_MildReflection_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 639,
+    "mode": "RGB",
+    "pixel_sha256": "577220f11f3e7f08c69bc23a2a98b0cfa09847d56c9f7ba05e676380bcec8646"
+  },
+  {
+    "path": "captures_rgb/MLCAP_044_Near_MildReflection_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1009,
+    "mode": "RGB",
+    "pixel_sha256": "e496b43fc5474b99c2ed0f8ff1665ad3edbade14b01bc81c3f1e69f5b53af62a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_044_Near_MildReflection_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1002,
+    "mode": "RGB",
+    "pixel_sha256": "93c050bfcf1426c263da5a6b8a09be5310f7b2137d9cf55aee790fe0427d64e7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_044_Near_MildReflection_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 986,
+    "mode": "RGB",
+    "pixel_sha256": "4fccbcccd75c423a41b37ad4161cfcebeea3aee4c7879875582b49ef6a05650a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_044_Near_MildReflection_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 977,
+    "mode": "RGB",
+    "pixel_sha256": "8c2110bfaadaf5c8a50d19db174f3f923245e89e6ca416c052a61ee990462af8"
+  },
+  {
+    "path": "captures_rgb/MLCAP_044_Near_MildReflection_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1001,
+    "mode": "RGB",
+    "pixel_sha256": "586180d43114132f6aab906cc3ab285dffc41fae0c87f2e06969634ee7689479"
+  },
+  {
+    "path": "captures_rgb/MLCAP_044_Near_MildReflection_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 994,
+    "mode": "RGB",
+    "pixel_sha256": "ec302fd6641711161148b48d324a6aaf6c9b65de289aa7d2837ec1ef4380e0d9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_045_Far_MildReflection_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 662,
+    "mode": "RGB",
+    "pixel_sha256": "d28c6b5a115ea2cff42b027989320520a8d8fc3ceed65b3fba2c102ba89ab70f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_045_Far_MildReflection_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 668,
+    "mode": "RGB",
+    "pixel_sha256": "4dd856d717c5242fd891a07edc27f0ce9392f5d6d4fe48bb296ef533a5893f70"
+  },
+  {
+    "path": "captures_rgb/MLCAP_045_Far_MildReflection_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 678,
+    "mode": "RGB",
+    "pixel_sha256": "62c4bb415e649885d173953419cd5d1a3890ceb0ea2e721d3255c0bf462d3f80"
+  },
+  {
+    "path": "captures_rgb/MLCAP_045_Far_MildReflection_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 661,
+    "mode": "RGB",
+    "pixel_sha256": "28dca743506c2754a5024f416d6133f514162bae3d4671699ac1949f7e5c7385"
+  },
+  {
+    "path": "captures_rgb/MLCAP_045_Far_MildReflection_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 664,
+    "mode": "RGB",
+    "pixel_sha256": "4116989deaaae9139bf2c4984e94668e72e348c3fac9ef48e0547cb9f8fc7e68"
+  },
+  {
+    "path": "captures_rgb/MLCAP_045_Far_MildReflection_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 654,
+    "mode": "RGB",
+    "pixel_sha256": "c08ef9d76b9d35ea738569e34ed9378b622d3fe01c5ab606afcc56c33c25eaf5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_047_Cam60_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 713,
+    "mode": "RGB",
+    "pixel_sha256": "5a74ca7786876e86b1566a8671caacaa28a81656ecd7a40409a31709e3dccb8c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_047_Cam60_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 718,
+    "mode": "RGB",
+    "pixel_sha256": "4c504af0b1246fd9d0abdbb2848f833f0e83bd1ab34cb579595e023888a1e8bb"
+  },
+  {
+    "path": "captures_rgb/MLCAP_047_Cam60_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 662,
+    "mode": "RGB",
+    "pixel_sha256": "9fee113458afabbf42b653d76f937331261b0ab5bd424320101ff0072823ef28"
+  },
+  {
+    "path": "captures_rgb/MLCAP_047_Cam60_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 685,
+    "mode": "RGB",
+    "pixel_sha256": "d74e84aff84c9f72e23619d500bb34dca32e03eeacc9cf87d5785b8439a306ce"
+  },
+  {
+    "path": "captures_rgb/MLCAP_047_Cam60_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 714,
+    "mode": "RGB",
+    "pixel_sha256": "4d9f2e0fc9a6a081509941cf726f19392b23ffb6a6a780f14d595b203a15424f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_047_Cam60_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1364,
+    "height": 838,
+    "mode": "RGB",
+    "pixel_sha256": "603a9a19e8af7b9ea55ad038d225f17c80c839837bbcd2165795ecc7848436f7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_049_Cam60_Angle15_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1040,
+    "height": 832,
+    "mode": "RGB",
+    "pixel_sha256": "729b082aa1229b6e988ab98d8d44d004b0f9aa336a98523cb8a00ca1d5bb3a87"
+  },
+  {
+    "path": "captures_rgb/MLCAP_049_Cam60_Angle15_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 839,
+    "mode": "RGB",
+    "pixel_sha256": "5f92f8704eed64df56afbdec6ab34978e3234309648fb8a32a043ba9679bc02e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_049_Cam60_Angle15_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 870,
+    "mode": "RGB",
+    "pixel_sha256": "2b14df3af76977b1e23651e1f699d7bafb0838f5580cf39e20c10a84f7785fe7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_049_Cam60_Angle15_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 857,
+    "mode": "RGB",
+    "pixel_sha256": "ca55876f7d22e747f87eb19c56d3554521990c454e9cae43af86b3dd757866fb"
+  },
+  {
+    "path": "captures_rgb/MLCAP_049_Cam60_Angle15_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1040,
+    "height": 832,
+    "mode": "RGB",
+    "pixel_sha256": "5867c1a873d714c7ade220ef4d43edf6b03b8a22ae18926da9af675502121140"
+  },
+  {
+    "path": "captures_rgb/MLCAP_049_Cam60_Angle15_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1040,
+    "height": 832,
+    "mode": "RGB",
+    "pixel_sha256": "2ac9f79db1a15cf2ab8cd52aa0c3aa0a8e47891b4ae35d83b8a43b575495d625"
+  },
+  {
+    "path": "captures_rgb/MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1088,
+    "height": 938,
+    "mode": "RGB",
+    "pixel_sha256": "324b0dbbb3fdf69cdf1593cd22baedb8b502518ca4a306aa9e09cb081a4686c0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1088,
+    "height": 938,
+    "mode": "RGB",
+    "pixel_sha256": "fac7e8774fa94ae9f8b16bd3d659fd281ae8dd57fef80166b793221fd0d837f7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1088,
+    "height": 938,
+    "mode": "RGB",
+    "pixel_sha256": "4eab319c75a51a132c7aec710c03792de5288f1c42457d9c2cf07b574edefdc2"
+  },
+  {
+    "path": "captures_rgb/MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1088,
+    "height": 938,
+    "mode": "RGB",
+    "pixel_sha256": "bbe2910a149d1449a8cd290547c4d980545a463b233dd2c86d4bf3723e3dfef2"
+  },
+  {
+    "path": "captures_rgb/MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 599,
+    "height": 479,
+    "mode": "RGB",
+    "pixel_sha256": "20d1316c5709eefd9ec9adca81b145548b1f9b85283fd4ecccea6182efd75447"
+  },
+  {
+    "path": "captures_rgb/MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1088,
+    "height": 938,
+    "mode": "RGB",
+    "pixel_sha256": "1cfb8abce4db701004eada70ad03159e5f970fef0ad76517beff6bae18e9a69c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_051_Cam60_Dark_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 679,
+    "mode": "RGB",
+    "pixel_sha256": "e07f3ef1b5147ff5ef537de56aac71f1c9800fb0676fa3736feb079cbafacbfe"
+  },
+  {
+    "path": "captures_rgb/MLCAP_051_Cam60_Dark_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 665,
+    "mode": "RGB",
+    "pixel_sha256": "0241b5cee65478770127f942cc3b9b84c97f92e2fa45db1f69f590b9238bf17d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_051_Cam60_Dark_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 687,
+    "mode": "RGB",
+    "pixel_sha256": "cdad87f9c359772c8edbdc7e5886d78f20f20470477642657f28a2f37436c738"
+  },
+  {
+    "path": "captures_rgb/MLCAP_051_Cam60_Dark_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 673,
+    "mode": "RGB",
+    "pixel_sha256": "4630b984258c9dd05bbd477ca7d030349f3de02a64fb88a2d2b6ad5755753c0b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_051_Cam60_Dark_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 713,
+    "mode": "RGB",
+    "pixel_sha256": "944e389181917fc290734eca1aeb04135c38a3aac7d98371f4b19931999eb5ca"
+  },
+  {
+    "path": "captures_rgb/MLCAP_051_Cam60_Dark_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 767,
+    "mode": "RGB",
+    "pixel_sha256": "4f5e6951135870548937b7d50faab79c30656f1276723d5e73700144905a1044"
+  },
+  {
+    "path": "captures_rgb/MLCAP_052_Cam60_Bright_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 669,
+    "mode": "RGB",
+    "pixel_sha256": "32a27b63c5755e3a077e4aa7ac3b9d6596ea8b482c1ed392c836b18fe7d03bad"
+  },
+  {
+    "path": "captures_rgb/MLCAP_052_Cam60_Bright_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 662,
+    "mode": "RGB",
+    "pixel_sha256": "cfa2b73cd4e3418b38c799dfab184f52eef99031f9b7d5255e115469e3119504"
+  },
+  {
+    "path": "captures_rgb/MLCAP_052_Cam60_Bright_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 669,
+    "mode": "RGB",
+    "pixel_sha256": "bd7f10cbaae5a28e9ed8a64783ab9b9328d5ae66618e39e15f575681bb77a887"
+  },
+  {
+    "path": "captures_rgb/MLCAP_052_Cam60_Bright_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 662,
+    "mode": "RGB",
+    "pixel_sha256": "3e7af88b30bd464824d715d2ba6d752459702b0a55998af8a1cc465a2532ffc6"
+  },
+  {
+    "path": "captures_rgb/MLCAP_052_Cam60_Bright_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 660,
+    "mode": "RGB",
+    "pixel_sha256": "a86ba17b0d6088b5439c5a2596920c66c8c440db534f72745fc2e13943c1d687"
+  },
+  {
+    "path": "captures_rgb/MLCAP_052_Cam60_Bright_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 638,
+    "height": 415,
+    "mode": "RGB",
+    "pixel_sha256": "091643576348aac0cd0745dba25451b8a99dd72340a7e0c35e2630b5f5b18165"
+  },
+  {
+    "path": "captures_rgb/MLCAP_053_Cam60_Screen40_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 658,
+    "mode": "RGB",
+    "pixel_sha256": "a98bdeae1765f94d5e5b578fa4c6ea053f9359e891aa9d24897e45bbdedf8aed"
+  },
+  {
+    "path": "captures_rgb/MLCAP_053_Cam60_Screen40_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 657,
+    "mode": "RGB",
+    "pixel_sha256": "32bcc704683eb6b6c5dba399812932e9c230c9b5126b84c5e2182d48cf3b71b7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_053_Cam60_Screen40_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 667,
+    "mode": "RGB",
+    "pixel_sha256": "9e2db778ac3cd4d50a8ff053dcd9ed213546024c56b4c706a976a62939722484"
+  },
+  {
+    "path": "captures_rgb/MLCAP_053_Cam60_Screen40_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 662,
+    "mode": "RGB",
+    "pixel_sha256": "1bac335e3b050507f083ec6459a2287bdbfc000030ddb4bb9aeb329b47a72ce4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_053_Cam60_Screen40_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 672,
+    "mode": "RGB",
+    "pixel_sha256": "f4d71bbe2810f32b93461040ad6785146ad9917ebcae324282e6189aa3e1a74f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_053_Cam60_Screen40_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 707,
+    "height": 437,
+    "mode": "RGB",
+    "pixel_sha256": "c768b0da270d7d19d768d0d9eff1bcae7e103f361f8c3c92393275063c639f92"
+  },
+  {
+    "path": "captures_rgb/MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 808,
+    "height": 542,
+    "mode": "RGB",
+    "pixel_sha256": "a49aa09fee6a778a22c9d329f90cf31753134d3dee975d13518eb782dbf4532d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 798,
+    "height": 497,
+    "mode": "RGB",
+    "pixel_sha256": "ae0c16b5341c687afb8b1a5a7940bede8112dd500464aa1920260c64809a503a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 785,
+    "height": 495,
+    "mode": "RGB",
+    "pixel_sha256": "f7171a0c5d9a7851b0f574d21f56ddc03fd59e44edbd8619c830f89ef7feb568"
+  },
+  {
+    "path": "captures_rgb/MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 805,
+    "height": 493,
+    "mode": "RGB",
+    "pixel_sha256": "133415d7f8edf8cc944571c5be77376b4ee99b8156d2b1971440c2db87946d68"
+  },
+  {
+    "path": "captures_rgb/MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 800,
+    "height": 510,
+    "mode": "RGB",
+    "pixel_sha256": "ec391c00d5b6892149ba23b5e2e00aa53dcecb19589291d7f8ea0c1acadcdd82"
+  },
+  {
+    "path": "captures_rgb/MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 806,
+    "height": 520,
+    "mode": "RGB",
+    "pixel_sha256": "4ecc3692b5673922441e41b612cd4e13a21d697f6ea5640675fcc4c68d1979f4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_055_Cam60_Defocus_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 712,
+    "height": 449,
+    "mode": "RGB",
+    "pixel_sha256": "85f7039bd5eca694b416de0ff16fad5127fe67c93145e8d50b53725b14db2d1d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_055_Cam60_Defocus_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 710,
+    "height": 459,
+    "mode": "RGB",
+    "pixel_sha256": "49e19e9cd4f55ab9f727788276c5587bd9178bb84e80369fdba5e2e2fedc2c08"
+  },
+  {
+    "path": "captures_rgb/MLCAP_055_Cam60_Defocus_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 702,
+    "height": 453,
+    "mode": "RGB",
+    "pixel_sha256": "a30140799e99131bf6f4ddd88843a29acc1ba8b80e52697be2a50110e6e58bca"
+  },
+  {
+    "path": "captures_rgb/MLCAP_055_Cam60_Defocus_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 709,
+    "height": 459,
+    "mode": "RGB",
+    "pixel_sha256": "9f52473847aa191445631f9421d2b587e774450fe631e0e2236f1df8369d36c9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_055_Cam60_Defocus_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 705,
+    "height": 469,
+    "mode": "RGB",
+    "pixel_sha256": "e37a5198e117a2083be0a19a89c43cc650cd8e4bf27ccaed07255d4d2094237b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_055_Cam60_Defocus_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 711,
+    "height": 462,
+    "mode": "RGB",
+    "pixel_sha256": "ba73189916377c1a48be52c0aa7c899dd08920cf3d8cee3e1ff055624b7cb1df"
+  },
+  {
+    "path": "captures_rgb/MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 742,
+    "mode": "RGB",
+    "pixel_sha256": "77d2cbab3b4791d27be183cbff57205ea1791ff81bb22875ac8421ee609e34a3"
+  },
+  {
+    "path": "captures_rgb/MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 725,
+    "mode": "RGB",
+    "pixel_sha256": "131612f70c9d33f4bdd3a13997a650813ade68d213e3f72aa6d6005557800f8d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 712,
+    "mode": "RGB",
+    "pixel_sha256": "95585485332ae94005d362326f55f60ac569725f1baf6b980c46f1a75f2093a6"
+  },
+  {
+    "path": "captures_rgb/MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 735,
+    "height": 493,
+    "mode": "RGB",
+    "pixel_sha256": "c33c1de7066287e5cdd1c10886c3287cb85e3158075fb32fee6b70dba2cf2cd3"
+  },
+  {
+    "path": "captures_rgb/MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 756,
+    "height": 501,
+    "mode": "RGB",
+    "pixel_sha256": "5ab100f57af5d27b6d9e249cb5d2b97aacf62ccd401597c3ebe0c14f6eeb4e9e"
+  },
+  {
+    "path": "captures_rgb/MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 701,
+    "mode": "RGB",
+    "pixel_sha256": "921a6dc3d8ca53dcc8e008d63ab10b27fbc815e5e2642b7571c29bc3cae4c12d"
+  },
+  {
+    "path": "captures_rgb/MLCAP_057_Locked_Near_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1132,
+    "mode": "RGB",
+    "pixel_sha256": "d8fa4baeb55af6ec5d2f07220692ea5abd9c0f255db7c518c8886f2441f3415c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_057_Locked_Near_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1080,
+    "mode": "RGB",
+    "pixel_sha256": "b3e943026d7b724e8693ee304dd57eded829fe403e641a32ada861929166c842"
+  },
+  {
+    "path": "captures_rgb/MLCAP_057_Locked_Near_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1080,
+    "mode": "RGB",
+    "pixel_sha256": "0ae1d2357a9721313afb6389690dd545105c7fb804f4b135f4666b2614fa8bd5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_057_Locked_Near_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1021,
+    "mode": "RGB",
+    "pixel_sha256": "c3b75523e23eefb3d0da2fd5d6cac667c243edfffe0f0ba38dedd52c4ed3682b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_057_Locked_Near_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1075,
+    "mode": "RGB",
+    "pixel_sha256": "5aa8d79a3adfad06fe9aae68c9ad26d92514b61dd49ae6ff051fb401ffd56e4f"
+  },
+  {
+    "path": "captures_rgb/MLCAP_057_Locked_Near_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 1025,
+    "mode": "RGB",
+    "pixel_sha256": "155e40b2073548b9aa5373945b7b3c6a7e190cec9958071c0c4e48e9a98006d0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_058_Locked_Far_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 755,
+    "mode": "RGB",
+    "pixel_sha256": "2e47aee77687456db6126579333fc8fa6fe003c00cde36afcf011227b04d8d8b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_058_Locked_Far_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 759,
+    "mode": "RGB",
+    "pixel_sha256": "9464c7e7f3554084b3734795e286d3a70c4250537e0e8d703f82176f865b850a"
+  },
+  {
+    "path": "captures_rgb/MLCAP_058_Locked_Far_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 769,
+    "mode": "RGB",
+    "pixel_sha256": "4ef96d3c0090d709a6ab48e942e36c98eca21372aed70f8ec0565702132b6032"
+  },
+  {
+    "path": "captures_rgb/MLCAP_058_Locked_Far_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1069,
+    "height": 763,
+    "mode": "RGB",
+    "pixel_sha256": "489e39c15ffc0a51af005f9ba90a69eb26dd89431288e8e2799d47191ec06469"
+  },
+  {
+    "path": "captures_rgb/MLCAP_058_Locked_Far_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 770,
+    "mode": "RGB",
+    "pixel_sha256": "07aa580e94e30586864da9c13084fed9e574880cd4b9583b06a32d188b3cd736"
+  },
+  {
+    "path": "captures_rgb/MLCAP_058_Locked_Far_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1055,
+    "height": 763,
+    "mode": "RGB",
+    "pixel_sha256": "b8251b97de7cc6e23e8dffb210344a8534eafb3c36153eefdbda34960ed83a73"
+  },
+  {
+    "path": "captures_rgb/MLCAP_059_Locked_Dark_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 724,
+    "mode": "RGB",
+    "pixel_sha256": "f3060a9b0468ad58e61e3c8e1e86520f95943eb20586f93b20843ce5a087b6a8"
+  },
+  {
+    "path": "captures_rgb/MLCAP_059_Locked_Dark_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 723,
+    "mode": "RGB",
+    "pixel_sha256": "81289f1373edbab877adae5c2bd61e2c34611e36e55cd37d98598dcf4aaeda99"
+  },
+  {
+    "path": "captures_rgb/MLCAP_059_Locked_Dark_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 725,
+    "mode": "RGB",
+    "pixel_sha256": "e50fbbed8b40c97e66994afeb3733ff6f9114c396e8b64f737f6655e2e597777"
+  },
+  {
+    "path": "captures_rgb/MLCAP_059_Locked_Dark_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 681,
+    "height": 478,
+    "mode": "RGB",
+    "pixel_sha256": "3ade58ee1d8c2fc3e208748f150bcb1335579f46f8077f6392a678e07b956691"
+  },
+  {
+    "path": "captures_rgb/MLCAP_059_Locked_Dark_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 716,
+    "mode": "RGB",
+    "pixel_sha256": "7f0fadbffb1b77533a8c191ef8d8adb3edc47cd2541bc1a4af5ebfff451b1de5"
+  },
+  {
+    "path": "captures_rgb/MLCAP_059_Locked_Dark_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 732,
+    "mode": "RGB",
+    "pixel_sha256": "1eba5500aa0ebc4eb4ddf8fad70698cee9b24f2e6e6d8879edc3ee60f7b8bdc7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_060_Locked_Bright_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1134,
+    "height": 854,
+    "mode": "RGB",
+    "pixel_sha256": "4b75e6ee631198b4d76131114addafdf19bda746e8320f0b4b8d5b57b5a3eea6"
+  },
+  {
+    "path": "captures_rgb/MLCAP_060_Locked_Bright_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 657,
+    "height": 487,
+    "mode": "RGB",
+    "pixel_sha256": "bb2b4b15fb3d736e4523f7b1b6dc84c64eaff636e546e33a587b3224a1366922"
+  },
+  {
+    "path": "captures_rgb/MLCAP_060_Locked_Bright_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 653,
+    "height": 497,
+    "mode": "RGB",
+    "pixel_sha256": "61a155c9f3f9d7856f66466cb5f71a9bec3c40c078342149685ecf5c5e2d2ff1"
+  },
+  {
+    "path": "captures_rgb/MLCAP_060_Locked_Bright_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1134,
+    "height": 854,
+    "mode": "RGB",
+    "pixel_sha256": "2948ef8acc2e0f1fe5299c31e968ff178933728e3f50ba81dabb1daf36dba093"
+  },
+  {
+    "path": "captures_rgb/MLCAP_060_Locked_Bright_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1134,
+    "height": 854,
+    "mode": "RGB",
+    "pixel_sha256": "887ef660d7c2c0bf8c590df26007ae1c37b0e281c3657665b1965a3f2cd9406b"
+  },
+  {
+    "path": "captures_rgb/MLCAP_060_Locked_Bright_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1134,
+    "height": 854,
+    "mode": "RGB",
+    "pixel_sha256": "e33e1355a910fc61af205b58e53057f6c65c748e99f0685a2396eab369779e24"
+  },
+  {
+    "path": "captures_rgb/MLCAP_061_Locked_Angle15_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1148,
+    "height": 942,
+    "mode": "RGB",
+    "pixel_sha256": "98bcc20bbbcbb42d16a501aa6fa57fb9e5fb2596e7ba6443d93aa178adad14ee"
+  },
+  {
+    "path": "captures_rgb/MLCAP_061_Locked_Angle15_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 890,
+    "mode": "RGB",
+    "pixel_sha256": "9500f9a0e1363d7a5b1a9e57c362e4f6d0258873bf7fbb8126ea216f589180bf"
+  },
+  {
+    "path": "captures_rgb/MLCAP_061_Locked_Angle15_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 885,
+    "mode": "RGB",
+    "pixel_sha256": "ef73ae907f18a60522956badf51144e366e3dfdf34ab3b11ebd6c60a6dd68cf9"
+  },
+  {
+    "path": "captures_rgb/MLCAP_061_Locked_Angle15_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 872,
+    "mode": "RGB",
+    "pixel_sha256": "16630b6526d4cf33dd7f010c1cf0c16aa44f08c46ef77f42a28e74e57fa94fe8"
+  },
+  {
+    "path": "captures_rgb/MLCAP_061_Locked_Angle15_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1080,
+    "height": 872,
+    "mode": "RGB",
+    "pixel_sha256": "7c7a94315366c023f672ed90b9ee45d2c910d440875009a56ab0a4a23d130ae0"
+  },
+  {
+    "path": "captures_rgb/MLCAP_061_Locked_Angle15_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1148,
+    "height": 942,
+    "mode": "RGB",
+    "pixel_sha256": "cd103b823d57d90256f82eccc2bdb7bdeafd5f8cfff7d15855e5d31b762037c7"
+  },
+  {
+    "path": "captures_rgb/MLCAP_062_Locked_Angle30_rgb/frame_00.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1022,
+    "height": 1028,
+    "mode": "RGB",
+    "pixel_sha256": "59175d0d160197ed869a8054ea4d707e4530a8be09e4cc8b288fbda09942d174"
+  },
+  {
+    "path": "captures_rgb/MLCAP_062_Locked_Angle30_rgb/frame_01.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 596,
+    "height": 576,
+    "mode": "RGB",
+    "pixel_sha256": "e5cfb33bbafda2dfed317d3fa8ace2779e3f8331ff1566e85c1c075f9a7324ee"
+  },
+  {
+    "path": "captures_rgb/MLCAP_062_Locked_Angle30_rgb/frame_02.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 612,
+    "height": 585,
+    "mode": "RGB",
+    "pixel_sha256": "04bc5f45944e57602392a8a81f5374caadbd5a8f5ac1cd3b7b67dfd9e05b42a4"
+  },
+  {
+    "path": "captures_rgb/MLCAP_062_Locked_Angle30_rgb/frame_03.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 643,
+    "height": 587,
+    "mode": "RGB",
+    "pixel_sha256": "780c07243fc6f7bd8b1eeeee860abf7cf626351def35d133b685c3452e502fe1"
+  },
+  {
+    "path": "captures_rgb/MLCAP_062_Locked_Angle30_rgb/frame_04.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 622,
+    "height": 584,
+    "mode": "RGB",
+    "pixel_sha256": "00ea1310d286af2d9881ef634846b72f81f149e1eb7842ad1ff7e61dc5c1392c"
+  },
+  {
+    "path": "captures_rgb/MLCAP_062_Locked_Angle30_rgb/frame_05.jpg",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "JPEG",
+    "width": 1022,
+    "height": 1028,
+    "mode": "RGB",
+    "pixel_sha256": "96a96fb14d02897209c646657196b58d0871973bdc8a6385c44abae2fb81967b"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "path": "camera_sim/camera_regs_pkg.sv",
+    "lines": 26,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 22,
+        "text": "function automatic logic [7:0] test_pixel(input int row, input int col);"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "camera_sim/dvp_camera_model.sv",
+    "lines": 153,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module dvp_camera_model"
+      },
+      {
+        "line": 53,
+        "text": "function automatic logic [7:0] source_pixel(input int row, input int col);"
+      },
+      {
+        "line": 113,
+        "text": "task automatic drive_one_frame("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "camera_sim/image_to_mem.py",
+    "lines": 46,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Convert an image to a hex memory file for the simulation camera model.\n\nProduces one 8-bit grayscale hex value per line (row-major), loadable via\n$readmemh in dvp_camera_model (IMAGE_FILE / IMAGE_WIDTH / IMAGE_HEIGHT\nparameters).\n\nUsage:\n    python image_to_mem.py input.jpg output.mem [width height]\n\nIf width/height are given the image is resized; otherwise the original\nsize is kept and printed (pass those numbers as IMAGE_WIDTH/IMAGE_HEIGHT).",
+    "imports": [
+      "PIL",
+      "pathlib",
+      "sys"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 24,
+        "end_line": 42,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "camera_sim/mipi_camera_model.sv",
+    "lines": 160,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module mipi_camera_model"
+      },
+      {
+        "line": 94,
+        "text": "task automatic send_short_packet(input logic [7:0] di, input logic [15:0] wc);"
+      },
+      {
+        "line": 105,
+        "text": "task automatic send_long_packet_line("
+      },
+      {
+        "line": 137,
+        "text": "task automatic drive_one_frame("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  }
+]

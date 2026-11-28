@@ -1,0 +1,69 @@
+{
+  "format": "cubeocc-rgb-dataset-registry-v1",
+  "date": "2026-11-27",
+  "group_definition": "Original capture folder; acquisition-session independence is not documented.",
+  "split_policy": "Capture-group separation fixed before classifier training. Far and Angle30 held out. Same sender message in every group, so new-payload generalization is not tested.",
+  "groups": [
+    {
+      "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+      "pilot": "sim/rgb_baseline_pilot_20261127",
+      "split": "development",
+      "condition": "Baseline"
+    },
+    {
+      "capture_group": "MLCAP_002_Near_30fps_rgb",
+      "pilot": "sim/rgb_diverse_20261127/MLCAP_002_Near_30fps_rgb_t80",
+      "split": "development",
+      "condition": "Near"
+    },
+    {
+      "capture_group": "MLCAP_005_Far_30fps_rgb",
+      "pilot": "sim/rgb_diverse_20261127/MLCAP_005_Far_30fps_rgb",
+      "split": "heldout",
+      "condition": "Far"
+    },
+    {
+      "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+      "pilot": "sim/rgb_diverse_20261127/MLCAP_009_Angle30_30fps_rgb_reviewed",
+      "split": "heldout",
+      "condition": "Angle30"
+    },
+    {
+      "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+      "pilot": "sim/rgb_diverse_20261127/MLCAP_010_DarkRoom_30fps_rgb",
+      "split": "development",
+      "condition": "DarkRoom"
+    },
+    {
+      "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+      "pilot": "sim/rgb_diverse_20261127/MLCAP_013_Screen40_30fps_rgb_t120",
+      "split": "development",
+      "condition": "Screen40"
+    },
+    {
+      "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+      "pilot": "sim/rgb_diverse_20261127/MLCAP_017_SlightDefocus_30fps_rgb",
+      "split": "development",
+      "condition": "SlightDefocus"
+    }
+  ],
+  "pending_images": [],
+  "excluded_attempts": [
+    {
+      "pilot": "MLCAP_002_Near_30fps_rgb",
+      "reason": "threshold 180: four unsupported white geometries"
+    },
+    {
+      "pilot": "MLCAP_002_Near_30fps_rgb_t120",
+      "reason": "frame_01 right border clipped; visual geometry rejection"
+    },
+    {
+      "pilot": "MLCAP_009_Angle30_30fps_rgb",
+      "reason": "false white support from photograph border/keyboard; visual geometry rejection"
+    },
+    {
+      "pilot": "MLCAP_013_Screen40_30fps_rgb",
+      "reason": "threshold 180: incomplete geometries"
+    }
+  ]
+}

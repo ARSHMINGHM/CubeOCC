@@ -1,0 +1,37 @@
+[
+  {
+    "path": "docs/.gitkeep",
+    "lines": 0,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": []
+  },
+  {
+    "path": "docs/ChatGPT Image Aug 20, 2026, 07_51_27 PM.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 1535,
+    "height": 1024,
+    "mode": "RGB",
+    "pixel_sha256": "8f4303b24f97b07cc85f00c555478819c1ab779ec3e29f46e6dde3ac2670cbd0"
+  },
+  {
+    "path": "docs/PROJECT_REVIEW_2026-11-23.md",
+    "lines": 130,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# CubeOCC engineering review — 2026-11-23",
+      "## Scope and evidence",
+      "## Architecture",
+      "## Findings, ordered by impact",
+      "## Verification performed in this review",
+      "## Recommended order"
+    ],
+    "open_tasks": [],
+    "links": []
+  },
+  {
+    "path": "docs/cubeocc_design_report.pdf",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "255044462d312e370a25c3a4c3bcc3b6"
+  }
+]

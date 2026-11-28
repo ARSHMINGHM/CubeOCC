@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Fri Nov 27 23:02:25 2026
+# Process ID: 15536
+# Current directory: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_svm_20261127
+# Command line: xsim.exe -log negative.log -mode tcl -source {xsim.dir/rgb_svm_run/xsim_script.tcl}
+# Log file: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_svm_20261127/negative.log
+# Journal file: D:/occ_project/CubeOCC/project_knowledge/reviews/rtl_validation/rgb_svm_20261127\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/rgb_svm_run/xsim_script.tcl
+# xsim {rgb_svm_run} -testplusarg VECTORS=negative.mem -testplusarg COUNT=1 -autoloadwcfg -runall
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+run -all
+Fatal: Vector 0 class 3 score 1c4b4a8b8 expected 1c4b4a8b9
+Time: 1865 ns  Iteration: 0  Process: /rgb_svm_classifier_tb/Initial47_2  File: D:/occ_project/CubeOCC/tb/rgb_svm_classifier_tb.sv
+$finish called at time : 1865 ns
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 23:02:29 2026...

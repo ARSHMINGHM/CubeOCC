@@ -1,0 +1,127 @@
+{
+  "format": "cubeocc-rgb-preprocessing-v1",
+  "input_dir": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb",
+  "output_size": [
+    160,
+    120
+  ],
+  "channel_order": "RGB",
+  "grid": [
+    8,
+    8
+  ],
+  "interpolation": "Pillow bicubic, one shared inverse homography for RGB",
+  "color_correction": "none",
+  "denoise": "bypass",
+  "sample_pixels_per_cell": 81,
+  "optical_order_verified": false,
+  "truth_source": null,
+  "script_sha256": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+  "geometry_source_sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+  "frames": [
+    {
+      "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_00.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_00.jpg",
+      "source_sha256": "cf7792a05fa5c0e4b96ca5115b7ea9ba1d7185d94306c2ae13822da93b49a73a",
+      "source_size": [
+        1080,
+        664
+      ],
+      "output_id": "frame_00",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          232.0,
+          74.0
+        ],
+        "tr": [
+          821.0,
+          40.0
+        ],
+        "br": [
+          822.0,
+          610.0
+        ],
+        "bl": [
+          229.0,
+          617.0
+        ]
+      },
+      "geometry_review": "pending",
+      "diagnostics": {
+        "white_threshold": 180,
+        "minimum_component_area": 717,
+        "components": [
+          {
+            "box": [
+              229,
+              40,
+              594,
+              578
+            ],
+            "area": 140420,
+            "vertices": [
+              [
+                822,
+                610
+              ],
+              [
+                229,
+                617
+              ],
+              [
+                232,
+                74
+              ],
+              [
+                821,
+                40
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            822,
+            610
+          ],
+          [
+            229,
+            617
+          ],
+          [
+            232,
+            74
+          ],
+          [
+            821,
+            40
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 15929
+    }
+  ],
+  "errors": [
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_01.jpg",
+      "reason": "No usable white ROI support"
+    },
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_02.jpg",
+      "reason": "No usable white ROI support"
+    },
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_03.jpg",
+      "reason": "No usable white ROI support"
+    },
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_04.jpg",
+      "reason": "No usable white ROI support"
+    },
+    {
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_05.jpg",
+      "reason": "No usable white ROI support"
+    }
+  ]
+}

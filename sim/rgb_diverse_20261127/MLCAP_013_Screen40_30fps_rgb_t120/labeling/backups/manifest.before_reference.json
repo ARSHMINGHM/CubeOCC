@@ -1,0 +1,1212 @@
+{
+  "format": "cubeocc-rgb-preprocessing-v1",
+  "input_dir": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb",
+  "output_size": [
+    160,
+    120
+  ],
+  "channel_order": "RGB",
+  "grid": [
+    8,
+    8
+  ],
+  "interpolation": "Pillow bicubic, one shared inverse homography for RGB",
+  "color_correction": "none",
+  "denoise": "bypass",
+  "sample_pixels_per_cell": 81,
+  "optical_order_verified": false,
+  "truth_source": null,
+  "script_sha256": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+  "geometry_source_sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+  "frames": [
+    {
+      "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_00.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_00.jpg",
+      "source_sha256": "cf7792a05fa5c0e4b96ca5115b7ea9ba1d7185d94306c2ae13822da93b49a73a",
+      "source_size": [
+        1080,
+        664
+      ],
+      "output_id": "frame_00",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          231.0,
+          29.0
+        ],
+        "tr": [
+          821.0,
+          26.0
+        ],
+        "br": [
+          823.0,
+          620.0
+        ],
+        "bl": [
+          229.0,
+          618.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 717,
+        "components": [
+          {
+            "box": [
+              229,
+              26,
+              595,
+              595
+            ],
+            "area": 349785,
+            "vertices": [
+              [
+                821,
+                26
+              ],
+              [
+                823,
+                620
+              ],
+              [
+                229,
+                618
+              ],
+              [
+                231,
+                29
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            821,
+            26
+          ],
+          [
+            823,
+            620
+          ],
+          [
+            229,
+            618
+          ],
+          [
+            231,
+            29
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 15684,
+      "geometry_review_notes": "Screen40: all six source overlays and grids reviewed; white threshold 120 for ROI, raw RGB intensities retained."
+    },
+    {
+      "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_01.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_01.jpg",
+      "source_sha256": "8df7b0bb90d8dfb088a3f18b962f36bde496a0265a4c662cad32aab863636b95",
+      "source_size": [
+        1080,
+        637
+      ],
+      "output_id": "frame_01",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          232.0,
+          26.0
+        ],
+        "tr": [
+          821.0,
+          23.0
+        ],
+        "br": [
+          823.0,
+          616.0
+        ],
+        "bl": [
+          230.0,
+          614.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 687,
+        "components": [
+          {
+            "box": [
+              748,
+              23,
+              74,
+              75
+            ],
+            "area": 5411,
+            "vertices": [
+              [
+                821,
+                23
+              ],
+              [
+                821,
+                96
+              ],
+              [
+                749,
+                97
+              ],
+              [
+                749,
+                24
+              ]
+            ]
+          },
+          {
+            "box": [
+              232,
+              26,
+              73,
+              73
+            ],
+            "area": 5326,
+            "vertices": [
+              [
+                304,
+                26
+              ],
+              [
+                304,
+                98
+              ],
+              [
+                232,
+                98
+              ],
+              [
+                232,
+                26
+              ]
+            ]
+          },
+          {
+            "box": [
+              673,
+              98,
+              74,
+              74
+            ],
+            "area": 5259,
+            "vertices": [
+              [
+                746,
+                170
+              ],
+              [
+                675,
+                171
+              ],
+              [
+                673,
+                99
+              ],
+              [
+                746,
+                98
+              ]
+            ]
+          },
+          {
+            "box": [
+              379,
+              173,
+              73,
+              73
+            ],
+            "area": 5326,
+            "vertices": [
+              [
+                451,
+                173
+              ],
+              [
+                450,
+                245
+              ],
+              [
+                379,
+                244
+              ],
+              [
+                379,
+                173
+              ]
+            ]
+          },
+          {
+            "box": [
+              674,
+              393,
+              74,
+              75
+            ],
+            "area": 5403,
+            "vertices": [
+              [
+                746,
+                394
+              ],
+              [
+                747,
+                465
+              ],
+              [
+                674,
+                467
+              ],
+              [
+                674,
+                394
+              ]
+            ]
+          },
+          {
+            "box": [
+              378,
+              467,
+              74,
+              74
+            ],
+            "area": 5432,
+            "vertices": [
+              [
+                451,
+                467
+              ],
+              [
+                451,
+                539
+              ],
+              [
+                379,
+                540
+              ],
+              [
+                378,
+                467
+              ]
+            ]
+          },
+          {
+            "box": [
+              229,
+              539,
+              76,
+              76
+            ],
+            "area": 5470,
+            "vertices": [
+              [
+                304,
+                539
+              ],
+              [
+                302,
+                614
+              ],
+              [
+                230,
+                614
+              ],
+              [
+                230,
+                541
+              ]
+            ]
+          },
+          {
+            "box": [
+              749,
+              542,
+              75,
+              75
+            ],
+            "area": 5529,
+            "vertices": [
+              [
+                822,
+                542
+              ],
+              [
+                823,
+                616
+              ],
+              [
+                750,
+                615
+              ],
+              [
+                749,
+                543
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            823,
+            616
+          ],
+          [
+            230,
+            614
+          ],
+          [
+            232,
+            26
+          ],
+          [
+            821,
+            23
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 15162,
+      "geometry_review_notes": "Screen40: all six source overlays and grids reviewed; white threshold 120 for ROI, raw RGB intensities retained."
+    },
+    {
+      "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_02.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_02.jpg",
+      "source_sha256": "7611f12a3869bc4d8fd51bf130c88d5616faf3b119d2e2af34fce371cb7a0287",
+      "source_size": [
+        1080,
+        640
+      ],
+      "output_id": "frame_02",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          232.0,
+          24.0
+        ],
+        "tr": [
+          821.0,
+          22.0
+        ],
+        "br": [
+          823.0,
+          615.0
+        ],
+        "bl": [
+          230.0,
+          613.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 691,
+        "components": [
+          {
+            "box": [
+              748,
+              22,
+              74,
+              76
+            ],
+            "area": 5437,
+            "vertices": [
+              [
+                821,
+                22
+              ],
+              [
+                821,
+                95
+              ],
+              [
+                748,
+                97
+              ],
+              [
+                748,
+                24
+              ]
+            ]
+          },
+          {
+            "box": [
+              232,
+              24,
+              147,
+              75
+            ],
+            "area": 10734,
+            "vertices": [
+              [
+                232,
+                24
+              ],
+              [
+                377,
+                25
+              ],
+              [
+                378,
+                97
+              ],
+              [
+                232,
+                97
+              ]
+            ]
+          },
+          {
+            "box": [
+              526,
+              244,
+              74,
+              76
+            ],
+            "area": 5265,
+            "vertices": [
+              [
+                599,
+                244
+              ],
+              [
+                599,
+                319
+              ],
+              [
+                526,
+                317
+              ],
+              [
+                528,
+                246
+              ]
+            ]
+          },
+          {
+            "box": [
+              747,
+              391,
+              76,
+              75
+            ],
+            "area": 5462,
+            "vertices": [
+              [
+                821,
+                392
+              ],
+              [
+                822,
+                465
+              ],
+              [
+                748,
+                465
+              ],
+              [
+                748,
+                391
+              ]
+            ]
+          },
+          {
+            "box": [
+              527,
+              465,
+              73,
+              76
+            ],
+            "area": 5276,
+            "vertices": [
+              [
+                598,
+                465
+              ],
+              [
+                598,
+                540
+              ],
+              [
+                529,
+                539
+              ],
+              [
+                527,
+                465
+              ]
+            ]
+          },
+          {
+            "box": [
+              229,
+              539,
+              75,
+              75
+            ],
+            "area": 5392,
+            "vertices": [
+              [
+                230,
+                539
+              ],
+              [
+                303,
+                541
+              ],
+              [
+                302,
+                613
+              ],
+              [
+                229,
+                612
+              ]
+            ]
+          },
+          {
+            "box": [
+              749,
+              540,
+              75,
+              76
+            ],
+            "area": 5549,
+            "vertices": [
+              [
+                823,
+                541
+              ],
+              [
+                823,
+                615
+              ],
+              [
+                750,
+                614
+              ],
+              [
+                749,
+                541
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            823,
+            615
+          ],
+          [
+            230,
+            613
+          ],
+          [
+            232,
+            24
+          ],
+          [
+            821,
+            22
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 14745,
+      "geometry_review_notes": "Screen40: all six source overlays and grids reviewed; white threshold 120 for ROI, raw RGB intensities retained."
+    },
+    {
+      "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_03.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_03.jpg",
+      "source_sha256": "62c71628c08a226f1b81b025fceac557b093eb259f37af85c0458c1235693b1b",
+      "source_size": [
+        1080,
+        660
+      ],
+      "output_id": "frame_03",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          231.0,
+          23.0
+        ],
+        "tr": [
+          820.0,
+          19.0
+        ],
+        "br": [
+          823.0,
+          612.0
+        ],
+        "bl": [
+          230.0,
+          611.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 712,
+        "components": [
+          {
+            "box": [
+              747,
+              19,
+              75,
+              75
+            ],
+            "area": 5434,
+            "vertices": [
+              [
+                820,
+                19
+              ],
+              [
+                821,
+                92
+              ],
+              [
+                748,
+                93
+              ],
+              [
+                748,
+                21
+              ]
+            ]
+          },
+          {
+            "box": [
+              231,
+              22,
+              74,
+              74
+            ],
+            "area": 5402,
+            "vertices": [
+              [
+                304,
+                22
+              ],
+              [
+                304,
+                95
+              ],
+              [
+                232,
+                95
+              ],
+              [
+                231,
+                23
+              ]
+            ]
+          },
+          {
+            "box": [
+              306,
+              95,
+              74,
+              147
+            ],
+            "area": 10522,
+            "vertices": [
+              [
+                376,
+                95
+              ],
+              [
+                379,
+                241
+              ],
+              [
+                306,
+                241
+              ],
+              [
+                306,
+                96
+              ]
+            ]
+          },
+          {
+            "box": [
+              452,
+              176,
+              148,
+              288
+            ],
+            "area": 10951,
+            "vertices": [
+              [
+                599,
+                462
+              ],
+              [
+                517,
+                463
+              ],
+              [
+                452,
+                389
+              ],
+              [
+                452,
+                176
+              ],
+              [
+                599,
+                390
+              ]
+            ]
+          },
+          {
+            "box": [
+              229,
+              537,
+              75,
+              75
+            ],
+            "area": 5435,
+            "vertices": [
+              [
+                303,
+                538
+              ],
+              [
+                302,
+                610
+              ],
+              [
+                229,
+                610
+              ],
+              [
+                231,
+                537
+              ]
+            ]
+          },
+          {
+            "box": [
+              748,
+              538,
+              76,
+              75
+            ],
+            "area": 5568,
+            "vertices": [
+              [
+                823,
+                539
+              ],
+              [
+                823,
+                612
+              ],
+              [
+                749,
+                611
+              ],
+              [
+                748,
+                538
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            823,
+            612
+          ],
+          [
+            230,
+            611
+          ],
+          [
+            231,
+            23
+          ],
+          [
+            820,
+            19
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 15500,
+      "geometry_review_notes": "Screen40: all six source overlays and grids reviewed; white threshold 120 for ROI, raw RGB intensities retained."
+    },
+    {
+      "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_04.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_04.jpg",
+      "source_sha256": "4e188ab09de95e6c524fb8bac2f0181040bf98f6e26735417a9de960b7c349c4",
+      "source_size": [
+        1080,
+        654
+      ],
+      "output_id": "frame_04",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          231.0,
+          19.0
+        ],
+        "tr": [
+          821.0,
+          16.0
+        ],
+        "br": [
+          823.0,
+          609.0
+        ],
+        "bl": [
+          229.0,
+          607.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 706,
+        "components": [
+          {
+            "box": [
+              599,
+              17,
+              75,
+              149
+            ],
+            "area": 10757,
+            "vertices": [
+              [
+                672,
+                17
+              ],
+              [
+                672,
+                165
+              ],
+              [
+                600,
+                164
+              ],
+              [
+                600,
+                18
+              ]
+            ]
+          },
+          {
+            "box": [
+              747,
+              16,
+              75,
+              78
+            ],
+            "area": 5525,
+            "vertices": [
+              [
+                821,
+                16
+              ],
+              [
+                820,
+                93
+              ],
+              [
+                748,
+                90
+              ],
+              [
+                747,
+                17
+              ]
+            ]
+          },
+          {
+            "box": [
+              231,
+              18,
+              148,
+              221
+            ],
+            "area": 21415,
+            "vertices": [
+              [
+                377,
+                18
+              ],
+              [
+                378,
+                237
+              ],
+              [
+                303,
+                238
+              ],
+              [
+                231,
+                89
+              ],
+              [
+                231,
+                19
+              ]
+            ]
+          },
+          {
+            "box": [
+              673,
+              312,
+              75,
+              74
+            ],
+            "area": 5443,
+            "vertices": [
+              [
+                746,
+                312
+              ],
+              [
+                747,
+                385
+              ],
+              [
+                673,
+                384
+              ],
+              [
+                675,
+                312
+              ]
+            ]
+          },
+          {
+            "box": [
+              229,
+              534,
+              75,
+              74
+            ],
+            "area": 5483,
+            "vertices": [
+              [
+                303,
+                534
+              ],
+              [
+                302,
+                607
+              ],
+              [
+                229,
+                607
+              ],
+              [
+                230,
+                534
+              ]
+            ]
+          },
+          {
+            "box": [
+              748,
+              534,
+              76,
+              76
+            ],
+            "area": 5603,
+            "vertices": [
+              [
+                823,
+                535
+              ],
+              [
+                823,
+                609
+              ],
+              [
+                750,
+                608
+              ],
+              [
+                748,
+                536
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            823,
+            609
+          ],
+          [
+            229,
+            607
+          ],
+          [
+            231,
+            19
+          ],
+          [
+            821,
+            16
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 8273,
+      "geometry_review_notes": "Screen40: all six source overlays and grids reviewed; white threshold 120 for ROI, raw RGB intensities retained."
+    },
+    {
+      "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_05.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_013_Screen40_30fps_rgb\\frame_05.jpg",
+      "source_sha256": "2c5878d7b780ff76bd12dd3cf4ae48d846b149da886f63c6716b21fdd0512afa",
+      "source_size": [
+        1080,
+        638
+      ],
+      "output_id": "frame_05",
+      "geometry_method": "three_white_corner_squares_inferred_BR",
+      "outer_corners": {
+        "tl": [
+          231.056014739945,
+          26.513190217825993
+        ],
+        "tr": [
+          821.1328186301714,
+          23.702766867213388
+        ],
+        "br": [
+          823.6838047540193,
+          617.0665062385767
+        ],
+        "bl": [
+          228.99175040524545,
+          615.3612036041184
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 120,
+        "minimum_component_area": 689,
+        "components": [
+          {
+            "box": [
+              747,
+              24,
+              75,
+              75
+            ],
+            "area": 5509,
+            "vertices": [
+              [
+                821,
+                24
+              ],
+              [
+                821,
+                96
+              ],
+              [
+                748,
+                98
+              ],
+              [
+                747,
+                25
+              ]
+            ]
+          },
+          {
+            "box": [
+              231,
+              26,
+              74,
+              74
+            ],
+            "area": 5473,
+            "vertices": [
+              [
+                303,
+                26
+              ],
+              [
+                304,
+                99
+              ],
+              [
+                232,
+                99
+              ],
+              [
+                231,
+                27
+              ]
+            ]
+          },
+          {
+            "box": [
+              229,
+              542,
+              75,
+              74
+            ],
+            "area": 5484,
+            "vertices": [
+              [
+                303,
+                542
+              ],
+              [
+                302,
+                615
+              ],
+              [
+                229,
+                615
+              ],
+              [
+                230,
+                542
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            821,
+            24
+          ],
+          [
+            821,
+            96
+          ],
+          [
+            302,
+            615
+          ],
+          [
+            229,
+            615
+          ],
+          [
+            232,
+            26
+          ]
+        ],
+        "marker_vertex_rms_pixels": 0.9393527513655127,
+        "marker_vertex_max_error_pixels": 1.439347815109749
+      },
+      "non_grayscale_pixels": 0,
+      "geometry_review_notes": "Screen40: all six source overlays and grids reviewed; white threshold 120 for ROI, raw RGB intensities retained."
+    }
+  ],
+  "errors": [],
+  "geometry_review_date": "2026-11-27"
+}

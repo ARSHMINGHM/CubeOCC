@@ -1,0 +1,57 @@
+[
+  {
+    "id": "B02",
+    "observed": "Guard FPR=0/1=0%, although 1 of 2 clean payload captures is discarded.",
+    "expected": "1/2=50% for the clean payload population, including guard-discarded captures.",
+    "kind": "actual Python CLI",
+    "stdout": "\n==========================================================\n Evaluation of Flags (Set  excluded)\n==========================================================\nTotal frames evaluated: 3\nBad frames (>=3 errors): 1\nGood DATA frames (<=1 error, kind 2/5): 1\n\n--- Ambiguous Flag (kind=5) ---\nRecall (Bad frames caught): 1 / 1 = 100.0%\nPrecision (Flagged frames that are bad): 1 / 1 = 100.0%\nFalse Positive Rate (Good DATA frames lost): 0 / 1 = 0.0%\n\n--- Discarded Flag (kind=4, by Guard) ---\nRecall (Bad frames caught): 0 / 1 = 0.0%\nFalse Positive Rate (Good DATA frames lost): 0 / 1 = 0.0%\n\n--- Combined System Performance ---\nTotal Bad Frames Removed: 1 / 1 (100.0%)\nTotal Good DATA Frames Lost: 0 / 1 (0.0%)\n"
+  },
+  {
+    "id": "B03",
+    "kind": "actual exporter with deterministic mocked fitter",
+    "corners": [
+      10,
+      20,
+      30,
+      200
+    ],
+    "cell": 40,
+    "median_reference": 25,
+    "mean_reference": 65,
+    "observed": {
+      "metadata": "median4",
+      "float_bit": 1,
+      "exported_integer_bit": 0
+    },
+    "expected": "Refuse unsupported integer export or preserve the selected white reference.",
+    "stdout": "2 capture sets, 2 payload cells, white reference = median4\n\nleave-one-capture-set-out payload cell error %:\n  current sampler (for reference)            0.00\n  model I, sklearn (float, with division)    0.00\n  same rule, division-free float             0.00   (bits differing from sklearn: 0)\n  (integer rows are only meaningful with --white-ref mean4 or start; copied from the float rule here)\n  integer weights,  8 bits                   0.00   (bits differing from float rule: 0)\n  integer weights, 10 bits                   0.00   (bits differing from float rule: 0)\n  integer weights, 12 bits                   0.00   (bits differing from float rule: 0)\n  integer weights, 16 bits                   0.00   (bits differing from float rule: 0)\n\nfinal rule trained on all payload cells (in-sample, not an accuracy estimate):\n  score = +1.000000*mean +0.000000*neighbor_mean -1.000000*white   (bit = score > 0)\n\ninteger constants on the sums S (circle of 81 pixels), 12-bit signed, scale 2^x = 1.658e+05:\n  localparam signed [11:0] WC   = 2047;\n  localparam signed [11:0] WN2  = 0;\n  localparam signed [11:0] WN3  = 0;\n  localparam signed [11:0] WN4  = 0;\n  localparam signed [11:0] WW   = -512;\n  // score = WC*S_cell + WN{n}*(sum of neighbor S) + WW*(S_TL+S_TR+S_BL+S_BR);  bit = score > 0\n\nwrote D:\\occ_project\\CubeOCC\\project_knowledge\\reviews\\repro_u0pwjogd\\export\\rule.json\n"
+  },
+  {
+    "id": "B11",
+    "kind": "actual OpenCV operations used by RGB extractor; no real-video regression",
+    "observed": {
+      "gray_red": 29,
+      "gray_blue": 29,
+      "gray_transition_diff": 0.0
+    },
+    "expected": "Use a color-sensitive transition signal for chromatic payload changes."
+  },
+  {
+    "id": "B14",
+    "kind": "actual RGB extractor with mocked video capture and writes",
+    "observed": "list index out of range",
+    "video_frames": 12,
+    "transition_frame": 11,
+    "expected": "Choose a valid frame inside [start,end), including a one-frame final segment.",
+    "stdout": "Processing valid_12_frame_clip (Spike Detector Mode)...\n  [Saved] frame_00.jpg (from video frame 3)\n  [Saved] frame_01.jpg (from video frame 8)\n  [Saved] frame_02.jpg (from video frame 9)\n  [Saved] frame_03.jpg (from video frame 10)\n  [Saved] frame_04.jpg (from video frame 11)\n"
+  },
+  {
+    "id": "B10",
+    "kind": "Boolean control-flow counterexample, NOT HLS execution",
+    "observed": [
+      "START branch",
+      "START branch"
+    ],
+    "expected": "Ordinary corner-valid DATA must reach the DATA/CLK branch."
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "simulator": "Vivado XSim 2019.1",
+  "date": "2026-11-27",
+  "result": "PASS",
+  "pass_line": "PASS rgb_svm_classifier vectors=116755 scores=934040 stalled_cycles=161976 idle_ready_cycles=81302 simultaneous=96364 latency_edges=8",
+  "vectors": 116755,
+  "scores": 934040,
+  "stalled_cycles": 161976,
+  "idle_ready_cycles": 81302,
+  "simultaneous_in_out_transfers": 96364,
+  "accept_to_valid_edges": 8,
+  "vector_sets": [
+    {
+      "set": "real_DATA",
+      "count": 1652
+    },
+    {
+      "set": "grid_33_cubed",
+      "count": 35937
+    },
+    {
+      "set": "random_seed42",
+      "count": 65536
+    },
+    {
+      "set": "pairwise_boundary_floor_ceil",
+      "count": 13630
+    }
+  ],
+  "reset_checks": [
+    "cancel after 0..7 score updates",
+    "cancel valid result under stall",
+    "post-reset idle and no stale result"
+  ],
+  "directed_top_tie": {
+    "sum_RGB": [
+      4,
+      4327,
+      9859
+    ],
+    "equal_classes": [
+      0,
+      1
+    ],
+    "score": 55925783,
+    "selected": 0
+  },
+  "one_bit_negative_control": "Fatal: Vector 0 class 3 score 1c4b4a8b8 expected 1c4b4a8b9",
+  "sha256": {
+    "rtl/rgb_svm_classifier.sv": "68b61e6b1c3ee51263a461da84fff2bac65cb43d2e8b83e33a2fc25a0aeafd6b",
+    "tb/rgb_svm_classifier_tb.sv": "6a3a7acec68196baa318e4a791201a85981dd303926dcd6841e11cb4aa0e77fc",
+    "sim/rgb_integer_20261127/validation/rgb_svm_integer_params.svh": "80e5f6379e8afbe682c5ad136fce9691c7d4cf51131535c85a1c8d790fe658c5",
+    "sim/rgb_integer_20261127/validation/vector_schema.json": "daf3e0bed64c44820c7f98093a83711cbb92472c5c9b908b79fee86b146d60af",
+    "sim/rgb_integer_20261127/validation/test_vectors.mem": "685419b9e78901c2aa0f179b519265637e0509d0031e9c8c6dc0f4c3b899bb18"
+  }
+}

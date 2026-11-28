@@ -1,0 +1,45 @@
+{
+  "linear_from_actual_warp_pixels": {
+    "frames": 13,
+    "mismatches": [],
+    "scope": "RTL vs existing independent Python arithmetic; not accuracy on unseen captures"
+  },
+  "B08_logged_guard_pulses": {
+    "all_zero": true,
+    "emitted_kinds": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ]
+  },
+  "dual_PCA_vs_frozen_UART_words": {
+    "frames": 13,
+    "mismatches": []
+  },
+  "ideal_file_recovery": [
+    {
+      "mode": "no_ecc",
+      "recovered_hex": "43554245",
+      "expected_hex": "43554245",
+      "match": true,
+      "scope": "fresh mapper-generated ideal DVP -> PCA UART -> external clean Hamming extraction; no noisy channel"
+    },
+    {
+      "mode": "hamming_15_11",
+      "recovered_hex": "43554245",
+      "expected_hex": "43554245",
+      "match": true,
+      "scope": "fresh mapper-generated ideal DVP -> PCA UART -> external clean Hamming extraction; no noisy channel"
+    }
+  ]
+}

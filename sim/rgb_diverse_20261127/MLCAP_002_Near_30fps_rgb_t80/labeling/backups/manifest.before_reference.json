@@ -1,0 +1,1117 @@
+{
+  "format": "cubeocc-rgb-preprocessing-v1",
+  "input_dir": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb",
+  "output_size": [
+    160,
+    120
+  ],
+  "channel_order": "RGB",
+  "grid": [
+    8,
+    8
+  ],
+  "interpolation": "Pillow bicubic, one shared inverse homography for RGB",
+  "color_correction": "none",
+  "denoise": "bypass",
+  "sample_pixels_per_cell": 81,
+  "optical_order_verified": false,
+  "truth_source": null,
+  "script_sha256": "e35a1e502995576a88c6897a0c213e8c88e69240d7f43d5b74d7c06115876f63",
+  "geometry_source_sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
+  "frames": [
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_00.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_00.jpg",
+      "source_sha256": "e2a0c67d1303e8385f907baccb3ebc2bf638d3b6b48ed9c04fd634d520a2a1e3",
+      "source_size": [
+        965,
+        999
+      ],
+      "output_id": "frame_00",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          63.0,
+          44.0
+        ],
+        "tr": [
+          931.0,
+          56.0
+        ],
+        "br": [
+          930.0,
+          918.0
+        ],
+        "bl": [
+          60.0,
+          925.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 80,
+        "minimum_component_area": 964,
+        "components": [
+          {
+            "box": [
+              60,
+              44,
+              873,
+              884
+            ],
+            "area": 757081,
+            "vertices": [
+              [
+                63,
+                44
+              ],
+              [
+                931,
+                56
+              ],
+              [
+                930,
+                918
+              ],
+              [
+                60,
+                925
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            63,
+            44
+          ],
+          [
+            931,
+            56
+          ],
+          [
+            930,
+            918
+          ],
+          [
+            60,
+            925
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 281,
+      "geometry_review_notes": "Near: all six outer borders and cell patterns reviewed; dim right markers require white threshold 80, no RGB intensity correction."
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_01.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_01.jpg",
+      "source_sha256": "c52a1b74830ceea899d3727eb92407f19d56a3df3150512ee6e18ad96ea21067",
+      "source_size": [
+        987,
+        963
+      ],
+      "output_id": "frame_01",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          85.0,
+          34.0
+        ],
+        "tr": [
+          950.0,
+          46.0
+        ],
+        "br": [
+          951.0,
+          905.0
+        ],
+        "bl": [
+          83.0,
+          913.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 80,
+        "minimum_component_area": 950,
+        "components": [
+          {
+            "box": [
+              84,
+              34,
+              222,
+              224
+            ],
+            "area": 22956,
+            "vertices": [
+              [
+                85,
+                34
+              ],
+              [
+                195,
+                37
+              ],
+              [
+                304,
+                150
+              ],
+              [
+                304,
+                257
+              ],
+              [
+                198,
+                255
+              ],
+              [
+                85,
+                144
+              ]
+            ]
+          },
+          {
+            "box": [
+              630,
+              44,
+              321,
+              217
+            ],
+            "area": 23528,
+            "vertices": [
+              [
+                950,
+                46
+              ],
+              [
+                950,
+                151
+              ],
+              [
+                841,
+                259
+              ],
+              [
+                737,
+                260
+              ],
+              [
+                630,
+                153
+              ],
+              [
+                631,
+                123
+              ],
+              [
+                848,
+                44
+              ]
+            ]
+          },
+          {
+            "box": [
+              305,
+              258,
+              111,
+              110
+            ],
+            "area": 11953,
+            "vertices": [
+              [
+                415,
+                260
+              ],
+              [
+                414,
+                366
+              ],
+              [
+                306,
+                365
+              ],
+              [
+                306,
+                258
+              ]
+            ]
+          },
+          {
+            "box": [
+              87,
+              476,
+              109,
+              216
+            ],
+            "area": 22518,
+            "vertices": [
+              [
+                194,
+                476
+              ],
+              [
+                194,
+                690
+              ],
+              [
+                87,
+                691
+              ],
+              [
+                88,
+                479
+              ]
+            ]
+          },
+          {
+            "box": [
+              734,
+              580,
+              110,
+              111
+            ],
+            "area": 11867,
+            "vertices": [
+              [
+                839,
+                582
+              ],
+              [
+                842,
+                687
+              ],
+              [
+                736,
+                690
+              ],
+              [
+                734,
+                582
+              ]
+            ]
+          },
+          {
+            "box": [
+              82,
+              688,
+              333,
+              227
+            ],
+            "area": 35717,
+            "vertices": [
+              [
+                414,
+                690
+              ],
+              [
+                413,
+                799
+              ],
+              [
+                192,
+                912
+              ],
+              [
+                83,
+                913
+              ],
+              [
+                83,
+                805
+              ],
+              [
+                197,
+                694
+              ]
+            ]
+          },
+          {
+            "box": [
+              416,
+              798,
+              107,
+              107
+            ],
+            "area": 2311,
+            "vertices": [
+              [
+                416,
+                799
+              ],
+              [
+                521,
+                799
+              ],
+              [
+                521,
+                904
+              ],
+              [
+                424,
+                826
+              ]
+            ]
+          },
+          {
+            "box": [
+              845,
+              799,
+              108,
+              108
+            ],
+            "area": 11471,
+            "vertices": [
+              [
+                951,
+                800
+              ],
+              [
+                951,
+                905
+              ],
+              [
+                848,
+                906
+              ],
+              [
+                845,
+                801
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            951,
+            905
+          ],
+          [
+            83,
+            913
+          ],
+          [
+            85,
+            34
+          ],
+          [
+            950,
+            46
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 13909,
+      "geometry_review_notes": "Near: all six outer borders and cell patterns reviewed; dim right markers require white threshold 80, no RGB intensity correction."
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_02.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_02.jpg",
+      "source_sha256": "5f54310bcef780e61600c9b2135164c8542f65ef02671695c14a5ec692225fb5",
+      "source_size": [
+        966,
+        966
+      ],
+      "output_id": "frame_02",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          64.0,
+          27.0
+        ],
+        "tr": [
+          931.0,
+          37.0
+        ],
+        "br": [
+          931.0,
+          900.0
+        ],
+        "bl": [
+          62.0,
+          908.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 80,
+        "minimum_component_area": 933,
+        "components": [
+          {
+            "box": [
+              63,
+              27,
+              224,
+              118
+            ],
+            "area": 25267,
+            "vertices": [
+              [
+                63,
+                28
+              ],
+              [
+                285,
+                32
+              ],
+              [
+                285,
+                143
+              ],
+              [
+                65,
+                141
+              ]
+            ]
+          },
+          {
+            "box": [
+              499,
+              36,
+              434,
+              865
+            ],
+            "area": 100319,
+            "vertices": [
+              [
+                611,
+                36
+              ],
+              [
+                930,
+                468
+              ],
+              [
+                932,
+                681
+              ],
+              [
+                609,
+                900
+              ],
+              [
+                500,
+                790
+              ],
+              [
+                499,
+                576
+              ],
+              [
+                500,
+                363
+              ]
+            ]
+          },
+          {
+            "box": [
+              819,
+              36,
+              114,
+              330
+            ],
+            "area": 24609,
+            "vertices": [
+              [
+                824,
+                37
+              ],
+              [
+                932,
+                39
+              ],
+              [
+                927,
+                361
+              ],
+              [
+                819,
+                358
+              ]
+            ]
+          },
+          {
+            "box": [
+              823,
+              790,
+              111,
+              112
+            ],
+            "area": 12100,
+            "vertices": [
+              [
+                824,
+                791
+              ],
+              [
+                932,
+                792
+              ],
+              [
+                931,
+                900
+              ],
+              [
+                825,
+                900
+              ]
+            ]
+          },
+          {
+            "box": [
+              61,
+              795,
+              115,
+              115
+            ],
+            "area": 12929,
+            "vertices": [
+              [
+                175,
+                795
+              ],
+              [
+                173,
+                906
+              ],
+              [
+                63,
+                909
+              ],
+              [
+                63,
+                796
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            931,
+            900
+          ],
+          [
+            62,
+            908
+          ],
+          [
+            64,
+            27
+          ],
+          [
+            931,
+            37
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 14659,
+      "geometry_review_notes": "Near: all six outer borders and cell patterns reviewed; dim right markers require white threshold 80, no RGB intensity correction."
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_03.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_03.jpg",
+      "source_sha256": "fd3a225799e2fdae7e2a2dffee8825bcbc2064a3983798e0fa4cf507c65366f6",
+      "source_size": [
+        958,
+        978
+      ],
+      "output_id": "frame_03",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          56.0,
+          36.0
+        ],
+        "tr": [
+          923.0,
+          46.0
+        ],
+        "br": [
+          923.0,
+          909.0
+        ],
+        "bl": [
+          54.0,
+          916.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 80,
+        "minimum_component_area": 936,
+        "components": [
+          {
+            "box": [
+              54,
+              36,
+              658,
+              883
+            ],
+            "area": 191472,
+            "vertices": [
+              [
+                56,
+                36
+              ],
+              [
+                603,
+                45
+              ],
+              [
+                710,
+                909
+              ],
+              [
+                54,
+                916
+              ]
+            ]
+          },
+          {
+            "box": [
+              816,
+              45,
+              109,
+              111
+            ],
+            "area": 12027,
+            "vertices": [
+              [
+                923,
+                46
+              ],
+              [
+                923,
+                154
+              ],
+              [
+                816,
+                154
+              ],
+              [
+                816,
+                46
+              ]
+            ]
+          },
+          {
+            "box": [
+              705,
+              262,
+              111,
+              111
+            ],
+            "area": 12082,
+            "vertices": [
+              [
+                815,
+                263
+              ],
+              [
+                813,
+                372
+              ],
+              [
+                705,
+                369
+              ],
+              [
+                706,
+                263
+              ]
+            ]
+          },
+          {
+            "box": [
+              815,
+              799,
+              111,
+              112
+            ],
+            "area": 12126,
+            "vertices": [
+              [
+                816,
+                800
+              ],
+              [
+                924,
+                800
+              ],
+              [
+                923,
+                909
+              ],
+              [
+                817,
+                908
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            923,
+            909
+          ],
+          [
+            54,
+            916
+          ],
+          [
+            56,
+            36
+          ],
+          [
+            923,
+            46
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 14471,
+      "geometry_review_notes": "Near: all six outer borders and cell patterns reviewed; dim right markers require white threshold 80, no RGB intensity correction."
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/frame_04.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\frame_04.jpg",
+      "source_sha256": "5e615fb2cfca5be17edd296bae212cc7a31618cced5d31827f44c7f0b07d580e",
+      "source_size": [
+        951,
+        976
+      ],
+      "output_id": "frame_04",
+      "geometry_method": "white_support_outer_hull",
+      "outer_corners": {
+        "tl": [
+          48.0,
+          38.0
+        ],
+        "tr": [
+          917.0,
+          50.0
+        ],
+        "br": [
+          916.0,
+          911.0
+        ],
+        "bl": [
+          46.0,
+          918.0
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 80,
+        "minimum_component_area": 928,
+        "components": [
+          {
+            "box": [
+              47,
+              38,
+              227,
+              550
+            ],
+            "area": 63393,
+            "vertices": [
+              [
+                48,
+                38
+              ],
+              [
+                270,
+                44
+              ],
+              [
+                271,
+                587
+              ],
+              [
+                50,
+                372
+              ]
+            ]
+          },
+          {
+            "box": [
+              592,
+              47,
+              326,
+              542
+            ],
+            "area": 95152,
+            "vertices": [
+              [
+                593,
+                47
+              ],
+              [
+                917,
+                50
+              ],
+              [
+                914,
+                478
+              ],
+              [
+                805,
+                588
+              ],
+              [
+                698,
+                586
+              ],
+              [
+                592,
+                264
+              ]
+            ]
+          },
+          {
+            "box": [
+              50,
+              476,
+              116,
+              113
+            ],
+            "area": 12942,
+            "vertices": [
+              [
+                165,
+                480
+              ],
+              [
+                165,
+                587
+              ],
+              [
+                50,
+                587
+              ],
+              [
+                50,
+                476
+              ]
+            ]
+          },
+          {
+            "box": [
+              808,
+              802,
+              111,
+              111
+            ],
+            "area": 12176,
+            "vertices": [
+              [
+                916,
+                802
+              ],
+              [
+                917,
+                910
+              ],
+              [
+                810,
+                912
+              ],
+              [
+                808,
+                803
+              ]
+            ]
+          },
+          {
+            "box": [
+              46,
+              805,
+              116,
+              116
+            ],
+            "area": 13033,
+            "vertices": [
+              [
+                159,
+                805
+              ],
+              [
+                158,
+                918
+              ],
+              [
+                48,
+                920
+              ],
+              [
+                47,
+                809
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            916,
+            911
+          ],
+          [
+            46,
+            918
+          ],
+          [
+            48,
+            38
+          ],
+          [
+            917,
+            50
+          ]
+        ]
+      },
+      "non_grayscale_pixels": 8273,
+      "geometry_review_notes": "Near: all six outer borders and cell patterns reviewed; dim right markers require white threshold 80, no RGB intensity correction."
+    },
+    {
+      "source_key": "MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg",
+      "source_file": "D:\\occ_project\\CubeOCC\\captures_rgb\\MLCAP_002_Near_30fps_rgb\\Screenshot_20260915_224541_Studio.jpg",
+      "source_sha256": "a45ac89c614df6a9f1eac8589b5c1c6b9b5b8125a89f92e3fff490711eb10e5e",
+      "source_size": [
+        967,
+        984
+      ],
+      "output_id": "Screenshot_20260915_224541_Studio",
+      "geometry_method": "three_white_corner_squares_inferred_BR",
+      "outer_corners": {
+        "tl": [
+          63.92507004917962,
+          33.885559765349974
+        ],
+        "tr": [
+          930.9171489414161,
+          44.140288738948094
+        ],
+        "br": [
+          927.063063092561,
+          898.78205562473
+        ],
+        "bl": [
+          63.55041931196645,
+          913.5397124286035
+        ]
+      },
+      "geometry_review": "assistant_visual_reviewed_source_and_grid",
+      "diagnostics": {
+        "white_threshold": 80,
+        "minimum_component_area": 951,
+        "components": [
+          {
+            "box": [
+              63,
+              32,
+              115,
+              116
+            ],
+            "area": 12886,
+            "vertices": [
+              [
+                64,
+                33
+              ],
+              [
+                175,
+                35
+              ],
+              [
+                175,
+                147
+              ],
+              [
+                64,
+                144
+              ]
+            ]
+          },
+          {
+            "box": [
+              823,
+              42,
+              111,
+              111
+            ],
+            "area": 12056,
+            "vertices": [
+              [
+                825,
+                43
+              ],
+              [
+                932,
+                43
+              ],
+              [
+                931,
+                152
+              ],
+              [
+                823,
+                151
+              ]
+            ]
+          },
+          {
+            "box": [
+              62,
+              800,
+              116,
+              116
+            ],
+            "area": 13089,
+            "vertices": [
+              [
+                176,
+                800
+              ],
+              [
+                174,
+                912
+              ],
+              [
+                63,
+                915
+              ],
+              [
+                63,
+                804
+              ]
+            ]
+          }
+        ],
+        "white_hull_vertices": [
+          [
+            932,
+            43
+          ],
+          [
+            932,
+            151
+          ],
+          [
+            174,
+            912
+          ],
+          [
+            63,
+            915
+          ],
+          [
+            64,
+            33
+          ]
+        ],
+        "marker_vertex_rms_pixels": 1.3880743925082402,
+        "marker_vertex_max_error_pixels": 2.9895108737232277
+      },
+      "non_grayscale_pixels": 71,
+      "geometry_review_notes": "Near: all six outer borders and cell patterns reviewed; dim right markers require white threshold 80, no RGB intensity correction."
+    }
+  ],
+  "errors": [],
+  "geometry_review_date": "2026-11-27"
+}

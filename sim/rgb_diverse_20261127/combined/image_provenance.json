@@ -1,0 +1,338 @@
+[
+  {
+    "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_00.jpg",
+    "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+    "split": "development",
+    "source_sha256": "32a801222254a830e198f3d2c038dde796195d60d6330bb638ba24cec4ae7ba4",
+    "rectified_file_sha256": "e734f84734a4e787aa9edf9e7110fcd822da866a8f7dbde76c99efd5ec93515b",
+    "rectified_pixel_sha256": "db47e20e88dff7997f94862e7aca030c51438e23c736876de7b33da7d7f794b9"
+  },
+  {
+    "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_01.jpg",
+    "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+    "split": "development",
+    "source_sha256": "b9c0a9e371943e4f5c95d6a8daa2fd795355ffac82ee08af14eaa4f88141322f",
+    "rectified_file_sha256": "69dca8fa4f7c28047388b1f346b56ee15411ebc082bea6430d8aea25efeacf1e",
+    "rectified_pixel_sha256": "b59ab13720371f3e57a232848e85786b079e4a655ff507f9b734b552eeb8e7c2"
+  },
+  {
+    "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_02.jpg",
+    "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+    "split": "development",
+    "source_sha256": "0721292f9659abd85c243d887ddf0730fca6528cff9a28ba549f20f36168e690",
+    "rectified_file_sha256": "a89409408c132aeb86fc0d9346b4415ba14d17eb26fa71f4b2845c24a46037f5",
+    "rectified_pixel_sha256": "8c6c5a87804643187e7c77e0d85bb995998c00bd197bec4a0a5ffe3b6fd60a04"
+  },
+  {
+    "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_04.jpg",
+    "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+    "split": "development",
+    "source_sha256": "b6f764cff26d9f00174bdaf2765b35c3422e1aa7dcb697c18f6011fe44410c6f",
+    "rectified_file_sha256": "6927b0be624550a00afdf53adddfddb60ef8f5a4084a5d44ebf2578a842669b2",
+    "rectified_pixel_sha256": "354d3dde395cc02439731183ea94a2e22408fe9cd351ae643f2ecb1837df16f9"
+  },
+  {
+    "source_key": "MLCAP_001_Baseline_30fps_rgb/frame_05.jpg",
+    "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+    "split": "development",
+    "source_sha256": "b93fdbaa2e1aa30d29bb45c95a477535969051112d57dd87ddd7c70d327fea14",
+    "rectified_file_sha256": "1330da25091c0bfe50e08fff2b91bdf26d428594d217dc1cfd79f95add9ae5f5",
+    "rectified_pixel_sha256": "bb82307c8e194bf9d77b79701f18600ba2850c9351297240b697b47b3762fb07"
+  },
+  {
+    "source_key": "MLCAP_001_Baseline_30fps_rgb/Screenshot_20260915_224837_Studio.jpg",
+    "capture_group": "MLCAP_001_Baseline_30fps_rgb",
+    "split": "development",
+    "source_sha256": "839efb1be6b354f86ba88a349e730b1a9f9fbf7a06440a70862bf947c0c53b64",
+    "rectified_file_sha256": "c8ce1060bc1af143612fd88d2df9bbc8aa1eaf6a1f33f3735e6c053f188eebd4",
+    "rectified_pixel_sha256": "d031bdc9d9369f874b6dba1bcb6e0e2cef9df77d1387a51b49cbf3e4078c106e"
+  },
+  {
+    "source_key": "MLCAP_002_Near_30fps_rgb/frame_00.jpg",
+    "capture_group": "MLCAP_002_Near_30fps_rgb",
+    "split": "development",
+    "source_sha256": "e2a0c67d1303e8385f907baccb3ebc2bf638d3b6b48ed9c04fd634d520a2a1e3",
+    "rectified_file_sha256": "15b9d3f864e0b66fd32190cb47d9e403031bd08aa61cf2fad18ebe515c46da99",
+    "rectified_pixel_sha256": "c056be95b9f70abce754e9e2f27bb6c0ea203f22b4d32998a67166fd2005998a"
+  },
+  {
+    "source_key": "MLCAP_002_Near_30fps_rgb/frame_01.jpg",
+    "capture_group": "MLCAP_002_Near_30fps_rgb",
+    "split": "development",
+    "source_sha256": "c52a1b74830ceea899d3727eb92407f19d56a3df3150512ee6e18ad96ea21067",
+    "rectified_file_sha256": "458b867eb9d62dfc5bc63fe000deeda14e936e3f459f1c48f0a984a5596d62f9",
+    "rectified_pixel_sha256": "ecb1bcb852d24c0d7400d3e994c468caa393404eecd3ed93cfa8101fbda29489"
+  },
+  {
+    "source_key": "MLCAP_002_Near_30fps_rgb/frame_02.jpg",
+    "capture_group": "MLCAP_002_Near_30fps_rgb",
+    "split": "development",
+    "source_sha256": "5f54310bcef780e61600c9b2135164c8542f65ef02671695c14a5ec692225fb5",
+    "rectified_file_sha256": "adce991c7e3d485d42869ca3d4018ee932091e5ada80ad16c2f8694eeeb856f8",
+    "rectified_pixel_sha256": "7e49a927359864c36c87340a888e3b733cea823bc8db8b144f09d4501b9ba3e4"
+  },
+  {
+    "source_key": "MLCAP_002_Near_30fps_rgb/frame_03.jpg",
+    "capture_group": "MLCAP_002_Near_30fps_rgb",
+    "split": "development",
+    "source_sha256": "fd3a225799e2fdae7e2a2dffee8825bcbc2064a3983798e0fa4cf507c65366f6",
+    "rectified_file_sha256": "2101cb0c92b199ea582693abd7c39ff76ec5adc229aec09bea6c5b1a375add89",
+    "rectified_pixel_sha256": "c934f85b9583c6d4f00ab914d2046fe0ddbbc237adde1ff6fb6633d9f0f68109"
+  },
+  {
+    "source_key": "MLCAP_002_Near_30fps_rgb/frame_04.jpg",
+    "capture_group": "MLCAP_002_Near_30fps_rgb",
+    "split": "development",
+    "source_sha256": "5e615fb2cfca5be17edd296bae212cc7a31618cced5d31827f44c7f0b07d580e",
+    "rectified_file_sha256": "13b654d98b635cb83634dd5aab2ae0d5b0d3c71b57bd1a1e27e7458109eb27b0",
+    "rectified_pixel_sha256": "dfe2a2bdf048d8439e024797f9ff55fee5e0a1eddcbfe1fa7e3b6d3b1ab032cf"
+  },
+  {
+    "source_key": "MLCAP_002_Near_30fps_rgb/Screenshot_20260915_224541_Studio.jpg",
+    "capture_group": "MLCAP_002_Near_30fps_rgb",
+    "split": "development",
+    "source_sha256": "a45ac89c614df6a9f1eac8589b5c1c6b9b5b8125a89f92e3fff490711eb10e5e",
+    "rectified_file_sha256": "72dd9f022f2e8d35cc2e9878699f90b0bc306c81f065dbc6523aa5d52f439746",
+    "rectified_pixel_sha256": "55582d4016d9a8edb0df8549c2a81b3f6beef5dd5226c308ca8754792a8d082f"
+  },
+  {
+    "source_key": "MLCAP_005_Far_30fps_rgb/frame_00.jpg",
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "38d72a688ea4c0d17f0ad9935bddb56b9cce2e8a4861f7110d14232fee9eaef8",
+    "rectified_file_sha256": "1e20a0b1eac449a28f751d08e2c9da52eb2a1ae1a9f85e28af8d1e3bfac2a5e3",
+    "rectified_pixel_sha256": "12c1cbca477694727139c0d133e72951cfe102f6bed5c1d732dfc18a002dd745"
+  },
+  {
+    "source_key": "MLCAP_005_Far_30fps_rgb/frame_01.jpg",
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "a51fd726b10cef33f4277963bc57521f6848120e9064eee852ee37f4276835b0",
+    "rectified_file_sha256": "8abc674291174b63f8ab0bc2a60ed6bd61d960425f661a9d3db548765b9db907",
+    "rectified_pixel_sha256": "50e5c93d8f77355647c761f7168a27a04e33d2417a061ce45ceaed13233061bc"
+  },
+  {
+    "source_key": "MLCAP_005_Far_30fps_rgb/frame_02.jpg",
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "b24cd036087bb4b3488a275c3126f4e4a64b883be5f41412c4d23317b40f85e8",
+    "rectified_file_sha256": "350c6b2c4a01eca83e9b6b2dd6b4f9e0b165e513a1e123813029916e7ed86691",
+    "rectified_pixel_sha256": "a0985dac011c3477a04fe3e77efea8ee4e57a9ddbce51a1a21213ee934cbf0ab"
+  },
+  {
+    "source_key": "MLCAP_005_Far_30fps_rgb/frame_03.jpg",
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "a3b17499bab6dfe44f83eb6b54f41d1f3dc787dbf7f54b9d13d5308db24911d7",
+    "rectified_file_sha256": "fa0b942066d8d1651133e8fc5f9d75946f77aa1e35df2bc85d7d830e46c02ef1",
+    "rectified_pixel_sha256": "3685d8c42818a699526b0dc0f39a2fc3ffada18f31531be917e2c65e109676cc"
+  },
+  {
+    "source_key": "MLCAP_005_Far_30fps_rgb/frame_04.jpg",
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "cc79509c40b79d8e6367b28ee304d1fee40bcedf81ae8218c9600df3a26e57ff",
+    "rectified_file_sha256": "8d8b5254cd2723a62b2402f17853c3ef133e5b7428a7f8fb5b9bb4f4ef36e8a8",
+    "rectified_pixel_sha256": "3e28905366f0d9cbe62fe7a14fee888715567ddd223f32f7eaec2a897ae5dc35"
+  },
+  {
+    "source_key": "MLCAP_005_Far_30fps_rgb/frame_05.jpg",
+    "capture_group": "MLCAP_005_Far_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "524b93d5378a6f825bbf3a08e0941677fa02a63fef054b1be089fe47b4396f80",
+    "rectified_file_sha256": "7ad909e4665b8bd9be77533db784fc2df27c317a6f3044bdf94ec962525af671",
+    "rectified_pixel_sha256": "ae785b81e0aa7fa1df09d7b6473eaf53abf9b1e35c6e2720d7f40b58a644cec2"
+  },
+  {
+    "source_key": "MLCAP_009_Angle30_30fps_rgb/frame_00.jpg",
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "8dd5d603f7274c68c7ebf0d9e179d18f408e2b1d8ea9382be76a07c976614dd6",
+    "rectified_file_sha256": "7c2cde1b0c056458bd3f2e148d4bec5c868198a181818a277b5ff527f4390ef2",
+    "rectified_pixel_sha256": "1385a6215083fbc153f71ee41f508bb1a0ade73964fd379246ef5d2205e49fdf"
+  },
+  {
+    "source_key": "MLCAP_009_Angle30_30fps_rgb/frame_01.jpg",
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "1be2a54b2055051dfd4a412cf62053dc748903cf87f8da77c20f3c768243ef46",
+    "rectified_file_sha256": "4d899bf694cdf7805df86dd65300ba71e5d201ad5a0238215a7f9aa2be1540c9",
+    "rectified_pixel_sha256": "5b7d89dbcbf0fcc2e6d3deeb65ccee0d5a3583ea49cdcb30cc7bfa42ff91c076"
+  },
+  {
+    "source_key": "MLCAP_009_Angle30_30fps_rgb/frame_02.jpg",
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "2490d2d91b16242a5a9b68daf130546b45e1d05e426782160ac066d7be3a1996",
+    "rectified_file_sha256": "3b8adc2bc7b6b2cb5e5e0783bbdaef6b37a2dfb6257ea2cc2ada1471d7d39b9a",
+    "rectified_pixel_sha256": "9630820b4af43812f08c35c25030cb862e6e2d95f6b2b4726f5ee5eca4d83600"
+  },
+  {
+    "source_key": "MLCAP_009_Angle30_30fps_rgb/frame_03.jpg",
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "edd79c62a9320c18888ecc80aae04475bcbcda0a3102b6dc4ccf7e423fec242d",
+    "rectified_file_sha256": "584750a733593975da0ed22d0ea3d9cdc6b29b3fe67c6ea79c7804bebc33e4fd",
+    "rectified_pixel_sha256": "cb70dab2030d7c49fd48659b16e75d63ad6ffad037361468d25c478e561a936f"
+  },
+  {
+    "source_key": "MLCAP_009_Angle30_30fps_rgb/frame_04.jpg",
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "aa3bc992931e8adf03413392aaf25650318a12e41ba5a7e10aa2f96ebdaeb5df",
+    "rectified_file_sha256": "5804e0c70c98fc8beac7df063d709394a228badd275f9cdf5a7eff9529cf50be",
+    "rectified_pixel_sha256": "4fe1ea55cc697f6b1ed331472c75985c334084e1ee1b15cd9c316f7343080d52"
+  },
+  {
+    "source_key": "MLCAP_009_Angle30_30fps_rgb/frame_05.jpg",
+    "capture_group": "MLCAP_009_Angle30_30fps_rgb",
+    "split": "heldout",
+    "source_sha256": "0f3330da4eec0a22a63a944d80c36d0aa81997ffe203747b5b6458941baa72bf",
+    "rectified_file_sha256": "51b0e8123d1bb0f8ae5a6ddf53addcddd91df120126e91c10846aaebc3385f31",
+    "rectified_pixel_sha256": "2fee9eac421390d27921c7892beaecdf37b790bceb7fd190bc64fcbe47b74af0"
+  },
+  {
+    "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_00.jpg",
+    "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+    "split": "development",
+    "source_sha256": "46e6bffa2bceb1f344e0c27c2fe7c71963af8abecc4b38a19e9a93e4609633a9",
+    "rectified_file_sha256": "de62783fb7439ec37916e52e0b0f461ecc046336cfdf384091d9224157673bbf",
+    "rectified_pixel_sha256": "0f1f7c9450d0ce39fab268e92e8d042e2fa23ebb4d4525b1eee1aa5f03104beb"
+  },
+  {
+    "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_01.jpg",
+    "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+    "split": "development",
+    "source_sha256": "74b97e5118591560e5b268d858849d6e2ab5390830f91da0c3aad7948ec64eae",
+    "rectified_file_sha256": "f4d4c04f18127d3fae92a8bbbfa577fdab4205a29b5ed132c1bcee7687fa0016",
+    "rectified_pixel_sha256": "66cb460e96c31dca6ed07be63207d6802c3a41ceda1e0bbeea1847290e6207f8"
+  },
+  {
+    "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_02.jpg",
+    "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+    "split": "development",
+    "source_sha256": "751e270080f2ae11f089d578e9af83bca4c496ff091dfc1743d21a36aece8586",
+    "rectified_file_sha256": "cb58e4a6ee769205f5ab9fc5d4b2e731c8f3a2f3562944515d00c13b84a63b7b",
+    "rectified_pixel_sha256": "28e116e4365883a8c9622e037b72e940e38f2fa6e5d8fc8b28c0be221e6107c9"
+  },
+  {
+    "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_03.jpg",
+    "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+    "split": "development",
+    "source_sha256": "bd4cec951503f0788c42ea8b35a68adefc5845c4b958530863f67ff4cdcc1904",
+    "rectified_file_sha256": "41e73a5a97b1a50d95b73f3fe95311cb78d7d228aea18d8857c6f2579fb8e642",
+    "rectified_pixel_sha256": "cddc4e71d9a1938ca9d48163f503971176e52723660b4ca2579a87477f5ef20d"
+  },
+  {
+    "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_04.jpg",
+    "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+    "split": "development",
+    "source_sha256": "30c46d0322f69ecf2ad422d7240a2006bc426245066867fc049958bb8e58d541",
+    "rectified_file_sha256": "b5a79e8f1fa55a82a0ab1ec14138c7c5e8358ced22eb866f3000c60bc3de9c67",
+    "rectified_pixel_sha256": "c2c51df12ec86a182ab8cdd1f1ab3d541a4e187e5b6291349eb4e9ba8b23f041"
+  },
+  {
+    "source_key": "MLCAP_010_DarkRoom_30fps_rgb/frame_05.jpg",
+    "capture_group": "MLCAP_010_DarkRoom_30fps_rgb",
+    "split": "development",
+    "source_sha256": "c6ab259ff9066b977b24ec4058a564135eccc8fd3f8b6d8bc5a1046704a5558b",
+    "rectified_file_sha256": "bcb8b5ad81acc6f446d1960da7685975f69ac00a376319bbb5c192045bdd01c8",
+    "rectified_pixel_sha256": "24225b4e93adbd22fb609e50cb5e48b958a49718c7c485e8ade34180ed139665"
+  },
+  {
+    "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_00.jpg",
+    "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+    "split": "development",
+    "source_sha256": "cf7792a05fa5c0e4b96ca5115b7ea9ba1d7185d94306c2ae13822da93b49a73a",
+    "rectified_file_sha256": "f5a9065fbce53f116841ef885f8597dc2c1c209f8f1028c8b9ac6187bda27d9e",
+    "rectified_pixel_sha256": "d488a59f859d47c3e010cac1d7a23e3e05f397addccca3fca0e6ae2c56b52f72"
+  },
+  {
+    "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_01.jpg",
+    "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+    "split": "development",
+    "source_sha256": "8df7b0bb90d8dfb088a3f18b962f36bde496a0265a4c662cad32aab863636b95",
+    "rectified_file_sha256": "5e3343b7c39132aceaae35775d2e6a680179306db82f0f529d9cf734f16141f7",
+    "rectified_pixel_sha256": "d90c7de89d10722e02fdf68128a76cfa9dff215386b7aade9763839aae111ea4"
+  },
+  {
+    "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_02.jpg",
+    "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+    "split": "development",
+    "source_sha256": "7611f12a3869bc4d8fd51bf130c88d5616faf3b119d2e2af34fce371cb7a0287",
+    "rectified_file_sha256": "8256cebdeac6e8eb95197baee49574443c19f8599c5b4bf095cd8bc20800a5db",
+    "rectified_pixel_sha256": "d182054060268bd8b427f349b8b19e24b71c27c7c8d92452fa4e27a1ac87660b"
+  },
+  {
+    "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_03.jpg",
+    "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+    "split": "development",
+    "source_sha256": "62c71628c08a226f1b81b025fceac557b093eb259f37af85c0458c1235693b1b",
+    "rectified_file_sha256": "fd60482f3a9355092248231190fbda17a8cf29feeec49cf8917f43f1df66bd79",
+    "rectified_pixel_sha256": "c307525885e091112940c5b3c1852f591622e229fdea260c49a1a174b0e945de"
+  },
+  {
+    "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_04.jpg",
+    "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+    "split": "development",
+    "source_sha256": "4e188ab09de95e6c524fb8bac2f0181040bf98f6e26735417a9de960b7c349c4",
+    "rectified_file_sha256": "337493ef57d83a24cb80832f9f6285add424d1d15a8cecbd7378dd54484cfb12",
+    "rectified_pixel_sha256": "b054abd27f028d8b1e5a793ccb6c5b9b586523f045d2a400b3db74a82536a76b"
+  },
+  {
+    "source_key": "MLCAP_013_Screen40_30fps_rgb/frame_05.jpg",
+    "capture_group": "MLCAP_013_Screen40_30fps_rgb",
+    "split": "development",
+    "source_sha256": "2c5878d7b780ff76bd12dd3cf4ae48d846b149da886f63c6716b21fdd0512afa",
+    "rectified_file_sha256": "9081159268de4cfb87b02e3ecb8fa48a0e21a69bd8dc187af9678a41019df6c8",
+    "rectified_pixel_sha256": "3d53befa4eb1a7f286f30c89fbd5f27954f0df0583a301094f9e109c332be4fd"
+  },
+  {
+    "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_00.jpg",
+    "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "split": "development",
+    "source_sha256": "0b9aca4b90da250182892c6feff188be8ae092a2be06b918a039d8956fd0ca81",
+    "rectified_file_sha256": "43da1dd8bc37278d6fa9f2756669cf9bb2eb74f634b07cbb8f0cc1976baf1d69",
+    "rectified_pixel_sha256": "f95c672e9b202485b60c941004ae4713a71aeef92e6d3fa5db4592c1655aedc8"
+  },
+  {
+    "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_01.jpg",
+    "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "split": "development",
+    "source_sha256": "cf6f54473b216114a29913d6273d90bc1333487026b074af8ae73ae723daf994",
+    "rectified_file_sha256": "2f643ad31d5d8a123a0d53e57a20366fd5c6c1e4425d493fdb22dde33dbedbb1",
+    "rectified_pixel_sha256": "3282697b75acc95c8d3e19a6837ead60ccfb01473af1273467c289032c322856"
+  },
+  {
+    "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_02.jpg",
+    "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "split": "development",
+    "source_sha256": "1aec76b497362422a79cb3710d009ba0b18f7674b5a6b730084ea9b826d4e1d2",
+    "rectified_file_sha256": "8736f55d2d4a6f9989244de589639fef501b0863c47f68611f92c56151b8cdee",
+    "rectified_pixel_sha256": "a556e1472a17ba65a42d5160b7464417af0cd50e553262b2ee1dd30b7c9377d3"
+  },
+  {
+    "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_03.jpg",
+    "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "split": "development",
+    "source_sha256": "563c44e86a76d340811073c882678e36155e84c18da92f50a9783c98fcb8b874",
+    "rectified_file_sha256": "ba6c5b0f91dd76375c2ed36147548675e34a48985bf5d8f3b927120acd8b28a5",
+    "rectified_pixel_sha256": "d9badea89e170b76d520cc2ec2f8045f326edcddadaa8e415f3e5a1846f295c7"
+  },
+  {
+    "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_04.jpg",
+    "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "split": "development",
+    "source_sha256": "da51d21699a4df1a5879204c425fed73e6e8df4d3d9ed66a0fb14efa147732f1",
+    "rectified_file_sha256": "8448e1959f34a9d3faa8151702be94c526c703efa16a8abcd4388b029303b932",
+    "rectified_pixel_sha256": "c0194f18c07d41f7f0e152ba83f3508e2536c51787e8129cabef1703895f0ea5"
+  },
+  {
+    "source_key": "MLCAP_017_SlightDefocus_30fps_rgb/frame_05.jpg",
+    "capture_group": "MLCAP_017_SlightDefocus_30fps_rgb",
+    "split": "development",
+    "source_sha256": "ebf7a115887ca736e6b448ca7be17f82791c3e60ed3e652d30ba6477a288862f",
+    "rectified_file_sha256": "52badb3bcc4ccba0f95ee56250fb436889fa00ecc72f0eba0221ed523c1f068b",
+    "rectified_pixel_sha256": "694a885e8bce5bbc5a611be35781c08cf87418abe81ba45ff94eb3d7ecd69dd4"
+  }
+]

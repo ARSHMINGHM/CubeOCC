@@ -1,0 +1,117 @@
+commit 5a2d5eec4f319b440fe70bd15e6dbad8d298dd79
+Author:     Mohsen <mohsenn.safari83@gmail.com>
+AuthorDate: Tue Sep 8 23:15:10 2026 +0330
+Commit:     Mohsen <mohsenn.safari83@gmail.com>
+CommitDate: Tue Sep 8 23:15:10 2026 +0330
+
+    chore(dataset): capture ML rows 055-062 and add extraction scripts
+    
+    - Captured videos for MLCAP_055 to MLCAP_062 (8x8 grayscale).
+    - Added  to extract 13 frames from each captured video.
+    - Videos recorded using manual keystroke playback to avoid screen tearing.
+    - Conditions include Locked Exposure, Locked Angle, Locked Distance, Defocus, and Mild Reflection.
+
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_00.jpg b/captures/MLCAP_060_Locked_Bright/frame_00.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_00.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_00.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_01.jpg b/captures/MLCAP_060_Locked_Bright/frame_01.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_01.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_01.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_02.jpg b/captures/MLCAP_060_Locked_Bright/frame_02.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_02.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_02.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_03.jpg b/captures/MLCAP_060_Locked_Bright/frame_03.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_03.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_03.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_04.jpg b/captures/MLCAP_060_Locked_Bright/frame_04.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_04.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_04.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_05.jpg b/captures/MLCAP_060_Locked_Bright/frame_05.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_05.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_05.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_06.jpg b/captures/MLCAP_060_Locked_Bright/frame_06.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_06.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_06.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_07.jpg b/captures/MLCAP_060_Locked_Bright/frame_07.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_07.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_07.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_08.jpg b/captures/MLCAP_060_Locked_Bright/frame_08.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_08.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_08.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_09.jpg b/captures/MLCAP_060_Locked_Bright/frame_09.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_09.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_09.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_10.jpg b/captures/MLCAP_060_Locked_Bright/frame_10.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_10.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_10.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_11.jpg b/captures/MLCAP_060_Locked_Bright/frame_11.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_11.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_11.jpg
+diff --git a/captures/MLCAP_060_Locked_Bright.mp4/frame_12.jpg b/captures/MLCAP_060_Locked_Bright/frame_12.jpg
+similarity index 100%
+rename from captures/MLCAP_060_Locked_Bright.mp4/frame_12.jpg
+rename to captures/MLCAP_060_Locked_Bright/frame_12.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_00.jpg b/captures/MLCAP_061_Locked_Angle15/frame_00.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_00.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_00.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_01.jpg b/captures/MLCAP_061_Locked_Angle15/frame_01.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_01.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_01.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_02.jpg b/captures/MLCAP_061_Locked_Angle15/frame_02.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_02.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_02.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_03.jpg b/captures/MLCAP_061_Locked_Angle15/frame_03.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_03.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_03.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_04.jpg b/captures/MLCAP_061_Locked_Angle15/frame_04.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_04.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_04.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_05.jpg b/captures/MLCAP_061_Locked_Angle15/frame_05.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_05.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_05.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_06.jpg b/captures/MLCAP_061_Locked_Angle15/frame_06.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_06.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_06.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_07.jpg b/captures/MLCAP_061_Locked_Angle15/frame_07.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_07.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_07.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_08.jpg b/captures/MLCAP_061_Locked_Angle15/frame_08.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_08.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_08.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_09.jpg b/captures/MLCAP_061_Locked_Angle15/frame_09.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_09.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_09.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_10.jpg b/captures/MLCAP_061_Locked_Angle15/frame_10.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_10.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_10.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_11.jpg b/captures/MLCAP_061_Locked_Angle15/frame_11.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_11.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_11.jpg
+diff --git a/captures/MLCAP_061_Locked_Angle15.mp4/frame_12.jpg b/captures/MLCAP_061_Locked_Angle15/frame_12.jpg
+similarity index 100%
+rename from captures/MLCAP_061_Locked_Angle15.mp4/frame_12.jpg
+rename to captures/MLCAP_061_Locked_Angle15/frame_12.jpg

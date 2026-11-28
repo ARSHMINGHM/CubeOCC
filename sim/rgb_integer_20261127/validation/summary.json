@@ -1,0 +1,894 @@
+{
+  "real_DATA": {
+    "inputs": 1652,
+    "float_disagreements": 0,
+    "max_observed_score_error": 6.515153290842512e-05,
+    "minimum_float_margin": 0.11505318018349642,
+    "margin_certified_inputs": 1652,
+    "uncertified_inputs": 0,
+    "disagreements_on_certified_inputs": 0
+  },
+  "by_split": {
+    "development": {
+      "float": {
+        "cells": 1180,
+        "symbol_errors": 0,
+        "SER": 0.0,
+        "confusion_matrix": [
+          [
+            290,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            120,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            140,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            140,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            140,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            160,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+        "physical_bits": 3540,
+        "physical_bit_errors": 0,
+        "physical_BER": 0.0,
+        "channels_RGB": {
+          "R": {
+            "bits": 1180,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "G": {
+            "bits": 1180,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "B": {
+            "bits": 1180,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "bit_roles": {
+          "sequence": {
+            "bits": 160,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "bitstream": {
+            "bits": 3040,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "padding": {
+            "bits": 340,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "DATA_frames": 20,
+        "DATA_frames_with_symbol_error": 0
+      },
+      "integer": {
+        "cells": 1180,
+        "symbol_errors": 0,
+        "SER": 0.0,
+        "confusion_matrix": [
+          [
+            290,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            120,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            140,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            140,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            140,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            160,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+        "physical_bits": 3540,
+        "physical_bit_errors": 0,
+        "physical_BER": 0.0,
+        "channels_RGB": {
+          "R": {
+            "bits": 1180,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "G": {
+            "bits": 1180,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "B": {
+            "bits": 1180,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "bit_roles": {
+          "sequence": {
+            "bits": 160,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "bitstream": {
+            "bits": 3040,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "padding": {
+            "bits": 340,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "DATA_frames": 20,
+        "DATA_frames_with_symbol_error": 0
+      },
+      "float_disagreements": 0,
+      "scope": "Final fitted model: development is in-sample; heldout is previously seen regression"
+    },
+    "heldout": {
+      "float": {
+        "cells": 472,
+        "symbol_errors": 0,
+        "SER": 0.0,
+        "confusion_matrix": [
+          [
+            116,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            44,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            56,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+        "physical_bits": 1416,
+        "physical_bit_errors": 0,
+        "physical_BER": 0.0,
+        "channels_RGB": {
+          "R": {
+            "bits": 472,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "G": {
+            "bits": 472,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "B": {
+            "bits": 472,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "bit_roles": {
+          "sequence": {
+            "bits": 64,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "bitstream": {
+            "bits": 1216,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "padding": {
+            "bits": 136,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "DATA_frames": 8,
+        "DATA_frames_with_symbol_error": 0
+      },
+      "integer": {
+        "cells": 472,
+        "symbol_errors": 0,
+        "SER": 0.0,
+        "confusion_matrix": [
+          [
+            116,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            44,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            56,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "confusion_contract": "Rows=true, columns=predicted, labels=0..7",
+        "physical_bits": 1416,
+        "physical_bit_errors": 0,
+        "physical_BER": 0.0,
+        "channels_RGB": {
+          "R": {
+            "bits": 472,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "G": {
+            "bits": 472,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "B": {
+            "bits": 472,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "bit_roles": {
+          "sequence": {
+            "bits": 64,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "bitstream": {
+            "bits": 1216,
+            "errors": 0,
+            "BER": 0.0
+          },
+          "padding": {
+            "bits": 136,
+            "errors": 0,
+            "BER": 0.0
+          }
+        },
+        "DATA_frames": 8,
+        "DATA_frames_with_symbol_error": 0
+      },
+      "float_disagreements": 0,
+      "scope": "Final fitted model: development is in-sample; heldout is previously seen regression"
+    }
+  },
+  "synthetic": {
+    "grid_33_cubed": {
+      "inputs": 35937,
+      "float_disagreements": 0,
+      "max_observed_score_error": 7.092282731324673e-05,
+      "minimum_float_margin": 2.2507841905272663e-05,
+      "margin_certified_inputs": 35930,
+      "uncertified_inputs": 7,
+      "disagreements_on_certified_inputs": 0
+    },
+    "random_seed42": {
+      "inputs": 65536,
+      "float_disagreements": 0,
+      "max_observed_score_error": 6.823699208236e-05,
+      "minimum_float_margin": 6.197531529017475e-05,
+      "margin_certified_inputs": 65532,
+      "uncertified_inputs": 4,
+      "disagreements_on_certified_inputs": 0
+    },
+    "pairwise_boundary_floor_ceil": {
+      "inputs": 13630,
+      "float_disagreements": 47,
+      "max_observed_score_error": 6.699450073410773e-05,
+      "minimum_float_margin": 2.4355329353298316e-07,
+      "margin_certified_inputs": 12886,
+      "uncertified_inputs": 744,
+      "disagreements_on_certified_inputs": 0
+    }
+  },
+  "frozen_selection_sha256": "e47ee26980bd9361fcb9db5c3a81f13001172fc13139b17131f5fbdc63de826c",
+  "model_sha256": "763e4ddcc3b56d57140380358dff2c57c4247d9530f1db1744b0f3aa622bcfbe",
+  "vector_count": 116755,
+  "score_error_bound": {
+    "absolute_per_class": [
+      2.6937961729148423e-05,
+      7.092282831284005e-05,
+      3.0355825135994887e-05,
+      3.6260481389113096e-05,
+      3.89114460521287e-05,
+      2.145058205892123e-05,
+      5.217822976969638e-05,
+      4.922349240981372e-05
+    ],
+    "max_absolute": 7.092282831284005e-05,
+    "exact_folded_error_extrema_rational": [
+      {
+        "low": "-280714458072707/18446744073709551616",
+        "high": "1987670669752957/73786976294838206464"
+      },
+      {
+        "low": "-2610216470260483/73786976294838206464",
+        "high": "654147622211929/9223372036854775808"
+      },
+      {
+        "low": "-559966118983233/18446744073709551616",
+        "high": "125156916322473/4611686018427387904"
+      },
+      {
+        "low": "-1172395924351307/73786976294838206464",
+        "high": "2675551206910933/73786976294838206464"
+      },
+      {
+        "low": "-2871157873659319/73786976294838206464",
+        "high": "2103239/4503599627370496"
+      },
+      {
+        "low": "-37771333982301/18446744073709551616",
+        "high": "791386758052563/36893488147419103232"
+      },
+      {
+        "low": "-468169816569859/73786976294838206464",
+        "high": "3850073729336231/73786976294838206464"
+      },
+      {
+        "low": "-164235277361959/18446744073709551616",
+        "high": "7264105187610193/147573952589676412928"
+      }
+    ],
+    "floating_replay_allowance": 1e-12
+  },
+  "arithmetic": {
+    "sum_bits_unsigned": 15,
+    "sum_bits_signed_zero_extended": 16,
+    "coefficient_bits_signed": 17,
+    "bias_bits_signed": 31,
+    "product_bits_signed": 33,
+    "accumulator_bits_signed": 33,
+    "minimum_prefix_score": -1972162158,
+    "maximum_prefix_score": 1211331027,
+    "classes": [
+      {
+        "product_ranges_RGB": [
+          [
+            -397980540,
+            0
+          ],
+          [
+            -737362845,
+            0
+          ],
+          [
+            -320317740,
+            0
+          ]
+        ],
+        "prefix_ranges_bias_RGB": [
+          [
+            363365800,
+            363365800
+          ],
+          [
+            -34614740,
+            363365800
+          ],
+          [
+            -771977585,
+            363365800
+          ],
+          [
+            -1092295325,
+            363365800
+          ]
+        ]
+      },
+      {
+        "product_ranges_RGB": [
+          [
+            -489936600,
+            0
+          ],
+          [
+            -1009368540,
+            0
+          ],
+          [
+            0,
+            1099754820
+          ]
+        ],
+        "prefix_ranges_bias_RGB": [
+          [
+            -257460097,
+            -257460097
+          ],
+          [
+            -747396697,
+            -257460097
+          ],
+          [
+            -1756765237,
+            -257460097
+          ],
+          [
+            -1756765237,
+            842294723
+          ]
+        ]
+      },
+      {
+        "product_ranges_RGB": [
+          [
+            -775719180,
+            0
+          ],
+          [
+            0,
+            905701095
+          ],
+          [
+            -846441900,
+            0
+          ]
+        ],
+        "prefix_ranges_bias_RGB": [
+          [
+            -248281088,
+            -248281088
+          ],
+          [
+            -1024000268,
+            -248281088
+          ],
+          [
+            -1024000268,
+            657420007
+          ],
+          [
+            -1870442168,
+            657420007
+          ]
+        ]
+      },
+      {
+        "product_ranges_RGB": [
+          [
+            -627251040,
+            0
+          ],
+          [
+            0,
+            1101200670
+          ],
+          [
+            0,
+            386413740
+          ]
+        ],
+        "prefix_ranges_bias_RGB": [
+          [
+            -1021408718,
+            -1021408718
+          ],
+          [
+            -1648659758,
+            -1021408718
+          ],
+          [
+            -1648659758,
+            79791952
+          ],
+          [
+            -1648659758,
+            466205692
+          ]
+        ]
+      },
+      {
+        "product_ranges_RGB": [
+          [
+            0,
+            1227051585
+          ],
+          [
+            -1169258895,
+            0
+          ],
+          [
+            -383666625,
+            0
+          ]
+        ],
+        "prefix_ranges_bias_RGB": [
+          [
+            -308321156,
+            -308321156
+          ],
+          [
+            -308321156,
+            918730429
+          ],
+          [
+            -1477580051,
+            918730429
+          ],
+          [
+            -1861246676,
+            918730429
+          ]
+        ]
+      },
+      {
+        "product_ranges_RGB": [
+          [
+            0,
+            722491245
+          ],
+          [
+            -1345549320,
+            0
+          ],
+          [
+            0,
+            1115452620
+          ]
+        ],
+        "prefix_ranges_bias_RGB": [
+          [
+            -626612838,
+            -626612838
+          ],
+          [
+            -626612838,
+            95878407
+          ],
+          [
+            -1972162158,
+            95878407
+          ],
+          [
+            -1972162158,
+            1211331027
+          ]
+        ]
+      },
+      {
+        "product_ranges_RGB": [
+          [
+            0,
+            646666740
+          ],
+          [
+            0,
+            640924650
+          ],
+          [
+            -891263250,
+            0
+          ]
+        ],
+        "prefix_ranges_bias_RGB": [
+          [
+            -800277867,
+            -800277867
+          ],
+          [
+            -800277867,
+            -153611127
+          ],
+          [
+            -800277867,
+            487313523
+          ],
+          [
+            -1691541117,
+            487313523
+          ]
+        ]
+      },
+      {
+        "product_ranges_RGB": [
+          [
+            0,
+            199300095
+          ],
+          [
+            0,
+            290905020
+          ],
+          [
+            0,
+            218984310
+          ]
+        ],
+        "prefix_ranges_bias_RGB": [
+          [
+            -683760562,
+            -683760562
+          ],
+          [
+            -683760562,
+            -484460467
+          ],
+          [
+            -683760562,
+            -193555447
+          ],
+          [
+            -683760562,
+            25428863
+          ]
+        ]
+      }
+    ]
+  },
+  "RTL_executed": false
+}

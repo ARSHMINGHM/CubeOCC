@@ -1,0 +1,2104 @@
+[
+  {
+    "path": "hls/cubeocc_hls.cpp",
+    "lines": 14,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 1,
+        "text": "#include \"cubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls.h",
+    "lines": 15,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 4,
+        "text": "#include <ap_axi_sdata.h>"
+      },
+      {
+        "line": 5,
+        "text": "#include <ap_int.h>"
+      },
+      {
+        "line": 6,
+        "text": "#include <hls_stream.h>"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_tb.cpp",
+    "lines": 56,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 1,
+        "text": "#include \"cubeocc_hls.h\""
+      },
+      {
+        "line": 2,
+        "text": "#include <iostream>"
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 48,
+        "text": "std::cout << \"C/RTL-ready HLS test PASS\" << std::endl;"
+      },
+      {
+        "line": 52,
+        "text": "std::cout << \"HLS test FAIL: mismatches=\" << mismatch_count"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/vivado_hls.log",
+    "lines": 35,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "INFO: [HLS 200-10] Running 'X:/xilinx/Vivado/2019.1/bin/unwrapped/win64.o/vivado_hls.exe'",
+      "INFO: [HLS 200-10] For user 'arshm' on host 'arshminghm-lapt' (Windows NT_amd64 version 6.2) on Tue Aug 25 17:53:59 +0330 2026",
+      "INFO: [HLS 200-10] In directory 'C:/Users/arshm/Desktop/CubeOCC/hls'",
+      "Sourcing Tcl script 'C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1/export.tcl'",
+      "INFO: [HLS 200-10] Opening project 'C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj'.",
+      "INFO: [HLS 200-10] Opening solution 'C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1'.",
+      "INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.",
+      "INFO: [HLS 200-10] Setting target device to 'xc7a35t-cpg236-1'"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/.cproject",
+    "lines": 370,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>",
+      "<?fileVersion 4.0.0?><cproject storage_type_id=\"org.eclipse.cdt.core.XmlProjectDescriptionStorage\">",
+      "    <storageModule moduleId=\"org.eclipse.cdt.core.settings\">",
+      "        <cconfiguration id=\"cdt.managedbuild.config.gnu.exe.debug.208389723\">",
+      "            <storageModule buildSystemId=\"org.eclipse.cdt.managedbuilder.core.configurationDataProvider\" id=\"cdt.managedbuild.config.gnu.exe.debug.208389723\" moduleId=\"org.eclipse.cdt.core.settings\" name=\"Debug\">",
+      "                <externalSettings/>",
+      "                <extensions>",
+      "                    <extension id=\"org.eclipse.cdt.core.GNU_ELF\" point=\"org.eclipse.cdt.core.BinaryParser\"/>"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/.project",
+    "lines": 75,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "<projectDescription>",
+      "\t<name>cubeocc_hls_prj</name>",
+      "\t<comment></comment>",
+      "\t<projects>",
+      "\t</projects>",
+      "\t<buildSpec>",
+      "\t\t<buildCommand>"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/.vivado_hls_log_all.xml",
+    "lines": 24,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "{www.xilinx.com/vivadoHLSLog}LogRoot"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/vivado_hls.app",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "3c70726f6a65637420786d6c6e733d22"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/.apc/autopilot.apfmapping",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "3c3f786d6c2076657273696f6e3d2231"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/.settings/cubeocc_hls_prj.Debug.launch",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "3c3f786d6c2076657273696f6e3d2231"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/.settings/cubeocc_hls_prj.Release.launch",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "3c3f786d6c2076657273696f6e3d2231"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/.settings/language.settings.xml",
+    "lines": 48,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "project"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/directives.tcl",
+    "lines": 5,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/script.tcl",
+    "lines": 19,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/solution1.aps",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "3c3f786d6c2076657273696f6e3d2231"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/solution1.directive",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "3c4175746f50696c6f743a50726f6a65"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/solution1.funcunit",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "416464537562204164645375625f4453"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/solution1.log",
+    "lines": 88,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "==============================================================",
+      "Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "==============================================================",
+      "INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.",
+      "INFO: [HLS 200-10] Setting target device to 'xc7a35t-cpg236-1'",
+      "INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.",
+      "INFO: [SCHED 204-61] Option 'relax_ii_for_timing' is enabled, will increase II to preserve clock frequency constraints."
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/solution1_data.json",
+    "lines": 794,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [
+      "Top",
+      "RtlTop",
+      "RtlPrefix",
+      "SourceLanguage",
+      "ResetStyle",
+      "GenerateBdFiles",
+      "HostMachineBits",
+      "Target",
+      "HlsSolution",
+      "Args",
+      "Return",
+      "ClockInfo",
+      "Xdc",
+      "Ipx",
+      "Files",
+      "SubcoreInfo",
+      "Interfaces",
+      "RtlPorts",
+      "ModuleInfo",
+      "Sdx",
+      "GenData"
+    ],
+    "entries": 21
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/.automg_exit",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "Tue Aug 25 17:54:01 +0330 2026"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/.autopilot_exit",
+    "lines": 2,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "17:54:06",
+      "08/25/2026"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/.message_csim.xml",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "Messages"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/.message_impl.xml",
+    "lines": 5,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "Messages"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/.message_syn.xml",
+    "lines": 57,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "Messages"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/__ctype_info__.xml",
+    "lines": 173,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "InterfaceSummary"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.g",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4d5a90000300000004000000ffff0000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.g.0",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4d5a90000300000004000000ffff0000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.g.0.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c00007530000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.g.1.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c00008c2b000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.g.2.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c0000b82e000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.g.2.prechk.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c0000b82e000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.g.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c00007530000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.o.1.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c00008c2b000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.o.1.tmp.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c0000a330000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.o.2.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c0000e92e000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.o.3.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c0000292f000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.pp.0.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c00007530000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/a.pp.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c00007530000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/all.directive.json",
+    "lines": 3,
+    "inspection": "full text decoded; structural extraction only",
+    "json_type": "dict",
+    "top_keys": [],
+    "entries": 0,
+    "content": {}
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/autopilot.flow.log",
+    "lines": 1219,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "INFO-FLOW: Workspace C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1 opened at Tue Aug 25 17:48:26 +0330 2026",
+      "Execute     config_clock -quiet -name default -period 10 -default=false ",
+      "INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.",
+      "Execute     open_platform DefaultPlatform ",
+      "Execute     import_lib X:/xilinx/Vivado/2019.1/common/technology/xilinx/artix7/artix7 ",
+      "Execute       source X:/xilinx/Vivado/2019.1/common/technology/xilinx/common/xilinx.lib ",
+      "Execute         source X:/xilinx/Vivado/2019.1/common/technology/xilinx/interface/xilinx_interface.lib ",
+      "Execute           source X:/xilinx/Vivado/2019.1/common/technology/xilinx/interface/plb46.lib "
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/autopilot.rtl.models.txt",
+    "lines": 2,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "cubeocc_hls_CTRL_s_axi",
+      "cubeocc_hls"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/bugpoint.sh",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1/.autopilot/db/a.o.2.bc",
+      "C:\\ChromeD\\chromedriver-win32;C:\\Program",
+      "C:\\Program",
+      "C:\\ProgramData\\chocolatey\\bin;C:\\Strawberry\\c\\bin;C:\\Strawberry\\perl\\site\\bin;C:\\Strawberry\\perl\\bin;C:\\Program",
+      "C:\\Users\\arshm\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts;C:\\Users\\arshm\\AppData\\Local\\hermes\\bin;C:\\Users\\arshm\\.local\\bin;C:\\Users\\arshm\\AppData\\Local\\Programs\\Zed\\bin;C:\\Users\\arshm\\AppData\\Roaming\\npm;C:\\Users\\arshm\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64;C:\\Users\\arshm\\AppData\\Local\\GitHubDesktop\\bin;X:/xilinx/Vivado/2019.1\\tps\\mingw\\6.2.0\\win64.o\\nt\\bin;X:/xilinx/Vivado/2019.1\\tps\\mingw\\6.2.0\\win64.o\\nt\\libexec\\gcc\\x86_64-w64-mingw32\\6.2.0;X:/xilinx/Vivado/2019.1/win64/tools/fpo_v7_0;X:/xilinx/Vivado/2019.1/win64/tools/fft_v9_1;X:/xilinx/Vivado/2019.1/win64/tools/opencv;X:/xilinx/Vivado/2019.1/win64/tools/fir_v7_0;X:/xilinx/Vivado/2019.1/win64/tools/dds_v6_0;X:/xilinx/Vivado/2019.1/win64/lib/csim;X:/xilinx/Vivado/2019.1/win64/tools/fpo_v7_0;X:/xilinx/Vivado/2019.1/win64/tools/fft_v9_1;X:/xilinx/Vivado/2019.1/win64/tools/opencv;X:/xilinx/Vivado/2019.1/win64/tools/fir_v7_0;X:/xilinx/Vivado/2019.1/win64/tools/dds_v6_0;X:/xilinx/Vivado/2019.1/win64/lib/csim",
+      "C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program",
+      "C:\\Windows\\system32\\config\\systemprofile\\AppData\\Local\\Muse",
+      "X:/xilinx/Vivado/2019.1",
+      "X:/xilinx/Vivado/2019.1/msys64/usr/bin;X:/xilinx/Vivado/2019.1/msys64/mingw64/bin;X:/xilinx/Vivado/2019.1/bin;X:/xilinx/Vivado/2019.1/win64/bin;X:/xilinx/Vivado/2019.1/win64/tools/bin;X:/xilinx/Vivado/2019.1/bin;X:/xilinx/Vivado/2019.1/lib/win64.o;X:/xilinx/Vivado/2019.1/tps/win64/jre9.0.4/bin/server;X:/xilinx/Vivado/2019.1/tps/win64/jre9.0.4/bin;X:/xilinx/SDK/2019.1/bin;X:/xilinx/Vivado/2019.1/ids_lite/ISE/bin/nt64;X:/xilinx/Vivado/2019.1/ids_lite/ISE/lib/nt64;X:\\xilinx\\Vivado\\2019.1\\bin\\..\\msys64\\mingw64\\bin;X:\\xilinx\\Vivado\\2019.1\\bin\\..\\msys64\\usr\\bin;X:/xilinx/Vivado/2019.1/msys64/usr/bin;X:/xilinx/Vivado/2019.1/msys64/mingw64/bin;X:/xilinx/Vivado/2019.1/win64/bin;X:/xilinx/Vivado/2019.1/win64/tools/bin;C:\\Program",
+      "X:/xilinx/Vivado/2019.1/win64/tools/clang",
+      "X:/xilinx/Vivado/2019.1/win64/tools/gdb_v7_2;X:/xilinx/Vivado/2019.1/tps/win64/dot-2.28/lib;X:/xilinx/Vivado/2019.1/win64/bin;X:/xilinx/Vivado/2019.1/win64/tools/gdb_v7_2;X:/xilinx/Vivado/2019.1/tps/win64/dot-2.28/lib;X:/xilinx/Vivado/2019.1/win64/bin;X:/xilinx/Vivado/2019.1/win64/tools/fpo_v7_0;X:/xilinx/Vivado/2019.1/win64/tools/fft_v9_1;X:/xilinx/Vivado/2019.1/win64/tools/opencv;X:/xilinx/Vivado/2019.1/win64/tools/fir_v7_0;X:/xilinx/Vivado/2019.1/win64/tools/dds_v6_0;X:/xilinx/Vivado/2019.1/win64/lib/csim;X:/xilinx/Vivado/2019.1/win64/tools/fpo_v7_0;X:/xilinx/Vivado/2019.1/win64/tools/fft_v9_1;X:/xilinx/Vivado/2019.1/win64/tools/opencv;X:/xilinx/Vivado/2019.1/win64/tools/fir_v7_0;X:/xilinx/Vivado/2019.1/win64/tools/dds_v6_0;X:/xilinx/Vivado/2019.1/win64/lib/csim"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.adb",
+    "lines": 7566,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\" ?>",
+      "<!DOCTYPE boost_serialization>",
+      "<boost_serialization signature=\"serialization::archive\" version=\"15\">",
+      "  <syndb class_id=\"0\" tracking_level=\"0\" version=\"0\">",
+      "    <userIPLatency>-1</userIPLatency>",
+      "    <userIPName/>",
+      "    <cdfg class_id=\"1\" tracking_level=\"1\" version=\"0\" object_id=\"_0\">",
+      "      <name>cubeocc_hls</name>"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.adb.annotation.xml",
+    "lines": 10,
+    "inspection": "full text decoded; structural extraction only",
+    "parse_error": "not well-formed (invalid token): line 3, column 258"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.adb.xml",
+    "lines": 1380,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "stg"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c00004033000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.bind.adb",
+    "lines": 3748,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\" ?>",
+      "<!DOCTYPE boost_serialization>",
+      "<boost_serialization signature=\"serialization::archive\" version=\"15\">",
+      "<syndb class_id=\"0\" tracking_level=\"0\" version=\"0\">",
+      "\t<userIPLatency>-1</userIPLatency>",
+      "\t<userIPName></userIPName>",
+      "\t<cdfg class_id=\"1\" tracking_level=\"1\" version=\"0\" object_id=\"_0\">",
+      "\t\t<name>cubeocc_hls</name>"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.bind.adb.xml",
+    "lines": 1380,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "stg"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.compgen.dataonly.tcl",
+    "lines": 36,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.compgen.tcl",
+    "lines": 379,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.constraint.tcl",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "module cubeocc_hls \\"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.design.xml",
+    "lines": 519,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "profile"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.g.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c00004033000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.pp.0.cpp",
+    "lines": 6669,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/ap_int.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_dt.def",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_enum.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_ssdm_bits.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_axi_sdata.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_common.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_decl.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_base.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_ref.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_special.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_base.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_ref.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_special.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\etc/autopilot_ssdm_op.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\hls_stream.h"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.pragma.0.cpp",
+    "lines": 6669,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/ap_int.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_dt.def",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_enum.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_ssdm_bits.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_axi_sdata.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_common.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_decl.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_base.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_ref.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_special.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_base.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_ref.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_special.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\etc/autopilot_ssdm_op.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\hls_stream.h"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.pragma.1.cpp",
+    "lines": 6669,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/ap_int.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_dt.def",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_enum.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_ssdm_bits.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_axi_sdata.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_common.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_decl.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_base.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_ref.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_special.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_base.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_ref.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_special.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\etc/autopilot_ssdm_op.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\hls_stream.h"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.pragma.2.cpp",
+    "lines": 6669,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/ap_int.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_dt.def",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_enum.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot/etc/autopilot_ssdm_bits.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_axi_sdata.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_common.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_decl.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_base.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_ref.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_fixed_special.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_base.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_ref.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\ap_int_special.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\etc/autopilot_ssdm_op.h",
+      "X:/xilinx/Vivado/2019.1/common/technology/autopilot\\\\hls_stream.h"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.protoinst",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "7b0d0a092276657273696f6e223a2022"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.rtl_wrap.cfg.tcl",
+    "lines": 264,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.sched.adb",
+    "lines": 2575,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\" ?>",
+      "<!DOCTYPE boost_serialization>",
+      "<boost_serialization signature=\"serialization::archive\" version=\"15\">",
+      "<syndb class_id=\"0\" tracking_level=\"0\" version=\"0\">",
+      "\t<userIPLatency>-1</userIPLatency>",
+      "\t<userIPName></userIPName>",
+      "\t<cdfg class_id=\"1\" tracking_level=\"1\" version=\"0\" object_id=\"_0\">",
+      "\t\t<name>cubeocc_hls</name>"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.sched.adb.xml",
+    "lines": 852,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "stg"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.tbgen.tcl",
+    "lines": 239,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.verbose.bind.rpt",
+    "lines": 1234,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "================================================================",
+      "== Vivado HLS Report for 'cubeocc_hls'",
+      "================================================================",
+      "* Date:           Tue Aug 25 17:48:39 2026",
+      "* Version:        2019.1 (Build 2552052 on Fri May 24 15:28:33 MDT 2019)",
+      "* Project:        cubeocc_hls_prj",
+      "* Solution:       solution1",
+      "* Product family: artix7"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.verbose.bind.rpt.xml",
+    "lines": 46,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "profile"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.verbose.rpt",
+    "lines": 1526,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "================================================================",
+      "== Vivado HLS Report for 'cubeocc_hls'",
+      "================================================================",
+      "* Date:           Tue Aug 25 17:48:39 2026",
+      "* Version:        2019.1 (Build 2552052 on Fri May 24 15:28:33 MDT 2019)",
+      "* Project:        cubeocc_hls_prj",
+      "* Solution:       solution1",
+      "* Product family: artix7"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.verbose.rpt.xml",
+    "lines": 316,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "profile"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.verbose.sched.rpt",
+    "lines": 194,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "================================================================",
+      "== Vivado HLS Report for 'cubeocc_hls'",
+      "================================================================",
+      "* Date:           Tue Aug 25 17:48:39 2026",
+      "* Version:        2019.1 (Build 2552052 on Fri May 24 15:28:33 MDT 2019)",
+      "* Project:        cubeocc_hls_prj",
+      "* Solution:       solution1",
+      "* Product family: artix7"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls.verbose.sched.rpt.xml",
+    "lines": 46,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "profile"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hls_dataflow_ana.wcfg",
+    "lines": 66,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "<wave_config>",
+      "   <wave_state>",
+      "   </wave_state>",
+      "   <db_ref_list>",
+      "      <db_ref path=\"cubeocc_hls.wdb\" id=\"1\">",
+      "         <top_modules>",
+      "            <top_module name=\"apa_cubeocc_hls_top\" />"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hlsap_header.systemc.txt.ap_header.txt",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "// ==============================================================",
+      "// RTL generated by Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC",
+      "// Version: 2019.1",
+      "// Copyright (C) 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "// ",
+      "// ==========================================================="
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hlsap_header.verilog.txt.ap_header.txt",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "// ==============================================================",
+      "// RTL generated by Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC",
+      "// Version: 2019.1",
+      "// Copyright (C) 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "// ",
+      "// ==========================================================="
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/cubeocc_hlsap_header.vhdl.txt.ap_header.txt",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "-- ==============================================================",
+      "-- RTL generated by Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC",
+      "-- Version: 2019.1",
+      "-- Copyright (C) 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "-- ",
+      "-- ==========================================================="
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/dsp_style",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "DSP48E1"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/global.setting.tcl",
+    "lines": 63,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1/solution1.directive"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/hls_design_meta.cpp",
+    "lines": 42,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 1,
+        "text": "#include \"hls_design_meta.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/hls_design_meta.h",
+    "lines": 13,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 3,
+        "text": "#include \"hls_design.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/hls_design_meta.tcl",
+    "lines": 2,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/useless.bc",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4243c0de210c0000ee04000001100000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/driver/data/cubeocc_hls.mdd",
+    "lines": 16,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# ==============================================================",
+      "# Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "# Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "# ==============================================================",
+      "OPTION psf_version = 2.1;",
+      "BEGIN driver cubeocc_hls",
+      " OPTION supported_peripherals = (cubeocc_hls_v1_0 );",
+      " OPTION driver_state = ACTIVE;"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/driver/data/cubeocc_hls.tcl",
+    "lines": 21,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "proc generate {drv_handle} {"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/driver/src/Makefile",
+    "lines": 32,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# ==============================================================",
+      "# Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "# Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "# ==============================================================",
+      "COMPILER=",
+      "ARCHIVER=",
+      "CP=cp",
+      "COMPILER_FLAGS="
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/driver/src/xcubeocc_hls.c",
+    "lines": 181,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/driver/src/xcubeocc_hls.h",
+    "lines": 106,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 14,
+        "text": "#include \"xil_types.h\""
+      },
+      {
+        "line": 15,
+        "text": "#include \"xil_assert.h\""
+      },
+      {
+        "line": 16,
+        "text": "#include \"xstatus.h\""
+      },
+      {
+        "line": 17,
+        "text": "#include \"xil_io.h\""
+      },
+      {
+        "line": 19,
+        "text": "#include <stdint.h>"
+      },
+      {
+        "line": 20,
+        "text": "#include <assert.h>"
+      },
+      {
+        "line": 21,
+        "text": "#include <dirent.h>"
+      },
+      {
+        "line": 22,
+        "text": "#include <fcntl.h>"
+      },
+      {
+        "line": 23,
+        "text": "#include <stdio.h>"
+      },
+      {
+        "line": 24,
+        "text": "#include <stdlib.h>"
+      },
+      {
+        "line": 25,
+        "text": "#include <string.h>"
+      },
+      {
+        "line": 26,
+        "text": "#include <sys/mman.h>"
+      },
+      {
+        "line": 27,
+        "text": "#include <unistd.h>"
+      },
+      {
+        "line": 28,
+        "text": "#include <stddef.h>"
+      },
+      {
+        "line": 30,
+        "text": "#include \"xcubeocc_hls_hw.h\""
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 61,
+        "text": "#define Xil_AssertVoid(expr)    assert(expr)"
+      },
+      {
+        "line": 62,
+        "text": "#define Xil_AssertNonvoid(expr) assert(expr)"
+      },
+      {
+        "line": 66,
+        "text": "#define XST_OPEN_DEVICE_FAILED  3"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/driver/src/xcubeocc_hls_hw.h",
+    "lines": 47,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/driver/src/xcubeocc_hls_linux.c",
+    "lines": 147,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 8,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 95,
+        "text": "assert(InstancePtr != NULL);"
+      },
+      {
+        "line": 122,
+        "text": "return XST_OPEN_DEVICE_FAILED;"
+      },
+      {
+        "line": 127,
+        "text": "assert(InstancePtr->Ctrl_BaseAddress);"
+      },
+      {
+        "line": 137,
+        "text": "assert(InstancePtr != NULL);"
+      },
+      {
+        "line": 138,
+        "text": "assert(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.autopilot/db/driver/src/xcubeocc_hls_sinit.c",
+    "lines": 43,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 7,
+        "text": "#include \"xstatus.h\""
+      },
+      {
+        "line": 8,
+        "text": "#include \"xparameters.h\""
+      },
+      {
+        "line": 9,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/.debug/cubeocc_hls.protoinst",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "7b0d0a092276657273696f6e223a2022"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/.lst_opt.tcl",
+    "lines": 5,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/Makefile.rules",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "233d3d3d2d204d616b6566696c652e73"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/csim.exe",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "4d5a90000300000004000000ffff0000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/csim.mk",
+    "lines": 83,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# ==============================================================",
+      "# Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "# Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "# ==============================================================",
+      "CSIM_DESIGN = 1",
+      "__SIM_FPO__ = 1",
+      "__SIM_MATHHLS__ = 1",
+      "__SIM_OPENCV__ = 1"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/run_sim.tcl",
+    "lines": 45,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:/xilinx/Vivado/2019.1/win64/csim",
+      "X:/xilinx/Vivado/2019.1/win64/tools/dds_v6_0",
+      "X:/xilinx/Vivado/2019.1/win64/tools/fft_v9_1",
+      "X:/xilinx/Vivado/2019.1/win64/tools/fir_v7_0",
+      "X:/xilinx/Vivado/2019.1/win64/tools/fpo_v7_0",
+      "X:/xilinx/Vivado/2019.1/win64/tools/opencv"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/sim.bat",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:/xilinx/Vivado/2019.1/bin/vivado_hls"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/obj/.dir",
+    "lines": 0,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/obj/cubeocc_hls.d",
+    "lines": 23,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "obj/cubeocc_hls.o: ../../../../cubeocc_hls.cpp ../../../../cubeocc_hls.h \\",
+      " X:/xilinx/Vivado/2019.1/include/ap_axi_sdata.h \\",
+      " X:/xilinx/Vivado/2019.1/include/ap_int.h \\",
+      " X:/xilinx/Vivado/2019.1/include/ap_common.h \\",
+      " X:/xilinx/Vivado/2019.1/include/ap_decl.h \\",
+      " X:/xilinx/Vivado/2019.1/include/etc/ap_private.h \\",
+      " X:/xilinx/Vivado/2019.1/include/hls_half.h \\",
+      " X:/xilinx/Vivado/2019.1/include/hls_fpo.h \\"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/obj/cubeocc_hls.o",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "64868d010000000010a5030095030000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/obj/cubeocc_hls_tb.d",
+    "lines": 23,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "obj/cubeocc_hls_tb.o: ../../../../cubeocc_hls_tb.cpp \\",
+      " ../../../../cubeocc_hls.h X:/xilinx/Vivado/2019.1/include/ap_axi_sdata.h \\",
+      " X:/xilinx/Vivado/2019.1/include/ap_int.h \\",
+      " X:/xilinx/Vivado/2019.1/include/ap_common.h \\",
+      " X:/xilinx/Vivado/2019.1/include/ap_decl.h \\",
+      " X:/xilinx/Vivado/2019.1/include/etc/ap_private.h \\",
+      " X:/xilinx/Vivado/2019.1/include/hls_half.h \\",
+      " X:/xilinx/Vivado/2019.1/include/hls_fpo.h \\"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/build/obj/cubeocc_hls_tb.o",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "648609020000000084110400c6040000"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/csim/report/cubeocc_hls_csim.log",
+    "lines": 8,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "INFO: [SIM 2] *************** CSIM start ***************",
+      "INFO: [SIM 4] CSIM will launch GCC as the compiler.",
+      "   Compiling ../../../../cubeocc_hls_tb.cpp in debug mode",
+      "   Compiling ../../../../cubeocc_hls.cpp in debug mode",
+      "   Generating csim.exe",
+      "C/RTL-ready HLS test PASS",
+      "INFO: [SIM 1] CSim done with 0 errors.",
+      "INFO: [SIM 3] *************** CSIM finish ***************"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/autoimpl.log",
+    "lines": 14,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "****** Vivado v2019.1 (64-bit)",
+      "  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019",
+      "  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019",
+      "    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "source run_ippack.tcl -notrace",
+      "bad lexical cast: source type value could not be interpreted as target",
+      "    while executing",
+      "\"rdi::set_property core_revision 2608251754 {component component_1}\""
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/auxiliary.xml",
+    "lines": 23,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "{http://www.xilinx.com/xidane}acceleratorMap"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/component.xml",
+    "lines": 1744,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "{http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009}component"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/cubeocc_hls_info.xml",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "project"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/pack.bat",
+    "lines": 8,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:/xilinx/Vivado/2019.1/bin/vivado"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/run_ippack.tcl",
+    "lines": 1871,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 8,
+        "text": "proc glob-r {{dir .}} {"
+      },
+      {
+        "line": 23,
+        "text": "proc sort_file_names {files {top_name {}}} {"
+      },
+      {
+        "line": 356,
+        "text": "proc add_port {core name dir width param args} {"
+      },
+      {
+        "line": 397,
+        "text": "proc add_hdl_parameter {core name type value format resolve_type args} {"
+      },
+      {
+        "line": 412,
+        "text": "proc add_bus_interface {core name type mode {preferred_usage_value \"ALL\"} {has_dependant_on \"0\"} {offset_slave_name \"s_axi_AXILiteS\"} {master_addrwidth \"32\"}} {"
+      },
+      {
+        "line": 522,
+        "text": "proc add_port_map {bus name logical physical} {"
+      },
+      {
+        "line": 532,
+        "text": "proc add_bus_parameter {bus name value {resolve_type \"\"}} {"
+      },
+      {
+        "line": 546,
+        "text": "proc add_user_parameter {core name display_name value format resolve_type args} {"
+      },
+      {
+        "line": 565,
+        "text": "proc create_datatype { ctype {bitoffset 0} {is_data 0}} {"
+      },
+      {
+        "line": 666,
+        "text": "proc add_bus_datatype {bus ctype {is_data 0}} {"
+      },
+      {
+        "line": 678,
+        "text": "proc set_dependent { name value obj } {"
+      },
+      {
+        "line": 698,
+        "text": "proc set_access { access obj {is_field 0}} {"
+      },
+      {
+        "line": 730,
+        "text": "proc add_registers {registers memory_map_name} {"
+      },
+      {
+        "line": 814,
+        "text": "proc add_memories {memories memory_map_name} {"
+      },
+      {
+        "line": 875,
+        "text": "proc getFiles {path} {"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/vivado.jou",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "#-----------------------------------------------------------",
+      "# Vivado v2019.1 (64-bit)",
+      "# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019",
+      "# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019",
+      "# Start of session at: Tue Aug 25 17:55:07 2026",
+      "# Process ID: 10356",
+      "# Current directory: C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1/impl/ip",
+      "# Command line: vivado.exe -mode batch -source run_ippack.tcl"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/vivado.log",
+    "lines": 1824,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "#-----------------------------------------------------------",
+      "# Vivado v2019.1 (64-bit)",
+      "# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019",
+      "# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019",
+      "# Start of session at: Tue Aug 25 17:55:07 2026",
+      "# Process ID: 10356",
+      "# Current directory: C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1/impl/ip",
+      "# Command line: vivado.exe -mode batch -source run_ippack.tcl"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/vivado_17032.backup.jou",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "#-----------------------------------------------------------",
+      "# Vivado v2019.1 (64-bit)",
+      "# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019",
+      "# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019",
+      "# Start of session at: Tue Aug 25 17:54:03 2026",
+      "# Process ID: 17032",
+      "# Current directory: C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1/impl/ip",
+      "# Command line: vivado.exe -notrace -mode batch -source run_ippack.tcl"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/vivado_17032.backup.log",
+    "lines": 19,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "#-----------------------------------------------------------",
+      "# Vivado v2019.1 (64-bit)",
+      "# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019",
+      "# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019",
+      "# Start of session at: Tue Aug 25 17:54:03 2026",
+      "# Process ID: 17032",
+      "# Current directory: C:/Users/arshm/Desktop/CubeOCC/hls/cubeocc_hls_prj/solution1/impl/ip",
+      "# Command line: vivado.exe -notrace -mode batch -source run_ippack.tcl"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/xilinx_com_hls_cubeocc_hls_1_0.zip",
+    "inspection": "full bytes hashed; binary semantics not inspected",
+    "magic_hex": "504b0304140000000800e58e195dd3be"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/bd/bd.tcl",
+    "lines": 43,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 10,
+        "text": "proc init {cellpath otherInfo } {"
+      },
+      {
+        "line": 17,
+        "text": "proc post_config_ip {cellpath otherInfo } {"
+      },
+      {
+        "line": 29,
+        "text": "proc propagate { cellpath otherInfo } {"
+      },
+      {
+        "line": 37,
+        "text": "proc post_propagate { cellpath otherInfo } {"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/constraints/cubeocc_hls_ooc.xdc",
+    "lines": 6,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/doc/ReleaseNotes.txt",
+    "lines": 10,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# ==============================================================",
+      "# Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "# Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "# ==============================================================",
+      "Family       : artix7",
+      "Device       : xc7a35t",
+      "Package      : -cpg236",
+      "Speed Grade  : -1"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/drivers/cubeocc_hls_v1_0/data/cubeocc_hls.mdd",
+    "lines": 16,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# ==============================================================",
+      "# Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "# Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "# ==============================================================",
+      "OPTION psf_version = 2.1;",
+      "BEGIN driver cubeocc_hls",
+      " OPTION supported_peripherals = (cubeocc_hls_v1_0 );",
+      " OPTION driver_state = ACTIVE;"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/drivers/cubeocc_hls_v1_0/data/cubeocc_hls.tcl",
+    "lines": 21,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "proc generate {drv_handle} {"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/drivers/cubeocc_hls_v1_0/src/Makefile",
+    "lines": 32,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# ==============================================================",
+      "# Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "# Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "# ==============================================================",
+      "COMPILER=",
+      "ARCHIVER=",
+      "CP=cp",
+      "COMPILER_FLAGS="
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls.c",
+    "lines": 181,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls.h",
+    "lines": 106,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 14,
+        "text": "#include \"xil_types.h\""
+      },
+      {
+        "line": 15,
+        "text": "#include \"xil_assert.h\""
+      },
+      {
+        "line": 16,
+        "text": "#include \"xstatus.h\""
+      },
+      {
+        "line": 17,
+        "text": "#include \"xil_io.h\""
+      },
+      {
+        "line": 19,
+        "text": "#include <stdint.h>"
+      },
+      {
+        "line": 20,
+        "text": "#include <assert.h>"
+      },
+      {
+        "line": 21,
+        "text": "#include <dirent.h>"
+      },
+      {
+        "line": 22,
+        "text": "#include <fcntl.h>"
+      },
+      {
+        "line": 23,
+        "text": "#include <stdio.h>"
+      },
+      {
+        "line": 24,
+        "text": "#include <stdlib.h>"
+      },
+      {
+        "line": 25,
+        "text": "#include <string.h>"
+      },
+      {
+        "line": 26,
+        "text": "#include <sys/mman.h>"
+      },
+      {
+        "line": 27,
+        "text": "#include <unistd.h>"
+      },
+      {
+        "line": 28,
+        "text": "#include <stddef.h>"
+      },
+      {
+        "line": 30,
+        "text": "#include \"xcubeocc_hls_hw.h\""
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 61,
+        "text": "#define Xil_AssertVoid(expr)    assert(expr)"
+      },
+      {
+        "line": 62,
+        "text": "#define Xil_AssertNonvoid(expr) assert(expr)"
+      },
+      {
+        "line": 66,
+        "text": "#define XST_OPEN_DEVICE_FAILED  3"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls_hw.h",
+    "lines": 47,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls_linux.c",
+    "lines": 147,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 8,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 95,
+        "text": "assert(InstancePtr != NULL);"
+      },
+      {
+        "line": 122,
+        "text": "return XST_OPEN_DEVICE_FAILED;"
+      },
+      {
+        "line": 127,
+        "text": "assert(InstancePtr->Ctrl_BaseAddress);"
+      },
+      {
+        "line": 137,
+        "text": "assert(InstancePtr != NULL);"
+      },
+      {
+        "line": 138,
+        "text": "assert(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls_sinit.c",
+    "lines": 43,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 7,
+        "text": "#include \"xstatus.h\""
+      },
+      {
+        "line": 8,
+        "text": "#include \"xparameters.h\""
+      },
+      {
+        "line": 9,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/example/ipi_example.bat",
+    "lines": 8,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": [
+      "X:/xilinx/Vivado/2019.1/bin/vivado"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/example/ipi_example.tcl",
+    "lines": 486,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 19,
+        "text": "proc create_ipi_example {part zipfile} {"
+      },
+      {
+        "line": 46,
+        "text": "proc get_target_device {vlnv} {"
+      },
+      {
+        "line": 63,
+        "text": "proc create_vivado_project {name dir part} {"
+      },
+      {
+        "line": 72,
+        "text": "proc import_hls_ip {zipfile} {"
+      },
+      {
+        "line": 99,
+        "text": "proc instantiate_hls_ip {vlnv} {"
+      },
+      {
+        "line": 109,
+        "text": "proc setup_microblaze {} {"
+      },
+      {
+        "line": 165,
+        "text": "proc setup_hls_ip_for_microblaze {} {"
+      },
+      {
+        "line": 230,
+        "text": "proc get_freq_for_microbaze {} {"
+      },
+      {
+        "line": 246,
+        "text": "proc setup_arm {} {"
+      },
+      {
+        "line": 287,
+        "text": "proc setup_hls_ip_for_arm {} {"
+      },
+      {
+        "line": 354,
+        "text": "proc get_freq_for_arm {} {"
+      },
+      {
+        "line": 370,
+        "text": "proc make_external_interface {intf {freq \"\"}} {"
+      },
+      {
+        "line": 393,
+        "text": "proc connect_to_vcc {pin} {"
+      },
+      {
+        "line": 403,
+        "text": "proc get_vcc_instance {} {"
+      },
+      {
+        "line": 418,
+        "text": "proc hls_ip_has_aximm_slave {} {"
+      },
+      {
+        "line": 439,
+        "text": "proc hls_ip_has_aximm_master {} {"
+      },
+      {
+        "line": 460,
+        "text": "proc hls_ip_has_interrupt {} {"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/hdl/verilog/cubeocc_hls.v",
+    "lines": 1769,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 12,
+        "text": "module cubeocc_hls ("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/hdl/verilog/cubeocc_hls_CTRL_s_axi.v",
+    "lines": 374,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "module cubeocc_hls_CTRL_s_axi"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/hdl/vhdl/cubeocc_hls.vhd",
+    "lines": 1963,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 12,
+        "text": "entity cubeocc_hls is"
+      },
+      {
+        "line": 58,
+        "text": "architecture behav of cubeocc_hls is"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/hdl/vhdl/cubeocc_hls_CTRL_s_axi.vhd",
+    "lines": 420,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 9,
+        "text": "entity cubeocc_hls_CTRL_s_axi is"
+      },
+      {
+        "line": 77,
+        "text": "architecture behave of cubeocc_hls_CTRL_s_axi is"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/misc/logo.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 64,
+    "height": 64,
+    "mode": "RGB",
+    "pixel_sha256": "17c5bcc88f86412f46ff0620036f0e8d56a2f31f9f76b58cc9fd18290b55928e"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/ip/xgui/cubeocc_hls_v1_0.tcl",
+    "lines": 19,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 2,
+        "text": "proc init_gui { IPINST } {"
+      },
+      {
+        "line": 14,
+        "text": "proc update_MODELPARAM_VALUE.C_S_AXI_CTRL_ADDR_WIDTH { MODELPARAM_VALUE.C_S_AXI_CTRL_ADDR_WIDTH } {"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/logo.png",
+    "inspection": "decoded and integrity checked; not visually reviewed",
+    "format": "PNG",
+    "width": 64,
+    "height": 64,
+    "mode": "RGB",
+    "pixel_sha256": "17c5bcc88f86412f46ff0620036f0e8d56a2f31f9f76b58cc9fd18290b55928e"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/drivers/cubeocc_hls_v1_0/data/cubeocc_hls.mdd",
+    "lines": 16,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# ==============================================================",
+      "# Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "# Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "# ==============================================================",
+      "OPTION psf_version = 2.1;",
+      "BEGIN driver cubeocc_hls",
+      " OPTION supported_peripherals = (cubeocc_hls_v1_0 );",
+      " OPTION driver_state = ACTIVE;"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/drivers/cubeocc_hls_v1_0/data/cubeocc_hls.tcl",
+    "lines": 21,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 5,
+        "text": "proc generate {drv_handle} {"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/drivers/cubeocc_hls_v1_0/src/Makefile",
+    "lines": 32,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# ==============================================================",
+      "# Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.1 (64-bit)",
+      "# Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.",
+      "# ==============================================================",
+      "COMPILER=",
+      "ARCHIVER=",
+      "CP=cp",
+      "COMPILER_FLAGS="
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls.c",
+    "lines": 181,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls.h",
+    "lines": 106,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 14,
+        "text": "#include \"xil_types.h\""
+      },
+      {
+        "line": 15,
+        "text": "#include \"xil_assert.h\""
+      },
+      {
+        "line": 16,
+        "text": "#include \"xstatus.h\""
+      },
+      {
+        "line": 17,
+        "text": "#include \"xil_io.h\""
+      },
+      {
+        "line": 19,
+        "text": "#include <stdint.h>"
+      },
+      {
+        "line": 20,
+        "text": "#include <assert.h>"
+      },
+      {
+        "line": 21,
+        "text": "#include <dirent.h>"
+      },
+      {
+        "line": 22,
+        "text": "#include <fcntl.h>"
+      },
+      {
+        "line": 23,
+        "text": "#include <stdio.h>"
+      },
+      {
+        "line": 24,
+        "text": "#include <stdlib.h>"
+      },
+      {
+        "line": 25,
+        "text": "#include <string.h>"
+      },
+      {
+        "line": 26,
+        "text": "#include <sys/mman.h>"
+      },
+      {
+        "line": 27,
+        "text": "#include <unistd.h>"
+      },
+      {
+        "line": 28,
+        "text": "#include <stddef.h>"
+      },
+      {
+        "line": 30,
+        "text": "#include \"xcubeocc_hls_hw.h\""
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 61,
+        "text": "#define Xil_AssertVoid(expr)    assert(expr)"
+      },
+      {
+        "line": 62,
+        "text": "#define Xil_AssertNonvoid(expr) assert(expr)"
+      },
+      {
+        "line": 66,
+        "text": "#define XST_OPEN_DEVICE_FAILED  3"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls_hw.h",
+    "lines": 47,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls_linux.c",
+    "lines": 147,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 8,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [
+      {
+        "line": 95,
+        "text": "assert(InstancePtr != NULL);"
+      },
+      {
+        "line": 122,
+        "text": "return XST_OPEN_DEVICE_FAILED;"
+      },
+      {
+        "line": 127,
+        "text": "assert(InstancePtr->Ctrl_BaseAddress);"
+      },
+      {
+        "line": 137,
+        "text": "assert(InstancePtr != NULL);"
+      },
+      {
+        "line": 138,
+        "text": "assert(InstancePtr->IsReady == XIL_COMPONENT_IS_READY);"
+      }
+    ],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/misc/drivers/cubeocc_hls_v1_0/src/xcubeocc_hls_sinit.c",
+    "lines": 43,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 7,
+        "text": "#include \"xstatus.h\""
+      },
+      {
+        "line": 8,
+        "text": "#include \"xparameters.h\""
+      },
+      {
+        "line": 9,
+        "text": "#include \"xcubeocc_hls.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/verilog/cubeocc_hls.v",
+    "lines": 1769,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 12,
+        "text": "module cubeocc_hls ("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/verilog/cubeocc_hls_CTRL_s_axi.v",
+    "lines": 374,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "module cubeocc_hls_CTRL_s_axi"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/vhdl/cubeocc_hls.vhd",
+    "lines": 1963,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 12,
+        "text": "entity cubeocc_hls is"
+      },
+      {
+        "line": 58,
+        "text": "architecture behav of cubeocc_hls is"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/impl/vhdl/cubeocc_hls_CTRL_s_axi.vhd",
+    "lines": 420,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 9,
+        "text": "entity cubeocc_hls_CTRL_s_axi is"
+      },
+      {
+        "line": 77,
+        "text": "architecture behave of cubeocc_hls_CTRL_s_axi is"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/report/csynth.xml",
+    "lines": 530,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "profile"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/report/cubeocc_hls_csynth.rpt",
+    "lines": 338,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "================================================================",
+      "== Vivado HLS Report for 'cubeocc_hls'",
+      "================================================================",
+      "* Date:           Tue Aug 25 17:48:39 2026",
+      "* Version:        2019.1 (Build 2552052 on Fri May 24 15:28:33 MDT 2019)",
+      "* Project:        cubeocc_hls_prj",
+      "* Solution:       solution1",
+      "* Product family: artix7"
+    ]
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/report/cubeocc_hls_csynth.xml",
+    "lines": 530,
+    "inspection": "full text decoded; structural extraction only",
+    "xml_root": "profile"
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/systemc/cubeocc_hls.cpp",
+    "lines": 2837,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 8,
+        "text": "#include \"cubeocc_hls.h\""
+      },
+      {
+        "line": 9,
+        "text": "#include \"AESL_pkg.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/systemc/cubeocc_hls.h",
+    "lines": 515,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 11,
+        "text": "#include \"systemc.h\""
+      },
+      {
+        "line": 12,
+        "text": "#include \"AESL_pkg.h\""
+      },
+      {
+        "line": 14,
+        "text": "#include \"cubeocc_hls_CTRL_s_axi.h\""
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/verilog/cubeocc_hls.v",
+    "lines": 1769,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 12,
+        "text": "module cubeocc_hls ("
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/verilog/cubeocc_hls_CTRL_s_axi.v",
+    "lines": 374,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 6,
+        "text": "module cubeocc_hls_CTRL_s_axi"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/vhdl/cubeocc_hls.vhd",
+    "lines": 1963,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 12,
+        "text": "entity cubeocc_hls is"
+      },
+      {
+        "line": 58,
+        "text": "architecture behav of cubeocc_hls is"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  },
+  {
+    "path": "hls/cubeocc_hls_prj/solution1/syn/vhdl/cubeocc_hls_CTRL_s_axi.vhd",
+    "lines": 420,
+    "inspection": "full text decoded; structural extraction only",
+    "declarations": [
+      {
+        "line": 9,
+        "text": "entity cubeocc_hls_CTRL_s_axi is"
+      },
+      {
+        "line": 77,
+        "text": "architecture behave of cubeocc_hls_CTRL_s_axi is"
+      }
+    ],
+    "checks_and_failures": [],
+    "absolute_path_literals": []
+  }
+]

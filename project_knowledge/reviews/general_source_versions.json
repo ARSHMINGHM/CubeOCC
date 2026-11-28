@@ -1,0 +1,157 @@
+[
+  {
+    "path": "rtl/projective_warp_160x120.sv",
+    "sha256": "3babb2b3e86e3b2dfea4c1ce4e7bd3bb86d08a775e10edd11c07928171de0f4b",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/grid_corner_frame_guard.sv",
+    "sha256": "76a67b302618c70ec897cba5619c75558f73140ec657957bda782571d1e62459",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/roi_warp_grid_pipeline.sv",
+    "sha256": "0502f6f59d0d5328d4e3e15a039cdeaa2f0b916b8673bd2381fb3d11b9ace56d",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/roi_start_detector.sv",
+    "sha256": "2daa51dc0af395bc49db74b4d18d871826bd2640c5707aafd734ea9462ea7e09",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/directional_dual_polynomial_sampler.sv",
+    "sha256": "7e232c699590d3237ca51258502d706eb0a482ce4f25a245036f1bd81756137b",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/cubeocc_dual_classifier_top.sv",
+    "sha256": "80919300de922bc4e87c0b104d211ce2c4319c526faa5b120921a7e9d6203c6b",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/cubeocc_top.sv",
+    "sha256": "1583b27b4b714afa744dc326ff3f36fd01c31869296777deecaeb517239c1bf0",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/cubeocc_uart_stream_top.sv",
+    "sha256": "3e77934501306079c0c83dbd13032e33d66dfebe506be2bdb12953d9560155c2",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/cubeocc_uart_frame_streamer.sv",
+    "sha256": "154b1c56cf9a3da2cf1131ae388e1e246aa1f44685eb5caddae596ed994f4218",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/uart_tx_byte.sv",
+    "sha256": "86a82b959601b2a0995bcb25c1c294ab3114985cfbf2f92c6694ed6a90a9c8ce",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/camera2_roi_programmer.sv",
+    "sha256": "b4e3df32b4b5324753b12becac09703b74a46f52ece7ec5b41641d39762d0cf8",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/linear_rule_sampler.sv",
+    "sha256": "d82fc0b32706df012450eed91f4bbfef9251212960e4d52e62916c56f6f8727d",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/i2c_master.sv",
+    "sha256": "6745069c2214f8e7732e70288af9aa235c04095d0112144388089d672cc37737",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/dvp_to_axis.sv",
+    "sha256": "20eec3730ced101359b726a91c59ca26c70a147e73e12dc43cfdde3f2c90c7f0",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "sender/cubeocc_frame_mapper.py",
+    "sha256": "17d577724fe847fe6399b72a309471fc20d4c4052687e6601fccd4a7f9c9108b",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "sender/cubeocc_frame_player.py",
+    "sha256": "63f9a387ab4a9b1f2c9c5e6a6ddd8582cc7dba2d9b9dbb745df70e95192ed11c",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "sender/cubeocc_sender_gui.py",
+    "sha256": "6ce551d2f1d97a477f71b5f53ced12efe933ae2c9870aea19d5dd89e859d3968",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "sender/Testing/check_sender_bitstream.py",
+    "sha256": "76ae5d01dfccd49e56d468d5a83b4fe646183c3b0ce24af3d093e515eba77b93",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "dataset/export_directional_dual_rtl.py",
+    "sha256": "64b74a5efbda7227f75507e90e1c85406664dc8bcbed45c25f476c323074e7e4",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "dataset/explore_directional_neighbors.py",
+    "sha256": "d6a98d06e21dbd185e0427deb5a35ec39ec19c1afa96400db9764b2db57c3eb0",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "dataset/run_cubeocc_top_image_sim.py",
+    "sha256": "73faf41be620349a8fdd8df8a165f02aa8cf0e73485a6e2abee5e8fbb8c1d9c7",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "dataset/evaluate_ambiguous_flag.py",
+    "sha256": "ce6d3f25825dbc5f95eef632864a5a9aeeaa3f7b7edff948c932fb8e4916e4b7",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "dataset/export_linear_rule.py",
+    "sha256": "123cf9d903496d3fff833ec074b6decb1bbbd897076a9a3617a3a78b9293921b",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "dataset/cell_error_report.py",
+    "sha256": "8e6bdb4b38f5d296113001b06b20e1aa1a22c0935b3c1a4d44426ff9b26e6cf1",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "dataset/extract_frames_rgb.py",
+    "sha256": "774fbecf54ecc49505d20417e0e579e41d613a8d1133266549fe60e2be488b11",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "dataset/symbols_review.html",
+    "sha256": "4481024fadb811a6b94a9fbfe840e2960ab76eb689399150c2c28aecdf5382d1",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "tb/cubeocc_top_image_tb.sv",
+    "sha256": "adf921e00b795d4301e4ebcefdf46fa50311b87a3723cd9fa190a6cc8486c102",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "tb/camera2_roi_programmer_tb.sv",
+    "sha256": "37b75ec0b168ea46c9ed9b5599460dd467269efe92257374c83a11bf32f8968c",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "tb/grid_corner_frame_guard_tb.sv",
+    "sha256": "2c6f843dbcb14b431b28d5357e06f0f6cbd5bc780eb1c501365db5f213fddbc0",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "vivado_create_project.tcl",
+    "sha256": "01e689d75373747a88f62453c98bc634e50bcc6a763e6656a2f4d40cf771f049",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  },
+  {
+    "path": "rtl/generated/uart_stream_resource_summary.json",
+    "sha256": "a00502b41eaca2cb4d6a673cfa02daf0c98c2fd0ec83ae0a27beebd7bb3bd318",
+    "scope": "Current source/report consulted directly or via unchanged prior review; no full HDL simulation."
+  }
+]

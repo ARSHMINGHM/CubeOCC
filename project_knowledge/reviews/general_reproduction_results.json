@@ -1,0 +1,71 @@
+[
+  {
+    "id": "G05",
+    "evidence_type": "actual mapper plus actual player discovery",
+    "expected_frames": 3,
+    "discovered_frames": 8,
+    "filenames": [
+      "frame_000000_start.png",
+      "frame_000001_data.png",
+      "frame_000002_data.png",
+      "frame_000002_end.png",
+      "frame_000003_data.png",
+      "frame_000004_data.png",
+      "frame_000005_data.png",
+      "frame_000006_end.png"
+    ],
+    "problem": "Regenerating a shorter transfer leaves old DATA/END PNGs in the player input."
+  },
+  {
+    "id": "G06",
+    "evidence_type": "actual mapper calls",
+    "same_frames_path": "payload_8x8_grayscale_clk_frames.jsonl",
+    "same_manifest_path": "payload_8x8_grayscale_clk_frames_manifest.json",
+    "final_clk": {
+      "row": 1,
+      "col": 1
+    },
+    "problem": "Distinct configurable CLK coordinates share one output variant and overwrite each other."
+  },
+  {
+    "id": "G13",
+    "evidence_type": "actual encoder and clean-file checker",
+    "flipped_bit": "overall parity bit of Extended Hamming (8,4)",
+    "checker_passed": true,
+    "message": "Hamming bitstream decodes cleanly (1 codewords)",
+    "problem": "The supposedly clean-file check accepts an invalid overall parity bit."
+  },
+  {
+    "id": "G03",
+    "evidence_type": "arithmetic counterexample to current RTL predicates; not simulation",
+    "frame_average": 131,
+    "min_corner": 255,
+    "is_all_white": false,
+    "guard_start_predicate": true,
+    "problem": "A legitimate mixed DATA grid qualifies as START while idle."
+  },
+  {
+    "id": "G04",
+    "evidence_type": "arithmetic counterexample to current RTL predicates; not simulation",
+    "frame_average": 15,
+    "threshold": 159,
+    "clk": 1,
+    "br": 0,
+    "guard_end_predicate": true,
+    "problem": "CLK-on invalid END terminates an active transfer."
+  },
+  {
+    "id": "G10",
+    "evidence_type": "counter/address transition model from current RTL; not simulation",
+    "input_pixels": 19200,
+    "captured_pixels": 19199,
+    "final_write_addr": 19199,
+    "warp_launch_condition": false,
+    "problem": "SOF overlapping the first pixel loses it and prevents warp launch on later frames."
+  },
+  {
+    "id": "G01",
+    "evidence_type": "source contract check only",
+    "problem": "Capture accepts pixels only in WAIT_FRAME; busy is not camera backpressure."
+  }
+]
