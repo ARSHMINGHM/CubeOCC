@@ -14,6 +14,10 @@ This vault is the living project specification. It separates **confirmed decisio
 
 ## Navigation
 
+### ممیزی پروژه و آزمایش‌های RGB، نوامبر ۲۰۲۶
+
+از [[18_NOVEMBER_REVIEW|دفتر کار محسن و آرمین]] وارد مستندات این دوره شوید. [[18_06_RGB_CORPUS|جدول ۶۰ مجموعه]] خروجی اجرای RTL و ارزیابی نرم‌افزاری را برای هر گروه نشان می‌دهد. طرح آزمایش بعدی در [[18_08_RGB_DIAGNOSIS_AND_CAPTURE|ثبت جفتی نوردهی]] آمده است.
+
 ### Confirmed requirements and protocol
 
 - [[01_CONFIRMED_REQUIREMENTS]]

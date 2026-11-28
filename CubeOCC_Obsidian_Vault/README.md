@@ -2,6 +2,8 @@
 
 Open this directory as an Obsidian vault and begin with `00_HOME.md`.
 
+گزارش‌های ممیزی، ساخت و شبیه‌سازی گیرندهٔ RGB، کالیبراسیون و آزمایش فیزیکی بعدی در [[18_NOVEMBER_REVIEW|دفتر کار نوامبر ۲۰۲۶]] گردآوری شده‌اند.
+
 ## Authority order
 
 1. `01_CONFIRMED_REQUIREMENTS.md`
