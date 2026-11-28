@@ -1,0 +1,1010 @@
+[
+  {
+    "column": 0,
+    "slot": 0,
+    "source_key": "MLCAP_006_AngleNeg30_30fps_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/030.png",
+    "canonical_sha256": "628e7f44f2d191fb984e14567adb78b6cc7754385b45be1a460dd06dd6d8a5dc"
+  },
+  {
+    "column": 0,
+    "slot": 1,
+    "source_key": "MLCAP_006_AngleNeg30_30fps_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/031.png",
+    "canonical_sha256": "be4c6f9af1f45a96614563a39fb6e13e98c6e57d28dbdaa074337db6534214f3"
+  },
+  {
+    "column": 0,
+    "slot": 2,
+    "source_key": "MLCAP_006_AngleNeg30_30fps_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/032.png",
+    "canonical_sha256": "85fddcebcaeb4021599c583e4865098fef0cd2d4dc87ea9c8ea1940d0acb0397"
+  },
+  {
+    "column": 0,
+    "slot": 3,
+    "source_key": "MLCAP_006_AngleNeg30_30fps_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/033.png",
+    "canonical_sha256": "112f1aba9c740fa4d8dd74b784ccf34212e49eb58c9dbc1f19dd65d6f7bf998b"
+  },
+  {
+    "column": 0,
+    "slot": 4,
+    "source_key": "MLCAP_006_AngleNeg30_30fps_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/034.png",
+    "canonical_sha256": "1b9f3ecf897d1bd1d4843acd9603ff354771c27a743777303cc72d276ce7c774"
+  },
+  {
+    "column": 0,
+    "slot": 5,
+    "source_key": "MLCAP_006_AngleNeg30_30fps_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/035.png",
+    "canonical_sha256": "fc593d252b2bf531ae73f6846faee60772472a35613c80fd3b9eee2de9fbac31"
+  },
+  {
+    "column": 1,
+    "slot": 0,
+    "source_key": "MLCAP_007_AngleNeg15_30fps_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/036.png",
+    "canonical_sha256": "43110f1b76a4e2d3cf8d624be14496d6af63ac6b9499236c776f8f82f354b640"
+  },
+  {
+    "column": 1,
+    "slot": 1,
+    "source_key": "MLCAP_007_AngleNeg15_30fps_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/037.png",
+    "canonical_sha256": "61a81924c7137b4da26e2ab5fd464cf7f80eb847087d329a8700fd2843b4fcbe"
+  },
+  {
+    "column": 1,
+    "slot": 2,
+    "source_key": "MLCAP_007_AngleNeg15_30fps_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/038.png",
+    "canonical_sha256": "aaece64feedeed0824fc9109deb38c84b9231bf0d52f8b696a2e962ef8b23478"
+  },
+  {
+    "column": 1,
+    "slot": 3,
+    "source_key": "MLCAP_007_AngleNeg15_30fps_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/039.png",
+    "canonical_sha256": "385f56b3910bc134d3bce404f13573ea16e9d88a6281464fd57e26b0b0712ef0"
+  },
+  {
+    "column": 1,
+    "slot": 4,
+    "source_key": "MLCAP_007_AngleNeg15_30fps_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/040.png",
+    "canonical_sha256": "487f8412f1493c262bd9ef52aabc2c4a6c1882d961f7badf396deaf42b200b0a"
+  },
+  {
+    "column": 1,
+    "slot": 5,
+    "source_key": "MLCAP_007_AngleNeg15_30fps_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/041.png",
+    "canonical_sha256": "1aef8230eb05df6e4d1cac673495cbda1a1de9bbe2a88d8585b580a99bdabe84"
+  },
+  {
+    "column": 2,
+    "slot": 0,
+    "source_key": "MLCAP_016_Screen100_30fps_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/090.png",
+    "canonical_sha256": "d4e7cf6576037bcef0b4c6a4a5f34c70929fcb7f4918047e6c2117935d57f9ff"
+  },
+  {
+    "column": 2,
+    "slot": 1,
+    "source_key": "MLCAP_016_Screen100_30fps_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/091.png",
+    "canonical_sha256": "05e7c2204f020785e919b89c45740964bd0468b5ab35da8503ca33d743dfcbd6"
+  },
+  {
+    "column": 2,
+    "slot": 2,
+    "source_key": "MLCAP_016_Screen100_30fps_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/092.png",
+    "canonical_sha256": "dc35879987882920bf44ace93521f297ff319aae0a7f4c77cdee6d18be90f6f8"
+  },
+  {
+    "column": 2,
+    "slot": 3,
+    "source_key": "MLCAP_016_Screen100_30fps_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/093.png",
+    "canonical_sha256": "ca26c55e15d10e15aa4a8569652c7f53d9df4b52ea1c4c8510cb9f830558add3"
+  },
+  {
+    "column": 2,
+    "slot": 4,
+    "source_key": "MLCAP_016_Screen100_30fps_rgb/Screenshot_20260915_211701_Studio.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/095.png",
+    "canonical_sha256": "b92935f852ddb3988b1ef0013d2fd7b698928edfba64729272bd4b01652afc61"
+  },
+  {
+    "column": 2,
+    "slot": 5,
+    "source_key": "MLCAP_016_Screen100_30fps_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/094.png",
+    "canonical_sha256": "cffac88f7e04b7b4143817e7f0671315208ce02cff84b1fcd06168c45edfac9b"
+  },
+  {
+    "column": 3,
+    "slot": 0,
+    "source_key": "MLCAP_018_MediumDefocus_30fps_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/102.png",
+    "canonical_sha256": "06c07c3e474c82f82cecaa32538f91a80eb1c96550045c0c9d3af6b8718e791f"
+  },
+  {
+    "column": 3,
+    "slot": 1,
+    "source_key": "MLCAP_018_MediumDefocus_30fps_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/103.png",
+    "canonical_sha256": "7a1598d5b8f1c6791412d0bb08681bf382a97a73704e444df4964482c385c48b"
+  },
+  {
+    "column": 3,
+    "slot": 2,
+    "source_key": "MLCAP_018_MediumDefocus_30fps_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/104.png",
+    "canonical_sha256": "14082f3723f119454dd9e9d4c31e225b149057fd561846b07677b3bb300b8dcb"
+  },
+  {
+    "column": 3,
+    "slot": 3,
+    "source_key": "MLCAP_018_MediumDefocus_30fps_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/105.png",
+    "canonical_sha256": "a7bd65a70114cfe4a1e36d18d19e0409b363145953e7efc7854a1abd8325ad08"
+  },
+  {
+    "column": 3,
+    "slot": 4,
+    "source_key": "MLCAP_018_MediumDefocus_30fps_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/106.png",
+    "canonical_sha256": "bbf3ae379f21c5c260479755dfd5ef4046ec3097447c1f0e0dfbbc05a8707143"
+  },
+  {
+    "column": 3,
+    "slot": 5,
+    "source_key": "MLCAP_018_MediumDefocus_30fps_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/107.png",
+    "canonical_sha256": "54ad3114471a96e453ca8cbd802866a11860d84ec690292cba7f196fd5632d04"
+  },
+  {
+    "column": 4,
+    "slot": 0,
+    "source_key": "MLCAP_019_MildReflection_30fps_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/108.png",
+    "canonical_sha256": "7c8ea28a00798e7885506412c0b5153057cd84b2fa80559187d15cd66c48b66d"
+  },
+  {
+    "column": 4,
+    "slot": 1,
+    "source_key": "MLCAP_019_MildReflection_30fps_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/109.png",
+    "canonical_sha256": "e0d2f997ebf3f6e5944a3557d1c8dd8739786a30c4dcca93378a6203bfbc8ae8"
+  },
+  {
+    "column": 4,
+    "slot": 2,
+    "source_key": "MLCAP_019_MildReflection_30fps_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/110.png",
+    "canonical_sha256": "94daa6a636502ee633c51b016ad692f02c9b9d9b65ef47d1cb662e823630a6a9"
+  },
+  {
+    "column": 4,
+    "slot": 3,
+    "source_key": "MLCAP_019_MildReflection_30fps_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/111.png",
+    "canonical_sha256": "78b4b173215175daf876ff4f0c1f25ed702324e4479d4470b33ee16a5f146158"
+  },
+  {
+    "column": 4,
+    "slot": 4,
+    "source_key": "MLCAP_019_MildReflection_30fps_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/112.png",
+    "canonical_sha256": "63e526cb3a8954073478d78a52718b55bd6364bd552f39e647155b5a6218a499"
+  },
+  {
+    "column": 4,
+    "slot": 5,
+    "source_key": "MLCAP_019_MildReflection_30fps_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/113.png",
+    "canonical_sha256": "cbfcd4b72b3d4fa06eff14b94da01284c23ca38ade6f9b8e022070025f7e81bb"
+  },
+  {
+    "column": 5,
+    "slot": 0,
+    "source_key": "MLCAP_020_StrongReflection_30fps_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/114.png",
+    "canonical_sha256": "8ea4812c0d793041160f1ab74c542040f06b9da71df9122b11439df10c25a9d1"
+  },
+  {
+    "column": 5,
+    "slot": 1,
+    "source_key": "MLCAP_020_StrongReflection_30fps_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/115.png",
+    "canonical_sha256": "3498c4009f8b92d2b9e88e6fd429dcb358a2246c45bc0b8cdfcd1a063ad9eb2e"
+  },
+  {
+    "column": 5,
+    "slot": 2,
+    "source_key": "MLCAP_020_StrongReflection_30fps_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/116.png",
+    "canonical_sha256": "dddee6227e9707c2996492e8465fa2b997fd8843c21784d1aafa5ef2cf477455"
+  },
+  {
+    "column": 5,
+    "slot": 3,
+    "source_key": "MLCAP_020_StrongReflection_30fps_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/117.png",
+    "canonical_sha256": "7da3bc3ba6adda2bbf08fcb27b37da372d947f6d7e9583f750c27a59cf9943ea"
+  },
+  {
+    "column": 5,
+    "slot": 4,
+    "source_key": "MLCAP_020_StrongReflection_30fps_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/118.png",
+    "canonical_sha256": "4744351e4337a53aca91a4e8cc1d4392b22eea7b828f762b7d169ebb17c3d0a6"
+  },
+  {
+    "column": 5,
+    "slot": 5,
+    "source_key": "MLCAP_020_StrongReflection_30fps_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/119.png",
+    "canonical_sha256": "bf3fae43101fe7e8598a96ed7f9533214dffb3af6568f11637a4b932dabeb23c"
+  },
+  {
+    "column": 6,
+    "slot": 0,
+    "source_key": "MLCAP_023_Near_Angle30_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/132.png",
+    "canonical_sha256": "6bf7eb37ada72ba1396da1b78c4db6b2b7f5aa6d4399f37e7102df6dc76677b0"
+  },
+  {
+    "column": 6,
+    "slot": 1,
+    "source_key": "MLCAP_023_Near_Angle30_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/133.png",
+    "canonical_sha256": "afbfd938c6b1aaa544d152a678bac6ee726a0dbf237282c0630ca26dc5e72b60"
+  },
+  {
+    "column": 6,
+    "slot": 2,
+    "source_key": "MLCAP_023_Near_Angle30_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/134.png",
+    "canonical_sha256": "2dc1e20eca94176ac47db0407f87c409e82c21251d11c44068ced70833b5297e"
+  },
+  {
+    "column": 6,
+    "slot": 3,
+    "source_key": "MLCAP_023_Near_Angle30_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/135.png",
+    "canonical_sha256": "306145aa6f1fdbfdf136c2be44717a609216de46fa701f167b11696dd5983494"
+  },
+  {
+    "column": 6,
+    "slot": 4,
+    "source_key": "MLCAP_023_Near_Angle30_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/136.png",
+    "canonical_sha256": "63bdedfa0809a19e66e61217146a863d23c291832fbaaf6d65a0357306a89400"
+  },
+  {
+    "column": 6,
+    "slot": 5,
+    "source_key": "MLCAP_023_Near_Angle30_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/137.png",
+    "canonical_sha256": "943de0dc76564e6c0e01176f6d4dc2303429fd311141c793b1db342ade55e322"
+  },
+  {
+    "column": 7,
+    "slot": 0,
+    "source_key": "MLCAP_024_Far_Angle15_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/138.png",
+    "canonical_sha256": "887768d28156acf7fd02aa487925056b3b4df81c3653c39ba7fc2452b7a33a80"
+  },
+  {
+    "column": 7,
+    "slot": 1,
+    "source_key": "MLCAP_024_Far_Angle15_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/139.png",
+    "canonical_sha256": "b47a947740541616dfa4585783d03572cd6dada92633d995a50760081396c22c"
+  },
+  {
+    "column": 7,
+    "slot": 2,
+    "source_key": "MLCAP_024_Far_Angle15_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/140.png",
+    "canonical_sha256": "90d444cb03263ca708d3108f449d3eaaa595f6ec53675347423d5f1d1667f633"
+  },
+  {
+    "column": 7,
+    "slot": 3,
+    "source_key": "MLCAP_024_Far_Angle15_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/141.png",
+    "canonical_sha256": "d7969b23cbd96bb75612635b05df3a392261785e345f0ced05abf7a8e7cd681f"
+  },
+  {
+    "column": 7,
+    "slot": 4,
+    "source_key": "MLCAP_024_Far_Angle15_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/142.png",
+    "canonical_sha256": "9a575a0b1e1cf7cb66aa5f956feb9572b0eb8b65f0cf679314674760089df02b"
+  },
+  {
+    "column": 7,
+    "slot": 5,
+    "source_key": "MLCAP_024_Far_Angle15_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/143.png",
+    "canonical_sha256": "cd8d5da4f8cabb6c9396e8b571221e56325cc9cabadbfea507d904b9e7b1bbc2"
+  },
+  {
+    "column": 8,
+    "slot": 0,
+    "source_key": "MLCAP_026_Dark_Screen100_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/150.png",
+    "canonical_sha256": "0739f50a25e74960c08704a9ed37d746972215a2da4b8b98555e7d897c83a001"
+  },
+  {
+    "column": 8,
+    "slot": 1,
+    "source_key": "MLCAP_026_Dark_Screen100_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/151.png",
+    "canonical_sha256": "14eefd5ed9d81e7a0cd87e5fabe7391a99903809bbe6e0582b5dfc1450a92daf"
+  },
+  {
+    "column": 8,
+    "slot": 2,
+    "source_key": "MLCAP_026_Dark_Screen100_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/152.png",
+    "canonical_sha256": "692b1d17a678057698bcab60eec98d8673c54d95a7ab87dd78397c0ff0f03263"
+  },
+  {
+    "column": 8,
+    "slot": 3,
+    "source_key": "MLCAP_026_Dark_Screen100_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/153.png",
+    "canonical_sha256": "41d6758d101894403ea437d26b146dea5cd33a2921486a9e3583035e6c88e22d"
+  },
+  {
+    "column": 8,
+    "slot": 4,
+    "source_key": "MLCAP_026_Dark_Screen100_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/154.png",
+    "canonical_sha256": "d75d101afd50f8c575b27611e7a8839b9e556da726149e5417861a25ea8624b3"
+  },
+  {
+    "column": 8,
+    "slot": 5,
+    "source_key": "MLCAP_026_Dark_Screen100_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/155.png",
+    "canonical_sha256": "987e3400bfede785e2e322fd952e60632a9b502151dfb461aeb03201e09c777e"
+  },
+  {
+    "column": 9,
+    "slot": 0,
+    "source_key": "MLCAP_028_Bright_Screen100_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/162.png",
+    "canonical_sha256": "077a98f853d452dd4753e1445b84ccc24034f8ebb7a43b341baf7affc874d8a6"
+  },
+  {
+    "column": 9,
+    "slot": 1,
+    "source_key": "MLCAP_028_Bright_Screen100_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/163.png",
+    "canonical_sha256": "d34e467f13d310349e0539e670054712480590c0c09784f265780c40096f9269"
+  },
+  {
+    "column": 9,
+    "slot": 2,
+    "source_key": "MLCAP_028_Bright_Screen100_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/164.png",
+    "canonical_sha256": "020cab824c41f9821dfa8fae42b01a346209d6bfb7707b77b78d3139194fa4d0"
+  },
+  {
+    "column": 9,
+    "slot": 3,
+    "source_key": "MLCAP_028_Bright_Screen100_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/165.png",
+    "canonical_sha256": "16dc8306d200f1bd62e45c5028300cf83836a635818265516e0980f24be7d21e"
+  },
+  {
+    "column": 9,
+    "slot": 4,
+    "source_key": "MLCAP_028_Bright_Screen100_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/166.png",
+    "canonical_sha256": "45bfaf45f61471f0a287b6347e9e24eb2c5c370011bcfd66374834d8f9902dae"
+  },
+  {
+    "column": 9,
+    "slot": 5,
+    "source_key": "MLCAP_028_Bright_Screen100_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/167.png",
+    "canonical_sha256": "74ef3b7c30ed8b928915a52512fe0600668af6aa7d410123cae2cef99734496b"
+  },
+  {
+    "column": 10,
+    "slot": 0,
+    "source_key": "MLCAP_029_Bright_Screen40_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/168.png",
+    "canonical_sha256": "7a60eb88678f0c4c5569f8cdb52320768a5a86abe6d45691015b6a4b3e2a278e"
+  },
+  {
+    "column": 10,
+    "slot": 1,
+    "source_key": "MLCAP_029_Bright_Screen40_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/169.png",
+    "canonical_sha256": "1512c4431c4ba73cd95539302313fbd332ed2fafe1e593187b92ebab50d34eda"
+  },
+  {
+    "column": 10,
+    "slot": 2,
+    "source_key": "MLCAP_029_Bright_Screen40_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/170.png",
+    "canonical_sha256": "e8ff67bd35fed344fb3df30106e1c3b2e1f53bc7d15a16e3353e24b102d616bb"
+  },
+  {
+    "column": 10,
+    "slot": 3,
+    "source_key": "MLCAP_029_Bright_Screen40_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/171.png",
+    "canonical_sha256": "380f443bb769972df97ee58966006c2a3b6ea815b64026a672da044a4ccc12ab"
+  },
+  {
+    "column": 10,
+    "slot": 4,
+    "source_key": "MLCAP_029_Bright_Screen40_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/172.png",
+    "canonical_sha256": "91914d70bf985e05a897b83fda565dded1cd79ad3be48f3101dd8e0ed643d32a"
+  },
+  {
+    "column": 10,
+    "slot": 5,
+    "source_key": "MLCAP_029_Bright_Screen40_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/173.png",
+    "canonical_sha256": "336e9e8aa5334aca037b684442d01e1fa6691cec7ba76f44222e59847cb36abe"
+  },
+  {
+    "column": 11,
+    "slot": 0,
+    "source_key": "MLCAP_030_Dim_Angle15_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/174.png",
+    "canonical_sha256": "266ec5455013773eda7b9c723fd22de8c890c42cbab7eaabf4447ec203c95415"
+  },
+  {
+    "column": 11,
+    "slot": 1,
+    "source_key": "MLCAP_030_Dim_Angle15_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/175.png",
+    "canonical_sha256": "5425cb0afec8af0854b2c87695724b913bb66c2bef394d7297a3a32cc9fbb934"
+  },
+  {
+    "column": 11,
+    "slot": 2,
+    "source_key": "MLCAP_030_Dim_Angle15_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/176.png",
+    "canonical_sha256": "2358173a88a81cbf3e68685c2f20bf7dfc965c457b998bbcd92aae8e775fbab3"
+  },
+  {
+    "column": 11,
+    "slot": 3,
+    "source_key": "MLCAP_030_Dim_Angle15_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/177.png",
+    "canonical_sha256": "24d3d782c3949d14217b4dffd5dc8e5145729f07bcc68967501f97ca2e25bf3f"
+  },
+  {
+    "column": 11,
+    "slot": 4,
+    "source_key": "MLCAP_030_Dim_Angle15_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/178.png",
+    "canonical_sha256": "7cf28b5261744a6837f1110566bffc01d9c07eeb1309df3f81baa8b28fb54403"
+  },
+  {
+    "column": 11,
+    "slot": 5,
+    "source_key": "MLCAP_030_Dim_Angle15_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/179.png",
+    "canonical_sha256": "c675af15ca844be4443c4f1e4221987469fcf6f84422edcf53c8f790a8efa108"
+  },
+  {
+    "column": 12,
+    "slot": 0,
+    "source_key": "MLCAP_034_Near_SlightDefocus_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/198.png",
+    "canonical_sha256": "23a2dc9d81c9fd7cf02c4f2baad2fd7c67fb5196752cf77eecec63bba364d2e5"
+  },
+  {
+    "column": 12,
+    "slot": 1,
+    "source_key": "MLCAP_034_Near_SlightDefocus_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/199.png",
+    "canonical_sha256": "0bcdb9f1a1f7a8862ab1e68c1c9014fdf2b6e2c551c050264b47e2dd76f1a93c"
+  },
+  {
+    "column": 12,
+    "slot": 2,
+    "source_key": "MLCAP_034_Near_SlightDefocus_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/200.png",
+    "canonical_sha256": "9e8abcc16d1d7054cc704d6f322c20fed2760d310b8913e7dba45a6e043cf89c"
+  },
+  {
+    "column": 12,
+    "slot": 3,
+    "source_key": "MLCAP_034_Near_SlightDefocus_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/201.png",
+    "canonical_sha256": "31b7167bb21645e0dc9d0fef5d5efc2e2404ba5ebbfb9b5253b172358619b37d"
+  },
+  {
+    "column": 12,
+    "slot": 4,
+    "source_key": "MLCAP_034_Near_SlightDefocus_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/202.png",
+    "canonical_sha256": "993aca26b195e0513e05e083d0b30cc9215cdf1a3728936f9cf1d2111e428a82"
+  },
+  {
+    "column": 12,
+    "slot": 5,
+    "source_key": "MLCAP_034_Near_SlightDefocus_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/203.png",
+    "canonical_sha256": "b904a37bb6cc943cb63aecac0664b09d9cae030e03ff359c1facf48562eef01b"
+  },
+  {
+    "column": 13,
+    "slot": 0,
+    "source_key": "MLCAP_036_Angle15_SlightDefocus_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/210.png",
+    "canonical_sha256": "24f1684cf75bba8d91cc52227b8b0dcd58f20fe949298c40f29687b3343d51c7"
+  },
+  {
+    "column": 13,
+    "slot": 1,
+    "source_key": "MLCAP_036_Angle15_SlightDefocus_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/211.png",
+    "canonical_sha256": "32a1e8d07a1d94e71ae22ff770ec33a9e120043be48f06b363b23cc1cea45d9f"
+  },
+  {
+    "column": 13,
+    "slot": 2,
+    "source_key": "MLCAP_036_Angle15_SlightDefocus_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/212.png",
+    "canonical_sha256": "39873bbe894069c9a028bb8d02b1c0e5b3eeafbfb139e66c39e7dc2596d54288"
+  },
+  {
+    "column": 13,
+    "slot": 3,
+    "source_key": "MLCAP_036_Angle15_SlightDefocus_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/213.png",
+    "canonical_sha256": "7ae587a478aba22df217081a16e20046d9352764b9e6741b47cc175a588e5b76"
+  },
+  {
+    "column": 13,
+    "slot": 4,
+    "source_key": "MLCAP_036_Angle15_SlightDefocus_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/214.png",
+    "canonical_sha256": "dc4d266579bcb873aaefe9b97b536b472f92d2f2936f06fcffcf5c19490aeb7c"
+  },
+  {
+    "column": 13,
+    "slot": 5,
+    "source_key": "MLCAP_036_Angle15_SlightDefocus_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/215.png",
+    "canonical_sha256": "8895e716253e2b370ab6e788b1af72f3e4776f2d595fa8a6378a39ed9774ef01"
+  },
+  {
+    "column": 14,
+    "slot": 0,
+    "source_key": "MLCAP_038_Dark_SlightDefocus_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/222.png",
+    "canonical_sha256": "2c26efc3e9a394a253bf427e6d7d6550fab3b4d131e298f675056d5c1cd02d43"
+  },
+  {
+    "column": 14,
+    "slot": 1,
+    "source_key": "MLCAP_038_Dark_SlightDefocus_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/223.png",
+    "canonical_sha256": "a954d34e964720099baba629b6b07278aa7f5803be412b3197cb3f129606c399"
+  },
+  {
+    "column": 14,
+    "slot": 2,
+    "source_key": "MLCAP_038_Dark_SlightDefocus_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/224.png",
+    "canonical_sha256": "7e64cd1ad82bc8e9561f0ecd48df69647bb0383fa55e504d7ee980f9037bfc92"
+  },
+  {
+    "column": 14,
+    "slot": 3,
+    "source_key": "MLCAP_038_Dark_SlightDefocus_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/225.png",
+    "canonical_sha256": "23d9c9fcc33dda6999571f4b4220d6ce599dcefac99a861e9396541beb95539b"
+  },
+  {
+    "column": 14,
+    "slot": 4,
+    "source_key": "MLCAP_038_Dark_SlightDefocus_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/226.png",
+    "canonical_sha256": "e42a4ca1b1fbc27fdecb9f7b21eb9167b9e072c341cf93077bcdb4d215edd7bb"
+  },
+  {
+    "column": 14,
+    "slot": 5,
+    "source_key": "MLCAP_038_Dark_SlightDefocus_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/227.png",
+    "canonical_sha256": "c2b12273df5ecaccab338c75a82f8c65c35a4a8eddf1afc7c4089b5247b865b3"
+  },
+  {
+    "column": 15,
+    "slot": 0,
+    "source_key": "MLCAP_039_Bright_SlightDefocus_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/228.png",
+    "canonical_sha256": "917f3f589799406c6e7c1ac97702ca963441813bc1e7916cafdf6b8e9b0d0f6e"
+  },
+  {
+    "column": 15,
+    "slot": 1,
+    "source_key": "MLCAP_039_Bright_SlightDefocus_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/229.png",
+    "canonical_sha256": "e199355caa399850adf017155f7d036da2f2786586432d28eee273fba2e3707a"
+  },
+  {
+    "column": 15,
+    "slot": 2,
+    "source_key": "MLCAP_039_Bright_SlightDefocus_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/230.png",
+    "canonical_sha256": "9677528279bac020e6d8d299f7a11c9df62d0a5330065e9ab3ae14d2caafb7a3"
+  },
+  {
+    "column": 15,
+    "slot": 3,
+    "source_key": "MLCAP_039_Bright_SlightDefocus_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/231.png",
+    "canonical_sha256": "742c71718c1af430a6c619ee6d5dd58057abf0dabd808fcd7d230e058e06271a"
+  },
+  {
+    "column": 15,
+    "slot": 4,
+    "source_key": "MLCAP_039_Bright_SlightDefocus_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/232.png",
+    "canonical_sha256": "37af37ae765df0b834ac1176b9a8385e743d75efdc166091724bec14a31a7195"
+  },
+  {
+    "column": 15,
+    "slot": 5,
+    "source_key": "MLCAP_039_Bright_SlightDefocus_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/233.png",
+    "canonical_sha256": "e07b9d788a6aa076e27af5eba06dbe47e856725dbe1c3cadf170d32b5dd09e65"
+  },
+  {
+    "column": 16,
+    "slot": 0,
+    "source_key": "MLCAP_041_Angle30_MildReflection_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/240.png",
+    "canonical_sha256": "0f086a176a008e4fcc620f5d978b19b34895f2769633d37735a0d89228bdf8ba"
+  },
+  {
+    "column": 16,
+    "slot": 1,
+    "source_key": "MLCAP_041_Angle30_MildReflection_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/241.png",
+    "canonical_sha256": "78a3996e768c596198d8a6e21fa23080f46ee8f423cb05cacaa0af7a84b6ab7f"
+  },
+  {
+    "column": 16,
+    "slot": 2,
+    "source_key": "MLCAP_041_Angle30_MildReflection_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/242.png",
+    "canonical_sha256": "4921218a0e4571843b56539667f6a2a923d28954bbf4446a1b8f6eada8063003"
+  },
+  {
+    "column": 16,
+    "slot": 3,
+    "source_key": "MLCAP_041_Angle30_MildReflection_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/243.png",
+    "canonical_sha256": "4624094e3f6042f3e95e6c99304c4f704a556b2dbb5ac520bcdf5144c2eba7a5"
+  },
+  {
+    "column": 16,
+    "slot": 4,
+    "source_key": "MLCAP_041_Angle30_MildReflection_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/244.png",
+    "canonical_sha256": "d4acb5190cbd7ac135d4df9df3cbae954a8d05ca593c86bcb1736f1ca9d15f45"
+  },
+  {
+    "column": 16,
+    "slot": 5,
+    "source_key": "MLCAP_041_Angle30_MildReflection_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/245.png",
+    "canonical_sha256": "ef22f6b9d86431f56e122f7ca69d49a51759f567b35a0ff42bcee2533326f8d2"
+  },
+  {
+    "column": 17,
+    "slot": 0,
+    "source_key": "MLCAP_045_Far_MildReflection_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/264.png",
+    "canonical_sha256": "efed1ffc9b236eaef470b3b881ec60e184f2601162d1a1730219dd707582e276"
+  },
+  {
+    "column": 17,
+    "slot": 1,
+    "source_key": "MLCAP_045_Far_MildReflection_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/265.png",
+    "canonical_sha256": "f0b01fb99c77fa9464a656ddcad79e54fe5575ef625208e3201ec1726792b339"
+  },
+  {
+    "column": 17,
+    "slot": 2,
+    "source_key": "MLCAP_045_Far_MildReflection_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/266.png",
+    "canonical_sha256": "3b1b0bd4f313c86aec9c3715fcb07905ab82c2de96bad4138b4da968ab207ded"
+  },
+  {
+    "column": 17,
+    "slot": 3,
+    "source_key": "MLCAP_045_Far_MildReflection_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/267.png",
+    "canonical_sha256": "652ec4833f32a60bf04dc2adf22abc392b6a3ef0ea3d460dca18287b383f362d"
+  },
+  {
+    "column": 17,
+    "slot": 4,
+    "source_key": "MLCAP_045_Far_MildReflection_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/268.png",
+    "canonical_sha256": "b73da570afa7d96e1a6e3e419a195569eab0c5db10ae385b0855c4b49ca89de0"
+  },
+  {
+    "column": 17,
+    "slot": 5,
+    "source_key": "MLCAP_045_Far_MildReflection_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/269.png",
+    "canonical_sha256": "55f1411ff474183046de64490e9dc3bb54adc71c4745707976d6a1fc2097d4fa"
+  },
+  {
+    "column": 18,
+    "slot": 0,
+    "source_key": "MLCAP_047_Cam60_Opt60_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/270.png",
+    "canonical_sha256": "eb73ebdf18907edb8761e35ca6d1f7ca0b2c0d5393e1485b4bcd00d7ffc0cec8"
+  },
+  {
+    "column": 18,
+    "slot": 1,
+    "source_key": "MLCAP_047_Cam60_Opt60_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/271.png",
+    "canonical_sha256": "4c43e5f428870024fc8fefaf57b8e1e55a8ddcbaab1d997dcd532d71ee7c1839"
+  },
+  {
+    "column": 18,
+    "slot": 2,
+    "source_key": "MLCAP_047_Cam60_Opt60_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/272.png",
+    "canonical_sha256": "4269844618420bbdb49824e78af059f8fe66d75b3a67ccbb86a944371fd69c81"
+  },
+  {
+    "column": 18,
+    "slot": 3,
+    "source_key": "MLCAP_047_Cam60_Opt60_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/273.png",
+    "canonical_sha256": "8e7173f1b73e0873a8bcf29ba8d8a6cf7a721f970fd64eee933ecfd2a1b3cd98"
+  },
+  {
+    "column": 18,
+    "slot": 4,
+    "source_key": "MLCAP_047_Cam60_Opt60_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/274.png",
+    "canonical_sha256": "ed1cb755f5322b8a1ca53453386df8c1665bed0a61f04344af8ece5f6cdfc2df"
+  },
+  {
+    "column": 18,
+    "slot": 5,
+    "source_key": "MLCAP_047_Cam60_Opt60_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/275.png",
+    "canonical_sha256": "934773c369d611a8d0a5f7215ddbc2d4f44e247839388b0250c2777c73d1be24"
+  },
+  {
+    "column": 19,
+    "slot": 0,
+    "source_key": "MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/282.png",
+    "canonical_sha256": "aef6fe9913272ac1b34caf9f10713dbe4b605e3022df4a6e84f82ed9617cd643"
+  },
+  {
+    "column": 19,
+    "slot": 1,
+    "source_key": "MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/283.png",
+    "canonical_sha256": "a9e0a3cc41e3c2de8152e99a7b0214336a64c715984e1d464dd2dbc7a6c89706"
+  },
+  {
+    "column": 19,
+    "slot": 2,
+    "source_key": "MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/284.png",
+    "canonical_sha256": "ef8e0de2ee801e344bc4e1bfca1e9d094945fb260388e2af5f4ce7377f0514db"
+  },
+  {
+    "column": 19,
+    "slot": 3,
+    "source_key": "MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/285.png",
+    "canonical_sha256": "a0648a715ea0a551fd6ab14ddd417379411a072bdf92ab73e2607c9b514b55bc"
+  },
+  {
+    "column": 19,
+    "slot": 4,
+    "source_key": "MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/286.png",
+    "canonical_sha256": "b8a8265cdb0c33ef22736633965cec9f8e73f70a0830edd4f1dfeb297c84d253"
+  },
+  {
+    "column": 19,
+    "slot": 5,
+    "source_key": "MLCAP_050_Cam60_Angle30_Opt60_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/287.png",
+    "canonical_sha256": "10b6f44e3abac929c69413cbfcf396104cd356c1f28e378d827b6be24ad0beb8"
+  },
+  {
+    "column": 20,
+    "slot": 0,
+    "source_key": "MLCAP_052_Cam60_Bright_Opt60_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/294.png",
+    "canonical_sha256": "f379f06b1c70d0efd27ea1f71ef05040ae8fdbebf2703c664f355dd1b078d69d"
+  },
+  {
+    "column": 20,
+    "slot": 1,
+    "source_key": "MLCAP_052_Cam60_Bright_Opt60_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/295.png",
+    "canonical_sha256": "38381b4ed749c6fdadba0718fcf2bf99e92f4ff66880a633fe1914d8fad66cbe"
+  },
+  {
+    "column": 20,
+    "slot": 2,
+    "source_key": "MLCAP_052_Cam60_Bright_Opt60_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/296.png",
+    "canonical_sha256": "98cb32cb81bc2dfc8d7d17c20d1b7ee16686424172267f39eef10d4dea6b99a3"
+  },
+  {
+    "column": 20,
+    "slot": 3,
+    "source_key": "MLCAP_052_Cam60_Bright_Opt60_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/297.png",
+    "canonical_sha256": "eb9dc9ec37ce40110580c4318b335cefdb4de90db9622ab4951e12a7816be2e0"
+  },
+  {
+    "column": 20,
+    "slot": 4,
+    "source_key": "MLCAP_052_Cam60_Bright_Opt60_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/298.png",
+    "canonical_sha256": "b3431468e09443df32a68cdd52076cd4a2236269f58a41de0046b8df396d9720"
+  },
+  {
+    "column": 20,
+    "slot": 5,
+    "source_key": "MLCAP_052_Cam60_Bright_Opt60_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/299.png",
+    "canonical_sha256": "855af6aaf1aaa19c40bbadbc363b0bb7b8963c1ffc0c7b1df47ca2a0498331b7"
+  },
+  {
+    "column": 21,
+    "slot": 0,
+    "source_key": "MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/306.png",
+    "canonical_sha256": "d22c857cebc2db3af35ed42dfee23d2c1b4ad577f1b719748680d5f8a7fbe432"
+  },
+  {
+    "column": 21,
+    "slot": 1,
+    "source_key": "MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/307.png",
+    "canonical_sha256": "8b10296ee7be8d13c683526577e349bd2f560facc5cdbbd6cc3c1058a1a4a53c"
+  },
+  {
+    "column": 21,
+    "slot": 2,
+    "source_key": "MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/308.png",
+    "canonical_sha256": "13062dd16734121e638f218cc65560cfcd1a97808cdf767dc364011200b90406"
+  },
+  {
+    "column": 21,
+    "slot": 3,
+    "source_key": "MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/309.png",
+    "canonical_sha256": "e3a538b90986b72802d3543a93ec01347f52fbda38fcd4608cbafd0d15c2204e"
+  },
+  {
+    "column": 21,
+    "slot": 4,
+    "source_key": "MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/310.png",
+    "canonical_sha256": "8e532dad0755c5480402c58d525463e3b8fb187df84ec51d9cef1ff132be53a6"
+  },
+  {
+    "column": 21,
+    "slot": 5,
+    "source_key": "MLCAP_054_Cam60_Screen100_Opt60_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/311.png",
+    "canonical_sha256": "47f0ec01b922329c6152155753da12363d0700f1745cd7b7a0082c2d3af42fee"
+  },
+  {
+    "column": 22,
+    "slot": 0,
+    "source_key": "MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/318.png",
+    "canonical_sha256": "3dd903338ba312b5a397e90b8659d63c2bb8912956877652d61d6570ece2162b"
+  },
+  {
+    "column": 22,
+    "slot": 1,
+    "source_key": "MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/319.png",
+    "canonical_sha256": "2371f39a44197f243f87a47e563fce9e40bcc5d032a4542a6a65f1d7c04c93b0"
+  },
+  {
+    "column": 22,
+    "slot": 2,
+    "source_key": "MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/320.png",
+    "canonical_sha256": "63d12d416de230e035fb497d3aa8844404ee7f62f985872cb4a318283ac017ae"
+  },
+  {
+    "column": 22,
+    "slot": 3,
+    "source_key": "MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/321.png",
+    "canonical_sha256": "7bdac7423c8cbba4daf37404522295206037ad087c67b292a8bcfc17485a001b"
+  },
+  {
+    "column": 22,
+    "slot": 4,
+    "source_key": "MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/322.png",
+    "canonical_sha256": "531848fc1c4b344e997cef59261c7eabbbff7ff05eea9da3f30dddc558ee00fe"
+  },
+  {
+    "column": 22,
+    "slot": 5,
+    "source_key": "MLCAP_056_Cam60_Reflection_Opt60_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/323.png",
+    "canonical_sha256": "f3d4358b5c018032f5ab8efed6e499cdea909879bbac154294d11b83ae557e69"
+  },
+  {
+    "column": 23,
+    "slot": 0,
+    "source_key": "MLCAP_062_Locked_Angle30_rgb/frame_00.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/354.png",
+    "canonical_sha256": "8ec1fdc99b7e5b141ac64a2b1d6bc10a8086512e5d6b7edf58947fe56755114d"
+  },
+  {
+    "column": 23,
+    "slot": 1,
+    "source_key": "MLCAP_062_Locked_Angle30_rgb/frame_01.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/355.png",
+    "canonical_sha256": "ea9d5ac39cfdaaaae0d56948805837b8e6a285fb9bca68c1a060743cb6e462b5"
+  },
+  {
+    "column": 23,
+    "slot": 2,
+    "source_key": "MLCAP_062_Locked_Angle30_rgb/frame_02.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/356.png",
+    "canonical_sha256": "b2dd26585fe3b87f55a6014a182b098c7cc5950b0997212255aa213436e619d9"
+  },
+  {
+    "column": 23,
+    "slot": 3,
+    "source_key": "MLCAP_062_Locked_Angle30_rgb/frame_03.jpg",
+    "canonical_file": "sim/rgb_full_20261128/final/corrected/357.png",
+    "canonical_sha256": "3a34cbfb9b30682b4ce08fe4abdba9921a1b2ac3f82e78c9b03ceb2ed29b356f"
+  },
+  {
+    "column": 23,
+    "slot": 4,
+    "source_key": "MLCAP_062_Locked_Angle30_rgb/frame_04.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/358.png",
+    "canonical_sha256": "f959a0d8322808cbaa90e1ca574c740c552ea725aaff2e70c4acf6d7ea970147"
+  },
+  {
+    "column": 23,
+    "slot": 5,
+    "source_key": "MLCAP_062_Locked_Angle30_rgb/frame_05.jpg",
+    "canonical_file": "sim/rgb_full_20261128/prepared/rgb/359.png",
+    "canonical_sha256": "0ac98c55e835a007d392598bc28ed32b6121f38a2b4c3894ee917225ffb30310"
+  }
+]
