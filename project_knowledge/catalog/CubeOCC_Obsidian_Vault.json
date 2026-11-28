@@ -1,11 +1,12 @@
 [
   {
     "path": "CubeOCC_Obsidian_Vault/00_HOME.md",
-    "lines": 202,
+    "lines": 206,
     "inspection": "full text decoded; structural extraction only",
     "headings": [
       "# CubeOCC — Source of Truth",
       "## Navigation",
+      "### ممیزی پروژه و آزمایش‌های RGB، نوامبر ۲۰۲۶",
       "### Confirmed requirements and protocol",
       "### ECC and sender tools",
       "### Simulation, experiments, and planning",
@@ -62,7 +63,10 @@
       "15_25_FPGA_UART_OUTPUT_AND_SIM_DECODER",
       "15_TASK_BACKLOG",
       "16_VERSION_ROADMAP",
-      "17_V2_IMAGE_PROCESSING_ANSWERS_FOR_MOHSEN"
+      "17_V2_IMAGE_PROCESSING_ANSWERS_FOR_MOHSEN",
+      "18_06_RGB_CORPUS|جدول ۶۰ مجموعه",
+      "18_08_RGB_DIAGNOSIS_AND_CAPTURE|ثبت جفتی نوردهی",
+      "18_NOVEMBER_REVIEW|دفتر کار محسن و آرمین"
     ]
   },
   {
@@ -1612,13 +1616,153 @@
     "links": []
   },
   {
+    "path": "CubeOCC_Obsidian_Vault/18_01_HISTORY_AND_CONTRIBUTIONS.md",
+    "lines": 71,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# مشارکت‌های محسن و روش ردیابی فایل‌ها",
+      "### دفتر کامیت‌های بررسی‌شده",
+      "### پیدا کردن همهٔ فایل‌های یک تغییر"
+    ],
+    "open_tasks": [],
+    "links": [
+      "18_02_AUDIT_AND_SAVED_RESULTS|ممیزی پروژه"
+    ]
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/18_02_AUDIT_AND_SAVED_RESULTS.md",
+    "lines": 34,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# ممیزی کل پروژه، تست‌های اجراشده و آسیب خروجی‌ها",
+      "### خروجی‌هایی که واقعاً آسیب دیدند"
+    ],
+    "open_tasks": [],
+    "links": [
+      "18_03_RGB_DATA_AND_LABELS|مرجع فرستندهٔ RGB"
+    ]
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/18_03_RGB_DATA_AND_LABELS.md",
+    "lines": 19,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# از تصویر دوربین تا خانهٔ برچسب‌خوردهٔ RGB"
+    ],
+    "open_tasks": [],
+    "links": [
+      "03_FRAME_AND_LINK_PROTOCOL",
+      "18_04_RGB_MODEL_AND_INTEGER|انتخاب مدل اولیه",
+      "18_06_RGB_CORPUS",
+      "18_07_RGB_CALIBRATION"
+    ]
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/18_04_RGB_MODEL_AND_INTEGER.md",
+    "lines": 26,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# انتخاب SVM اولیه و تبدیل امتیازها به عدد صحیح",
+      "### قرارداد میان Python و RTL"
+    ],
+    "open_tasks": [],
+    "links": [
+      "18_05_RGB_RTL",
+      "18_07_RGB_CALIBRATION"
+    ]
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/18_05_RGB_RTL.md",
+    "lines": 23,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# RTL رنگی از جمع سه کانال تا فریم ۱۹۲‌بیتی"
+    ],
+    "open_tasks": [],
+    "links": [
+      "18_06_RGB_CORPUS|اجرای همین مدار روی تمام دیتاست"
+    ]
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/18_06_RGB_CORPUS.md",
+    "lines": 81,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# شبیه‌سازی ۳۶۰ تصویر و کارنامهٔ هر ۶۰ مجموعه",
+      "### خواندن جدول"
+    ],
+    "open_tasks": [],
+    "links": [
+      "18_07_RGB_CALIBRATION"
+    ]
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/18_07_RGB_CALIBRATION.md",
+    "lines": 38,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# بازبینی ۲۴ مجموعه و کالیبراسیون روشنایی و رنگ",
+      "### چطور هدف هر خانه تعیین شد؟",
+      "### چه چیزی را مقایسه کردیم؟",
+      "### بازتولید از ریشهٔ مخزن"
+    ],
+    "open_tasks": [],
+    "links": [
+      "18_06_RGB_CORPUS|خروجی RTL اولیه",
+      "18_08_RGB_DIAGNOSIS_AND_CAPTURE"
+    ]
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/18_08_RGB_DIAGNOSIS_AND_CAPTURE.md",
+    "lines": 35,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# علت اختلاف‌های رنگ و آزمایش بعدی دوربین",
+      "### ۰۲۶؛ چند رنگ، یک ورودی برای مدل",
+      "### ۰۱۰ و ۰۴۲؛ فیروزه‌ای به سفید",
+      "### ثبت جفتی پیشنهادی در شرایط ۰۲۶"
+    ],
+    "open_tasks": [
+      "- [ ] همان پیام کوتاه `no_ecc/seq8` را با روشنایی نمایشگر، موقعیت دوربین، فاصله، فوکوس و تراز سفیدی ثابت نشان دهید.",
+      "- [ ] یک توالی در نوردهی پایه و یک توالی در نوردهی کمتر بگیرید. کاهش یک استاپ نقطهٔ شروع پیشنهادی است. زمان نوردهی و ISO یا gain واقعی هر توالی را ثبت کنید.",
+      "- [ ] برای هر توالی، START، چهار DATA و END را با وضوح اصلی در پوشه‌ای مجزا نگه دارید.",
+      "- [ ] با مدل ثابت، برای همان شش خانه جمع RGB و ویژگی‌ها را مقایسه کنید و پیام بازیابی‌شده را بایت‌به‌بایت با ۷۶ بایت مرجع بسنجید.",
+      "- [ ] برای ارزیابی روی محتوای دیده‌نشده، یک پیام دیگر را در نشست تازه ثبت کنید."
+    ],
+    "links": [
+      "04_CAMERA_ROI_AND_CALIBRATION",
+      "11_VERIFICATION_CHECKLIST"
+    ]
+  },
+  {
+    "path": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md",
+    "lines": 27,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# دفتر کار نوامبر ۲۰۲۶؛ ممیزی پروژه و گیرندهٔ RGB"
+    ],
+    "open_tasks": [],
+    "links": [
+      "01_CONFIRMED_REQUIREMENTS",
+      "12_DECISION_LOG",
+      "18_01_HISTORY_AND_CONTRIBUTIONS|تاریخچه و مسیر فایل‌ها",
+      "18_02_AUDIT_AND_SAVED_RESULTS|ممیزی و شواهد تست",
+      "18_03_RGB_DATA_AND_LABELS|ساخت دیتاست",
+      "18_04_RGB_MODEL_AND_INTEGER|مدل و قرارداد عددی",
+      "18_05_RGB_RTL|پیکسل تا کلمهٔ فریم",
+      "18_06_RGB_CORPUS|نتایج همهٔ مجموعه‌ها",
+      "18_07_RGB_CALIBRATION|کالیبراسیون و نتیجهٔ پیام‌ها",
+      "18_08_RGB_DIAGNOSIS_AND_CAPTURE|خطاهای ۰۱۰، ۰۲۶ و ۰۴۲ و آزمایش دوربین"
+    ]
+  },
+  {
     "path": "CubeOCC_Obsidian_Vault/CubeOCC_Obsidian_Vault.rar",
     "inspection": "full bytes hashed; binary semantics not inspected",
     "magic_hex": "526172211a07010058eef14f0c010508"
   },
   {
     "path": "CubeOCC_Obsidian_Vault/README.md",
-    "lines": 32,
+    "lines": 34,
     "inspection": "full text decoded; structural extraction only",
     "headings": [
       "# CubeOCC Obsidian Vault",
@@ -1626,7 +1770,9 @@
       "## Major changes in this revision"
     ],
     "open_tasks": [],
-    "links": []
+    "links": [
+      "18_NOVEMBER_REVIEW|دفتر کار نوامبر ۲۰۲۶"
+    ]
   },
   {
     "path": "CubeOCC_Obsidian_Vault/.obsidian/app.json",

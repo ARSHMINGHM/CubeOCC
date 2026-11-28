@@ -1147,10 +1147,10 @@
   },
   "CubeOCC_Obsidian_Vault/00_HOME.md": {
     "status": "document_reviewed",
-    "sha256": "ce3c67cf86ec8fd2848a49b12d91b3247c6a62fda4902c2c7954830357e853cd",
-    "review_date": "2026-11-23",
-    "scope": "Requirements/architecture/decisions/results and their limitations inspected. Historical tool results were not reproduced.",
-    "notes": "See architecture and findings for current interpretation; no external citations verified."
+    "sha256": "7b5d72c8af77c18af1768b76f8a08da9eca325f27750d9b84c42af2281bb38cf",
+    "review_date": "2026-11-28",
+    "scope": "November navigation addition and targets checked; earlier document review recorded on 2026-11-23.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
   },
   "CubeOCC_Obsidian_Vault/01_CONFIRMED_REQUIREMENTS.md": {
     "status": "document_reviewed",
@@ -1511,10 +1511,10 @@
   },
   "CubeOCC_Obsidian_Vault/README.md": {
     "status": "document_reviewed",
-    "sha256": "765e265d3e38103d1ee41e711aad1576be2c84e5388bc66f638a4dbb35c61243",
-    "review_date": "2026-11-23",
-    "scope": "Requirements/architecture/decisions/results and their limitations inspected. Historical tool results were not reproduced.",
-    "notes": "See architecture and findings for current interpretation; no external citations verified."
+    "sha256": "56d72177d70de8bf499c746b7755b949363e0875c3ded44fbc7f5e0973d618fc",
+    "review_date": "2026-11-28",
+    "scope": "November navigation addition and targets checked; earlier document review recorded on 2026-11-23.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
   },
   "README.md": {
     "status": "document_reviewed",
@@ -4858,5 +4858,89 @@
     "review_date": "2026-11-28",
     "scope": "Reviewed full-corpus coverage and results; provisional transferred reference metrics explicitly distinguished from 42 independently labeled frames.",
     "notes": "rgb/FULL_CORPUS_2026-11-28.md"
+  },
+  "dataset/evaluate_rgb_calibration.py": {
+    "status": "source_reviewed",
+    "sha256": "61a9c1890bce6e90f500c5ff4b9fb9bca91a9d7fa7204985fe42f3d0a1836140",
+    "review_date": "2026-11-28",
+    "scope": "Checked features, training masks, inner and outer group isolation, metrics and saved predictions.",
+    "notes": "rgb/CALIBRATION_2026-11-28.md"
+  },
+  "dataset/review_rgb_failures.py": {
+    "status": "source_reviewed",
+    "sha256": "d4a5c74442e23662037efb2d5990bf870ee4dfce2bfce1c3d956387f1f6a8ebf",
+    "review_date": "2026-11-28",
+    "scope": "Reviewed generation of visual sheets, expansion of readings and masked assignment to sender candidates.",
+    "notes": "rgb/CALIBRATION_2026-11-28.md"
+  },
+  "sim/rgb_calibration_20261128/evaluation/evaluation.json": {
+    "status": "source_reviewed",
+    "sha256": "366547fb01829173a7de35be488ce14f4bb693142a2f163b9a46ce868bcd162d",
+    "review_date": "2026-11-28",
+    "scope": "Compared group metrics, training coverage and fold selections with per-capture and cell evidence.",
+    "notes": "rgb/CALIBRATION_2026-11-28.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_01_HISTORY_AND_CONTRIBUTIONS.md": {
+    "status": "document_reviewed",
+    "sha256": "55d94621dd7b326b0f3cceff102ac2d478eb73cd0c1e55224deb4a1d89ecbc35",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_02_AUDIT_AND_SAVED_RESULTS.md": {
+    "status": "document_reviewed",
+    "sha256": "f535672174ef4b5c44a6e31379ceaa474d997ffbeec212fb934293e5c51b7592",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_03_RGB_DATA_AND_LABELS.md": {
+    "status": "document_reviewed",
+    "sha256": "9f067483621fa4487f3059f7d632f0e7f09d040345056c55a64ce4bb7e2a2834",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_04_RGB_MODEL_AND_INTEGER.md": {
+    "status": "document_reviewed",
+    "sha256": "77f0fc806ea53caebb142f7de885968fa06368bdcffd390486b96e77dfb0aa78",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_05_RGB_RTL.md": {
+    "status": "document_reviewed",
+    "sha256": "5101b1b0497c55d2b3f7b4ec662488ba70dfab0bb1851307369d6520a213f757",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_06_RGB_CORPUS.md": {
+    "status": "document_reviewed",
+    "sha256": "ced3ab6a47b3757fa2b98c08013e6e4fa224f51284b42d5ebba8b58cbf5f1de8",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_07_RGB_CALIBRATION.md": {
+    "status": "document_reviewed",
+    "sha256": "48b8e5212c6e0078003b34020992e47bd6a83aa0469e5b18b19233bfdbc39296",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_08_RGB_DIAGNOSIS_AND_CAPTURE.md": {
+    "status": "document_reviewed",
+    "sha256": "e84d6ac19203d76d95149afa42e501718afeadc23a31d17eba8878099a1baf51",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md": {
+    "status": "document_reviewed",
+    "sha256": "104370cf4880b6385674fc04b75b369d6332dcc0acf1aa19c77e0e2d181b710a",
+    "review_date": "2026-11-28",
+    "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
+    "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
   }
 }

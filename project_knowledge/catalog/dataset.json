@@ -587,6 +587,74 @@
     ]
   },
   {
+    "path": "dataset/evaluate_rgb_calibration.py",
+    "lines": 195,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Evaluate exposure and colour calibration with nested capture-group validation.",
+    "imports": [
+      "argparse",
+      "build_rgb_dataset",
+      "collections",
+      "csv",
+      "joblib",
+      "numpy",
+      "pathlib",
+      "review_rgb_failures",
+      "scipy.stats",
+      "sklearn.model_selection",
+      "tempfile",
+      "train_rgb_models"
+    ],
+    "definitions": [
+      {
+        "name": "frame_features",
+        "line": 22,
+        "end_line": 31,
+        "doc": "Use only this frame's unlabelled cell means and its group's START image."
+      },
+      {
+        "name": "records",
+        "line": 34,
+        "end_line": 36,
+        "doc": null
+      },
+      {
+        "name": "inputs",
+        "line": 39,
+        "end_line": 90,
+        "doc": null
+      },
+      {
+        "name": "fit",
+        "line": 93,
+        "end_line": 94,
+        "doc": null
+      },
+      {
+        "name": "select",
+        "line": 97,
+        "end_line": 111,
+        "doc": null
+      },
+      {
+        "name": "message",
+        "line": 114,
+        "end_line": 121,
+        "doc": null
+      },
+      {
+        "name": "evaluate",
+        "line": 124,
+        "end_line": 181,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--out"
+    ]
+  },
+  {
     "path": "dataset/explore_directional_neighbors.py",
     "lines": 417,
     "inspection": "full text decoded; structural extraction only",
@@ -1718,6 +1786,47 @@
       }
     ],
     "cli_arguments": []
+  },
+  {
+    "path": "dataset/review_rgb_failures.py",
+    "lines": 128,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Prepare unlabelled cell crops and expand the recorded visual transcriptions.",
+    "imports": [
+      "PIL",
+      "argparse",
+      "build_rgb_dataset",
+      "collections",
+      "csv",
+      "json",
+      "numpy",
+      "pathlib",
+      "scipy.optimize"
+    ],
+    "definitions": [
+      {
+        "name": "prepare",
+        "line": 18,
+        "end_line": 59,
+        "doc": null
+      },
+      {
+        "name": "transcribe",
+        "line": 62,
+        "end_line": 78,
+        "doc": null
+      },
+      {
+        "name": "associate",
+        "line": 81,
+        "end_line": 121,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "action"
+    ]
   },
   {
     "path": "dataset/rgb_corpus_sim.py",
