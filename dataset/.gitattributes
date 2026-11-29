@@ -1,0 +1,3 @@
+# Archived model manifests verify the exact bytes of these two implementations.
+rgb/train_rgb_models.py text eol=lf
+rtl_validation/export_rgb_integer.py text eol=lf

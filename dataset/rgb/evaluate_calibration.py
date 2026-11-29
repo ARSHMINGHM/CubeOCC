@@ -12,7 +12,7 @@ from sklearn.model_selection import GroupKFold
 
 from dataset_io import ROOT, digest, read, save_csv, write_json
 from rgb.paths import CORPUS, OUT
-from train_rgb_models import fit_model, metrics, symbols_to_bits
+from rgb.train_rgb_models import fit_model, metrics, symbols_to_bits
 
 
 CONFIG = dict(family='svm_8class', degree=1, C=0.1)
