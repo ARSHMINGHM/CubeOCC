@@ -1,7 +1,17 @@
 [
   {
+    "path": "dataset/.gitattributes",
+    "lines": 3,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "# Archived model manifests verify the exact bytes of these two implementations.",
+      "rgb/train_rgb_models.py text eol=lf",
+      "rtl_validation/export_rgb_integer.py text eol=lf"
+    ]
+  },
+  {
     "path": "dataset/README.md",
-    "lines": 83,
+    "lines": 105,
     "inspection": "full text decoded; structural extraction only",
     "headings": [
       "# ابزارهای دیتاست CubeOCC",
@@ -11,7 +21,857 @@
     "links": []
   },
   {
+    "path": "dataset/_dataset_entry.py",
+    "lines": 14,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Dispatch old script names while retaining the implementation's module identity.",
+    "imports": [
+      "importlib",
+      "runpy",
+      "sys"
+    ],
+    "definitions": [
+      {
+        "name": "forward",
+        "line": 7,
+        "end_line": 14,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
     "path": "dataset/ambiguity_report.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.ambiguity_report.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/audit_svm_pipeline.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.audit_svm_pipeline.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/build_rgb_dataset.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rgb.build_rgb_dataset.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/cell_error_report.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.cell_error_report.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/check_linear_rule_rtl.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.check_linear_rule_rtl.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/check_rgb_frame_results.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.check_rgb_frame_results.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/compare_directional_pca_lda.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.compare_directional_pca_lda.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/compare_feature_reduction.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.compare_feature_reduction.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/compare_roi_reference.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.compare_roi_reference.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/dataset_io.py",
+    "lines": 28,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Shared project paths and evidence file formats.",
+    "imports": [
+      "csv",
+      "hashlib",
+      "json",
+      "pathlib"
+    ],
+    "definitions": [
+      {
+        "name": "digest",
+        "line": 10,
+        "end_line": 11,
+        "doc": null
+      },
+      {
+        "name": "read",
+        "line": 14,
+        "end_line": 15,
+        "doc": null
+      },
+      {
+        "name": "write_json",
+        "line": 18,
+        "end_line": 19,
+        "doc": null
+      },
+      {
+        "name": "save_csv",
+        "line": 22,
+        "end_line": 28,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/evaluate_ambiguous_flag.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.evaluate_ambiguous_flag.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/evaluate_rgb_calibration.py",
+    "lines": 8,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry point for the November RGB calibration experiment.",
+    "imports": [
+      "rgb.evaluate_calibration"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/explore_directional_neighbors.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.explore_directional_neighbors.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/explore_hardware_features.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.explore_hardware_features.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/export_directional_dual_rtl.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.export_directional_dual_rtl.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/export_linear_rule.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.export_linear_rule.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/export_rgb_integer.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.export_rgb_integer.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/export_svm_weights.py",
+    "lines": 173,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": null,
+    "imports": [
+      "PIL",
+      "collections",
+      "csv",
+      "json",
+      "numpy",
+      "os",
+      "pathlib",
+      "sklearn.metrics",
+      "sklearn.preprocessing",
+      "sklearn.svm",
+      "warnings"
+    ],
+    "definitions": [
+      {
+        "name": "get_cell_pixels",
+        "line": 25,
+        "end_line": 35,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 37,
+        "end_line": 170,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/extract_frames_grayscale.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.extract_frames_grayscale.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/extract_frames_rgb.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.extract_frames_rgb.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/feature_correlation_pca.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.feature_correlation_pca.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/find_missed_bads.py",
+    "lines": 74,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": null,
+    "imports": [
+      "csv",
+      "json",
+      "pathlib"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 11,
+        "end_line": 71,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/grayscale_grid_review.html",
+    "lines": 59,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<!doctype html>",
+      "<html lang=\"en\">",
+      "<head>",
+      "  <meta charset=\"utf-8\">",
+      "  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+      "  <title>CubeOCC FPGA Grayscale Grid Review</title>",
+      "  <style>",
+      "    :root { color-scheme: dark; font: 15px Segoe UI, sans-serif; background:#101317; color:#edf1f5; }"
+    ]
+  },
+  {
+    "path": "dataset/label_rgb_pilot.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.label_rgb_pilot.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/prepare_monitor_capture.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.prepare_monitor_capture.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/prepare_rgb_corpus.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.prepare_rgb_corpus.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/prepare_rgb_frame_vectors.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.prepare_rgb_frame_vectors.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/prepare_rgb_pilot.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.prepare_rgb_pilot.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/preprocess_dashboard.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.preprocess_dashboard.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/preprocess_visualize.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.preprocess_visualize.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/review_rgb_failures.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.review_rgb_failures.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/rgb_corpus_sim.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.rgb_corpus_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/roi_comparison_review.html",
+    "lines": 258,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<!doctype html>",
+      "<html lang=\"en\">",
+      "<head>",
+      "  <meta charset=\"utf-8\">",
+      "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "  <title>CubeOCC Python / FPGA ROI Comparison</title>",
+      "  <style>",
+      "    :root { color-scheme: dark; font-family: Segoe UI, Arial, sans-serif; background: #11161a; color: #edf2f4; }"
+    ]
+  },
+  {
+    "path": "dataset/roi_corner_labeler.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.roi_corner_labeler.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/roi_rtl_review.html",
+    "lines": 208,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<!doctype html>",
+      "<html lang=\"en\">",
+      "<head>",
+      "  <meta charset=\"utf-8\">",
+      "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "  <title>CubeOCC RTL ROI Review</title>",
+      "  <style>",
+      "    :root { color-scheme: dark; font-family: Segoe UI, Arial, sans-serif; background: #15191d; color: #edf2f4; }"
+    ]
+  },
+  {
+    "path": "dataset/roi_start_detector_model.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.roi_start_detector_model.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/run_cubeocc_top_image_sim.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.run_cubeocc_top_image_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/run_grayscale_grid_rtl_sim.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.run_grayscale_grid_rtl_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/run_roi_rtl_sim.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.run_roi_rtl_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/run_roi_warp_grid_rtl_sim.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.run_roi_warp_grid_rtl_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/run_tool.py",
+    "lines": 10,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Run a dataset tool from the repository root, preserving relative data paths.",
+    "imports": [
+      "runpy",
+      "sys"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/serve_grayscale_grid_review.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.serve_grayscale_grid_review.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/serve_roi_comparison_review.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.serve_roi_comparison_review.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/serve_roi_rtl_review.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.serve_roi_rtl_review.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/serve_symbols_review.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.serve_symbols_review.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/svm_cv_report.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.svm_cv_report.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/symbols_review.html",
+    "lines": 96,
+    "inspection": "full text decoded; structural extraction only",
+    "first_nonempty_lines": [
+      "<!doctype html>",
+      "<html lang=\"en\">",
+      "<head>",
+      "  <meta charset=\"utf-8\">",
+      "  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+      "  <title>CubeOCC Symbol Classification Review</title>",
+      "  <style>",
+      "    :root { color-scheme: dark; font: 15px Segoe UI, sans-serif; background:#101317; color:#edf1f5; }"
+    ]
+  },
+  {
+    "path": "dataset/test_build_rgb_dataset.py",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_build_rgb_dataset.",
+    "imports": [
+      "importlib",
+      "tests.test_build_rgb_dataset",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 6,
+        "end_line": 9,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/test_export_rgb_integer.py",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_export_rgb_integer.",
+    "imports": [
+      "importlib",
+      "tests.test_export_rgb_integer",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 6,
+        "end_line": 9,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/test_label_rgb_pilot.py",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_label_rgb_pilot.",
+    "imports": [
+      "importlib",
+      "tests.test_label_rgb_pilot",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 6,
+        "end_line": 9,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/test_prepare_rgb_pilot.py",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_prepare_rgb_pilot.",
+    "imports": [
+      "importlib",
+      "tests.test_prepare_rgb_pilot",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 6,
+        "end_line": 9,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/test_svm_eval.py",
+    "lines": 177,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": null,
+    "imports": [
+      "PIL",
+      "collections",
+      "csv",
+      "json",
+      "numpy",
+      "os",
+      "pathlib",
+      "sklearn.metrics",
+      "sklearn.preprocessing",
+      "sklearn.svm",
+      "warnings"
+    ],
+    "definitions": [
+      {
+        "name": "cell_stats",
+        "line": 29,
+        "end_line": 35,
+        "doc": null
+      },
+      {
+        "name": "neighbor_mean",
+        "line": 37,
+        "end_line": 47,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 49,
+        "end_line": 174,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/test_train_rgb_models.py",
+    "lines": 12,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_train_rgb_models.",
+    "imports": [
+      "importlib",
+      "tests.test_train_rgb_models",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 6,
+        "end_line": 9,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/train_rgb_models.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rgb.train_rgb_models.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/train_v2_svm.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.train_v2_svm.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/visualize_directional_pca30.py",
+    "lines": 4,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.visualize_directional_pca30.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/experiments/__init__.py",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "CubeOCC experiments tools.",
+    "imports": [],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/experiments/ambiguity_report.py",
     "lines": 525,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -53,7 +913,7 @@
     ]
   },
   {
-    "path": "dataset/audit_svm_pipeline.py",
+    "path": "dataset/experiments/audit_svm_pipeline.py",
     "lines": 185,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -102,70 +962,7 @@
     ]
   },
   {
-    "path": "dataset/build_rgb_dataset.py",
-    "lines": 244,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Assemble reviewed RGB captures without fitting or evaluating a classifier.\n\nThe registry explicitly selects one reviewed attempt per original capture group.\nKeep provenance/labels separate from the declared input feature columns.",
-    "imports": [
-      "PIL",
-      "__future__",
-      "argparse",
-      "collections",
-      "csv",
-      "dataset_io",
-      "hashlib",
-      "json",
-      "label_rgb_pilot",
-      "numpy",
-      "pathlib",
-      "prepare_rgb_pilot"
-    ],
-    "definitions": [
-      {
-        "name": "validate_groups",
-        "line": 27,
-        "end_line": 39,
-        "doc": null
-      },
-      {
-        "name": "register_image",
-        "line": 42,
-        "end_line": 46,
-        "doc": null
-      },
-      {
-        "name": "checked_measurements",
-        "line": 49,
-        "end_line": 61,
-        "doc": null
-      },
-      {
-        "name": "assemble",
-        "line": 64,
-        "end_line": 210,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 213,
-        "end_line": 240,
-        "doc": null
-      },
-      {
-        "name": "track",
-        "line": 72,
-        "end_line": 76,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--registry",
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/cell_error_report.py",
+    "path": "dataset/experiments/cell_error_report.py",
     "lines": 190,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -244,78 +1041,7 @@
     ]
   },
   {
-    "path": "dataset/check_linear_rule_rtl.py",
-    "lines": 130,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Bit-exact model of rtl/linear_rule_sampler.sv, to check an XSim run against.\n\nReads a run folder made by run_cubeocc_top_image_sim.py (results.json,\ncamera_gray/*.png, xsim_build/symbols_results.csv), recomputes every frame's\n64-bit word with the same integer arithmetic as the RTL and compares:\n\n  kind 2 (DATA), 4 (discarded DATA), 0 (ignored):  expected = rule word, corners = 1\n  kind 1 (START): expected all ones;  kind 3 (END): expected 0x0100000000000081\n\nUsage:\n  python check_linear_rule_rtl.py --sim-dir sim/cubeocc_top_all_linear [--rule linear_rule/rule.json]",
-    "imports": [
-      "PIL",
-      "argparse",
-      "csv",
-      "json",
-      "numpy",
-      "pathlib",
-      "sys"
-    ],
-    "definitions": [
-      {
-        "name": "cell_sums",
-        "line": 27,
-        "end_line": 32,
-        "doc": null
-      },
-      {
-        "name": "rule_word",
-        "line": 37,
-        "end_line": 57,
-        "doc": "white_map: per-cell white sums (START frame) -> start-map rule; None -> old mean-of-4-corners rule."
-      },
-      {
-        "name": "main",
-        "line": 59,
-        "end_line": 127,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--sim-dir",
-      "--rule"
-    ]
-  },
-  {
-    "path": "dataset/check_rgb_frame_results.py",
-    "lines": 123,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Verify recorded RTL pixel-to-symbol results and report reviewed-label errors.",
-    "imports": [
-      "__future__",
-      "argparse",
-      "build_rgb_dataset",
-      "csv",
-      "numpy",
-      "pathlib",
-      "re",
-      "train_rgb_models"
-    ],
-    "definitions": [
-      {
-        "name": "main",
-        "line": 15,
-        "end_line": 119,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--registry",
-      "--vectors",
-      "--run-dir",
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/compare_directional_pca_lda.py",
+    "path": "dataset/experiments/compare_directional_pca_lda.py",
     "lines": 282,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -376,7 +1102,7 @@
     ]
   },
   {
-    "path": "dataset/compare_feature_reduction.py",
+    "path": "dataset/experiments/compare_feature_reduction.py",
     "lines": 276,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -448,146 +1174,7 @@
     ]
   },
   {
-    "path": "dataset/compare_roi_reference.py",
-    "lines": 367,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compare XSim ROI corners with a robust software reference.\n\nThe reference is intentionally more capable than the streaming RTL.  For each\ncapture set it finds the large white START region, extracts its largest connected\ncomponent, fits four robust edge lines, and intersects those lines to obtain a\nquadrilateral.  That fixed START quadrilateral is then compared with every RTL\nframe in the set.  No human label is used to find the reference corners.",
-    "imports": [
-      "PIL",
-      "__future__",
-      "argparse",
-      "collections",
-      "csv",
-      "json",
-      "math",
-      "numpy",
-      "pathlib",
-      "typing"
-    ],
-    "definitions": [
-      {
-        "name": "otsu_threshold",
-        "line": 27,
-        "end_line": 50,
-        "doc": null
-      },
-      {
-        "name": "close_mask",
-        "line": 53,
-        "end_line": 67,
-        "doc": null
-      },
-      {
-        "name": "largest_component",
-        "line": 70,
-        "end_line": 97,
-        "doc": null
-      },
-      {
-        "name": "robust_line",
-        "line": 100,
-        "end_line": 115,
-        "doc": null
-      },
-      {
-        "name": "intersect_x_of_y_with_y_of_x",
-        "line": 118,
-        "end_line": 129,
-        "doc": null
-      },
-      {
-        "name": "detect_start_quad",
-        "line": 132,
-        "end_line": 204,
-        "doc": null
-      },
-      {
-        "name": "rtl_corners",
-        "line": 207,
-        "end_line": 211,
-        "doc": null
-      },
-      {
-        "name": "bounding_box",
-        "line": 214,
-        "end_line": 218,
-        "doc": null
-      },
-      {
-        "name": "box_iou",
-        "line": 221,
-        "end_line": 230,
-        "doc": null
-      },
-      {
-        "name": "load_labels",
-        "line": 233,
-        "end_line": 240,
-        "doc": null
-      },
-      {
-        "name": "annotate",
-        "line": 243,
-        "end_line": 260,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 263,
-        "end_line": 363,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "result_dir",
-      "--review",
-      "--max-corner-error",
-      "--min-box-iou"
-    ]
-  },
-  {
-    "path": "dataset/dataset_io.py",
-    "lines": 28,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Shared project paths and evidence file formats.",
-    "imports": [
-      "csv",
-      "hashlib",
-      "json",
-      "pathlib"
-    ],
-    "definitions": [
-      {
-        "name": "digest",
-        "line": 10,
-        "end_line": 11,
-        "doc": null
-      },
-      {
-        "name": "read",
-        "line": 14,
-        "end_line": 15,
-        "doc": null
-      },
-      {
-        "name": "write_json",
-        "line": 18,
-        "end_line": 19,
-        "doc": null
-      },
-      {
-        "name": "save_csv",
-        "line": 22,
-        "end_line": 28,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/evaluate_ambiguous_flag.py",
+    "path": "dataset/experiments/evaluate_ambiguous_flag.py",
     "lines": 109,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -615,19 +1202,7 @@
     ]
   },
   {
-    "path": "dataset/evaluate_rgb_calibration.py",
-    "lines": 8,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry point for the November RGB calibration experiment.",
-    "imports": [
-      "rgb.evaluate_calibration"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/explore_directional_neighbors.py",
+    "path": "dataset/experiments/explore_directional_neighbors.py",
     "lines": 417,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -636,7 +1211,7 @@
       "PIL",
       "argparse",
       "cell_error_report",
-      "explore_hardware_features",
+      "experiments.explore_hardware_features",
       "itertools",
       "joblib",
       "json",
@@ -719,7 +1294,7 @@
     ]
   },
   {
-    "path": "dataset/explore_hardware_features.py",
+    "path": "dataset/experiments/explore_hardware_features.py",
     "lines": 266,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -794,418 +1369,7 @@
     ]
   },
   {
-    "path": "dataset/export_directional_dual_rtl.py",
-    "lines": 260,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Train and export the two directional degree-2 classifiers for RTL.\n\nBoth classifiers consume the same seven per-cell inputs (center, N, SE, S,\nSW, W, NW).  The PCA30 transform is fused into its final linear SVM before\nexport, so RTL evaluates two coefficient sets over one shared polynomial term\nstream.  Division by the START-frame reference is removed by multiplying the\ndecision equation by the positive reference squared.",
-    "imports": [
-      "PIL",
-      "argparse",
-      "cell_error_report",
-      "compare_directional_pca_lda",
-      "explore_directional_neighbors",
-      "explore_hardware_features",
-      "json",
-      "numpy",
-      "pathlib",
-      "sklearn.decomposition",
-      "sklearn.preprocessing",
-      "sklearn.svm"
-    ],
-    "definitions": [
-      {
-        "name": "expand_from_standardized",
-        "line": 26,
-        "end_line": 48,
-        "doc": "Expand a polynomial in z=(x-mean)/scale into raw x coordinates."
-      },
-      {
-        "name": "integer_inputs",
-        "line": 51,
-        "end_line": 88,
-        "doc": "Rebuild integer circle sums in exactly the same order as edn.build."
-      },
-      {
-        "name": "quantize",
-        "line": 91,
-        "end_line": 95,
-        "doc": null
-      },
-      {
-        "name": "integer_score",
-        "line": 98,
-        "end_line": 105,
-        "doc": null
-      },
-      {
-        "name": "emit_sv_function",
-        "line": 108,
-        "end_line": 116,
-        "doc": null
-      },
-      {
-        "name": "write_tb_vectors",
-        "line": 119,
-        "end_line": 166,
-        "doc": "Write START/DATA/END vectors made from the latest warped grid images."
-      },
-      {
-        "name": "main",
-        "line": 169,
-        "end_line": 256,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--frames",
-      "--grades",
-      "--image-dir",
-      "--golden-jsonl",
-      "--out",
-      "--coefficient-bits",
-      "--value-shift"
-    ]
-  },
-  {
-    "path": "dataset/export_linear_rule.py",
-    "lines": 196,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Division-free linear cell rule (method I) for the RTL: cross-validated, then exported.\n\nModel I = LinearSVC on [mean/white, neighbor_mean/white] (see svm_cv_report.py).\nBecause the features are the cell mean and the neighbor mean divided by the same\nframe white reference, the decision is\n\n      sign( a*mean + b*nb + c*white )          (white > 0)\n\ni.e. no divider, no bias, no variance/max/min accumulators. In terms of the\ninteger per-cell sums S (81 pixels of the circle) already produced by the sampler:\n\n      score = Wc * S_cell  +  Wn[n] * sum(S of the n neighbors)  +  Ww * sum(S of the 4 corners)\n      bit   = score > 0\n\nwith n = 2 (grid corner), 3 (edge) or 4 (interior); the 1/n of the neighbor mean\nand the 1/81 and 1/4 of the means are folded into Wn[n], Wc and Ww.\n\nThis script (1) cross-validates leave-one-capture-set-out with float weights,\nwith the division-free float form (must give identical bits), and with integer\nweights of several widths; (2) trains on all payload cells and prints the\nconstants. It scores payload cells of DATA frames only, like svm_cv_report.py.\n\n  python export_linear_rule.py --frames results.json --grades symbols_review.json       --image-dir sim/.../camera_gray [--white-ref mean4|median4|max4] [--bits 12] [--out linear_rule]",
-    "imports": [
-      "PIL",
-      "argparse",
-      "cell_error_report",
-      "json",
-      "numpy",
-      "pandas",
-      "pathlib",
-      "sklearn.preprocessing",
-      "sklearn.svm",
-      "svm_cv_report",
-      "sys",
-      "warnings"
-    ],
-    "definitions": [
-      {
-        "name": "white_ref",
-        "line": 38,
-        "end_line": 51,
-        "doc": "Frame white reference: one number, or (bilinear) one value per cell."
-      },
-      {
-        "name": "n_neighbors",
-        "line": 53,
-        "end_line": 55,
-        "doc": null
-      },
-      {
-        "name": "build",
-        "line": 57,
-        "end_line": 104,
-        "doc": null
-      },
-      {
-        "name": "fit",
-        "line": 106,
-        "end_line": 115,
-        "doc": null
-      },
-      {
-        "name": "float_predict_sklearn",
-        "line": 117,
-        "end_line": 118,
-        "doc": null
-      },
-      {
-        "name": "rule_float",
-        "line": 120,
-        "end_line": 122,
-        "doc": null
-      },
-      {
-        "name": "int_constants",
-        "line": 124,
-        "end_line": 134,
-        "doc": null
-      },
-      {
-        "name": "rule_int",
-        "line": 136,
-        "end_line": 140,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 142,
-        "end_line": 193,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--frames",
-      "--grades",
-      "--image-dir",
-      "--golden-jsonl",
-      "--white-ref",
-      "--bits",
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/export_rgb_integer.py",
-    "lines": 373,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Fold a frozen linear RGB model onto 81-pixel sums, then quantize and audit.\n\nSelection uses development DATA and a declared global score-error budget.\nRegression and synthetic boundary probes never choose the fractional precision.\nNo RTL classifier is instantiated or simulated by this tool.",
-    "imports": [
-      "__future__",
-      "argparse",
-      "build_rgb_dataset",
-      "csv",
-      "fractions",
-      "itertools",
-      "numpy",
-      "pathlib",
-      "train_rgb_models"
-    ],
-    "definitions": [
-      {
-        "name": "signed_width",
-        "line": 25,
-        "end_line": 31,
-        "doc": null
-      },
-      {
-        "name": "fold_model",
-        "line": 34,
-        "end_line": 53,
-        "doc": null
-      },
-      {
-        "name": "checked_sums",
-        "line": 56,
-        "end_line": 62,
-        "doc": null
-      },
-      {
-        "name": "float_scores",
-        "line": 65,
-        "end_line": 69,
-        "doc": null
-      },
-      {
-        "name": "arithmetic_bounds",
-        "line": 72,
-        "end_line": 98,
-        "doc": "Exact ranges for every product and bias,R,G,B accumulation prefix."
-      },
-      {
-        "name": "score_error_bounds",
-        "line": 101,
-        "end_line": 115,
-        "doc": "Exact rational extrema for the float64 folded coefficients over the cube."
-      },
-      {
-        "name": "quantize",
-        "line": 118,
-        "end_line": 134,
-        "doc": null
-      },
-      {
-        "name": "integer_scores",
-        "line": 137,
-        "end_line": 147,
-        "doc": null
-      },
-      {
-        "name": "as_sums",
-        "line": 150,
-        "end_line": 151,
-        "doc": null
-      },
-      {
-        "name": "source_inputs",
-        "line": 154,
-        "end_line": 171,
-        "doc": null
-      },
-      {
-        "name": "save_rows",
-        "line": 174,
-        "end_line": 177,
-        "doc": null
-      },
-      {
-        "name": "select",
-        "line": 180,
-        "end_line": 219,
-        "doc": null
-      },
-      {
-        "name": "synthetic_sets",
-        "line": 222,
-        "end_line": 242,
-        "doc": null
-      },
-      {
-        "name": "compare",
-        "line": 245,
-        "end_line": 261,
-        "doc": null
-      },
-      {
-        "name": "export_svh",
-        "line": 264,
-        "end_line": 280,
-        "doc": null
-      },
-      {
-        "name": "validate",
-        "line": 283,
-        "end_line": 355,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 358,
-        "end_line": 369,
-        "doc": null
-      },
-      {
-        "name": "literal",
-        "line": 266,
-        "end_line": 267,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "stage",
-      "--float-experiment",
-      "--registry",
-      "--combined",
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/export_svm_weights.py",
-    "lines": 173,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": null,
-    "imports": [
-      "PIL",
-      "collections",
-      "csv",
-      "json",
-      "numpy",
-      "os",
-      "pathlib",
-      "sklearn.metrics",
-      "sklearn.preprocessing",
-      "sklearn.svm",
-      "warnings"
-    ],
-    "definitions": [
-      {
-        "name": "get_cell_pixels",
-        "line": 25,
-        "end_line": 35,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 37,
-        "end_line": 170,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/extract_frames_grayscale.py",
-    "lines": 136,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": null,
-    "imports": [
-      "cv2",
-      "glob",
-      "numpy",
-      "os",
-      "re"
-    ],
-    "definitions": [
-      {
-        "name": "parse_fps_from_name",
-        "line": 11,
-        "end_line": 18,
-        "doc": "اگه اسم فایل شامل CamXX و OptYY باشه (مثل ...Cam60_Opt60...)،\nنسبت camera_fps/optical_fps رو استخراج می‌کنه. اگه نبود None برمی‌گردونه."
-      },
-      {
-        "name": "compute_diff_signal",
-        "line": 21,
-        "end_line": 44,
-        "doc": "کل ویدیو رو می‌خونه، هر فریم رو خاکستری+بلور می‌کنه و نگه می‌داره،\nو سیگنال تفاوت فریم‌به‌فریم (diff نسبی) رو برمی‌گردونه."
-      },
-      {
-        "name": "find_top_peaks",
-        "line": 47,
-        "end_line": 60,
-        "doc": "بین کل فریم‌ها، num_peaks تا از قوی‌ترین تغییرات (بزرگ‌ترین diff) رو\nانتخاب می‌کنه، طوری که هیچ‌کدوم به‌هم نزدیک‌تر از min_distance نباشن\n(non-max suppression). این کار جای آستانه‌ی مطلق و ثابت رو می‌گیره،\nپس مستقل از روشنایی/رنگ نمادهاست."
-      },
-      {
-        "name": "pick_stable_frame",
-        "line": 63,
-        "end_line": 73,
-        "doc": "داخل یک بازه‌ی بین دو تغییر، پایدارترین فریم (کمترین diff با فریم قبلی)\nرو از دوسوم انتهایی بازه انتخاب می‌کنه، تا از تاری حرکت بلافاصله بعد از\nتغییر دور بمونه؛ بدون نیاز به تعداد ثابت SETTLE_FRAMES."
-      },
-      {
-        "name": "extract_frames",
-        "line": 76,
-        "end_line": 114,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 117,
-        "end_line": 132,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/extract_frames_rgb.py",
-    "lines": 85,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": null,
-    "imports": [
-      "cv2",
-      "glob",
-      "numpy",
-      "os"
-    ],
-    "definitions": [
-      {
-        "name": "extract_frames",
-        "line": 9,
-        "end_line": 64,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 66,
-        "end_line": 82,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/feature_correlation_pca.py",
+    "path": "dataset/experiments/feature_correlation_pca.py",
     "lines": 204,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -1266,43 +1430,201 @@
     ]
   },
   {
-    "path": "dataset/find_missed_bads.py",
-    "lines": 74,
+    "path": "dataset/experiments/svm_cv_report.py",
+    "lines": 342,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "SVM cross-validation with linear / poly2 / rbf kernels.\n\nUsage:\n  python svm_cv_report.py --frames symbols_review.json       --image-dir sim/cubeocc_top_all_guard/camera_gray       [--preprocess none|gaussian|opt4]       [--kernel linear|poly2|rbf|rbf-exact|both]       [--nonlinear-only] [--rbf-components 100] [--n-jobs -1]       [--out svm_cv]",
+    "imports": [
+      "PIL",
+      "argparse",
+      "cell_error_report",
+      "csv",
+      "joblib",
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "sklearn.kernel_approximation",
+      "sklearn.pipeline",
+      "sklearn.preprocessing",
+      "sklearn.svm",
+      "sys",
+      "warnings"
+    ],
+    "definitions": [
+      {
+        "name": "poly2_n_terms",
+        "line": 43,
+        "end_line": 44,
+        "doc": null
+      },
+      {
+        "name": "cost_class",
+        "line": 47,
+        "end_line": 54,
+        "doc": null
+      },
+      {
+        "name": "preprocess_opt4",
+        "line": 57,
+        "end_line": 63,
+        "doc": null
+      },
+      {
+        "name": "preprocess_gaussian",
+        "line": 66,
+        "end_line": 70,
+        "doc": null
+      },
+      {
+        "name": "two_means",
+        "line": 73,
+        "end_line": 81,
+        "doc": null
+      },
+      {
+        "name": "cell_stats",
+        "line": 84,
+        "end_line": 90,
+        "doc": null
+      },
+      {
+        "name": "neighbor_mean",
+        "line": 93,
+        "end_line": 103,
+        "doc": null
+      },
+      {
+        "name": "resolve_gamma",
+        "line": 106,
+        "end_line": 111,
+        "doc": null
+      },
+      {
+        "name": "make_classifier",
+        "line": 114,
+        "end_line": 133,
+        "doc": null
+      },
+      {
+        "name": "fit_one_task",
+        "line": 136,
+        "end_line": 142,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 145,
+        "end_line": 338,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--frames",
+      "--image-dir",
+      "--grades",
+      "--golden-jsonl",
+      "--preprocess",
+      "--gauss-sigma",
+      "--kernel",
+      "--rbf-gamma",
+      "--rbf-components",
+      "--nonlinear-only",
+      "--n-jobs",
+      "--worst",
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/experiments/train_v2_svm.py",
+    "lines": 206,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
     "purpose": null,
     "imports": [
+      "PIL",
+      "collections",
       "csv",
       "json",
-      "pathlib"
+      "numpy",
+      "os",
+      "pathlib",
+      "sklearn.metrics",
+      "sklearn.preprocessing",
+      "sklearn.svm",
+      "warnings"
     ],
     "definitions": [
       {
+        "name": "preprocess_image",
+        "line": 24,
+        "end_line": 26,
+        "doc": null
+      },
+      {
+        "name": "extract_cell_features",
+        "line": 28,
+        "end_line": 54,
+        "doc": null
+      },
+      {
         "name": "main",
-        "line": 11,
-        "end_line": 71,
+        "line": 57,
+        "end_line": 203,
         "doc": null
       }
     ],
     "cli_arguments": []
   },
   {
-    "path": "dataset/grayscale_grid_review.html",
-    "lines": 59,
+    "path": "dataset/experiments/visualize_directional_pca30.py",
+    "lines": 216,
     "inspection": "full text decoded; structural extraction only",
-    "first_nonempty_lines": [
-      "<!doctype html>",
-      "<html lang=\"en\">",
-      "<head>",
-      "  <meta charset=\"utf-8\">",
-      "  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
-      "  <title>CubeOCC FPGA Grayscale Grid Review</title>",
-      "  <style>",
-      "    :root { color-scheme: dark; font: 15px Segoe UI, sans-serif; background:#101317; color:#edf1f5; }"
+    "syntax": "valid",
+    "purpose": "Visual atlas and 2D/3D divider slices for the directional PCA30 model.",
+    "imports": [
+      "argparse",
+      "experiments.compare_directional_pca_lda",
+      "explore_directional_neighbors",
+      "json",
+      "matplotlib",
+      "matplotlib.lines",
+      "matplotlib.pyplot",
+      "numpy",
+      "pathlib",
+      "sklearn.decomposition",
+      "sklearn.preprocessing",
+      "sklearn.svm"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 13,
+        "end_line": 212,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--frames",
+      "--grades",
+      "--image-dir",
+      "--golden-jsonl",
+      "--out"
     ]
   },
   {
-    "path": "dataset/label_rgb_pilot.py",
+    "path": "dataset/labeling/__init__.py",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "CubeOCC labeling tools.",
+    "imports": [],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/labeling/label_rgb_pilot.py",
     "lines": 235,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -1318,7 +1640,7 @@
       "json",
       "numpy",
       "pathlib",
-      "prepare_rgb_pilot",
+      "preprocessing.prepare_rgb_pilot",
       "scipy.optimize",
       "sys"
     ],
@@ -1402,7 +1724,383 @@
     ]
   },
   {
-    "path": "dataset/prepare_monitor_capture.py",
+    "path": "dataset/labeling/review_rgb_failures.py",
+    "lines": 127,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Prepare unlabelled cell crops and expand the recorded visual transcriptions.",
+    "imports": [
+      "PIL",
+      "argparse",
+      "collections",
+      "csv",
+      "dataset_io",
+      "json",
+      "numpy",
+      "pathlib",
+      "rgb.paths",
+      "scipy.optimize"
+    ],
+    "definitions": [
+      {
+        "name": "prepare",
+        "line": 17,
+        "end_line": 58,
+        "doc": null
+      },
+      {
+        "name": "transcribe",
+        "line": 61,
+        "end_line": 77,
+        "doc": null
+      },
+      {
+        "name": "associate",
+        "line": 80,
+        "end_line": 120,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "action"
+    ]
+  },
+  {
+    "path": "dataset/labeling/roi_corner_labeler.py",
+    "lines": 434,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Manually grade CubeOCC sender ROI corners in monitor captures.\n\nThe reviewer displays a small monochrome camera representation, detector\ncorners, a true/mid/false grade, and a red-dot annotation for every image. It\ncan use the fast Python reference model or coordinates emitted by XSim from\nthe actual roi_start_detector RTL.",
+    "imports": [
+      "PIL",
+      "__future__",
+      "argparse",
+      "datetime",
+      "json",
+      "pathlib",
+      "preprocessing.roi_start_detector_model",
+      "roi_start_detector_model",
+      "shutil",
+      "sys",
+      "tkinter",
+      "typing"
+    ],
+    "definitions": [
+      {
+        "name": "iter_images",
+        "line": 36,
+        "end_line": 41,
+        "doc": null
+      },
+      {
+        "name": "letterbox_grayscale",
+        "line": 44,
+        "end_line": 65,
+        "doc": "Fit an image inside a monochrome camera frame, preserving aspect ratio."
+      },
+      {
+        "name": "original_point",
+        "line": 68,
+        "end_line": 73,
+        "doc": null
+      },
+      {
+        "name": "annotated_image",
+        "line": 76,
+        "end_line": 88,
+        "doc": null
+      },
+      {
+        "name": "prepare_fresh_review_output",
+        "line": 91,
+        "end_line": 100,
+        "doc": "Clear only a prior CubeOCC review folder before starting a new run."
+      },
+      {
+        "name": "load_rtl_results",
+        "line": 103,
+        "end_line": 110,
+        "doc": null
+      },
+      {
+        "name": "RoiCornerLabeler",
+        "line": 113,
+        "end_line": 377,
+        "doc": null
+      },
+      {
+        "name": "choose_input_dir",
+        "line": 380,
+        "end_line": 382,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 385,
+        "end_line": 430,
+        "doc": null
+      },
+      {
+        "name": "__init__",
+        "line": 114,
+        "end_line": 216,
+        "doc": null
+      },
+      {
+        "name": "relative_name",
+        "line": 218,
+        "end_line": 219,
+        "doc": null
+      },
+      {
+        "name": "save_results",
+        "line": 221,
+        "end_line": 250,
+        "doc": null
+      },
+      {
+        "name": "load_current",
+        "line": 252,
+        "end_line": 278,
+        "doc": null
+      },
+      {
+        "name": "redraw",
+        "line": 280,
+        "end_line": 289,
+        "doc": null
+      },
+      {
+        "name": "apply_zoom",
+        "line": 291,
+        "end_line": 296,
+        "doc": null
+      },
+      {
+        "name": "skip_current",
+        "line": 298,
+        "end_line": 302,
+        "doc": null
+      },
+      {
+        "name": "run_detector",
+        "line": 304,
+        "end_line": 339,
+        "doc": null
+      },
+      {
+        "name": "commit_tracking_state",
+        "line": 341,
+        "end_line": 350,
+        "doc": null
+      },
+      {
+        "name": "grade_current",
+        "line": 352,
+        "end_line": 377,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--input-dir",
+      "--out",
+      "--threshold",
+      "--min-run",
+      "--min-roi-height",
+      "--rtl-results"
+    ]
+  },
+  {
+    "path": "dataset/labeling/serve_grayscale_grid_review.py",
+    "lines": 28,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Open the CubeOCC FPGA grayscale grid review page.",
+    "imports": [
+      "argparse",
+      "http.server",
+      "pathlib",
+      "webbrowser"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 13,
+        "end_line": 24,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--port"
+    ]
+  },
+  {
+    "path": "dataset/labeling/serve_roi_comparison_review.py",
+    "lines": 30,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Serve the Python-versus-FPGA ROI comparison review UI.",
+    "imports": [
+      "__future__",
+      "argparse",
+      "http.server",
+      "pathlib",
+      "webbrowser"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 15,
+        "end_line": 26,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--port"
+    ]
+  },
+  {
+    "path": "dataset/labeling/serve_roi_rtl_review.py",
+    "lines": 30,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Serve the dependency-free RTL ROI review UI on localhost.",
+    "imports": [
+      "__future__",
+      "argparse",
+      "http.server",
+      "pathlib",
+      "webbrowser"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 15,
+        "end_line": 26,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--port"
+    ]
+  },
+  {
+    "path": "dataset/labeling/serve_symbols_review.py",
+    "lines": 28,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Serve the CubeOCC symbol classification review page.",
+    "imports": [
+      "argparse",
+      "http.server",
+      "pathlib",
+      "webbrowser"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 13,
+        "end_line": 24,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--port"
+    ]
+  },
+  {
+    "path": "dataset/preprocessing/__init__.py",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "CubeOCC preprocessing tools.",
+    "imports": [],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/preprocessing/extract_frames_grayscale.py",
+    "lines": 136,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": null,
+    "imports": [
+      "cv2",
+      "glob",
+      "numpy",
+      "os",
+      "re"
+    ],
+    "definitions": [
+      {
+        "name": "parse_fps_from_name",
+        "line": 11,
+        "end_line": 18,
+        "doc": "اگه اسم فایل شامل CamXX و OptYY باشه (مثل ...Cam60_Opt60...)،\nنسبت camera_fps/optical_fps رو استخراج می‌کنه. اگه نبود None برمی‌گردونه."
+      },
+      {
+        "name": "compute_diff_signal",
+        "line": 21,
+        "end_line": 44,
+        "doc": "کل ویدیو رو می‌خونه، هر فریم رو خاکستری+بلور می‌کنه و نگه می‌داره،\nو سیگنال تفاوت فریم‌به‌فریم (diff نسبی) رو برمی‌گردونه."
+      },
+      {
+        "name": "find_top_peaks",
+        "line": 47,
+        "end_line": 60,
+        "doc": "بین کل فریم‌ها، num_peaks تا از قوی‌ترین تغییرات (بزرگ‌ترین diff) رو\nانتخاب می‌کنه، طوری که هیچ‌کدوم به‌هم نزدیک‌تر از min_distance نباشن\n(non-max suppression). این کار جای آستانه‌ی مطلق و ثابت رو می‌گیره،\nپس مستقل از روشنایی/رنگ نمادهاست."
+      },
+      {
+        "name": "pick_stable_frame",
+        "line": 63,
+        "end_line": 73,
+        "doc": "داخل یک بازه‌ی بین دو تغییر، پایدارترین فریم (کمترین diff با فریم قبلی)\nرو از دوسوم انتهایی بازه انتخاب می‌کنه، تا از تاری حرکت بلافاصله بعد از\nتغییر دور بمونه؛ بدون نیاز به تعداد ثابت SETTLE_FRAMES."
+      },
+      {
+        "name": "extract_frames",
+        "line": 76,
+        "end_line": 114,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 117,
+        "end_line": 132,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/preprocessing/extract_frames_rgb.py",
+    "lines": 85,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": null,
+    "imports": [
+      "cv2",
+      "glob",
+      "numpy",
+      "os"
+    ],
+    "definitions": [
+      {
+        "name": "extract_frames",
+        "line": 9,
+        "end_line": 64,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 66,
+        "end_line": 82,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/preprocessing/prepare_monitor_capture.py",
     "lines": 374,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -1548,7 +2246,7 @@
     ]
   },
   {
-    "path": "dataset/prepare_rgb_corpus.py",
+    "path": "dataset/preprocessing/prepare_rgb_corpus.py",
     "lines": 63,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -1559,8 +2257,8 @@
       "build_rgb_dataset",
       "numpy",
       "pathlib",
-      "prepare_monitor_capture",
-      "prepare_rgb_pilot"
+      "preprocessing.prepare_monitor_capture",
+      "preprocessing.prepare_rgb_pilot"
     ],
     "definitions": [
       {
@@ -1577,44 +2275,7 @@
     ]
   },
   {
-    "path": "dataset/prepare_rgb_frame_vectors.py",
-    "lines": 110,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Prepare RGB888 rasters and cell-level integer references for RTL simulation.",
-    "imports": [
-      "PIL",
-      "__future__",
-      "argparse",
-      "build_rgb_dataset",
-      "collections",
-      "export_rgb_integer",
-      "numpy",
-      "pathlib",
-      "train_rgb_models"
-    ],
-    "definitions": [
-      {
-        "name": "sample_sums",
-        "line": 16,
-        "end_line": 26,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 29,
-        "end_line": 106,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--registry",
-      "--integer-dir",
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/prepare_rgb_pilot.py",
+    "path": "dataset/preprocessing/prepare_rgb_pilot.py",
     "lines": 271,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -1630,7 +2291,7 @@
       "math",
       "numpy",
       "pathlib",
-      "prepare_monitor_capture",
+      "preprocessing.prepare_monitor_capture",
       "re"
     ],
     "definitions": [
@@ -1703,7 +2364,7 @@
     ]
   },
   {
-    "path": "dataset/preprocess_dashboard.py",
+    "path": "dataset/preprocessing/preprocess_dashboard.py",
     "lines": 111,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -1739,7 +2400,7 @@
     "cli_arguments": []
   },
   {
-    "path": "dataset/preprocess_visualize.py",
+    "path": "dataset/preprocessing/preprocess_visualize.py",
     "lines": 55,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -1760,276 +2421,7 @@
     "cli_arguments": []
   },
   {
-    "path": "dataset/review_rgb_failures.py",
-    "lines": 127,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Prepare unlabelled cell crops and expand the recorded visual transcriptions.",
-    "imports": [
-      "PIL",
-      "argparse",
-      "collections",
-      "csv",
-      "dataset_io",
-      "json",
-      "numpy",
-      "pathlib",
-      "rgb.paths",
-      "scipy.optimize"
-    ],
-    "definitions": [
-      {
-        "name": "prepare",
-        "line": 17,
-        "end_line": 58,
-        "doc": null
-      },
-      {
-        "name": "transcribe",
-        "line": 61,
-        "end_line": 77,
-        "doc": null
-      },
-      {
-        "name": "associate",
-        "line": 80,
-        "end_line": 120,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "action"
-    ]
-  },
-  {
-    "path": "dataset/rgb_corpus_sim.py",
-    "lines": 167,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Generate and audit full-corpus pixel-to-symbol RTL simulation evidence.\n\nOnly the original seven groups have independent cell annotations. Other groups\nretain explicitly provisional reference transfer based on visual frame patterns.",
-    "imports": [
-      "PIL",
-      "argparse",
-      "build_rgb_dataset",
-      "csv",
-      "export_rgb_integer",
-      "json",
-      "label_rgb_pilot",
-      "numpy",
-      "pathlib",
-      "prepare_rgb_frame_vectors",
-      "re",
-      "train_rgb_models"
-    ],
-    "definitions": [
-      {
-        "name": "inputs",
-        "line": 21,
-        "end_line": 41,
-        "doc": null
-      },
-      {
-        "name": "prepare",
-        "line": 44,
-        "end_line": 94,
-        "doc": null
-      },
-      {
-        "name": "verify",
-        "line": 97,
-        "end_line": 155,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 158,
-        "end_line": 164,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "stage",
-      "--prepared",
-      "--out",
-      "--run-dir"
-    ]
-  },
-  {
-    "path": "dataset/roi_comparison_review.html",
-    "lines": 258,
-    "inspection": "full text decoded; structural extraction only",
-    "first_nonempty_lines": [
-      "<!doctype html>",
-      "<html lang=\"en\">",
-      "<head>",
-      "  <meta charset=\"utf-8\">",
-      "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
-      "  <title>CubeOCC Python / FPGA ROI Comparison</title>",
-      "  <style>",
-      "    :root { color-scheme: dark; font-family: Segoe UI, Arial, sans-serif; background: #11161a; color: #edf2f4; }"
-    ]
-  },
-  {
-    "path": "dataset/roi_corner_labeler.py",
-    "lines": 434,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Manually grade CubeOCC sender ROI corners in monitor captures.\n\nThe reviewer displays a small monochrome camera representation, detector\ncorners, a true/mid/false grade, and a red-dot annotation for every image. It\ncan use the fast Python reference model or coordinates emitted by XSim from\nthe actual roi_start_detector RTL.",
-    "imports": [
-      "PIL",
-      "__future__",
-      "argparse",
-      "datetime",
-      "json",
-      "pathlib",
-      "roi_start_detector_model",
-      "shutil",
-      "sys",
-      "tkinter",
-      "typing"
-    ],
-    "definitions": [
-      {
-        "name": "iter_images",
-        "line": 36,
-        "end_line": 41,
-        "doc": null
-      },
-      {
-        "name": "letterbox_grayscale",
-        "line": 44,
-        "end_line": 65,
-        "doc": "Fit an image inside a monochrome camera frame, preserving aspect ratio."
-      },
-      {
-        "name": "original_point",
-        "line": 68,
-        "end_line": 73,
-        "doc": null
-      },
-      {
-        "name": "annotated_image",
-        "line": 76,
-        "end_line": 88,
-        "doc": null
-      },
-      {
-        "name": "prepare_fresh_review_output",
-        "line": 91,
-        "end_line": 100,
-        "doc": "Clear only a prior CubeOCC review folder before starting a new run."
-      },
-      {
-        "name": "load_rtl_results",
-        "line": 103,
-        "end_line": 110,
-        "doc": null
-      },
-      {
-        "name": "RoiCornerLabeler",
-        "line": 113,
-        "end_line": 377,
-        "doc": null
-      },
-      {
-        "name": "choose_input_dir",
-        "line": 380,
-        "end_line": 382,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 385,
-        "end_line": 430,
-        "doc": null
-      },
-      {
-        "name": "__init__",
-        "line": 114,
-        "end_line": 216,
-        "doc": null
-      },
-      {
-        "name": "relative_name",
-        "line": 218,
-        "end_line": 219,
-        "doc": null
-      },
-      {
-        "name": "save_results",
-        "line": 221,
-        "end_line": 250,
-        "doc": null
-      },
-      {
-        "name": "load_current",
-        "line": 252,
-        "end_line": 278,
-        "doc": null
-      },
-      {
-        "name": "redraw",
-        "line": 280,
-        "end_line": 289,
-        "doc": null
-      },
-      {
-        "name": "apply_zoom",
-        "line": 291,
-        "end_line": 296,
-        "doc": null
-      },
-      {
-        "name": "skip_current",
-        "line": 298,
-        "end_line": 302,
-        "doc": null
-      },
-      {
-        "name": "run_detector",
-        "line": 304,
-        "end_line": 339,
-        "doc": null
-      },
-      {
-        "name": "commit_tracking_state",
-        "line": 341,
-        "end_line": 350,
-        "doc": null
-      },
-      {
-        "name": "grade_current",
-        "line": 352,
-        "end_line": 377,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--input-dir",
-      "--out",
-      "--threshold",
-      "--min-run",
-      "--min-roi-height",
-      "--rtl-results"
-    ]
-  },
-  {
-    "path": "dataset/roi_rtl_review.html",
-    "lines": 208,
-    "inspection": "full text decoded; structural extraction only",
-    "first_nonempty_lines": [
-      "<!doctype html>",
-      "<html lang=\"en\">",
-      "<head>",
-      "  <meta charset=\"utf-8\">",
-      "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
-      "  <title>CubeOCC RTL ROI Review</title>",
-      "  <style>",
-      "    :root { color-scheme: dark; font-family: Segoe UI, Arial, sans-serif; background: #15191d; color: #edf2f4; }"
-    ]
-  },
-  {
-    "path": "dataset/roi_start_detector_model.py",
+    "path": "dataset/preprocessing/roi_start_detector_model.py",
     "lines": 499,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -2141,7 +2533,899 @@
     "cli_arguments": []
   },
   {
-    "path": "dataset/run_cubeocc_top_image_sim.py",
+    "path": "dataset/rgb/__init__.py",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "RGB receiver evaluation tools.",
+    "imports": [],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/rgb/build_rgb_dataset.py",
+    "lines": 244,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Assemble reviewed RGB captures without fitting or evaluating a classifier.\n\nThe registry explicitly selects one reviewed attempt per original capture group.\nKeep provenance/labels separate from the declared input feature columns.",
+    "imports": [
+      "PIL",
+      "__future__",
+      "argparse",
+      "collections",
+      "csv",
+      "dataset_io",
+      "hashlib",
+      "json",
+      "labeling.label_rgb_pilot",
+      "numpy",
+      "pathlib",
+      "preprocessing.prepare_rgb_pilot"
+    ],
+    "definitions": [
+      {
+        "name": "validate_groups",
+        "line": 27,
+        "end_line": 39,
+        "doc": null
+      },
+      {
+        "name": "register_image",
+        "line": 42,
+        "end_line": 46,
+        "doc": null
+      },
+      {
+        "name": "checked_measurements",
+        "line": 49,
+        "end_line": 61,
+        "doc": null
+      },
+      {
+        "name": "assemble",
+        "line": 64,
+        "end_line": 210,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 213,
+        "end_line": 240,
+        "doc": null
+      },
+      {
+        "name": "track",
+        "line": 72,
+        "end_line": 76,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--registry",
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/rgb/evaluate_calibration.py",
+    "lines": 199,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Evaluate exposure and colour calibration with nested capture-group validation.",
+    "imports": [
+      "argparse",
+      "collections",
+      "csv",
+      "dataset_io",
+      "joblib",
+      "numpy",
+      "pathlib",
+      "rgb.paths",
+      "rgb.train_rgb_models",
+      "scipy.stats",
+      "sklearn.model_selection",
+      "tempfile"
+    ],
+    "definitions": [
+      {
+        "name": "frame_features",
+        "line": 22,
+        "end_line": 31,
+        "doc": "Use only this frame's unlabelled cell means and its group's START image."
+      },
+      {
+        "name": "records",
+        "line": 34,
+        "end_line": 36,
+        "doc": null
+      },
+      {
+        "name": "inputs",
+        "line": 39,
+        "end_line": 90,
+        "doc": null
+      },
+      {
+        "name": "fit",
+        "line": 93,
+        "end_line": 94,
+        "doc": null
+      },
+      {
+        "name": "select",
+        "line": 97,
+        "end_line": 111,
+        "doc": null
+      },
+      {
+        "name": "message",
+        "line": 114,
+        "end_line": 121,
+        "doc": null
+      },
+      {
+        "name": "evaluate",
+        "line": 124,
+        "end_line": 181,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 184,
+        "end_line": 195,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/rgb/frozen_sources.py",
+    "lines": 15,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Exact pre-move and post-move source hashes for archived November selections.",
+    "imports": [
+      "dataset_io"
+    ],
+    "definitions": [
+      {
+        "name": "matches_frozen_source",
+        "line": 13,
+        "end_line": 15,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/rgb/paths.py",
+    "lines": 5,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Input corpus and reviewed calibration evidence for the November experiment.",
+    "imports": [
+      "dataset_io"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/rgb/train_rgb_models.py",
+    "lines": 401,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Select RGB models on development capture groups, then evaluate frozen models.\n\nThe select/evaluate boundary prevents heldout scores influencing model selection.\nAll targets are reviewed sender labels; only three declared color features enter\nthe estimators. This is an offline float experiment, not an RTL receiver test.",
+    "imports": [
+      "__future__",
+      "argparse",
+      "collections",
+      "csv",
+      "itertools",
+      "joblib",
+      "json",
+      "labeling.label_rgb_pilot",
+      "numpy",
+      "pathlib",
+      "platform",
+      "rgb.build_rgb_dataset",
+      "rgb.frozen_sources",
+      "scipy",
+      "sklearn",
+      "sklearn.exceptions",
+      "sklearn.metrics",
+      "sklearn.model_selection",
+      "sklearn.multioutput",
+      "sklearn.pipeline",
+      "sklearn.preprocessing",
+      "sklearn.svm",
+      "warnings"
+    ],
+    "definitions": [
+      {
+        "name": "symbols_to_bits",
+        "line": 40,
+        "end_line": 44,
+        "doc": null
+      },
+      {
+        "name": "bits_to_symbols",
+        "line": 47,
+        "end_line": 51,
+        "doc": null
+      },
+      {
+        "name": "learn_threshold",
+        "line": 54,
+        "end_line": 67,
+        "doc": "Minimize training bit errors; choose widest finite gap on a tie."
+      },
+      {
+        "name": "candidate_grid",
+        "line": 70,
+        "end_line": 78,
+        "doc": null
+      },
+      {
+        "name": "feature_array",
+        "line": 81,
+        "end_line": 86,
+        "doc": null
+      },
+      {
+        "name": "fit_model",
+        "line": 89,
+        "end_line": 107,
+        "doc": null
+      },
+      {
+        "name": "predict",
+        "line": 110,
+        "end_line": 114,
+        "doc": null
+      },
+      {
+        "name": "metrics",
+        "line": 117,
+        "end_line": 145,
+        "doc": null
+      },
+      {
+        "name": "development_folds",
+        "line": 148,
+        "end_line": 157,
+        "doc": null
+      },
+      {
+        "name": "ranking",
+        "line": 160,
+        "end_line": 166,
+        "doc": null
+      },
+      {
+        "name": "export_float",
+        "line": 169,
+        "end_line": 183,
+        "doc": null
+      },
+      {
+        "name": "predict_float",
+        "line": 186,
+        "end_line": 199,
+        "doc": null
+      },
+      {
+        "name": "load_verified",
+        "line": 202,
+        "end_line": 222,
+        "doc": null
+      },
+      {
+        "name": "prediction_rows",
+        "line": 225,
+        "end_line": 230,
+        "doc": null
+      },
+      {
+        "name": "select",
+        "line": 233,
+        "end_line": 305,
+        "doc": null
+      },
+      {
+        "name": "payload_recovery",
+        "line": 308,
+        "end_line": 334,
+        "doc": null
+      },
+      {
+        "name": "evaluate",
+        "line": 337,
+        "end_line": 384,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 387,
+        "end_line": 397,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "stage",
+      "--registry",
+      "--combined",
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/__init__.py",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "CubeOCC rtl validation tools.",
+    "imports": [],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/rtl_validation/check_linear_rule_rtl.py",
+    "lines": 130,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Bit-exact model of rtl/linear_rule_sampler.sv, to check an XSim run against.\n\nReads a run folder made by run_cubeocc_top_image_sim.py (results.json,\ncamera_gray/*.png, xsim_build/symbols_results.csv), recomputes every frame's\n64-bit word with the same integer arithmetic as the RTL and compares:\n\n  kind 2 (DATA), 4 (discarded DATA), 0 (ignored):  expected = rule word, corners = 1\n  kind 1 (START): expected all ones;  kind 3 (END): expected 0x0100000000000081\n\nUsage:\n  python check_linear_rule_rtl.py --sim-dir sim/cubeocc_top_all_linear [--rule linear_rule/rule.json]",
+    "imports": [
+      "PIL",
+      "argparse",
+      "csv",
+      "json",
+      "numpy",
+      "pathlib",
+      "sys"
+    ],
+    "definitions": [
+      {
+        "name": "cell_sums",
+        "line": 27,
+        "end_line": 32,
+        "doc": null
+      },
+      {
+        "name": "rule_word",
+        "line": 37,
+        "end_line": 57,
+        "doc": "white_map: per-cell white sums (START frame) -> start-map rule; None -> old mean-of-4-corners rule."
+      },
+      {
+        "name": "main",
+        "line": 59,
+        "end_line": 127,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--sim-dir",
+      "--rule"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/check_rgb_frame_results.py",
+    "lines": 123,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Verify recorded RTL pixel-to-symbol results and report reviewed-label errors.",
+    "imports": [
+      "__future__",
+      "argparse",
+      "csv",
+      "numpy",
+      "pathlib",
+      "re",
+      "rgb.build_rgb_dataset",
+      "rgb.train_rgb_models"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 15,
+        "end_line": 119,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--registry",
+      "--vectors",
+      "--run-dir",
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/compare_roi_reference.py",
+    "lines": 367,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compare XSim ROI corners with a robust software reference.\n\nThe reference is intentionally more capable than the streaming RTL.  For each\ncapture set it finds the large white START region, extracts its largest connected\ncomponent, fits four robust edge lines, and intersects those lines to obtain a\nquadrilateral.  That fixed START quadrilateral is then compared with every RTL\nframe in the set.  No human label is used to find the reference corners.",
+    "imports": [
+      "PIL",
+      "__future__",
+      "argparse",
+      "collections",
+      "csv",
+      "json",
+      "math",
+      "numpy",
+      "pathlib",
+      "typing"
+    ],
+    "definitions": [
+      {
+        "name": "otsu_threshold",
+        "line": 27,
+        "end_line": 50,
+        "doc": null
+      },
+      {
+        "name": "close_mask",
+        "line": 53,
+        "end_line": 67,
+        "doc": null
+      },
+      {
+        "name": "largest_component",
+        "line": 70,
+        "end_line": 97,
+        "doc": null
+      },
+      {
+        "name": "robust_line",
+        "line": 100,
+        "end_line": 115,
+        "doc": null
+      },
+      {
+        "name": "intersect_x_of_y_with_y_of_x",
+        "line": 118,
+        "end_line": 129,
+        "doc": null
+      },
+      {
+        "name": "detect_start_quad",
+        "line": 132,
+        "end_line": 204,
+        "doc": null
+      },
+      {
+        "name": "rtl_corners",
+        "line": 207,
+        "end_line": 211,
+        "doc": null
+      },
+      {
+        "name": "bounding_box",
+        "line": 214,
+        "end_line": 218,
+        "doc": null
+      },
+      {
+        "name": "box_iou",
+        "line": 221,
+        "end_line": 230,
+        "doc": null
+      },
+      {
+        "name": "load_labels",
+        "line": 233,
+        "end_line": 240,
+        "doc": null
+      },
+      {
+        "name": "annotate",
+        "line": 243,
+        "end_line": 260,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 263,
+        "end_line": 363,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "result_dir",
+      "--review",
+      "--max-corner-error",
+      "--min-box-iou"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/export_directional_dual_rtl.py",
+    "lines": 260,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Train and export the two directional degree-2 classifiers for RTL.\n\nBoth classifiers consume the same seven per-cell inputs (center, N, SE, S,\nSW, W, NW).  The PCA30 transform is fused into its final linear SVM before\nexport, so RTL evaluates two coefficient sets over one shared polynomial term\nstream.  Division by the START-frame reference is removed by multiplying the\ndecision equation by the positive reference squared.",
+    "imports": [
+      "PIL",
+      "argparse",
+      "cell_error_report",
+      "experiments.compare_directional_pca_lda",
+      "experiments.explore_hardware_features",
+      "explore_directional_neighbors",
+      "json",
+      "numpy",
+      "pathlib",
+      "sklearn.decomposition",
+      "sklearn.preprocessing",
+      "sklearn.svm"
+    ],
+    "definitions": [
+      {
+        "name": "expand_from_standardized",
+        "line": 26,
+        "end_line": 48,
+        "doc": "Expand a polynomial in z=(x-mean)/scale into raw x coordinates."
+      },
+      {
+        "name": "integer_inputs",
+        "line": 51,
+        "end_line": 88,
+        "doc": "Rebuild integer circle sums in exactly the same order as edn.build."
+      },
+      {
+        "name": "quantize",
+        "line": 91,
+        "end_line": 95,
+        "doc": null
+      },
+      {
+        "name": "integer_score",
+        "line": 98,
+        "end_line": 105,
+        "doc": null
+      },
+      {
+        "name": "emit_sv_function",
+        "line": 108,
+        "end_line": 116,
+        "doc": null
+      },
+      {
+        "name": "write_tb_vectors",
+        "line": 119,
+        "end_line": 166,
+        "doc": "Write START/DATA/END vectors made from the latest warped grid images."
+      },
+      {
+        "name": "main",
+        "line": 169,
+        "end_line": 256,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--frames",
+      "--grades",
+      "--image-dir",
+      "--golden-jsonl",
+      "--out",
+      "--coefficient-bits",
+      "--value-shift"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/export_linear_rule.py",
+    "lines": 196,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Division-free linear cell rule (method I) for the RTL: cross-validated, then exported.\n\nModel I = LinearSVC on [mean/white, neighbor_mean/white] (see svm_cv_report.py).\nBecause the features are the cell mean and the neighbor mean divided by the same\nframe white reference, the decision is\n\n      sign( a*mean + b*nb + c*white )          (white > 0)\n\ni.e. no divider, no bias, no variance/max/min accumulators. In terms of the\ninteger per-cell sums S (81 pixels of the circle) already produced by the sampler:\n\n      score = Wc * S_cell  +  Wn[n] * sum(S of the n neighbors)  +  Ww * sum(S of the 4 corners)\n      bit   = score > 0\n\nwith n = 2 (grid corner), 3 (edge) or 4 (interior); the 1/n of the neighbor mean\nand the 1/81 and 1/4 of the means are folded into Wn[n], Wc and Ww.\n\nThis script (1) cross-validates leave-one-capture-set-out with float weights,\nwith the division-free float form (must give identical bits), and with integer\nweights of several widths; (2) trains on all payload cells and prints the\nconstants. It scores payload cells of DATA frames only, like svm_cv_report.py.\n\n  python export_linear_rule.py --frames results.json --grades symbols_review.json       --image-dir sim/.../camera_gray [--white-ref mean4|median4|max4] [--bits 12] [--out linear_rule]",
+    "imports": [
+      "PIL",
+      "argparse",
+      "cell_error_report",
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "sklearn.preprocessing",
+      "sklearn.svm",
+      "svm_cv_report",
+      "sys",
+      "warnings"
+    ],
+    "definitions": [
+      {
+        "name": "white_ref",
+        "line": 38,
+        "end_line": 51,
+        "doc": "Frame white reference: one number, or (bilinear) one value per cell."
+      },
+      {
+        "name": "n_neighbors",
+        "line": 53,
+        "end_line": 55,
+        "doc": null
+      },
+      {
+        "name": "build",
+        "line": 57,
+        "end_line": 104,
+        "doc": null
+      },
+      {
+        "name": "fit",
+        "line": 106,
+        "end_line": 115,
+        "doc": null
+      },
+      {
+        "name": "float_predict_sklearn",
+        "line": 117,
+        "end_line": 118,
+        "doc": null
+      },
+      {
+        "name": "rule_float",
+        "line": 120,
+        "end_line": 122,
+        "doc": null
+      },
+      {
+        "name": "int_constants",
+        "line": 124,
+        "end_line": 134,
+        "doc": null
+      },
+      {
+        "name": "rule_int",
+        "line": 136,
+        "end_line": 140,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 142,
+        "end_line": 193,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--frames",
+      "--grades",
+      "--image-dir",
+      "--golden-jsonl",
+      "--white-ref",
+      "--bits",
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/export_rgb_integer.py",
+    "lines": 374,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Fold a frozen linear RGB model onto 81-pixel sums, then quantize and audit.\n\nSelection uses development DATA and a declared global score-error budget.\nRegression and synthetic boundary probes never choose the fractional precision.\nNo RTL classifier is instantiated or simulated by this tool.",
+    "imports": [
+      "__future__",
+      "argparse",
+      "csv",
+      "fractions",
+      "itertools",
+      "numpy",
+      "pathlib",
+      "rgb.build_rgb_dataset",
+      "rgb.frozen_sources",
+      "rgb.train_rgb_models"
+    ],
+    "definitions": [
+      {
+        "name": "signed_width",
+        "line": 26,
+        "end_line": 32,
+        "doc": null
+      },
+      {
+        "name": "fold_model",
+        "line": 35,
+        "end_line": 54,
+        "doc": null
+      },
+      {
+        "name": "checked_sums",
+        "line": 57,
+        "end_line": 63,
+        "doc": null
+      },
+      {
+        "name": "float_scores",
+        "line": 66,
+        "end_line": 70,
+        "doc": null
+      },
+      {
+        "name": "arithmetic_bounds",
+        "line": 73,
+        "end_line": 99,
+        "doc": "Exact ranges for every product and bias,R,G,B accumulation prefix."
+      },
+      {
+        "name": "score_error_bounds",
+        "line": 102,
+        "end_line": 116,
+        "doc": "Exact rational extrema for the float64 folded coefficients over the cube."
+      },
+      {
+        "name": "quantize",
+        "line": 119,
+        "end_line": 135,
+        "doc": null
+      },
+      {
+        "name": "integer_scores",
+        "line": 138,
+        "end_line": 148,
+        "doc": null
+      },
+      {
+        "name": "as_sums",
+        "line": 151,
+        "end_line": 152,
+        "doc": null
+      },
+      {
+        "name": "source_inputs",
+        "line": 155,
+        "end_line": 172,
+        "doc": null
+      },
+      {
+        "name": "save_rows",
+        "line": 175,
+        "end_line": 178,
+        "doc": null
+      },
+      {
+        "name": "select",
+        "line": 181,
+        "end_line": 220,
+        "doc": null
+      },
+      {
+        "name": "synthetic_sets",
+        "line": 223,
+        "end_line": 243,
+        "doc": null
+      },
+      {
+        "name": "compare",
+        "line": 246,
+        "end_line": 262,
+        "doc": null
+      },
+      {
+        "name": "export_svh",
+        "line": 265,
+        "end_line": 281,
+        "doc": null
+      },
+      {
+        "name": "validate",
+        "line": 284,
+        "end_line": 356,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 359,
+        "end_line": 370,
+        "doc": null
+      },
+      {
+        "name": "literal",
+        "line": 267,
+        "end_line": 268,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "stage",
+      "--float-experiment",
+      "--registry",
+      "--combined",
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/prepare_rgb_frame_vectors.py",
+    "lines": 110,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Prepare RGB888 rasters and cell-level integer references for RTL simulation.",
+    "imports": [
+      "PIL",
+      "__future__",
+      "argparse",
+      "collections",
+      "numpy",
+      "pathlib",
+      "rgb.build_rgb_dataset",
+      "rgb.train_rgb_models",
+      "rtl_validation.export_rgb_integer"
+    ],
+    "definitions": [
+      {
+        "name": "sample_sums",
+        "line": 16,
+        "end_line": 26,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 29,
+        "end_line": 106,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--registry",
+      "--integer-dir",
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/rgb_corpus_sim.py",
+    "lines": 167,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Generate and audit full-corpus pixel-to-symbol RTL simulation evidence.\n\nOnly the original seven groups have independent cell annotations. Other groups\nretain explicitly provisional reference transfer based on visual frame patterns.",
+    "imports": [
+      "PIL",
+      "argparse",
+      "csv",
+      "json",
+      "labeling.label_rgb_pilot",
+      "numpy",
+      "pathlib",
+      "re",
+      "rgb.build_rgb_dataset",
+      "rgb.train_rgb_models",
+      "rtl_validation.export_rgb_integer",
+      "rtl_validation.prepare_rgb_frame_vectors"
+    ],
+    "definitions": [
+      {
+        "name": "inputs",
+        "line": 21,
+        "end_line": 41,
+        "doc": null
+      },
+      {
+        "name": "prepare",
+        "line": 44,
+        "end_line": 94,
+        "doc": null
+      },
+      {
+        "name": "verify",
+        "line": 97,
+        "end_line": 155,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 158,
+        "end_line": 164,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "stage",
+      "--prepared",
+      "--out",
+      "--run-dir"
+    ]
+  },
+  {
+    "path": "dataset/rtl_validation/run_cubeocc_top_image_sim.py",
     "lines": 271,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -2218,7 +3502,7 @@
     ]
   },
   {
-    "path": "dataset/run_grayscale_grid_rtl_sim.py",
+    "path": "dataset/rtl_validation/run_grayscale_grid_rtl_sim.py",
     "lines": 206,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -2282,7 +3566,7 @@
     ]
   },
   {
-    "path": "dataset/run_roi_rtl_sim.py",
+    "path": "dataset/rtl_validation/run_roi_rtl_sim.py",
     "lines": 272,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -2382,7 +3666,7 @@
     ]
   },
   {
-    "path": "dataset/run_roi_warp_grid_rtl_sim.py",
+    "path": "dataset/rtl_validation/run_roi_warp_grid_rtl_sim.py",
     "lines": 308,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -2465,227 +3749,17 @@
     ]
   },
   {
-    "path": "dataset/serve_grayscale_grid_review.py",
-    "lines": 28,
+    "path": "dataset/tests/__init__.py",
+    "lines": 1,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
-    "purpose": "Open the CubeOCC FPGA grayscale grid review page.",
-    "imports": [
-      "argparse",
-      "http.server",
-      "pathlib",
-      "webbrowser"
-    ],
-    "definitions": [
-      {
-        "name": "main",
-        "line": 13,
-        "end_line": 24,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--port"
-    ]
+    "purpose": "Regression checks for the reorganized dataset tools.",
+    "imports": [],
+    "definitions": [],
+    "cli_arguments": []
   },
   {
-    "path": "dataset/serve_roi_comparison_review.py",
-    "lines": 30,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Serve the Python-versus-FPGA ROI comparison review UI.",
-    "imports": [
-      "__future__",
-      "argparse",
-      "http.server",
-      "pathlib",
-      "webbrowser"
-    ],
-    "definitions": [
-      {
-        "name": "main",
-        "line": 15,
-        "end_line": 26,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--port"
-    ]
-  },
-  {
-    "path": "dataset/serve_roi_rtl_review.py",
-    "lines": 30,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Serve the dependency-free RTL ROI review UI on localhost.",
-    "imports": [
-      "__future__",
-      "argparse",
-      "http.server",
-      "pathlib",
-      "webbrowser"
-    ],
-    "definitions": [
-      {
-        "name": "main",
-        "line": 15,
-        "end_line": 26,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--port"
-    ]
-  },
-  {
-    "path": "dataset/serve_symbols_review.py",
-    "lines": 28,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Serve the CubeOCC symbol classification review page.",
-    "imports": [
-      "argparse",
-      "http.server",
-      "pathlib",
-      "webbrowser"
-    ],
-    "definitions": [
-      {
-        "name": "main",
-        "line": 13,
-        "end_line": 24,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--port"
-    ]
-  },
-  {
-    "path": "dataset/svm_cv_report.py",
-    "lines": 342,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "SVM cross-validation with linear / poly2 / rbf kernels.\n\nUsage:\n  python svm_cv_report.py --frames symbols_review.json       --image-dir sim/cubeocc_top_all_guard/camera_gray       [--preprocess none|gaussian|opt4]       [--kernel linear|poly2|rbf|rbf-exact|both]       [--nonlinear-only] [--rbf-components 100] [--n-jobs -1]       [--out svm_cv]",
-    "imports": [
-      "PIL",
-      "argparse",
-      "cell_error_report",
-      "csv",
-      "joblib",
-      "json",
-      "numpy",
-      "pandas",
-      "pathlib",
-      "sklearn.kernel_approximation",
-      "sklearn.pipeline",
-      "sklearn.preprocessing",
-      "sklearn.svm",
-      "sys",
-      "warnings"
-    ],
-    "definitions": [
-      {
-        "name": "poly2_n_terms",
-        "line": 43,
-        "end_line": 44,
-        "doc": null
-      },
-      {
-        "name": "cost_class",
-        "line": 47,
-        "end_line": 54,
-        "doc": null
-      },
-      {
-        "name": "preprocess_opt4",
-        "line": 57,
-        "end_line": 63,
-        "doc": null
-      },
-      {
-        "name": "preprocess_gaussian",
-        "line": 66,
-        "end_line": 70,
-        "doc": null
-      },
-      {
-        "name": "two_means",
-        "line": 73,
-        "end_line": 81,
-        "doc": null
-      },
-      {
-        "name": "cell_stats",
-        "line": 84,
-        "end_line": 90,
-        "doc": null
-      },
-      {
-        "name": "neighbor_mean",
-        "line": 93,
-        "end_line": 103,
-        "doc": null
-      },
-      {
-        "name": "resolve_gamma",
-        "line": 106,
-        "end_line": 111,
-        "doc": null
-      },
-      {
-        "name": "make_classifier",
-        "line": 114,
-        "end_line": 133,
-        "doc": null
-      },
-      {
-        "name": "fit_one_task",
-        "line": 136,
-        "end_line": 142,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 145,
-        "end_line": 338,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--frames",
-      "--image-dir",
-      "--grades",
-      "--golden-jsonl",
-      "--preprocess",
-      "--gauss-sigma",
-      "--kernel",
-      "--rbf-gamma",
-      "--rbf-components",
-      "--nonlinear-only",
-      "--n-jobs",
-      "--worst",
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/symbols_review.html",
-    "lines": 96,
-    "inspection": "full text decoded; structural extraction only",
-    "first_nonempty_lines": [
-      "<!doctype html>",
-      "<html lang=\"en\">",
-      "<head>",
-      "  <meta charset=\"utf-8\">",
-      "  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
-      "  <title>CubeOCC Symbol Classification Review</title>",
-      "  <style>",
-      "    :root { color-scheme: dark; font: 15px Segoe UI, sans-serif; background:#101317; color:#edf1f5; }"
-    ]
-  },
-  {
-    "path": "dataset/test_build_rgb_dataset.py",
+    "path": "dataset/tests/test_build_rgb_dataset.py",
     "lines": 39,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -2730,18 +3804,18 @@
     "cli_arguments": []
   },
   {
-    "path": "dataset/test_export_rgb_integer.py",
+    "path": "dataset/tests/test_export_rgb_integer.py",
     "lines": 113,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
     "purpose": null,
     "imports": [
       "copy",
-      "export_rgb_integer",
       "itertools",
       "json",
       "numpy",
       "pathlib",
+      "rtl_validation.export_rgb_integer",
       "tempfile",
       "types",
       "unittest",
@@ -2824,13 +3898,13 @@
     "cli_arguments": []
   },
   {
-    "path": "dataset/test_label_rgb_pilot.py",
+    "path": "dataset/tests/test_label_rgb_pilot.py",
     "lines": 50,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
     "purpose": "Fail-closed tests for reference association and RGB metadata boundaries.",
     "imports": [
-      "label_rgb_pilot",
+      "labeling.label_rgb_pilot",
       "unittest"
     ],
     "definitions": [
@@ -2880,7 +3954,7 @@
     "cli_arguments": []
   },
   {
-    "path": "dataset/test_prepare_rgb_pilot.py",
+    "path": "dataset/tests/test_prepare_rgb_pilot.py",
     "lines": 70,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -2889,8 +3963,8 @@
       "PIL",
       "cv2",
       "numpy",
-      "prepare_monitor_capture",
-      "prepare_rgb_pilot",
+      "preprocessing.prepare_monitor_capture",
+      "preprocessing.prepare_rgb_pilot",
       "unittest"
     ],
     "definitions": [
@@ -2946,48 +4020,41 @@
     "cli_arguments": []
   },
   {
-    "path": "dataset/test_svm_eval.py",
-    "lines": 177,
+    "path": "dataset/tests/test_rgb_calibration_entry.py",
+    "lines": 16,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
-    "purpose": null,
+    "purpose": "Keep the calibration entry points and review paths aligned.",
     "imports": [
-      "PIL",
-      "collections",
-      "csv",
-      "json",
-      "numpy",
-      "os",
-      "pathlib",
-      "sklearn.metrics",
-      "sklearn.preprocessing",
-      "sklearn.svm",
-      "warnings"
+      "evaluate_rgb_calibration",
+      "review_rgb_failures",
+      "rgb",
+      "unittest"
     ],
     "definitions": [
       {
-        "name": "cell_stats",
-        "line": 29,
-        "end_line": 35,
+        "name": "CalibrationEntryTest",
+        "line": 9,
+        "end_line": 16,
         "doc": null
       },
       {
-        "name": "neighbor_mean",
-        "line": 37,
-        "end_line": 47,
+        "name": "test_saved_commands_use_the_same_evaluator",
+        "line": 10,
+        "end_line": 12,
         "doc": null
       },
       {
-        "name": "main",
-        "line": 49,
-        "end_line": 174,
+        "name": "test_calibration_reads_the_review_cases",
+        "line": 14,
+        "end_line": 16,
         "doc": null
       }
     ],
     "cli_arguments": []
   },
   {
-    "path": "dataset/test_train_rgb_models.py",
+    "path": "dataset/tests/test_train_rgb_models.py",
     "lines": 93,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
@@ -3059,370 +4126,6 @@
         "name": "test_existing_selection_and_evaluation_are_protected",
         "line": 81,
         "end_line": 89,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/train_rgb_models.py",
-    "lines": 400,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Select RGB models on development capture groups, then evaluate frozen models.\n\nThe select/evaluate boundary prevents heldout scores influencing model selection.\nAll targets are reviewed sender labels; only three declared color features enter\nthe estimators. This is an offline float experiment, not an RTL receiver test.",
-    "imports": [
-      "__future__",
-      "argparse",
-      "build_rgb_dataset",
-      "collections",
-      "csv",
-      "itertools",
-      "joblib",
-      "json",
-      "label_rgb_pilot",
-      "numpy",
-      "pathlib",
-      "platform",
-      "scipy",
-      "sklearn",
-      "sklearn.exceptions",
-      "sklearn.metrics",
-      "sklearn.model_selection",
-      "sklearn.multioutput",
-      "sklearn.pipeline",
-      "sklearn.preprocessing",
-      "sklearn.svm",
-      "warnings"
-    ],
-    "definitions": [
-      {
-        "name": "symbols_to_bits",
-        "line": 39,
-        "end_line": 43,
-        "doc": null
-      },
-      {
-        "name": "bits_to_symbols",
-        "line": 46,
-        "end_line": 50,
-        "doc": null
-      },
-      {
-        "name": "learn_threshold",
-        "line": 53,
-        "end_line": 66,
-        "doc": "Minimize training bit errors; choose widest finite gap on a tie."
-      },
-      {
-        "name": "candidate_grid",
-        "line": 69,
-        "end_line": 77,
-        "doc": null
-      },
-      {
-        "name": "feature_array",
-        "line": 80,
-        "end_line": 85,
-        "doc": null
-      },
-      {
-        "name": "fit_model",
-        "line": 88,
-        "end_line": 106,
-        "doc": null
-      },
-      {
-        "name": "predict",
-        "line": 109,
-        "end_line": 113,
-        "doc": null
-      },
-      {
-        "name": "metrics",
-        "line": 116,
-        "end_line": 144,
-        "doc": null
-      },
-      {
-        "name": "development_folds",
-        "line": 147,
-        "end_line": 156,
-        "doc": null
-      },
-      {
-        "name": "ranking",
-        "line": 159,
-        "end_line": 165,
-        "doc": null
-      },
-      {
-        "name": "export_float",
-        "line": 168,
-        "end_line": 182,
-        "doc": null
-      },
-      {
-        "name": "predict_float",
-        "line": 185,
-        "end_line": 198,
-        "doc": null
-      },
-      {
-        "name": "load_verified",
-        "line": 201,
-        "end_line": 221,
-        "doc": null
-      },
-      {
-        "name": "prediction_rows",
-        "line": 224,
-        "end_line": 229,
-        "doc": null
-      },
-      {
-        "name": "select",
-        "line": 232,
-        "end_line": 304,
-        "doc": null
-      },
-      {
-        "name": "payload_recovery",
-        "line": 307,
-        "end_line": 333,
-        "doc": null
-      },
-      {
-        "name": "evaluate",
-        "line": 336,
-        "end_line": 383,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 386,
-        "end_line": 396,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "stage",
-      "--registry",
-      "--combined",
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/train_v2_svm.py",
-    "lines": 206,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": null,
-    "imports": [
-      "PIL",
-      "collections",
-      "csv",
-      "json",
-      "numpy",
-      "os",
-      "pathlib",
-      "sklearn.metrics",
-      "sklearn.preprocessing",
-      "sklearn.svm",
-      "warnings"
-    ],
-    "definitions": [
-      {
-        "name": "preprocess_image",
-        "line": 24,
-        "end_line": 26,
-        "doc": null
-      },
-      {
-        "name": "extract_cell_features",
-        "line": 28,
-        "end_line": 54,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 57,
-        "end_line": 203,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/visualize_directional_pca30.py",
-    "lines": 216,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Visual atlas and 2D/3D divider slices for the directional PCA30 model.",
-    "imports": [
-      "argparse",
-      "compare_directional_pca_lda",
-      "explore_directional_neighbors",
-      "json",
-      "matplotlib",
-      "matplotlib.lines",
-      "matplotlib.pyplot",
-      "numpy",
-      "pathlib",
-      "sklearn.decomposition",
-      "sklearn.preprocessing",
-      "sklearn.svm"
-    ],
-    "definitions": [
-      {
-        "name": "main",
-        "line": 13,
-        "end_line": 212,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--frames",
-      "--grades",
-      "--image-dir",
-      "--golden-jsonl",
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/rgb/__init__.py",
-    "lines": 1,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "RGB receiver evaluation tools.",
-    "imports": [],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/rgb/evaluate_calibration.py",
-    "lines": 199,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Evaluate exposure and colour calibration with nested capture-group validation.",
-    "imports": [
-      "argparse",
-      "collections",
-      "csv",
-      "dataset_io",
-      "joblib",
-      "numpy",
-      "pathlib",
-      "rgb.paths",
-      "scipy.stats",
-      "sklearn.model_selection",
-      "tempfile",
-      "train_rgb_models"
-    ],
-    "definitions": [
-      {
-        "name": "frame_features",
-        "line": 22,
-        "end_line": 31,
-        "doc": "Use only this frame's unlabelled cell means and its group's START image."
-      },
-      {
-        "name": "records",
-        "line": 34,
-        "end_line": 36,
-        "doc": null
-      },
-      {
-        "name": "inputs",
-        "line": 39,
-        "end_line": 90,
-        "doc": null
-      },
-      {
-        "name": "fit",
-        "line": 93,
-        "end_line": 94,
-        "doc": null
-      },
-      {
-        "name": "select",
-        "line": 97,
-        "end_line": 111,
-        "doc": null
-      },
-      {
-        "name": "message",
-        "line": 114,
-        "end_line": 121,
-        "doc": null
-      },
-      {
-        "name": "evaluate",
-        "line": 124,
-        "end_line": 181,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 184,
-        "end_line": 195,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--out"
-    ]
-  },
-  {
-    "path": "dataset/rgb/paths.py",
-    "lines": 5,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Input corpus and reviewed calibration evidence for the November experiment.",
-    "imports": [
-      "dataset_io"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/tests/__init__.py",
-    "lines": 1,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Regression checks for the reorganized dataset tools.",
-    "imports": [],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/tests/test_rgb_calibration_entry.py",
-    "lines": 16,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Keep the calibration entry points and review paths aligned.",
-    "imports": [
-      "evaluate_rgb_calibration",
-      "review_rgb_failures",
-      "rgb",
-      "unittest"
-    ],
-    "definitions": [
-      {
-        "name": "CalibrationEntryTest",
-        "line": 9,
-        "end_line": 16,
-        "doc": null
-      },
-      {
-        "name": "test_saved_commands_use_the_same_evaluator",
-        "line": 10,
-        "end_line": 12,
-        "doc": null
-      },
-      {
-        "name": "test_calibration_reads_the_review_cases",
-        "line": 14,
-        "end_line": 16,
         "doc": null
       }
     ],

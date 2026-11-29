@@ -6,7 +6,7 @@ from tests.test_label_rgb_pilot import *  # Preserve named unittest targets.
 def load_tests(loader, suite, pattern):
     if pattern is None:
         return loader.loadTestsFromModule(import_module("tests.test_label_rgb_pilot"))
-    return suite  # Discovery also visits dataset/tests.
+    return unittest.TestSuite()  # Discovery also visits dataset/tests.
 
 if __name__ == "__main__":
     unittest.main()

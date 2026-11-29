@@ -492,29 +492,18 @@
     "notes": "See file guide and validation notes; cleanup deletes experiment outputs and must not be run as a read-only review."
   },
   "dataset/audit_svm_pipeline.py": {
-    "status": "source_reviewed",
-    "sha256": "354d77e4f1bb773d4c251ed66e27b60d34c1a1166f82b1a090155dd2ec56e591",
-    "review_date": "2026-11-23",
-    "scope": "Feature generation, grouped folds, fitted transforms and export formulas inspected.",
-    "notes": "All-set majority labels and golden-aware alignment remain limitations."
+    "status": "targeted_source_review",
+    "sha256": "afaa2ed8b002dc453199e6b45f5fdd37c2e6741fb056694e8362bb743a00d519",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/export_linear_rule.py": {
-    "status": "source_reviewed",
-    "sha256": "123cf9d903496d3fff833ec074b6decb1bbbd897076a9a3617a3a78b9293921b",
-    "review_date": "2026-11-23",
-    "scope": "Feature generation, grouped folds, fitted transforms and export formulas inspected.",
-    "notes": "All-set majority labels and golden-aware alignment remain limitations.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": [
-      "B03",
-      "B09"
-    ],
-    "latest_general_review": "reviews/GENERAL_CODE_REVIEW.md",
-    "latest_output_impact_review": {
-      "report": "reviews/SAVED_OUTPUT_IMPACT_2026-11-24.md",
-      "sha256": "123cf9d903496d3fff833ec074b6decb1bbbd897076a9a3617a3a78b9293921b"
-    }
+    "status": "targeted_source_review",
+    "sha256": "ae0745c6ddd66d8fd446298e6f572edbe363ae7d8e94cf603bfa2d6a0e62aa8e",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "sender/cubeocc_sender_gui.py": {
     "status": "targeted_source_review",
@@ -570,130 +559,87 @@
   },
   "dataset/check_linear_rule_rtl.py": {
     "status": "targeted_source_review",
-    "sha256": "0a129f94457b1ab31b4cd5c07628362cad07e1874cac5e5f161d758f2858aacf",
-    "review_date": "2026-11-23",
-    "scope": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read.",
-    "notes": "Do not infer full line-by-line review. Sender smoke checks passed; all other fresh execution limitations in 03_VALIDATION_AND_COMMANDS.txt.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": []
+    "sha256": "c21dee8a4afefe793701417bd8540fb3c3cc70fb0bb7ad85c377e939cc9bf46a",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/explore_directional_neighbors.py": {
     "status": "targeted_source_review",
-    "sha256": "d6a98d06e21dbd185e0427deb5a35ec39ec19c1afa96400db9764b2db57c3eb0",
-    "review_date": "2026-11-23",
-    "scope": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read.",
-    "notes": "Do not infer full line-by-line review. Sender smoke checks passed; all other fresh execution limitations in 03_VALIDATION_AND_COMMANDS.txt.",
-    "latest_general_review": "reviews/GENERAL_CODE_REVIEW.md"
+    "sha256": "998ba30c39b356c42dfb11a327995553b6738643dd4d1f1966d90f8a1258c612",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/cell_error_report.py": {
     "status": "targeted_source_review",
-    "sha256": "8e6bdb4b38f5d296113001b06b20e1aa1a22c0935b3c1a4d44426ff9b26e6cf1",
-    "review_date": "2026-11-23",
-    "scope": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read.",
-    "notes": "Do not infer full line-by-line review. Sender smoke checks passed; all other fresh execution limitations in 03_VALIDATION_AND_COMMANDS.txt.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": [
-      "B09"
-    ],
-    "latest_general_review": "reviews/GENERAL_CODE_REVIEW.md",
-    "latest_output_impact_review": {
-      "report": "reviews/SAVED_OUTPUT_IMPACT_2026-11-24.md",
-      "sha256": "8e6bdb4b38f5d296113001b06b20e1aa1a22c0935b3c1a4d44426ff9b26e6cf1"
-    }
+    "sha256": "a50564dad80d1a766177cee5171a9934f42f3f601866235879b21fb594c5c3f1",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/export_directional_dual_rtl.py": {
     "status": "targeted_source_review",
-    "sha256": "64b74a5efbda7227f75507e90e1c85406664dc8bcbed45c25f476c323074e7e4",
-    "review_date": "2026-11-23",
-    "scope": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read.",
-    "notes": "Do not infer full line-by-line review. Sender smoke checks passed; all other fresh execution limitations in 03_VALIDATION_AND_COMMANDS.txt.",
-    "latest_general_review": "reviews/GENERAL_CODE_REVIEW.md"
+    "sha256": "9cc38df363f2dfbdc6236c57819adcdf33ef1a0d5e990d7f4c954a7ad5b69c93",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/run_cubeocc_top_image_sim.py": {
     "status": "targeted_source_review",
-    "sha256": "73faf41be620349a8fdd8df8a165f02aa8cf0e73485a6e2abee5e8fbb8c1d9c7",
-    "review_date": "2026-11-23",
-    "scope": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read.",
-    "notes": "Do not infer full line-by-line review. Sender smoke checks passed; all other fresh execution limitations in 03_VALIDATION_AND_COMMANDS.txt.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": [
-      "B01"
-    ],
-    "latest_general_review": "reviews/GENERAL_CODE_REVIEW.md",
-    "latest_output_impact_review": {
-      "report": "reviews/SAVED_OUTPUT_IMPACT_2026-11-24.md",
-      "sha256": "73faf41be620349a8fdd8df8a165f02aa8cf0e73485a6e2abee5e8fbb8c1d9c7"
-    }
+    "sha256": "9e4ac61bf8c650ff556f384d05e64cf9bdbff2f45aa3c906989520c12f1c6bb5",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/svm_cv_report.py": {
     "status": "targeted_source_review",
-    "sha256": "c07348e294a102b2662a94ef5bf61060a8ac6ba87ba888c28bd893dddbe7f323",
-    "review_date": "2026-11-23",
-    "scope": "Important implementation sections inspected; complete function/class inventory parsed. Some bodies only partially read.",
-    "notes": "Do not infer full line-by-line review. Sender smoke checks passed; all other fresh execution limitations in 03_VALIDATION_AND_COMMANDS.txt.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": [
-      "B09"
-    ]
+    "sha256": "1b62ba64da34a54a0061b2de3faaf549d8743af142fbfcd9c9a8e79378dffbe3",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/ambiguity_report.py": {
-    "status": "structure_reviewed",
-    "sha256": "922ae4263a3367197dd1070872c70957324140ce5b8ae0f8603168cf17706172",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": []
+    "status": "targeted_source_review",
+    "sha256": "149ab36472d904911c5b0db583310805f1c56243d70fcdeb411a90b88a104cb9",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/compare_directional_pca_lda.py": {
-    "status": "structure_reviewed",
-    "sha256": "a4c82f8473157cd6f1b3400e155fa40af35fbf186492c886168ac73297661100",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "7563f15d34752c33fc25058520fb2624fcd259390ed8d616d3ebe5fa7b0e8e4f",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/compare_feature_reduction.py": {
-    "status": "structure_reviewed",
-    "sha256": "bde1ab8e8a66268d05d2f2316277b757fe0c87f5740b0693249f5aff4e406546",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "9d7cc7f3f9c076ac7ffb03d5e7bca23dde5f1cbe40fc955ba50de8f11b738f84",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/compare_roi_reference.py": {
-    "status": "structure_reviewed",
-    "sha256": "2f5cb0736e1a6cab688094a0628de872860a9ee165b20432e79ea8760a2fdc86",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "cfd36600056df750a48ce703510785036360c9a75ede7049c17046c776c20d07",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/evaluate_ambiguous_flag.py": {
-    "status": "structure_reviewed",
-    "sha256": "ce6d3f25825dbc5f95eef632864a5a9aeeaa3f7b7edff948c932fb8e4916e4b7",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": [
-      "B02"
-    ],
-    "latest_general_review": "reviews/GENERAL_CODE_REVIEW.md",
-    "latest_output_impact_review": {
-      "report": "reviews/SAVED_OUTPUT_IMPACT_2026-11-24.md",
-      "sha256": "ce6d3f25825dbc5f95eef632864a5a9aeeaa3f7b7edff948c932fb8e4916e4b7"
-    }
+    "status": "targeted_source_review",
+    "sha256": "c9ccd94a008c124d282527773afd4777203028b186c617dde5d0e6eeaa20ee98",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/explore_hardware_features.py": {
-    "status": "structure_reviewed",
-    "sha256": "a9a6df0ec220071a7f1fefa3f34f16e5c74cf32bcc255b8ac693c67640c81295",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "df08d873f5a41f2a2d27b5350f5843a28020ba5fe9387dfccb3ccfacc4bc6b3f",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/export_svm_weights.py": {
     "status": "structure_reviewed",
@@ -703,43 +649,25 @@
     "notes": "Use catalog/dataset.json for exact definitions and line numbers."
   },
   "dataset/extract_frames_grayscale.py": {
-    "status": "structure_reviewed",
-    "sha256": "33f8b65e094260542b6e4313672cfbfa7f6fee723f16fb05d0785a3348c687f3",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": []
+    "status": "targeted_source_review",
+    "sha256": "22403ecec4201fe3b107e777b312510307f33870f22610d82bcd6eb3d7f621d5",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/extract_frames_rgb.py": {
-    "status": "structure_reviewed",
-    "sha256": "774fbecf54ecc49505d20417e0e579e41d613a8d1133266549fe60e2be488b11",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": [
-      "B11",
-      "B14"
-    ],
-    "latest_general_review": "reviews/GENERAL_CODE_REVIEW.md",
-    "latest_rgb_review": {
-      "report": "rgb/PLAN_2026-11-27.md",
-      "sha256": "774fbecf54ecc49505d20417e0e579e41d613a8d1133266549fe60e2be488b11",
-      "scope": "Relevant RGB decisions or channel/data width interfaces only"
-    }
+    "status": "targeted_source_review",
+    "sha256": "bb66aefd1e95eda3102e4ef17d03f9b1d79e915734e38c5054743690b2d69f2e",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/feature_correlation_pca.py": {
-    "status": "structure_reviewed",
-    "sha256": "a766d1e5ba5925244a2a8bef5acca5e68a46b0fbf45ced7638cd4f626523f360",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": []
+    "status": "targeted_source_review",
+    "sha256": "79f4610fd7b83a8ea1594c4f99c7da95334f5bea68f88ceb98e10fd61fa8c96b",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/find_missed_bads.py": {
     "status": "structure_reviewed",
@@ -749,102 +677,88 @@
     "notes": "Use catalog/dataset.json for exact definitions and line numbers."
   },
   "dataset/prepare_monitor_capture.py": {
-    "status": "structure_reviewed",
-    "sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_rgb_review": {
-      "report": "rgb/PLAN_2026-11-27.md",
-      "sha256": "5205ba31f6230c41e87f513edc23833a4cd518a24f0566c639674f96153820ee",
-      "scope": "Relevant RGB decisions or channel/data width interfaces only"
-    }
+    "status": "targeted_source_review",
+    "sha256": "f011e54e80a99260c4b249c205a7d11692eaa9ef4f65b38b18833b72f92930cd",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/preprocess_dashboard.py": {
-    "status": "structure_reviewed",
-    "sha256": "f1ad2b9f133a151b583a137808a1bd7e374d4c02260737d94b036cf80d9b3f45",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": []
+    "status": "targeted_source_review",
+    "sha256": "cfd53b35c4c4500df1b11f3f39e2a34905d0505abbf975f2d1101bd4c32cc835",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/preprocess_visualize.py": {
-    "status": "structure_reviewed",
-    "sha256": "f4f32e48a131f9d446fbf3548ec873a45b80138d93976cca8a4d3e9ff8aa3802",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": []
+    "status": "targeted_source_review",
+    "sha256": "ab0dd3f16b521c1d5a42d7a6fcfc9736c26bb980fc44d10c2d10013fb9484c21",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/roi_corner_labeler.py": {
-    "status": "structure_reviewed",
-    "sha256": "ecc2f974580a70988cff196fe75c34f84b0d9a877e94b593c3789731627043ad",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "89273a2adf8671991f70e9b840510c784120afd599b42bc1b02d1c818243008a",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/roi_start_detector_model.py": {
-    "status": "structure_reviewed",
-    "sha256": "24b71bdb0d267242dd8e9a52ed29e264d57396b74fc8915302776eb288f23a8d",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "91c781f5bc5c56a006aa26a8fc9eef99f8918bb3005d1831455d381057671345",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/run_grayscale_grid_rtl_sim.py": {
-    "status": "structure_reviewed",
-    "sha256": "88f7706c1cf11815189bf5d6f5ff8b857f8dab09b619b35700afda4d8e1daf41",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "c9811ac6b7d347b9f21d3c3d254936187ee913c051ea6fef04aa21fb65ffb3ca",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/run_roi_rtl_sim.py": {
-    "status": "structure_reviewed",
-    "sha256": "7cf88a856f232ff22782ef2705654826688bb3523663024c9586f3598618aaf6",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "724c4be118c3c179b954c04c64bc8e0b6e4d5c47a8bf31f80cd0e25982e133d8",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/run_roi_warp_grid_rtl_sim.py": {
-    "status": "structure_reviewed",
-    "sha256": "0ec258ffceb663ebad73088deb9ed6e8e53e2b2592c0ad2b67130775f8ccb56b",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "9078aba512dc792c43557be43f2b3cbd3983eed653f6106a0f61886aabc5ee9a",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/serve_grayscale_grid_review.py": {
-    "status": "structure_reviewed",
-    "sha256": "21d89078e6ec5ca19c523998c6939d08c215f2d8597028d1618307f04a1502bd",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "e31fbd1e39b0b93c57d068d7fcbb040e4dd01b722904f464f36682ed90c5a2da",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/serve_roi_comparison_review.py": {
-    "status": "structure_reviewed",
-    "sha256": "b3eb2dac4131fba1e5e0aac6315dc8f9dc6a6dcc21bd6ba55d5e15a10c7cb368",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "7f13a300d28e56936208da423891fae811640570d0817515012a52c4461b62a6",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/serve_roi_rtl_review.py": {
-    "status": "structure_reviewed",
-    "sha256": "697cb8bb915e6b726453dfcecd045c8f53a7ab987eedc50444339d54cc21ee7b",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "5f01821a77c752f81416669996c269a4b5729d04447176ad582f88efb6565341",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/serve_symbols_review.py": {
-    "status": "structure_reviewed",
-    "sha256": "497823dfa3d225f7465d0f3972289e98c49cc32ea04fe7757db8b7093b280394",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": []
+    "status": "targeted_source_review",
+    "sha256": "4c1f5456f452c447ddb51915df0f285a43a8974fc01f6f04e1af092e444220c6",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/test_svm_eval.py": {
     "status": "structure_reviewed",
@@ -854,23 +768,18 @@
     "notes": "Use catalog/dataset.json for exact definitions and line numbers."
   },
   "dataset/train_v2_svm.py": {
-    "status": "structure_reviewed",
-    "sha256": "8d4055b3a5e527da73308ee4a1868534b2d943ee91a0e8facc858488de49167a",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers.",
-    "latest_review_document": "reviews/MOHSEN_CODE_REVIEW.md",
-    "latest_review_scope": "reviews/SCOPE.md",
-    "findings": [
-      "B09"
-    ]
+    "status": "targeted_source_review",
+    "sha256": "c8355232b66ed18f10230f325a12add90aa7fdaa367ecce33b8ed430ecbc7443",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/visualize_directional_pca30.py": {
-    "status": "structure_reviewed",
-    "sha256": "9cab3bcdcba852fb931a110c4ccb7943858d562d417dba433081dbc22d667568",
-    "review_date": "2026-11-23",
-    "scope": "Module purpose/docstring and AST function/import inventory inspected; full body semantic review pending.",
-    "notes": "Use catalog/dataset.json for exact definitions and line numbers."
+    "status": "targeted_source_review",
+    "sha256": "be1c45a3827c25f2a9663f0a2a630189de95c049d13539fd5f2a4b49157ac63e",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/grayscale_grid_review.html": {
     "status": "structure_reviewed",
@@ -1545,28 +1454,18 @@
     "latest_general_review": "reviews/GENERAL_CODE_REVIEW.md"
   },
   "dataset/prepare_rgb_pilot.py": {
-    "status": "source_reviewed",
-    "review_date": "2026-11-27",
-    "sha256": "74b69c73b518211d18ce4780e497f675f8d5f06a34e2b2719dc17ab82fe48406",
-    "scope": "Reviewed offline RGB geometry, white-component rejection of image-border and sparse reflections, three-marker END inference, immutable inputs and output protection; six accepted diverse sets visually checked. Not RTL or all-capture validation.",
-    "notes": "See rgb/PILOT_PREPROCESSING_2026-11-27.md and sim/rgb_baseline_pilot_20261127/validation.json",
-    "latest_rgb_review": {
-      "report": "rgb/DIVERSE_DATASET_2026-11-27.md",
-      "sha256": "74b69c73b518211d18ce4780e497f675f8d5f06a34e2b2719dc17ab82fe48406",
-      "scope": "Reviewed offline RGB geometry, white-component rejection of image-border and sparse reflections, three-marker END inference, immutable inputs and output protection; six accepted diverse sets visually checked. Not RTL or all-capture validation."
-    }
+    "status": "targeted_source_review",
+    "sha256": "a06fb61abced8487b3441c2d817b34ada0c555310061273acd9d57d6037f427b",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/test_prepare_rgb_pilot.py": {
-    "status": "source_reviewed",
-    "review_date": "2026-11-27",
-    "sha256": "db154cfd040f9371f66f1c3611c0e62a6433c23fc263f79e5fe465fcf7de888c",
-    "scope": "Five synthetic geometry tests including border glare/sparse keyboard reflection with END, projective colors, START, missing BR and no-white rejection. All passed.",
-    "notes": "See rgb/PILOT_PREPROCESSING_2026-11-27.md and sim/rgb_baseline_pilot_20261127/validation.json",
-    "latest_rgb_review": {
-      "report": "rgb/DIVERSE_DATASET_2026-11-27.md",
-      "sha256": "db154cfd040f9371f66f1c3611c0e62a6433c23fc263f79e5fe465fcf7de888c",
-      "scope": "Five synthetic geometry tests including border glare/sparse keyboard reflection with END, projective colors, START, missing BR and no-white rejection. All passed."
-    }
+    "status": "targeted_source_review",
+    "sha256": "a49a85a42b6c20fd3ab2775c4363cdbb31a950a1a81d112700622f6db1c53284",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "captures_rgb/MLCAP_001_Baseline_30fps_rgb/frame_00.jpg": {
     "status": "visually_reviewed",
@@ -1635,51 +1534,32 @@
     }
   },
   "dataset/label_rgb_pilot.py": {
-    "status": "source_reviewed",
-    "review_date": "2026-11-27",
-    "sha256": "76291e95cc50ee4aeebad8f916508984d8faa96fe8f3a2eb2aff9ad84121b10d",
-    "scope": "Reviewed full-pattern one-to-one reference matching, unique exact candidate, annotated-symbol payload reconstruction, input hashes, bit roles and no-overwrite behavior; six new real sets matched uniquely.",
-    "notes": "See rgb/PILOT_LABELING_2026-11-27.md and sim/rgb_baseline_pilot_20261127/labeling/validation.json",
-    "latest_rgb_review": {
-      "report": "rgb/DIVERSE_DATASET_2026-11-27.md",
-      "sha256": "76291e95cc50ee4aeebad8f916508984d8faa96fe8f3a2eb2aff9ad84121b10d",
-      "scope": "Reviewed full-pattern one-to-one reference matching, unique exact candidate, annotated-symbol payload reconstruction, input hashes, bit roles and no-overwrite behavior; six new real sets matched uniquely."
-    }
+    "status": "targeted_source_review",
+    "sha256": "f445c9ebe09166d3014e219a213b339a52b06aadd0899cf6790f015e74505891",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/test_label_rgb_pilot.py": {
-    "status": "source_reviewed",
-    "review_date": "2026-11-27",
-    "sha256": "8a6cc926bcbd0a764abec7e1bfc60bd9414e37768f8ea0eee675ac0efcbcac84",
-    "scope": "Six reference-selection/annotation/layout tests passed; no automatic classifier accuracy measured.",
-    "notes": "See rgb/PILOT_LABELING_2026-11-27.md and sim/rgb_baseline_pilot_20261127/labeling/validation.json",
-    "latest_rgb_review": {
-      "report": "rgb/DIVERSE_DATASET_2026-11-27.md",
-      "sha256": "8a6cc926bcbd0a764abec7e1bfc60bd9414e37768f8ea0eee675ac0efcbcac84",
-      "scope": "Six reference-selection/annotation/layout tests passed; no automatic classifier accuracy measured."
-    }
+    "status": "targeted_source_review",
+    "sha256": "3fb262a89c80334bc02d4aa3d4f94d7431222203840977f7fdca1c7c915ee9e1",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/build_rgb_dataset.py": {
-    "status": "source_reviewed",
-    "sha256": "f46f52adae2c078a3d3692fed9a4d0fed1c411a6c44cff82bf1f5d0107086c92",
+    "status": "targeted_source_review",
+    "sha256": "e99f60fd77fadb8cc8746973258d3d7312a198775a09c4bc8c07b9ffe35f76ce",
     "review_date": "2026-11-29",
-    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
-    "latest_rgb_review": {
-      "report": "rgb/DIVERSE_DATASET_2026-11-27.md",
-      "sha256": "6a47744e8fd16c0de3cabc2df13bdc3b2d5e0ce5c4733add9eb1e6ed31b96d5f",
-      "scope": "Reviewed explicit group registry, provenance checks, exact source/rectified duplicate rejection, CSV/pixel recomputation, truth and protocol bit validation, START calibration features and output protection. Real assembly of 2688 cells passed."
-    },
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
     "notes": "dataset/README.md"
   },
   "dataset/test_build_rgb_dataset.py": {
-    "status": "source_reviewed",
-    "sha256": "3ec401617ccd9689131a7782321e3b3cf4bb842965e3fd0e676f03ccbe9068a1",
-    "review_date": "2026-11-27",
-    "scope": "Four tests reject repeated groups, reused pilots, duplicated source images across groups, and stale feature sums. All passed.",
-    "latest_rgb_review": {
-      "report": "rgb/DIVERSE_DATASET_2026-11-27.md",
-      "sha256": "3ec401617ccd9689131a7782321e3b3cf4bb842965e3fd0e676f03ccbe9068a1",
-      "scope": "Four tests reject repeated groups, reused pilots, duplicated source images across groups, and stale feature sums. All passed."
-    }
+    "status": "targeted_source_review",
+    "sha256": "0072f61e22ad6aa9ad86dde17c338469606281b27cba6e4c2c1dab725ff25c23",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "sim/rgb_baseline_pilot_20261127/manifest.json": {
     "status": "source_reviewed",
@@ -2274,26 +2154,18 @@
     "notes": "rgb/DIVERSE_DATASET_2026-11-27.md"
   },
   "dataset/train_rgb_models.py": {
-    "status": "source_reviewed",
-    "sha256": "3fd209e920c147360e3e5e5930798c1f01f7f989eaf3f7cd7461da02337901f0",
-    "review_date": "2026-11-27",
-    "scope": "Reviewed dev-only LOGO selection, fold-local scaling, threshold and 3-bit/8-class SVM families, frozen selection/evaluation separation, physical vs message BER, float JSON export/replay and conditional payload recovery; executed 34 candidates/170 folds and 2 heldout groups. Offline DATA classification only, no quantization/RTL/guard/CLK test.",
-    "latest_rgb_review": {
-      "report": "rgb/MODEL_COMPARISON_2026-11-27.md",
-      "sha256": "3fd209e920c147360e3e5e5930798c1f01f7f989eaf3f7cd7461da02337901f0",
-      "scope": "Reviewed dev-only LOGO selection, fold-local scaling, threshold and 3-bit/8-class SVM families, frozen selection/evaluation separation, physical vs message BER, float JSON export/replay and conditional payload recovery; executed 34 candidates/170 folds and 2 heldout groups. Offline DATA classification only, no quantization/RTL/guard/CLK test."
-    }
+    "status": "targeted_source_review",
+    "sha256": "56fed846d84ec8729a20f0e4f0b0fedcdd8e5e6f1b11c291524a9874fa226757",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/test_train_rgb_models.py": {
-    "status": "source_reviewed",
-    "sha256": "d78adffa0acdea3185fddf83c2c8423a8a3717b41bbba4f691850f0deddfb73c",
-    "review_date": "2026-11-27",
-    "scope": "Nine new tests passed: RGB packing, threshold finite gap, message BER masks, role rejection, group leakage, feature metadata exclusion, float model replay, train-only scaler and no overwrite.",
-    "latest_rgb_review": {
-      "report": "rgb/MODEL_COMPARISON_2026-11-27.md",
-      "sha256": "d78adffa0acdea3185fddf83c2c8423a8a3717b41bbba4f691850f0deddfb73c",
-      "scope": "Nine new tests passed: RGB packing, threshold finite gap, message BER masks, role rejection, group leakage, feature metadata exclusion, float model replay, train-only scaler and no overwrite."
-    }
+    "status": "targeted_source_review",
+    "sha256": "9c24b5135728aad309f695ff2e9f2b6de83503d5b5606620b1b71b27da2c2a97",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "sim/rgb_models_20261127/make_figures.py": {
     "status": "source_reviewed",
@@ -2384,26 +2256,18 @@
     "notes": "rgb/MODEL_COMPARISON_2026-11-27.md"
   },
   "dataset/export_rgb_integer.py": {
-    "status": "source_reviewed",
-    "sha256": "3e6692576d6cfb99a29c6e1870fbc9f035a017f36e033deba09788753d5ced05",
-    "review_date": "2026-11-27",
-    "scope": "Reviewed raw linear float folding onto 81-pixel RGB sums, ties-even coefficient quantization, exact rational score-error extrema, all integer prefix overflow ranges, development-only precision selection, frozen-model guards, synthetic disagreement reporting and vector/SV parameter export. Executed F8..32 selection and 116755-vector validation. No RTL module or simulation.",
-    "latest_rgb_review": {
-      "report": "rgb/INTEGER_REFERENCE_2026-11-27.md",
-      "sha256": "3e6692576d6cfb99a29c6e1870fbc9f035a017f36e033deba09788753d5ced05",
-      "scope": "Reviewed raw linear float folding onto 81-pixel RGB sums, ties-even coefficient quantization, exact rational score-error extrema, all integer prefix overflow ranges, development-only precision selection, frozen-model guards, synthetic disagreement reporting and vector/SV parameter export. Executed F8..32 selection and 116755-vector validation. No RTL module or simulation."
-    }
+    "status": "targeted_source_review",
+    "sha256": "c1d3970a252c114b10291a182d980df89a9f1ce8028b7c2121b71f623ea09a5f",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/test_export_rgb_integer.py": {
-    "status": "source_reviewed",
-    "sha256": "e776f7d6da3d2ff653661bfbce9253cf7cd2434692fd4e562986051dc07f7e7c",
-    "review_date": "2026-11-27",
-    "scope": "Ten tests passed: float fold, rounding ties, scalar Python integer equivalence, every vertex/prefix bound, invalid sums, contract tamper, argmax ties, error bound, regression-row exclusion and output protection.",
-    "latest_rgb_review": {
-      "report": "rgb/INTEGER_REFERENCE_2026-11-27.md",
-      "sha256": "e776f7d6da3d2ff653661bfbce9253cf7cd2434692fd4e562986051dc07f7e7c",
-      "scope": "Ten tests passed: float fold, rounding ties, scalar Python integer equivalence, every vertex/prefix bound, invalid sums, contract tamper, argmax ties, error bound, regression-row exclusion and output protection."
-    }
+    "status": "targeted_source_review",
+    "sha256": "289ea3a3ed4f4cb0c243e84c413bef95a604a1ed4408bd01f179e91d4a3fbfc4",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "sim/rgb_integer_20261127/selection/integer_model.json": {
     "status": "source_reviewed",
@@ -2501,26 +2365,18 @@
     "notes": "rgb/FULL_CORPUS_2026-11-28.md"
   },
   "dataset/prepare_rgb_frame_vectors.py": {
-    "status": "source_reviewed",
-    "sha256": "83f5cff056eb20b27066420a854bec6e7640a9f08a4623818cb8e6536ca143fe",
-    "review_date": "2026-11-28",
-    "scope": "Reviewed verified capture registry/source reuse, direct pixel-circle reference sums, RGB888 fixture serialization, frozen integer score references, synthetic palette/ramp and preservation of existing outputs. Executed all selected 42 captures.",
-    "latest_rgb_review": {
-      "report": "rgb/PIXEL_TO_SYMBOL_2026-11-28.md",
-      "sha256": "83f5cff056eb20b27066420a854bec6e7640a9f08a4623818cb8e6536ca143fe",
-      "scope": "Reviewed verified capture registry/source reuse, direct pixel-circle reference sums, RGB888 fixture serialization, frozen integer score references, synthetic palette/ramp and preservation of existing outputs. Executed all selected 42 captures."
-    }
+    "status": "targeted_source_review",
+    "sha256": "5974a91af5dc43cf5d41dff71c431cb0eee64398c3414982e9614aa4927cbde6",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/check_rgb_frame_results.py": {
-    "status": "source_reviewed",
-    "sha256": "ef4974a7f3efa6ccb0d13fa2887194e68498ad18b95186607b431103a49467ab",
-    "review_date": "2026-11-28",
-    "scope": "Reviewed full log/count checks, recorded RTL sums/scores/packing comparison, independent truth join and seven sender payload comparisons. 1652 DATA cells correct; two dim white corner markers in Near frame_01 classified black. Output protection exercised.",
-    "latest_rgb_review": {
-      "report": "rgb/PIXEL_TO_SYMBOL_2026-11-28.md",
-      "sha256": "ef4974a7f3efa6ccb0d13fa2887194e68498ad18b95186607b431103a49467ab",
-      "scope": "Reviewed full log/count checks, recorded RTL sums/scores/packing comparison, independent truth join and seven sender payload comparisons. 1652 DATA cells correct; two dim white corner markers in Near frame_01 classified black. Output protection exercised."
-    }
+    "status": "targeted_source_review",
+    "sha256": "3af6cfc5145c8996a2881b0da89175df26b84580621eef1f368e95bd9959b201",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "sim/rgb_frame_20261128/checked/result.json": {
     "status": "source_reviewed",
@@ -2558,18 +2414,18 @@
     "notes": "rgb/PIXEL_TO_SYMBOL_2026-11-28.md"
   },
   "dataset/prepare_rgb_corpus.py": {
-    "status": "source_reviewed",
-    "sha256": "d12787cb6f8b834756a2d1b47688e821b5ec98f27a34ce6771c4fff4c608393c",
-    "review_date": "2026-11-28",
-    "scope": "Reviewed full-corpus geometry application, source hashes, RGB warp and contact QA generation; 53 new six-frame panels inspected. 32 initial ROIs were visually rejected and corrected in separate final manifest. Independent cell annotations remain limited to prior 42 frames.",
-    "notes": "rgb/FULL_CORPUS_2026-11-28.md"
+    "status": "targeted_source_review",
+    "sha256": "1f0bc6fec8dd5f1b87cb3493d88337ac3fa4831a6904fa5af8b414fc6fea37e2",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "dataset/rgb_corpus_sim.py": {
-    "status": "source_reviewed",
-    "sha256": "7a29844966d8ea98921f85678d68ea7965b1af9261b4489234a333d70b584c05",
-    "review_date": "2026-11-28",
-    "scope": "Reviewed 360-image exact coverage, frozen model/reference hashes, provisional sender-label transfer, 192-bit packing, full sum/score/symbol audit, bit-role metrics and failed payload preservation. Both prepare and verify executed successfully. Output overwrite rejection tested.",
-    "notes": "rgb/FULL_CORPUS_2026-11-28.md"
+    "status": "targeted_source_review",
+    "sha256": "cf69f6266ff475ad25b38ea5fb110591ca52bdc5330dd3105e0a8d8fe3c261ee",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
   },
   "sim/rgb_full_20261128/make_alternative_qa.py": {
     "status": "source_reviewed",
@@ -4868,10 +4724,10 @@
     "notes": "dataset/README.md"
   },
   "dataset/review_rgb_failures.py": {
-    "status": "source_reviewed",
-    "sha256": "db4f98383f0cb8c12b6599bc6f377fbde2721da51eefada3274a827f19f3e2ec",
+    "status": "targeted_source_review",
+    "sha256": "e78d7ba42b8baa402a444bfa2ff8c80f515246b02d977abaa57986acfa2e7955",
     "review_date": "2026-11-29",
-    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
     "notes": "dataset/README.md"
   },
   "sim/rgb_calibration_20261128/evaluation/evaluation.json": {
@@ -4946,9 +4802,9 @@
   },
   "dataset/README.md": {
     "status": "document_reviewed",
-    "sha256": "8c469c153947c891f98764f9550f30a361dcdd45aed9284fe868f6aa5efb8887",
+    "sha256": "ccb131d7feb17172cea940a2b9bd378fdedb61d4d0a2710ab8fa8d4f5cebbd01",
     "review_date": "2026-11-29",
-    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
     "notes": "dataset/README.md"
   },
   "dataset/dataset_io.py": {
@@ -4966,10 +4822,10 @@
     "notes": "dataset/README.md"
   },
   "dataset/rgb/evaluate_calibration.py": {
-    "status": "source_reviewed",
-    "sha256": "720cb60a61355292c799275049edb9d587f605196164902f8161b96480633cf7",
+    "status": "targeted_source_review",
+    "sha256": "3399620a9316f83becdf9a2bad05696d14ad51b4130de20e3142d03c26688b2e",
     "review_date": "2026-11-29",
-    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
     "notes": "dataset/README.md"
   },
   "dataset/rgb/paths.py": {
@@ -4991,6 +4847,377 @@
     "sha256": "4151bda03865686e5646c49b3958a417238774ad3324093a219e9fd02ed07091",
     "review_date": "2026-11-29",
     "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/_dataset_entry.py": {
+    "status": "targeted_source_review",
+    "sha256": "be00d9dd76076782defd77833efdd6a3e9331d8f0437bafcdea4f79f957eb678",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/__init__.py": {
+    "status": "targeted_source_review",
+    "sha256": "8b53133cbe71005cc8c5ff15602507619a60ad8c0ba581dbdba230cb530facf5",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/ambiguity_report.py": {
+    "status": "targeted_source_review",
+    "sha256": "d614bb7635a3160dc560ee68ba6363ee06f1dea8b8809de94d263650f3fd9559",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/audit_svm_pipeline.py": {
+    "status": "targeted_source_review",
+    "sha256": "dbfa53a94eff41d325d067a3aaae909b817112b1e6cade6c3f04715346a234e8",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/cell_error_report.py": {
+    "status": "targeted_source_review",
+    "sha256": "8e6bdb4b38f5d296113001b06b20e1aa1a22c0935b3c1a4d44426ff9b26e6cf1",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/compare_directional_pca_lda.py": {
+    "status": "targeted_source_review",
+    "sha256": "a4c82f8473157cd6f1b3400e155fa40af35fbf186492c886168ac73297661100",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/compare_feature_reduction.py": {
+    "status": "targeted_source_review",
+    "sha256": "5db3cd4146d7e6ce8591234785602c517440ca21cda29761dfdc107169f483f2",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/evaluate_ambiguous_flag.py": {
+    "status": "targeted_source_review",
+    "sha256": "ce6d3f25825dbc5f95eef632864a5a9aeeaa3f7b7edff948c932fb8e4916e4b7",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/explore_directional_neighbors.py": {
+    "status": "targeted_source_review",
+    "sha256": "a5964f6394c994c0e6f15a532c4e9f28e6d69770387206ca7c4f1beffc6ab2c7",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/explore_hardware_features.py": {
+    "status": "targeted_source_review",
+    "sha256": "686fe61b7481014caf4ccd4591ede5ac7e9e392110aed34a17731f56c2a72349",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/feature_correlation_pca.py": {
+    "status": "targeted_source_review",
+    "sha256": "262804903015ec8e0cc3fbf54d4acdbec834e5873bc0f85d6979d0fa7ba265be",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/svm_cv_report.py": {
+    "status": "targeted_source_review",
+    "sha256": "35f53b849c7ff82f441e8e7ae23ea350d5aa0761ccae3f1fc594393a4dcbf43c",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/train_v2_svm.py": {
+    "status": "targeted_source_review",
+    "sha256": "8d4055b3a5e527da73308ee4a1868534b2d943ee91a0e8facc858488de49167a",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/experiments/visualize_directional_pca30.py": {
+    "status": "targeted_source_review",
+    "sha256": "5a7ab52954aa83c065708dafb8244b8083d459eb4fa0d1a053a163b5fac15745",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/labeling/__init__.py": {
+    "status": "targeted_source_review",
+    "sha256": "1cab7dee8664bd1890fe1dcff1e07ce557d0847f0015440afbcd80010b0e4927",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/labeling/label_rgb_pilot.py": {
+    "status": "targeted_source_review",
+    "sha256": "fbb3bf19433a8030bc245b4f135a1ee13d78c347790c4202fb762bb81caf9270",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/labeling/review_rgb_failures.py": {
+    "status": "targeted_source_review",
+    "sha256": "db4f98383f0cb8c12b6599bc6f377fbde2721da51eefada3274a827f19f3e2ec",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/labeling/roi_corner_labeler.py": {
+    "status": "targeted_source_review",
+    "sha256": "af3b2b76fe950bd7748a360e74341a35d3bf11cf571e27e72160a46de19e4ee4",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/labeling/serve_grayscale_grid_review.py": {
+    "status": "targeted_source_review",
+    "sha256": "309d28769793452f2a0d74a7be170b06f023d187bd956c89bade6d464a4b1a24",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/labeling/serve_roi_comparison_review.py": {
+    "status": "targeted_source_review",
+    "sha256": "43b4a74535aee3e56201ad431bef99ea99854bac2fef46bdc44635e01a6657cf",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/labeling/serve_roi_rtl_review.py": {
+    "status": "targeted_source_review",
+    "sha256": "c4ceb0c306944f662ca21ded0ba9dc0c5932a7eeaa8ed3102280e02def094d8d",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/labeling/serve_symbols_review.py": {
+    "status": "targeted_source_review",
+    "sha256": "d0793d0bd2f93b7f3cceecbccf4c5af67a01eca8f198c818dc78562b6771bafe",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/__init__.py": {
+    "status": "targeted_source_review",
+    "sha256": "090d5268ca4df49856be2993f9dc4e22519472adeec6a8f3e1371e2f6c59087d",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/extract_frames_grayscale.py": {
+    "status": "targeted_source_review",
+    "sha256": "33f8b65e094260542b6e4313672cfbfa7f6fee723f16fb05d0785a3348c687f3",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/extract_frames_rgb.py": {
+    "status": "targeted_source_review",
+    "sha256": "774fbecf54ecc49505d20417e0e579e41d613a8d1133266549fe60e2be488b11",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/prepare_monitor_capture.py": {
+    "status": "targeted_source_review",
+    "sha256": "2da2e1ab719311683792a7ef4c3aa9a9ce2e917b9bae5b6312d2a608356ae66a",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/prepare_rgb_corpus.py": {
+    "status": "targeted_source_review",
+    "sha256": "c78e904905432fc1a8b57d9e1fd9dac5594aa661a5712469ae4f8cc82c49afba",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/prepare_rgb_pilot.py": {
+    "status": "targeted_source_review",
+    "sha256": "cc271061f5c02e063270731c590678efc4a1b3b8e949471707a7a850cee699fe",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/preprocess_dashboard.py": {
+    "status": "targeted_source_review",
+    "sha256": "f1ad2b9f133a151b583a137808a1bd7e374d4c02260737d94b036cf80d9b3f45",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/preprocess_visualize.py": {
+    "status": "targeted_source_review",
+    "sha256": "f4f32e48a131f9d446fbf3548ec873a45b80138d93976cca8a4d3e9ff8aa3802",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/preprocessing/roi_start_detector_model.py": {
+    "status": "targeted_source_review",
+    "sha256": "24b71bdb0d267242dd8e9a52ed29e264d57396b74fc8915302776eb288f23a8d",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rgb/build_rgb_dataset.py": {
+    "status": "targeted_source_review",
+    "sha256": "26195f68214775712cb27fd18df25ef3a99b0b1fa35a3aef682680b066718107",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rgb/frozen_sources.py": {
+    "status": "targeted_source_review",
+    "sha256": "bddd244681048290d55249f14ad678463c000472479fb282ee8d39e5d791a50d",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rgb/train_rgb_models.py": {
+    "status": "targeted_source_review",
+    "sha256": "3eb2b7e40282506a09c2b9228ff9f49849bca75389d3134b50597bf0d39b0580",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/__init__.py": {
+    "status": "targeted_source_review",
+    "sha256": "cadee6b6f4504ff515e2d56c888838c5c4bad181af6cff5e6b2876fa96fe5a40",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/check_linear_rule_rtl.py": {
+    "status": "targeted_source_review",
+    "sha256": "0a129f94457b1ab31b4cd5c07628362cad07e1874cac5e5f161d758f2858aacf",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/check_rgb_frame_results.py": {
+    "status": "targeted_source_review",
+    "sha256": "fdae9137b7ced18e01b33139b4732d1d4a39bbf28f62197916c8406eb908de36",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/compare_roi_reference.py": {
+    "status": "targeted_source_review",
+    "sha256": "2f5cb0736e1a6cab688094a0628de872860a9ee165b20432e79ea8760a2fdc86",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/export_directional_dual_rtl.py": {
+    "status": "targeted_source_review",
+    "sha256": "aab19e252d8d8db4822827b1d51cb17698c4fce7cb7dbac277b8fad7eff2eb07",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/export_linear_rule.py": {
+    "status": "targeted_source_review",
+    "sha256": "fe297412ba0bb35615322530447110b03b53a817f4a8a82ece14b5427e15b76d",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/export_rgb_integer.py": {
+    "status": "targeted_source_review",
+    "sha256": "75c216a0835911815d4f3702724d8ab7691d135708cf6854b9a148d4482334b1",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/prepare_rgb_frame_vectors.py": {
+    "status": "targeted_source_review",
+    "sha256": "4d7b246e294aa08ba1573754d42d58e79aa4c1ed0aa445cafb588c80626bef29",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/rgb_corpus_sim.py": {
+    "status": "targeted_source_review",
+    "sha256": "17bd518ef61b82529b34d015ef1df74d8e1b41d8bf6ae84d3baccd109cc5ca77",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/run_cubeocc_top_image_sim.py": {
+    "status": "targeted_source_review",
+    "sha256": "ea3f8762c9026ca1fec75fd9bf2c2c6b7ce6cc0697854d1dc7313bfce6389691",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/run_grayscale_grid_rtl_sim.py": {
+    "status": "targeted_source_review",
+    "sha256": "fcf59d05027b407d13c35fd0193ae346346460e3c70d86bb0936a9a3d57faf67",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/run_roi_rtl_sim.py": {
+    "status": "targeted_source_review",
+    "sha256": "71f5610ede772ec67ee3377dbbb6f6589784402bd1946232ace4d51e2b4ebd08",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rtl_validation/run_roi_warp_grid_rtl_sim.py": {
+    "status": "targeted_source_review",
+    "sha256": "666060d7d44db0922ac25b6817aa43f6503aca2f2be54812bb57edaa963b5ff3",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/run_tool.py": {
+    "status": "targeted_source_review",
+    "sha256": "f9d128bf9e64c1745f7598335a055b37d0adc8bedec11cd189ee68e0373ba29d",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/tests/test_build_rgb_dataset.py": {
+    "status": "targeted_source_review",
+    "sha256": "3ec401617ccd9689131a7782321e3b3cf4bb842965e3fd0e676f03ccbe9068a1",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/tests/test_export_rgb_integer.py": {
+    "status": "targeted_source_review",
+    "sha256": "fc42aac1d370e21da837c5f3e5d534a27acae23b417b9a5fa3c7680226f5dd45",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/tests/test_label_rgb_pilot.py": {
+    "status": "targeted_source_review",
+    "sha256": "8e1b02479fd22e579cb0ef5f7a513fb310e9050b1710c0214256524f8abd16ec",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/tests/test_prepare_rgb_pilot.py": {
+    "status": "targeted_source_review",
+    "sha256": "fb3bf96b01c14df3c0d6e6cef9c839e649328d851d6a064643d543d2ac92494d",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/tests/test_train_rgb_models.py": {
+    "status": "targeted_source_review",
+    "sha256": "d78adffa0acdea3185fddf83c2c8423a8a3717b41bbba4f691850f0deddfb73c",
+    "review_date": "2026-11-29",
+    "scope": "Dataset migration: package placement, dependencies and legacy dispatch. RGB regression evidence in 00_START_HERE.md; individual experiments were not all rerun.",
     "notes": "dataset/README.md"
   }
 }

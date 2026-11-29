@@ -1,21 +1,11 @@
 {
-  "added": [
-    "CubeOCC_Obsidian_Vault/18_09_RGB_NEXT_STEPS.md",
-    "dataset/README.md",
-    "dataset/dataset_io.py",
-    "dataset/rgb/__init__.py",
-    "dataset/rgb/evaluate_calibration.py",
-    "dataset/rgb/paths.py",
-    "dataset/tests/__init__.py",
-    "dataset/tests/test_rgb_calibration_entry.py",
-    "sim/rgb_calibration_20261128/diagnostics/feature_pearson_readable.csv"
-  ],
+  "added": [],
   "changed": [
-    "CubeOCC_Obsidian_Vault/18_06_RGB_CORPUS.md",
-    "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md",
-    "dataset/build_rgb_dataset.py",
-    "dataset/evaluate_rgb_calibration.py",
-    "dataset/review_rgb_failures.py"
+    "dataset/test_build_rgb_dataset.py",
+    "dataset/test_export_rgb_integer.py",
+    "dataset/test_label_rgb_pilot.py",
+    "dataset/test_prepare_rgb_pilot.py",
+    "dataset/test_train_rgb_models.py"
   ],
   "deleted": []
 }
