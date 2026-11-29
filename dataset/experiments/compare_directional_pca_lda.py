@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-import explore_directional_neighbors as edn
+from experiments import explore_directional_neighbors as edn
 
 
 BEST_DIRECTIONS = ["n", "se", "s", "sw", "w", "nw"]

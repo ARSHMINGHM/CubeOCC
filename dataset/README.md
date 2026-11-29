@@ -17,7 +17,7 @@ python dataset/run_tool.py rgb.evaluate_calibration --out sim/rgb_calibration_re
 python dataset/run_tool.py rtl_validation.rgb_corpus_sim --help
 ```
 
-فرمان‌های قدیمی در ریشهٔ `dataset/` به پیاده‌سازی داخل پوشهٔ موضوعی وصل می‌شوند. برای اعتبارسنجی مدل‌های قدیمی، هش دقیق دو نسخهٔ قبل و بعد از انتقال در [جدول تطبیق](rgb/frozen_sources.py) ثبت شده است. سه اسکریپت محلیِ خارج از گیت در جدول با عبارت «local only» مشخص شده‌اند.
+فرمان‌های قدیمی در `dataset/legacy/` به پیاده‌سازی داخل پوشهٔ موضوعی وصل می‌شوند. برای اعتبارسنجی مدل‌های قدیمی، هش دقیق دو نسخهٔ قبل و بعد از انتقال در [جدول تطبیق](rgb/frozen_sources.py) ثبت شده است. سه اسکریپت محلیِ خارج از گیت در جدول با عبارت «local only» مشخص شده‌اند.
 
 برای ارزیابی مدل **RGB کالیبرهٔ ۱۵‌ویژگی**، از ریشهٔ مخزن اجرا کنید. خروجی باید مسیر تازه‌ای باشد.
 
@@ -28,7 +28,7 @@ try {
 } finally { Pop-Location }
 ```
 
-فرمان قبلی `python dataset/evaluate_rgb_calibration.py --out sim/rgb_calibration_replay/evaluation` هم همین ارزیابی را اجرا می‌کند. ورودی‌ها شامل جمع کانال‌های ثبت‌شده در `sim/rgb_full_20261128/vectors` و بازبینی‌های `sim/rgb_calibration_20261128/review` هستند. خروجی شامل مدل، پیش‌بینی تک‌خانه‌ها، معیارهای هر گروه و نتایج اعتبارسنجی است. [مدل و تقسیم گروه‌ها](../project_knowledge/rgb/CALIBRATION_2026-11-28.md)
+فرمان سازگاری `python dataset/legacy/evaluate_rgb_calibration.py --out sim/rgb_calibration_replay/evaluation` هم همین ارزیابی را اجرا می‌کند. ورودی‌ها شامل جمع کانال‌های ثبت‌شده در `sim/rgb_full_20261128/vectors` و بازبینی‌های `sim/rgb_calibration_20261128/review` هستند. خروجی شامل مدل، پیش‌بینی تک‌خانه‌ها، معیارهای هر گروه و نتایج اعتبارسنجی است. [مدل و تقسیم گروه‌ها](../project_knowledge/rgb/CALIBRATION_2026-11-28.md)
 
 | کار | ورودی | ابزار | خروجی |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Local-only entries are ignored working copies. Links point to implementations. R
 | [compare_roi_reference.py](rtl_validation/compare_roi_reference.py) | Compare XSim ROI corners with a robust software reference. | — | — |
 | [dataset_io.py](dataset_io.py) | Shared project paths and evidence file formats. | — | build_rgb_dataset, evaluate_calibration, frozen_sources, paths, review_rgb_failures |
 | [evaluate_ambiguous_flag.py](experiments/evaluate_ambiguous_flag.py) | Evaluate the recall, precision, and false-positive rate of the RTL's | — | — |
-| [evaluate_rgb_calibration.py](evaluate_rgb_calibration.py) | Compatibility entry point for the November RGB calibration experiment. | evaluate_calibration | test_rgb_calibration_entry |
+| [evaluate_rgb_calibration.py](rgb/evaluate_calibration.py) | Compatibility entry point for the November RGB calibration experiment. | evaluate_calibration | test_rgb_calibration_entry |
 | [explore_directional_neighbors.py](experiments/explore_directional_neighbors.py) | Exhaustive directional-neighbor feature search for CubeOCC grayscale cells. | cell_error_report, explore_hardware_features | compare_directional_pca_lda, export_directional_dual_rtl, visualize_directional_pca30 |
 | [explore_hardware_features.py](experiments/explore_hardware_features.py) | Explore additional FPGA-friendly grayscale cell features. | cell_error_report, svm_cv_report | explore_directional_neighbors, export_directional_dual_rtl |
 | [export_directional_dual_rtl.py](rtl_validation/export_directional_dual_rtl.py) | Train and export the two directional degree-2 classifiers for RTL. | cell_error_report, compare_directional_pca_lda, explore_directional_neighbors, explore_hardware_features | — |
@@ -101,5 +101,5 @@ Local-only entries are ignored working copies. Links point to implementations. R
 | [visualize_directional_pca30.py](experiments/visualize_directional_pca30.py) | Visual atlas and 2D/3D divider slices for the directional PCA30 model. | compare_directional_pca_lda, explore_directional_neighbors | — |
 | [tests/test_rgb_calibration_entry.py](tests/test_rgb_calibration_entry.py) | Verify legacy entry and calibration paths | evaluate_rgb_calibration, review_rgb_failures | — |
 | [rgb/frozen_sources.py](rgb/frozen_sources.py) | Exact pre-move and post-move source hashes for archived November selections. | dataset_io | export_rgb_integer, train_rgb_models |
-| [_dataset_entry.py](_dataset_entry.py) | Dispatch old script names while retaining the implementation's module identity. | — | — |
+| [_dataset_entry.py](legacy/_dataset_entry.py) | Dispatch old script names while retaining the implementation's module identity. | — | — |
 | [run_tool.py](run_tool.py) | Run a dataset tool from the repository root, preserving relative data paths. | — | — |

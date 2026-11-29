@@ -7,9 +7,9 @@ from PIL import Image
 ROOT=Path(__file__).resolve().parents[2]
 OUT=Path(__file__).resolve().parent/'saved_output_impact'
 sys.path.insert(0,str(ROOT/'dataset'))
-import cell_error_report as cer
-import export_linear_rule as exporter
-import check_linear_rule_rtl as rule
+from experiments import cell_error_report as cer
+from rtl_validation import export_linear_rule as exporter
+from rtl_validation import check_linear_rule_rtl as rule
 
 def load(name,relative):
     spec=importlib.util.spec_from_file_location(name,ROOT/relative)
@@ -149,7 +149,7 @@ def main():
         writer=csv.DictWriter(handle,fieldnames=['frame','symbols_kind']);writer.writeheader();writer.writerows(derived)
     with (metric_dir/'errors.csv').open('w',newline='') as handle:
         writer=csv.DictWriter(handle,fieldnames=['set','key','cell_errors']);writer.writeheader();writer.writerows(metric_errors)
-    cli=subprocess.run([sys.executable,str(ROOT/'dataset/evaluate_ambiguous_flag.py'),'--errors',str(metric_dir/'errors.csv'),
+    cli=subprocess.run([sys.executable,str(ROOT/'dataset/legacy/evaluate_ambiguous_flag.py'),'--errors',str(metric_dir/'errors.csv'),
         '--sim-dir',str(metric_dir),'--exclude','MLCAP_048'],capture_output=True,text=True,check=True,cwd=ROOT)
     summary['old_guard_evaluator_reproduction']={'stdout':cli.stdout,'kind_source':'derived exclusively from original stored guard event columns; not the missing start_v2 kind log'}
     # Replay the guard on actual saved grid pixels; ordering-only counterfactual.

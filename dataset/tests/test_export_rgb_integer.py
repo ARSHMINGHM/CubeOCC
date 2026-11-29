@@ -94,7 +94,7 @@ class RGBIntegerTests(unittest.TestCase):
         rows.append({'split': 'heldout', 'capture_group': 'heldout', 'sum_R': 'must_not_be_read'})
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory);(output/'EXPERIMENT_PLAN.md').write_text('Unit test precision plan')
-            with patch('export_rgb_integer.source_inputs', return_value=(rows, spec, folded, {})):
+            with patch('rtl_validation.export_rgb_integer.source_inputs', return_value=(rows, spec, folded, {})):
                 select(SimpleNamespace(out=output))
             import json
             frozen = json.loads((output/'selection/frozen_integer_selection.json').read_text())

@@ -3,9 +3,9 @@ import numpy as np
 from PIL import Image,ImageOps,ImageDraw
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'dataset'))
-from prepare_monitor_capture import warp_image
-from prepare_rgb_pilot import source_overlay
-from build_rgb_dataset import digest
+from preprocessing.prepare_monitor_capture import warp_image
+from preprocessing.prepare_rgb_pilot import source_overlay
+from rgb.build_rgb_dataset import digest
 base=pathlib.Path(__file__).resolve().parent
 manifest=json.loads((base/'prepared/manifest.json').read_text())
 overrides=json.loads((base/'geometry_overrides.json').read_text())

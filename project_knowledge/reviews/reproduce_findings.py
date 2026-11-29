@@ -18,7 +18,7 @@ OUT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT/'dataset'))
 
 def module(name):
- spec=importlib.util.spec_from_file_location(name,ROOT/'dataset'/f'{name}.py')
+ spec=importlib.util.spec_from_file_location(name,(ROOT/'dataset'/name.replace('.', '/')).with_suffix('.py'))
  obj=importlib.util.module_from_spec(spec);spec.loader.exec_module(obj);return obj
 
 def main():
@@ -35,7 +35,7 @@ def main():
   err=tmp/'errors.csv'
   pd.DataFrame({'set':['CASE']*3,'key':[f['relative_path'] for f in frames],
                 'cell_errors':[0,0,4]}).to_csv(err,index=False)
-  actual=subprocess.run([sys.executable,str(ROOT/'dataset/evaluate_ambiguous_flag.py'),
+  actual=subprocess.run([sys.executable,str(ROOT/'dataset/legacy/evaluate_ambiguous_flag.py'),
                          '--errors',str(err),'--sim-dir',str(sim),'--exclude',''],
                         capture_output=True,text=True,check=True)
   assert 'False Positive Rate (Good DATA frames lost): 0 / 1 = 0.0%' in actual.stdout
@@ -43,7 +43,7 @@ def main():
                   'expected':'1/2=50% for the clean payload population, including guard-discarded captures.',
                   'kind':'actual Python CLI','stdout':actual.stdout})
   # Actual exporter main, controlled fitting only: wrong white-reference export.
-  ex=module('export_linear_rule')
+  ex=module('rtl_validation.export_linear_rule')
   df=pd.DataFrame([dict(set=s,mean=40.,nb=0.,white=25.,S=40*81,Snb=0,n=4,
                         Scorn=260*81,Sstart=0,y=1,samp=1) for s in ('A','B')])
   stdout=io.StringIO();destination=tmp/'export'
@@ -71,7 +71,7 @@ def main():
   results.append({'id':'B11','kind':'actual OpenCV operations used by RGB extractor; no real-video regression',
                   'observed':{'gray_red':int(gr[0,0]),'gray_blue':int(gb[0,0]),'gray_transition_diff':diff},
                   'expected':'Use a color-sensitive transition signal for chromatic payload changes.'})
-  rgb=module('extract_frames_rgb')
+  rgb=module('preprocessing.extract_frames_rgb')
   class Capture:
    def __init__(self):self.index=0
    def isOpened(self):return True

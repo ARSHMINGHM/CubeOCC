@@ -3,8 +3,8 @@ import numpy as np
 from PIL import Image, ImageOps, ImageDraw
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'dataset'))
-from prepare_rgb_pilot import source_overlay
-from prepare_monitor_capture import warp_image
+from preprocessing.prepare_rgb_pilot import source_overlay
+from preprocessing.prepare_monitor_capture import warp_image
 base=pathlib.Path(__file__).resolve().parent
 keys=json.loads((base/'geometry_rejections.json').read_text())['source_keys']
 records={r['source_key']:r for r in json.loads((base/'geometry_candidates.json').read_text())}

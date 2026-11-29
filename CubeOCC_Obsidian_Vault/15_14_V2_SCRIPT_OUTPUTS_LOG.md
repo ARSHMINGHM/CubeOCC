@@ -111,11 +111,11 @@ ambiguity_cv/
 export OCC_FRAMES="sim/cubeocc_top_all/symbols_review/symbols_review.json"
 export OCC_IMGS="sim/cubeocc_top_all_guard/camera_gray"
 
-alias occ-cv-both='python dataset/svm_cv_report.py --frames $OCC_FRAMES --image-dir $OCC_IMGS --preprocess opt4 --kernel both --nonlinear-only --rbf-components 100 --n-jobs -1 --out svm_cv_opt4_both_v2'
-alias occ-cv-rbf='python dataset/svm_cv_report.py --frames $OCC_FRAMES --image-dir $OCC_IMGS --preprocess opt4 --kernel rbf --nonlinear-only --rbf-components 100 --n-jobs -1 --out svm_cv_opt4_rbf'
-alias occ-cv-linear='python dataset/svm_cv_report.py --frames $OCC_FRAMES --image-dir $OCC_IMGS --preprocess opt4 --kernel linear --n-jobs -1 --out svm_cv_opt4_linear'
-alias occ-check='python dataset/check_linear_rule_rtl.py --sim-dir sim/cubeocc_top_all_start_v2 --rule linear_rule_start/rule.json'
-alias occ-cell='python dataset/cell_error_report.py --frames sim/cubeocc_top_all_start_v2/results.json --grades $OCC_FRAMES --out cell_errors_start_v2'
+alias occ-cv-both='python dataset/legacy/svm_cv_report.py --frames $OCC_FRAMES --image-dir $OCC_IMGS --preprocess opt4 --kernel both --nonlinear-only --rbf-components 100 --n-jobs -1 --out svm_cv_opt4_both_v2'
+alias occ-cv-rbf='python dataset/legacy/svm_cv_report.py --frames $OCC_FRAMES --image-dir $OCC_IMGS --preprocess opt4 --kernel rbf --nonlinear-only --rbf-components 100 --n-jobs -1 --out svm_cv_opt4_rbf'
+alias occ-cv-linear='python dataset/legacy/svm_cv_report.py --frames $OCC_FRAMES --image-dir $OCC_IMGS --preprocess opt4 --kernel linear --n-jobs -1 --out svm_cv_opt4_linear'
+alias occ-check='python dataset/legacy/check_linear_rule_rtl.py --sim-dir sim/cubeocc_top_all_start_v2 --rule linear_rule_start/rule.json'
+alias occ-cell='python dataset/legacy/cell_error_report.py --frames sim/cubeocc_top_all_start_v2/results.json --grades $OCC_FRAMES --out cell_errors_start_v2'
 alias occ-status='du -sh sim && find sim -type f | wc -l'
 ```
 
@@ -126,7 +126,7 @@ alias occ-status='du -sh sim && find sim -type f | wc -l'
 ### Command
 
 ```bash
-python dataset/cell_error_report.py \
+python dataset/legacy/cell_error_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --out cell_errors
 ```
@@ -165,7 +165,7 @@ The baseline classifier reads black cells as white 1955 times, versus only 43 wh
 ### Command
 
 ```bash
-python dataset/cell_error_report.py \
+python dataset/legacy/cell_error_report.py \
   --frames sim/cubeocc_top_all_linear/results.json \
   --grades sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --out cell_errors_linear
@@ -212,7 +212,7 @@ black read as white: 244   white as black: 83
 ### Command
 
 ```bash
-python dataset/cell_error_report.py \
+python dataset/legacy/cell_error_report.py \
   --frames sim/cubeocc_top_all_start_v2/results.json \
   --grades sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --out cell_errors_start_v2
@@ -252,7 +252,7 @@ worst sets:
 ### Command
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess none --kernel linear \
@@ -289,7 +289,7 @@ Method I (production) reaches **1.69 %** on the current golden. The 1.14 % figur
 ### Command
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess gaussian --gauss-sigma 0.75 --kernel linear \
@@ -325,7 +325,7 @@ J SVM E without neighbor                      1.76     7.47     0.65
 ### Command
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess opt4 --kernel linear \
@@ -362,7 +362,7 @@ opt4 helps method I from **1.69 → 1.49** (−0.20 points) and worst-10 from 7.
 ### Command
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess opt4 --kernel both --nonlinear-only \
@@ -453,7 +453,7 @@ The gap (0.22 points) is below the CV noise floor (~0.2 points). **Rejected.**
 ### Command
 
 ```bash
-python dataset/export_linear_rule.py \
+python dataset/legacy/export_linear_rule.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --white-ref mean4 --bits 12 \
@@ -512,7 +512,7 @@ integer constants:
 ### Command
 
 ```bash
-python dataset/export_linear_rule.py \
+python dataset/legacy/export_linear_rule.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --white-ref start --bits 12 \
@@ -593,7 +593,7 @@ integer constants:
 ### Command
 
 ```bash
-python dataset/check_linear_rule_rtl.py \
+python dataset/legacy/check_linear_rule_rtl.py \
   --sim-dir sim/cubeocc_top_all_start_v2 \
   --rule linear_rule_start/rule.json
 ```
@@ -629,7 +629,7 @@ Note: an earlier run **FAILED** with 47 DATA mismatches and 8 discarded mismatch
 ### Command
 
 ```bash
-python dataset/ambiguity_report.py \
+python dataset/legacy/ambiguity_report.py \
   --frames sim/cubeocc_top_all_guard/results.json \
   --grades sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
@@ -668,7 +668,7 @@ The CV confirms the in-sample choice `(δ, N) = (0.069, 2)` generalizes: `err re
 ### Command
 
 ```bash
-python dataset/evaluate_ambiguous_flag.py \
+python dataset/legacy/evaluate_ambiguous_flag.py \
   --errors cell_errors_start_v2/per_frame.csv \
   --sim-dir sim/cubeocc_top_all_start_v2 \
   --exclude MLCAP_048

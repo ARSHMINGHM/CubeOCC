@@ -15,8 +15,8 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import cell_error_report as cer
-import svm_cv_report as scv
+from experiments import cell_error_report as cer
+from experiments import svm_cv_report as scv
 
 FEATURES = ["mean_w", "var_w2", "max_w", "min_w", "neighbor_w"]
 LABELS = {

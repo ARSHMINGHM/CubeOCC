@@ -260,7 +260,7 @@ def main() -> int:
         (output / "results.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
         print(f"Wrote {len(records)} classified frame(s), {len(rejected)} rejected: {output / 'results.json'}")
         print(f"Quick-look preview: {output / 'symbols_preview.png'}")
-        print("For per-frame review, run: python dataset/serve_symbols_review.py")
+        print("For per-frame review, run: python dataset/run_tool.py labeling.serve_symbols_review")
         return 0
     except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)

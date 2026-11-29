@@ -65,7 +65,7 @@ No changes needed. The ambiguity flag is defined on the linear rule's `score` an
 ### 1. Baseline (no preprocessing, linear only)
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess none --kernel linear \
@@ -87,7 +87,7 @@ E SVM 5 / white ref                           1.53     6.12     0.64
 ### 2. Gaussian preprocessing (sigma = 0.75, linear only)
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess gaussian --gauss-sigma 0.75 --kernel linear \
@@ -108,7 +108,7 @@ G SVM raw 5 + white + 2-means                 1.67     7.12     0.62
 ### 3. opt4 preprocessing (linear only)
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess opt4 --kernel linear \
@@ -130,7 +130,7 @@ C SVM raw 5 features                          1.39     4.95     0.70  5 mult + a
 ### 4. Nonlinear classifiers (opt4 + poly2 + RBF)
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess opt4 --kernel both --nonlinear-only \

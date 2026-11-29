@@ -14,7 +14,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import cell_error_report as cer
+from experiments import cell_error_report as cer
 
 warnings.filterwarnings("ignore")
 W, H, CW, CH = 160, 120, 20, 15

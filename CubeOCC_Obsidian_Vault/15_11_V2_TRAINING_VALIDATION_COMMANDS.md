@@ -65,7 +65,7 @@ dataset/
 Goal: establish the reference number with no new classifier.
 
 ```bash
-python dataset/cell_error_report.py \
+python dataset/legacy/cell_error_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --out cell_errors
 ```
@@ -87,7 +87,7 @@ Goal: pick the right feature set and classifier without data leakage.
 
 ```bash
 # No preprocessing
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess none --kernel linear \
@@ -120,21 +120,21 @@ Goal: convert float coefficients into 12-bit signed constants for RTL.
 
 ```bash
 # white_ref = mean4 (current golden: 1.69 % CV error)
-python dataset/export_linear_rule.py \
+python dataset/legacy/export_linear_rule.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --white-ref mean4 --bits 12 \
   --out linear_rule
 
 # white_ref = start (latest RTL grid dataset: 0.85 % CV error) ← chosen
-python dataset/export_linear_rule.py \
+python dataset/legacy/export_linear_rule.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --white-ref start --bits 12 \
   --out linear_rule_start
 
 # white_ref = bilinear (rejected, 1.72 %)
-python dataset/export_linear_rule.py \
+python dataset/legacy/export_linear_rule.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --white-ref bilinear --bits 12 \
@@ -175,7 +175,7 @@ parameter signed [11:0] WW  = -12'sd1168;
 Goal: run the full pipeline over 806 frames.
 
 ```bash
-python dataset/run_cubeocc_top_image_sim.py \
+python dataset/legacy/run_cubeocc_top_image_sim.py \
   --input-dir sim/roi_rtl_all_v11_independent_edges/camera_gray \
   --out sim/cubeocc_top_all_start_v2
 ```
@@ -202,7 +202,7 @@ zero-padded file. It also writes `symbols_kind` into each emitted
 Goal: prove the RTL computes exactly the same thing as the Python model.
 
 ```bash
-python dataset/check_linear_rule_rtl.py \
+python dataset/legacy/check_linear_rule_rtl.py \
   --sim-dir sim/cubeocc_top_all_start_v2 \
   --rule linear_rule_start/rule.json
 ```
@@ -232,7 +232,7 @@ PASS: RTL words and ambiguity flags match the integer model
 Goal: final error number on the FPGA output.
 
 ```bash
-python dataset/cell_error_report.py \
+python dataset/legacy/cell_error_report.py \
   --frames sim/cubeocc_top_all_start_v2/results.json \
   --grades sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --out cell_errors_start_v2
@@ -259,7 +259,7 @@ Reduction from **3.87 % to 0.80 %** on all cells, a **4.8x reduction**.
 ### 7.1 In-sample
 
 ```bash
-python dataset/ambiguity_report.py \
+python dataset/legacy/ambiguity_report.py \
   --frames sim/cubeocc_top_all_guard/results.json \
   --grades sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
@@ -269,7 +269,7 @@ python dataset/ambiguity_report.py \
 ### 7.2 Cross-validated (this is the important one)
 
 ```bash
-python dataset/ambiguity_report.py \
+python dataset/legacy/ambiguity_report.py \
   --frames sim/cubeocc_top_all_guard/results.json \
   --grades sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
@@ -299,7 +299,7 @@ most chosen (delta, N): [((0.05, 2), 16), ((0.069, 2), 10), ((0.05, 1), 7), ((0.
 Goal: measure real-world behavior of kind=4 (discarded) and kind=5 (ambiguous).
 
 ```bash
-python dataset/evaluate_ambiguous_flag.py \
+python dataset/legacy/evaluate_ambiguous_flag.py \
   --errors cell_errors_start_v2/per_frame.csv \
   --sim-dir sim/cubeocc_top_all_start_v2 \
   --exclude MLCAP_048

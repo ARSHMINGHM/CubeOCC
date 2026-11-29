@@ -14,8 +14,8 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import cell_error_report as cer
-import svm_cv_report as scv
+from experiments import cell_error_report as cer
+from experiments import svm_cv_report as scv
 
 H, W = 15, 20
 YY, XX = np.mgrid[0:H, 0:W]

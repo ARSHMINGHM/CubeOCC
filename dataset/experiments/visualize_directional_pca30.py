@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-import explore_directional_neighbors as edn
+from experiments import explore_directional_neighbors as edn
 from experiments.compare_directional_pca_lda import BEST_DIRECTIONS, RAW_COLUMNS
 
 

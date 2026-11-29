@@ -5,7 +5,7 @@ import unittest
 
 import numpy as np
 
-from train_rgb_models import (bits_to_symbols, development_folds, evaluate, export_float,
+from rgb.train_rgb_models import (bits_to_symbols, development_folds, evaluate, export_float,
                               feature_array, fit_model, learn_threshold, metrics, predict,
                               predict_float, select, symbols_to_bits)
 

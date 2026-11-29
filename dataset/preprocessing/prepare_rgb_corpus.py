@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageOps
 
-from build_rgb_dataset import ROOT, digest, read, write_json
+from rgb.build_rgb_dataset import ROOT, digest, read, write_json
 from preprocessing.prepare_monitor_capture import warp_image
 from preprocessing.prepare_rgb_pilot import source_overlay
 

@@ -21,135 +21,6 @@
     "links": []
   },
   {
-    "path": "dataset/_dataset_entry.py",
-    "lines": 14,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Dispatch old script names while retaining the implementation's module identity.",
-    "imports": [
-      "importlib",
-      "runpy",
-      "sys"
-    ],
-    "definitions": [
-      {
-        "name": "forward",
-        "line": 7,
-        "end_line": 14,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/ambiguity_report.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.ambiguity_report.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/audit_svm_pipeline.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.audit_svm_pipeline.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/build_rgb_dataset.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rgb.build_rgb_dataset.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/cell_error_report.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.cell_error_report.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/check_linear_rule_rtl.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.check_linear_rule_rtl.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/check_rgb_frame_results.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.check_rgb_frame_results.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/compare_directional_pca_lda.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.compare_directional_pca_lda.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/compare_feature_reduction.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.compare_feature_reduction.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/compare_roi_reference.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.compare_roi_reference.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
     "path": "dataset/dataset_io.py",
     "lines": 28,
     "inspection": "full text decoded; structural extraction only",
@@ -190,182 +61,6 @@
     "cli_arguments": []
   },
   {
-    "path": "dataset/evaluate_ambiguous_flag.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.evaluate_ambiguous_flag.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/evaluate_rgb_calibration.py",
-    "lines": 8,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry point for the November RGB calibration experiment.",
-    "imports": [
-      "rgb.evaluate_calibration"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/explore_directional_neighbors.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.explore_directional_neighbors.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/explore_hardware_features.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.explore_hardware_features.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/export_directional_dual_rtl.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.export_directional_dual_rtl.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/export_linear_rule.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.export_linear_rule.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/export_rgb_integer.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.export_rgb_integer.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/export_svm_weights.py",
-    "lines": 173,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": null,
-    "imports": [
-      "PIL",
-      "collections",
-      "csv",
-      "json",
-      "numpy",
-      "os",
-      "pathlib",
-      "sklearn.metrics",
-      "sklearn.preprocessing",
-      "sklearn.svm",
-      "warnings"
-    ],
-    "definitions": [
-      {
-        "name": "get_cell_pixels",
-        "line": 25,
-        "end_line": 35,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 37,
-        "end_line": 170,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/extract_frames_grayscale.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for preprocessing.extract_frames_grayscale.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/extract_frames_rgb.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for preprocessing.extract_frames_rgb.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/feature_correlation_pca.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.feature_correlation_pca.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/find_missed_bads.py",
-    "lines": 74,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": null,
-    "imports": [
-      "csv",
-      "json",
-      "pathlib"
-    ],
-    "definitions": [
-      {
-        "name": "main",
-        "line": 11,
-        "end_line": 71,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
     "path": "dataset/grayscale_grid_review.html",
     "lines": 59,
     "inspection": "full text decoded; structural extraction only",
@@ -379,114 +74,6 @@
       "  <style>",
       "    :root { color-scheme: dark; font: 15px Segoe UI, sans-serif; background:#101317; color:#edf1f5; }"
     ]
-  },
-  {
-    "path": "dataset/label_rgb_pilot.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for labeling.label_rgb_pilot.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/prepare_monitor_capture.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for preprocessing.prepare_monitor_capture.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/prepare_rgb_corpus.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for preprocessing.prepare_rgb_corpus.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/prepare_rgb_frame_vectors.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.prepare_rgb_frame_vectors.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/prepare_rgb_pilot.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for preprocessing.prepare_rgb_pilot.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/preprocess_dashboard.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for preprocessing.preprocess_dashboard.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/preprocess_visualize.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for preprocessing.preprocess_visualize.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/review_rgb_failures.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for labeling.review_rgb_failures.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/rgb_corpus_sim.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.rgb_corpus_sim.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
   },
   {
     "path": "dataset/roi_comparison_review.html",
@@ -504,18 +91,6 @@
     ]
   },
   {
-    "path": "dataset/roi_corner_labeler.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for labeling.roi_corner_labeler.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
     "path": "dataset/roi_rtl_review.html",
     "lines": 208,
     "inspection": "full text decoded; structural extraction only",
@@ -531,66 +106,6 @@
     ]
   },
   {
-    "path": "dataset/roi_start_detector_model.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for preprocessing.roi_start_detector_model.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/run_cubeocc_top_image_sim.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.run_cubeocc_top_image_sim.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/run_grayscale_grid_rtl_sim.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.run_grayscale_grid_rtl_sim.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/run_roi_rtl_sim.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.run_roi_rtl_sim.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/run_roi_warp_grid_rtl_sim.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rtl_validation.run_roi_warp_grid_rtl_sim.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
     "path": "dataset/run_tool.py",
     "lines": 10,
     "inspection": "full text decoded; structural extraction only",
@@ -599,66 +114,6 @@
     "imports": [
       "runpy",
       "sys"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/serve_grayscale_grid_review.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for labeling.serve_grayscale_grid_review.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/serve_roi_comparison_review.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for labeling.serve_roi_comparison_review.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/serve_roi_rtl_review.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for labeling.serve_roi_rtl_review.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/serve_symbols_review.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for labeling.serve_symbols_review.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/svm_cv_report.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.svm_cv_report.",
-    "imports": [
-      "_dataset_entry"
     ],
     "definitions": [],
     "cli_arguments": []
@@ -677,188 +132,6 @@
       "  <style>",
       "    :root { color-scheme: dark; font: 15px Segoe UI, sans-serif; background:#101317; color:#edf1f5; }"
     ]
-  },
-  {
-    "path": "dataset/test_build_rgb_dataset.py",
-    "lines": 12,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for tests.test_build_rgb_dataset.",
-    "imports": [
-      "importlib",
-      "tests.test_build_rgb_dataset",
-      "unittest"
-    ],
-    "definitions": [
-      {
-        "name": "load_tests",
-        "line": 6,
-        "end_line": 9,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/test_export_rgb_integer.py",
-    "lines": 12,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for tests.test_export_rgb_integer.",
-    "imports": [
-      "importlib",
-      "tests.test_export_rgb_integer",
-      "unittest"
-    ],
-    "definitions": [
-      {
-        "name": "load_tests",
-        "line": 6,
-        "end_line": 9,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/test_label_rgb_pilot.py",
-    "lines": 12,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for tests.test_label_rgb_pilot.",
-    "imports": [
-      "importlib",
-      "tests.test_label_rgb_pilot",
-      "unittest"
-    ],
-    "definitions": [
-      {
-        "name": "load_tests",
-        "line": 6,
-        "end_line": 9,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/test_prepare_rgb_pilot.py",
-    "lines": 12,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for tests.test_prepare_rgb_pilot.",
-    "imports": [
-      "importlib",
-      "tests.test_prepare_rgb_pilot",
-      "unittest"
-    ],
-    "definitions": [
-      {
-        "name": "load_tests",
-        "line": 6,
-        "end_line": 9,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/test_svm_eval.py",
-    "lines": 177,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": null,
-    "imports": [
-      "PIL",
-      "collections",
-      "csv",
-      "json",
-      "numpy",
-      "os",
-      "pathlib",
-      "sklearn.metrics",
-      "sklearn.preprocessing",
-      "sklearn.svm",
-      "warnings"
-    ],
-    "definitions": [
-      {
-        "name": "cell_stats",
-        "line": 29,
-        "end_line": 35,
-        "doc": null
-      },
-      {
-        "name": "neighbor_mean",
-        "line": 37,
-        "end_line": 47,
-        "doc": null
-      },
-      {
-        "name": "main",
-        "line": 49,
-        "end_line": 174,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/test_train_rgb_models.py",
-    "lines": 12,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for tests.test_train_rgb_models.",
-    "imports": [
-      "importlib",
-      "tests.test_train_rgb_models",
-      "unittest"
-    ],
-    "definitions": [
-      {
-        "name": "load_tests",
-        "line": 6,
-        "end_line": 9,
-        "doc": null
-      }
-    ],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/train_rgb_models.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for rgb.train_rgb_models.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/train_v2_svm.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.train_v2_svm.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
-  },
-  {
-    "path": "dataset/visualize_directional_pca30.py",
-    "lines": 4,
-    "inspection": "full text decoded; structural extraction only",
-    "syntax": "valid",
-    "purpose": "Compatibility entry for experiments.visualize_directional_pca30.",
-    "imports": [
-      "_dataset_entry"
-    ],
-    "definitions": [],
-    "cli_arguments": []
   },
   {
     "path": "dataset/experiments/__init__.py",
@@ -880,9 +153,9 @@
       "argparse",
       "collections",
       "csv",
-      "export_linear_rule",
       "numpy",
       "pathlib",
+      "rtl_validation",
       "sys"
     ],
     "definitions": [
@@ -921,11 +194,11 @@
     "imports": [
       "argparse",
       "collections",
-      "export_linear_rule",
       "hashlib",
       "json",
       "numpy",
       "pathlib",
+      "rtl_validation",
       "sklearn.decomposition",
       "sklearn.discriminant_analysis",
       "sklearn.pipeline",
@@ -1048,7 +321,7 @@
     "purpose": "PCA/LDA study for the best CubeOCC directional-neighbor feature set.",
     "imports": [
       "argparse",
-      "explore_directional_neighbors",
+      "experiments",
       "joblib",
       "json",
       "matplotlib",
@@ -1110,7 +383,7 @@
     "imports": [
       "PIL",
       "argparse",
-      "cell_error_report",
+      "experiments",
       "itertools",
       "json",
       "matplotlib",
@@ -1123,7 +396,6 @@
       "sklearn.pipeline",
       "sklearn.preprocessing",
       "sklearn.svm",
-      "svm_cv_report",
       "sys",
       "time"
     ],
@@ -1210,7 +482,7 @@
     "imports": [
       "PIL",
       "argparse",
-      "cell_error_report",
+      "experiments",
       "experiments.explore_hardware_features",
       "itertools",
       "joblib",
@@ -1302,7 +574,7 @@
     "imports": [
       "PIL",
       "argparse",
-      "cell_error_report",
+      "experiments",
       "json",
       "matplotlib",
       "matplotlib.pyplot",
@@ -1312,7 +584,6 @@
       "sklearn.pipeline",
       "sklearn.preprocessing",
       "sklearn.svm",
-      "svm_cv_report",
       "sys",
       "time"
     ],
@@ -1377,8 +648,8 @@
     "imports": [
       "PIL",
       "argparse",
-      "cell_error_report",
       "csv",
+      "experiments",
       "json",
       "numpy",
       "pandas",
@@ -1438,8 +709,8 @@
     "imports": [
       "PIL",
       "argparse",
-      "cell_error_report",
       "csv",
+      "experiments",
       "joblib",
       "json",
       "numpy",
@@ -1585,8 +856,8 @@
     "purpose": "Visual atlas and 2D/3D divider slices for the directional PCA30 model.",
     "imports": [
       "argparse",
+      "experiments",
       "experiments.compare_directional_pca_lda",
-      "explore_directional_neighbors",
       "json",
       "matplotlib",
       "matplotlib.lines",
@@ -2009,6 +1280,740 @@
     ]
   },
   {
+    "path": "dataset/legacy/_dataset_entry.py",
+    "lines": 18,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Dispatch old script names while retaining the implementation's module identity.",
+    "imports": [
+      "importlib",
+      "pathlib",
+      "runpy",
+      "sys"
+    ],
+    "definitions": [
+      {
+        "name": "forward",
+        "line": 11,
+        "end_line": 18,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/ambiguity_report.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.ambiguity_report.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/audit_svm_pipeline.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.audit_svm_pipeline.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/build_rgb_dataset.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rgb.build_rgb_dataset.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/cell_error_report.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.cell_error_report.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/check_linear_rule_rtl.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.check_linear_rule_rtl.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/check_rgb_frame_results.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.check_rgb_frame_results.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/compare_directional_pca_lda.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.compare_directional_pca_lda.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/compare_feature_reduction.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.compare_feature_reduction.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/compare_roi_reference.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.compare_roi_reference.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/evaluate_ambiguous_flag.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.evaluate_ambiguous_flag.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/evaluate_rgb_calibration.py",
+    "lines": 11,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry point for the November RGB calibration experiment.",
+    "imports": [
+      "_dataset_entry",
+      "rgb.evaluate_calibration"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/explore_directional_neighbors.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.explore_directional_neighbors.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/explore_hardware_features.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.explore_hardware_features.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/export_directional_dual_rtl.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.export_directional_dual_rtl.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/export_linear_rule.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.export_linear_rule.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/export_rgb_integer.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.export_rgb_integer.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/export_svm_weights.py",
+    "lines": 173,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": null,
+    "imports": [
+      "PIL",
+      "collections",
+      "csv",
+      "json",
+      "numpy",
+      "os",
+      "pathlib",
+      "sklearn.metrics",
+      "sklearn.preprocessing",
+      "sklearn.svm",
+      "warnings"
+    ],
+    "definitions": [
+      {
+        "name": "get_cell_pixels",
+        "line": 25,
+        "end_line": 35,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 37,
+        "end_line": 170,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/extract_frames_grayscale.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.extract_frames_grayscale.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/extract_frames_rgb.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.extract_frames_rgb.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/feature_correlation_pca.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.feature_correlation_pca.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/find_missed_bads.py",
+    "lines": 74,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": null,
+    "imports": [
+      "csv",
+      "json",
+      "pathlib"
+    ],
+    "definitions": [
+      {
+        "name": "main",
+        "line": 11,
+        "end_line": 71,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/label_rgb_pilot.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.label_rgb_pilot.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/prepare_monitor_capture.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.prepare_monitor_capture.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/prepare_rgb_corpus.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.prepare_rgb_corpus.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/prepare_rgb_frame_vectors.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.prepare_rgb_frame_vectors.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/prepare_rgb_pilot.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.prepare_rgb_pilot.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/preprocess_dashboard.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.preprocess_dashboard.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/preprocess_visualize.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.preprocess_visualize.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/review_rgb_failures.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.review_rgb_failures.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/rgb_corpus_sim.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.rgb_corpus_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/roi_corner_labeler.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.roi_corner_labeler.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/roi_start_detector_model.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for preprocessing.roi_start_detector_model.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/run_cubeocc_top_image_sim.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.run_cubeocc_top_image_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/run_grayscale_grid_rtl_sim.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.run_grayscale_grid_rtl_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/run_roi_rtl_sim.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.run_roi_rtl_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/run_roi_warp_grid_rtl_sim.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rtl_validation.run_roi_warp_grid_rtl_sim.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/serve_grayscale_grid_review.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.serve_grayscale_grid_review.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/serve_roi_comparison_review.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.serve_roi_comparison_review.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/serve_roi_rtl_review.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.serve_roi_rtl_review.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/serve_symbols_review.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for labeling.serve_symbols_review.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/svm_cv_report.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.svm_cv_report.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/test_build_rgb_dataset.py",
+    "lines": 13,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_build_rgb_dataset.",
+    "imports": [
+      "_dataset_entry",
+      "importlib",
+      "tests.test_build_rgb_dataset",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 7,
+        "end_line": 10,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/test_export_rgb_integer.py",
+    "lines": 13,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_export_rgb_integer.",
+    "imports": [
+      "_dataset_entry",
+      "importlib",
+      "tests.test_export_rgb_integer",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 7,
+        "end_line": 10,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/test_label_rgb_pilot.py",
+    "lines": 13,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_label_rgb_pilot.",
+    "imports": [
+      "_dataset_entry",
+      "importlib",
+      "tests.test_label_rgb_pilot",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 7,
+        "end_line": 10,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/test_prepare_rgb_pilot.py",
+    "lines": 13,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_prepare_rgb_pilot.",
+    "imports": [
+      "_dataset_entry",
+      "importlib",
+      "tests.test_prepare_rgb_pilot",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 7,
+        "end_line": 10,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/test_svm_eval.py",
+    "lines": 177,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": null,
+    "imports": [
+      "PIL",
+      "collections",
+      "csv",
+      "json",
+      "numpy",
+      "os",
+      "pathlib",
+      "sklearn.metrics",
+      "sklearn.preprocessing",
+      "sklearn.svm",
+      "warnings"
+    ],
+    "definitions": [
+      {
+        "name": "cell_stats",
+        "line": 29,
+        "end_line": 35,
+        "doc": null
+      },
+      {
+        "name": "neighbor_mean",
+        "line": 37,
+        "end_line": 47,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 49,
+        "end_line": 174,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/test_train_rgb_models.py",
+    "lines": 13,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for tests.test_train_rgb_models.",
+    "imports": [
+      "_dataset_entry",
+      "importlib",
+      "tests.test_train_rgb_models",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "load_tests",
+        "line": 7,
+        "end_line": 10,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/train_rgb_models.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for rgb.train_rgb_models.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/train_v2_svm.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.train_v2_svm.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/legacy/visualize_directional_pca30.py",
+    "lines": 7,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Compatibility entry for experiments.visualize_directional_pca30.",
+    "imports": [
+      "_dataset_entry"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
     "path": "dataset/preprocessing/__init__.py",
     "lines": 1,
     "inspection": "full text decoded; structural extraction only",
@@ -2254,11 +2259,11 @@
     "imports": [
       "PIL",
       "argparse",
-      "build_rgb_dataset",
       "numpy",
       "pathlib",
       "preprocessing.prepare_monitor_capture",
-      "preprocessing.prepare_rgb_pilot"
+      "preprocessing.prepare_rgb_pilot",
+      "rgb.build_rgb_dataset"
     ],
     "definitions": [
       {
@@ -3047,10 +3052,9 @@
     "imports": [
       "PIL",
       "argparse",
-      "cell_error_report",
+      "experiments",
       "experiments.compare_directional_pca_lda",
       "experiments.explore_hardware_features",
-      "explore_directional_neighbors",
       "json",
       "numpy",
       "pathlib",
@@ -3121,14 +3125,13 @@
     "imports": [
       "PIL",
       "argparse",
-      "cell_error_report",
+      "experiments",
       "json",
       "numpy",
       "pandas",
       "pathlib",
       "sklearn.preprocessing",
       "sklearn.svm",
-      "svm_cv_report",
       "sys",
       "warnings"
     ],
@@ -3765,8 +3768,8 @@
     "syntax": "valid",
     "purpose": null,
     "imports": [
-      "build_rgb_dataset",
       "numpy",
+      "rgb.build_rgb_dataset",
       "unittest"
     ],
     "definitions": [
@@ -4026,8 +4029,8 @@
     "syntax": "valid",
     "purpose": "Keep the calibration entry points and review paths aligned.",
     "imports": [
-      "evaluate_rgb_calibration",
-      "review_rgb_failures",
+      "labeling",
+      "legacy",
       "rgb",
       "unittest"
     ],
@@ -4062,8 +4065,8 @@
     "imports": [
       "numpy",
       "pathlib",
+      "rgb.train_rgb_models",
       "tempfile",
-      "train_rgb_models",
       "types",
       "unittest"
     ],

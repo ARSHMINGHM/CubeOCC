@@ -64,3 +64,8 @@ dataset/find_missed_bads.py
 /project_knowledge/**/__pycache__/
 /sender/__pycache__/
 /sender/Testing/__pycache__/
+
+# Untracked local experiments relocated from dataset/.
+dataset/legacy/export_svm_weights.py
+dataset/legacy/find_missed_bads.py
+dataset/legacy/test_svm_eval.py

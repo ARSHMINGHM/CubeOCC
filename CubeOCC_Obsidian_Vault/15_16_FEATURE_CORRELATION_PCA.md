@@ -79,7 +79,7 @@ Based on the correlation matrix, `mx_w` and `mn_w` are redundant with `m_w` (r >
 ## Test command
 
 ```bash
-python dataset/svm_cv_report.py \
+python dataset/legacy/svm_cv_report.py \
   --frames sim/cubeocc_top_all/symbols_review/symbols_review.json \
   --image-dir sim/cubeocc_top_all_guard/camera_gray \
   --preprocess opt4 --kernel linear --n-jobs -1 \

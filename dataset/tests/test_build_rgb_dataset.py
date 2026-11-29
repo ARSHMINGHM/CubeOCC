@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from build_rgb_dataset import checked_measurements, register_image, validate_groups
+from rgb.build_rgb_dataset import checked_measurements, register_image, validate_groups
 
 
 class DatasetIntegrityTests(unittest.TestCase):

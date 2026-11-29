@@ -63806,12 +63806,12 @@
     "purpose": null,
     "imports": [
       "PIL",
-      "build_rgb_dataset",
       "json",
       "numpy",
       "pathlib",
-      "prepare_monitor_capture",
-      "prepare_rgb_pilot",
+      "preprocessing.prepare_monitor_capture",
+      "preprocessing.prepare_rgb_pilot",
+      "rgb.build_rgb_dataset",
       "sys"
     ],
     "definitions": [],
@@ -64678,8 +64678,8 @@
       "json",
       "numpy",
       "pathlib",
-      "prepare_monitor_capture",
-      "prepare_rgb_pilot",
+      "preprocessing.prepare_monitor_capture",
+      "preprocessing.prepare_rgb_pilot",
       "sys"
     ],
     "definitions": [],

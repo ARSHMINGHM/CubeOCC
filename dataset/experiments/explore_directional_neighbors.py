@@ -16,7 +16,7 @@ from pathlib import Path
 
 import numpy as np
 
-import cell_error_report as cer
+from experiments import cell_error_report as cer
 from experiments.explore_hardware_features import CORNERS, MASKS, cell_blocks, mask_mean
 
 

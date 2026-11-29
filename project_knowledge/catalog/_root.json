@@ -1,7 +1,7 @@
 [
   {
     "path": ".gitignore",
-    "lines": 66,
+    "lines": 71,
     "inspection": "full text decoded; structural extraction only",
     "first_nonempty_lines": [
       "# Vivado generated simulation & IP artifacts",

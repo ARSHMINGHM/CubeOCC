@@ -13,8 +13,8 @@ from pathlib import Path
 
 import numpy as np
 
-import cell_error_report as cer
-import explore_directional_neighbors as edn
+from experiments import cell_error_report as cer
+from experiments import explore_directional_neighbors as edn
 from experiments.compare_directional_pca_lda import RAW_COLUMNS
 from experiments.explore_hardware_features import CORNERS, MASKS, cell_blocks
 

@@ -1,8 +1,8 @@
 """Keep the calibration entry points and review paths aligned."""
 import unittest
 
-import evaluate_rgb_calibration as legacy
-import review_rgb_failures
+from legacy import evaluate_rgb_calibration as legacy
+from labeling import review_rgb_failures
 from rgb import evaluate_calibration
 
 

@@ -151,7 +151,7 @@ Status of work completed and remaining, from V2 image processing up to today.
 - [ ] **Connect accurate golden from sender:** wire `--golden-jsonl` in `cell_error_report.py` and `ambiguity_report.py` to `sender/*_frames.jsonl`.
 
   ```bash
-  python dataset/cell_error_report.py --frames ... --golden-jsonl sender/frames.jsonl
+  python dataset/legacy/cell_error_report.py --frames ... --golden-jsonl sender/frames.jsonl
   ```
 
 - [ ] **Decide on Defocus sets:** do MLCAP_037, 038, 039, 055 stay in training or become a hard test set? (Current lean: hard test.)

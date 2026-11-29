@@ -29,7 +29,7 @@ def main():
         rows=list(csv.DictReader((linear/'symbols_results.csv').open()))
         pixels=np.array([int(s,16) for s in (linear/'warped_pixels.hex').read_text().split()],dtype=np.uint8)
         assert pixels.size==len(rows)*19200,(pixels.size,len(rows))
-        spec=importlib.util.spec_from_file_location('reference_rule',ROOT/'dataset/check_linear_rule_rtl.py')
+        spec=importlib.util.spec_from_file_location('reference_rule',ROOT/'dataset/rtl_validation/check_linear_rule_rtl.py')
         rule=importlib.util.module_from_spec(spec);spec.loader.exec_module(rule)
         mismatches=[];white=None
         for i,(row,image) in enumerate(zip(rows,pixels.reshape(-1,120,160))):
