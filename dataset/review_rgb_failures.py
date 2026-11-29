@@ -8,11 +8,10 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
 from scipy.optimize import linear_sum_assignment
-from build_rgb_dataset import ROOT, digest, read, save_csv, write_json
+from dataset_io import ROOT, digest, read, save_csv, write_json
 
 
-CORPUS = ROOT / 'sim/rgb_full_20261128'
-OUT = ROOT / 'sim/rgb_calibration_20261128'
+from rgb.paths import CORPUS, OUT
 
 
 def prepare():

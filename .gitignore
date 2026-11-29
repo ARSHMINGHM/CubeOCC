@@ -11,7 +11,7 @@ vivado/CubeOCC/CubeOCC.runs/synth_1/*.tcl
 vivado/CubeOCC/CubeOCC.runs/synth_1/*.rpt
 vivado/CubeOCC/CubeOCC.xpr
 xsim.dir/
-dataset/__pycache__/
+dataset/**/__pycache__/
 *.jou
 *.log
 .Xil/

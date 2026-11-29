@@ -18,22 +18,10 @@ from PIL import Image
 from prepare_rgb_pilot import MASK
 from label_rgb_pilot import bit_roles
 
-ROOT = Path(__file__).resolve().parents[1]
+from dataset_io import ROOT, digest, read, save_csv, write_json
 CHANNELS = ('R', 'G', 'B')
 FEATURES = [f'mean_{c}' for c in CHANNELS]
 CALIBRATED_FEATURES = [f'ratio_to_START_{c}' for c in CHANNELS]
-
-
-def digest(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
-
-
-def read(path):
-    return json.loads(Path(path).read_text(encoding='utf-8-sig'))
-
-
-def write_json(path, value):
-    Path(path).write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding='utf-8')
 
 
 def validate_groups(groups, root=ROOT):
@@ -220,15 +208,6 @@ def assemble(registry_path, root=ROOT):
              'scope': 'Reviewed dataset integrity; no automatic classifier accuracy, new payload, timestamp or hardware claim',
              'script_sha256': digest(__file__), 'input_sha256': inputs}
     return rows, data, stats, image_records
-
-
-def save_csv(path, rows):
-    if not rows:
-        raise ValueError('No rows')
-    with Path(path).open('w', newline='', encoding='utf-8') as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
-        writer.writeheader()
-        writer.writerows(rows)
 
 
 def main():
