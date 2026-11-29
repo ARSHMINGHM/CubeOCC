@@ -1,24 +1,25 @@
 {
-  "scan_completed_utc": "2026-11-28T12:51:27.453182+00:00",
-  "git_head": "2c957832f49dda3883aff8026487bbf342df53ba",
+  "scan_completed_utc": "2026-11-29T14:17:42.107715+00:00",
+  "git_head": "ada008f3714d7a9d50a5fb5d9c71257bb1959b39",
   "indexer_sha256": "66607689dd4c3c962d98873aaad330a483e6ee1b085b5a5d4091aac0e9395b46",
-  "files": 14686,
-  "bytes": 440010182,
+  "files": 14695,
+  "bytes": 440032780,
   "by_kind": {
-    "text": 1718,
+    "text": 1727,
     "binary": 211,
     "image": 12757
   },
   "by_status": {
-    "text_indexed": 1718,
+    "text_indexed": 1727,
     "bytes_read": 211,
     "image_decoded": 12757
   },
   "semantic_review": {
-    "not_recorded": 14074,
-    "document_reviewed": 31,
+    "not_recorded": 14076,
+    "document_reviewed": 30,
     "structure_reviewed": 76,
-    "source_reviewed": 128,
+    "stale_review_source_changed": 2,
+    "source_reviewed": 134,
     "visually_reviewed": 44,
     "geometry_visually_reviewed": 318,
     "targeted_source_review": 15

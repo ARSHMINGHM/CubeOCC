@@ -1685,7 +1685,7 @@
   },
   {
     "path": "CubeOCC_Obsidian_Vault/18_06_RGB_CORPUS.md",
-    "lines": 81,
+    "lines": 83,
     "inspection": "full text decoded; structural extraction only",
     "headings": [
       "# شبیه‌سازی ۳۶۰ تصویر و کارنامهٔ هر ۶۰ مجموعه",
@@ -1735,8 +1735,23 @@
     ]
   },
   {
+    "path": "CubeOCC_Obsidian_Vault/18_09_RGB_NEXT_STEPS.md",
+    "lines": 13,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# برنامهٔ ادامهٔ گیرندهٔ RGB"
+    ],
+    "open_tasks": [],
+    "links": [
+      "18_05_RGB_RTL",
+      "18_06_RGB_CORPUS",
+      "18_07_RGB_CALIBRATION",
+      "18_08_RGB_DIAGNOSIS_AND_CAPTURE"
+    ]
+  },
+  {
     "path": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md",
-    "lines": 27,
+    "lines": 29,
     "inspection": "full text decoded; structural extraction only",
     "headings": [
       "# دفتر کار نوامبر ۲۰۲۶؛ ممیزی پروژه و گیرندهٔ RGB"
@@ -1752,7 +1767,8 @@
       "18_05_RGB_RTL|پیکسل تا کلمهٔ فریم",
       "18_06_RGB_CORPUS|نتایج همهٔ مجموعه‌ها",
       "18_07_RGB_CALIBRATION|کالیبراسیون و نتیجهٔ پیام‌ها",
-      "18_08_RGB_DIAGNOSIS_AND_CAPTURE|خطاهای ۰۱۰، ۰۲۶ و ۰۴۲ و آزمایش دوربین"
+      "18_08_RGB_DIAGNOSIS_AND_CAPTURE|خطاهای ۰۱۰، ۰۲۶ و ۰۴۲ و آزمایش دوربین",
+      "18_09_RGB_NEXT_STEPS|برنامهٔ ادامهٔ گیرندهٔ RGB"
     ]
   },
   {

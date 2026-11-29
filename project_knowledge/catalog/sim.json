@@ -24758,6 +24758,30 @@
     "data_rows": 85
   },
   {
+    "path": "sim/rgb_calibration_20261128/diagnostics/feature_pearson_readable.csv",
+    "lines": 16,
+    "inspection": "full text decoded; structural extraction only",
+    "header": [
+      "feature",
+      "raw_R",
+      "raw_G",
+      "raw_B",
+      "start_R",
+      "start_G",
+      "start_B",
+      "stretch_R",
+      "stretch_G",
+      "stretch_B",
+      "rank_R",
+      "rank_G",
+      "rank_B",
+      "chroma_R",
+      "chroma_G",
+      "chroma_B"
+    ],
+    "data_rows": 15
+  },
+  {
     "path": "sim/rgb_calibration_20261128/diagnostics/identical_sums.csv",
     "lines": 2,
     "inspection": "full text decoded; structural extraction only",

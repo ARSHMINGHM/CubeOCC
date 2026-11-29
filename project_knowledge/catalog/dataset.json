@@ -1,5 +1,16 @@
 [
   {
+    "path": "dataset/README.md",
+    "lines": 83,
+    "inspection": "full text decoded; structural extraction only",
+    "headings": [
+      "# ابزارهای دیتاست CubeOCC",
+      "## Script inventory and Python dependencies"
+    ],
+    "open_tasks": [],
+    "links": []
+  },
+  {
     "path": "dataset/ambiguity_report.py",
     "lines": 525,
     "inspection": "full text decoded; structural extraction only",
@@ -92,7 +103,7 @@
   },
   {
     "path": "dataset/build_rgb_dataset.py",
-    "lines": 265,
+    "lines": 244,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
     "purpose": "Assemble reviewed RGB captures without fitting or evaluating a classifier.\n\nThe registry explicitly selects one reviewed attempt per original capture group.\nKeep provenance/labels separate from the declared input feature columns.",
@@ -102,6 +113,7 @@
       "argparse",
       "collections",
       "csv",
+      "dataset_io",
       "hashlib",
       "json",
       "label_rgb_pilot",
@@ -111,63 +123,39 @@
     ],
     "definitions": [
       {
-        "name": "digest",
-        "line": 27,
-        "end_line": 28,
-        "doc": null
-      },
-      {
-        "name": "read",
-        "line": 31,
-        "end_line": 32,
-        "doc": null
-      },
-      {
-        "name": "write_json",
-        "line": 35,
-        "end_line": 36,
-        "doc": null
-      },
-      {
         "name": "validate_groups",
-        "line": 39,
-        "end_line": 51,
+        "line": 27,
+        "end_line": 39,
         "doc": null
       },
       {
         "name": "register_image",
-        "line": 54,
-        "end_line": 58,
+        "line": 42,
+        "end_line": 46,
         "doc": null
       },
       {
         "name": "checked_measurements",
-        "line": 61,
-        "end_line": 73,
+        "line": 49,
+        "end_line": 61,
         "doc": null
       },
       {
         "name": "assemble",
-        "line": 76,
-        "end_line": 222,
-        "doc": null
-      },
-      {
-        "name": "save_csv",
-        "line": 225,
-        "end_line": 231,
+        "line": 64,
+        "end_line": 210,
         "doc": null
       },
       {
         "name": "main",
-        "line": 234,
-        "end_line": 261,
+        "line": 213,
+        "end_line": 240,
         "doc": null
       },
       {
         "name": "track",
-        "line": 84,
-        "end_line": 88,
+        "line": 72,
+        "end_line": 76,
         "doc": null
       }
     ],
@@ -559,6 +547,46 @@
     ]
   },
   {
+    "path": "dataset/dataset_io.py",
+    "lines": 28,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Shared project paths and evidence file formats.",
+    "imports": [
+      "csv",
+      "hashlib",
+      "json",
+      "pathlib"
+    ],
+    "definitions": [
+      {
+        "name": "digest",
+        "line": 10,
+        "end_line": 11,
+        "doc": null
+      },
+      {
+        "name": "read",
+        "line": 14,
+        "end_line": 15,
+        "doc": null
+      },
+      {
+        "name": "write_json",
+        "line": 18,
+        "end_line": 19,
+        "doc": null
+      },
+      {
+        "name": "save_csv",
+        "line": 22,
+        "end_line": 28,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
+  },
+  {
     "path": "dataset/evaluate_ambiguous_flag.py",
     "lines": 109,
     "inspection": "full text decoded; structural extraction only",
@@ -588,71 +616,15 @@
   },
   {
     "path": "dataset/evaluate_rgb_calibration.py",
-    "lines": 195,
+    "lines": 8,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
-    "purpose": "Evaluate exposure and colour calibration with nested capture-group validation.",
+    "purpose": "Compatibility entry point for the November RGB calibration experiment.",
     "imports": [
-      "argparse",
-      "build_rgb_dataset",
-      "collections",
-      "csv",
-      "joblib",
-      "numpy",
-      "pathlib",
-      "review_rgb_failures",
-      "scipy.stats",
-      "sklearn.model_selection",
-      "tempfile",
-      "train_rgb_models"
+      "rgb.evaluate_calibration"
     ],
-    "definitions": [
-      {
-        "name": "frame_features",
-        "line": 22,
-        "end_line": 31,
-        "doc": "Use only this frame's unlabelled cell means and its group's START image."
-      },
-      {
-        "name": "records",
-        "line": 34,
-        "end_line": 36,
-        "doc": null
-      },
-      {
-        "name": "inputs",
-        "line": 39,
-        "end_line": 90,
-        "doc": null
-      },
-      {
-        "name": "fit",
-        "line": 93,
-        "end_line": 94,
-        "doc": null
-      },
-      {
-        "name": "select",
-        "line": 97,
-        "end_line": 111,
-        "doc": null
-      },
-      {
-        "name": "message",
-        "line": 114,
-        "end_line": 121,
-        "doc": null
-      },
-      {
-        "name": "evaluate",
-        "line": 124,
-        "end_line": 181,
-        "doc": null
-      }
-    ],
-    "cli_arguments": [
-      "--out"
-    ]
+    "definitions": [],
+    "cli_arguments": []
   },
   {
     "path": "dataset/explore_directional_neighbors.py",
@@ -1789,38 +1761,39 @@
   },
   {
     "path": "dataset/review_rgb_failures.py",
-    "lines": 128,
+    "lines": 127,
     "inspection": "full text decoded; structural extraction only",
     "syntax": "valid",
     "purpose": "Prepare unlabelled cell crops and expand the recorded visual transcriptions.",
     "imports": [
       "PIL",
       "argparse",
-      "build_rgb_dataset",
       "collections",
       "csv",
+      "dataset_io",
       "json",
       "numpy",
       "pathlib",
+      "rgb.paths",
       "scipy.optimize"
     ],
     "definitions": [
       {
         "name": "prepare",
-        "line": 18,
-        "end_line": 59,
+        "line": 17,
+        "end_line": 58,
         "doc": null
       },
       {
         "name": "transcribe",
-        "line": 62,
-        "end_line": 78,
+        "line": 61,
+        "end_line": 77,
         "doc": null
       },
       {
         "name": "associate",
-        "line": 81,
-        "end_line": 121,
+        "line": 80,
+        "end_line": 120,
         "doc": null
       }
     ],
@@ -3314,5 +3287,145 @@
       "--golden-jsonl",
       "--out"
     ]
+  },
+  {
+    "path": "dataset/rgb/__init__.py",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "RGB receiver evaluation tools.",
+    "imports": [],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/rgb/evaluate_calibration.py",
+    "lines": 199,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Evaluate exposure and colour calibration with nested capture-group validation.",
+    "imports": [
+      "argparse",
+      "collections",
+      "csv",
+      "dataset_io",
+      "joblib",
+      "numpy",
+      "pathlib",
+      "rgb.paths",
+      "scipy.stats",
+      "sklearn.model_selection",
+      "tempfile",
+      "train_rgb_models"
+    ],
+    "definitions": [
+      {
+        "name": "frame_features",
+        "line": 22,
+        "end_line": 31,
+        "doc": "Use only this frame's unlabelled cell means and its group's START image."
+      },
+      {
+        "name": "records",
+        "line": 34,
+        "end_line": 36,
+        "doc": null
+      },
+      {
+        "name": "inputs",
+        "line": 39,
+        "end_line": 90,
+        "doc": null
+      },
+      {
+        "name": "fit",
+        "line": 93,
+        "end_line": 94,
+        "doc": null
+      },
+      {
+        "name": "select",
+        "line": 97,
+        "end_line": 111,
+        "doc": null
+      },
+      {
+        "name": "message",
+        "line": 114,
+        "end_line": 121,
+        "doc": null
+      },
+      {
+        "name": "evaluate",
+        "line": 124,
+        "end_line": 181,
+        "doc": null
+      },
+      {
+        "name": "main",
+        "line": 184,
+        "end_line": 195,
+        "doc": null
+      }
+    ],
+    "cli_arguments": [
+      "--out"
+    ]
+  },
+  {
+    "path": "dataset/rgb/paths.py",
+    "lines": 5,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Input corpus and reviewed calibration evidence for the November experiment.",
+    "imports": [
+      "dataset_io"
+    ],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/tests/__init__.py",
+    "lines": 1,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Regression checks for the reorganized dataset tools.",
+    "imports": [],
+    "definitions": [],
+    "cli_arguments": []
+  },
+  {
+    "path": "dataset/tests/test_rgb_calibration_entry.py",
+    "lines": 16,
+    "inspection": "full text decoded; structural extraction only",
+    "syntax": "valid",
+    "purpose": "Keep the calibration entry points and review paths aligned.",
+    "imports": [
+      "evaluate_rgb_calibration",
+      "review_rgb_failures",
+      "rgb",
+      "unittest"
+    ],
+    "definitions": [
+      {
+        "name": "CalibrationEntryTest",
+        "line": 9,
+        "end_line": 16,
+        "doc": null
+      },
+      {
+        "name": "test_saved_commands_use_the_same_evaluator",
+        "line": 10,
+        "end_line": 12,
+        "doc": null
+      },
+      {
+        "name": "test_calibration_reads_the_review_cases",
+        "line": 14,
+        "end_line": 16,
+        "doc": null
+      }
+    ],
+    "cli_arguments": []
   }
 ]

@@ -1,18 +1,21 @@
 {
   "added": [
-    "CubeOCC_Obsidian_Vault/18_01_HISTORY_AND_CONTRIBUTIONS.md",
-    "CubeOCC_Obsidian_Vault/18_02_AUDIT_AND_SAVED_RESULTS.md",
-    "CubeOCC_Obsidian_Vault/18_03_RGB_DATA_AND_LABELS.md",
-    "CubeOCC_Obsidian_Vault/18_04_RGB_MODEL_AND_INTEGER.md",
-    "CubeOCC_Obsidian_Vault/18_05_RGB_RTL.md",
-    "CubeOCC_Obsidian_Vault/18_06_RGB_CORPUS.md",
-    "CubeOCC_Obsidian_Vault/18_07_RGB_CALIBRATION.md",
-    "CubeOCC_Obsidian_Vault/18_08_RGB_DIAGNOSIS_AND_CAPTURE.md",
-    "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+    "CubeOCC_Obsidian_Vault/18_09_RGB_NEXT_STEPS.md",
+    "dataset/README.md",
+    "dataset/dataset_io.py",
+    "dataset/rgb/__init__.py",
+    "dataset/rgb/evaluate_calibration.py",
+    "dataset/rgb/paths.py",
+    "dataset/tests/__init__.py",
+    "dataset/tests/test_rgb_calibration_entry.py",
+    "sim/rgb_calibration_20261128/diagnostics/feature_pearson_readable.csv"
   ],
   "changed": [
-    "CubeOCC_Obsidian_Vault/00_HOME.md",
-    "CubeOCC_Obsidian_Vault/README.md"
+    "CubeOCC_Obsidian_Vault/18_06_RGB_CORPUS.md",
+    "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md",
+    "dataset/build_rgb_dataset.py",
+    "dataset/evaluate_rgb_calibration.py",
+    "dataset/review_rgb_failures.py"
   ],
   "deleted": []
 }

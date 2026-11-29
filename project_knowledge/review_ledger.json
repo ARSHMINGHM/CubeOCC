@@ -1660,14 +1660,15 @@
   },
   "dataset/build_rgb_dataset.py": {
     "status": "source_reviewed",
-    "sha256": "6a47744e8fd16c0de3cabc2df13bdc3b2d5e0ce5c4733add9eb1e6ed31b96d5f",
-    "review_date": "2026-11-27",
-    "scope": "Reviewed explicit group registry, provenance checks, exact source/rectified duplicate rejection, CSV/pixel recomputation, truth and protocol bit validation, START calibration features and output protection. Real assembly of 2688 cells passed.",
+    "sha256": "f46f52adae2c078a3d3692fed9a4d0fed1c411a6c44cff82bf1f5d0107086c92",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
     "latest_rgb_review": {
       "report": "rgb/DIVERSE_DATASET_2026-11-27.md",
       "sha256": "6a47744e8fd16c0de3cabc2df13bdc3b2d5e0ce5c4733add9eb1e6ed31b96d5f",
       "scope": "Reviewed explicit group registry, provenance checks, exact source/rectified duplicate rejection, CSV/pixel recomputation, truth and protocol bit validation, START calibration features and output protection. Real assembly of 2688 cells passed."
-    }
+    },
+    "notes": "dataset/README.md"
   },
   "dataset/test_build_rgb_dataset.py": {
     "status": "source_reviewed",
@@ -4861,17 +4862,17 @@
   },
   "dataset/evaluate_rgb_calibration.py": {
     "status": "source_reviewed",
-    "sha256": "61a9c1890bce6e90f500c5ff4b9fb9bca91a9d7fa7204985fe42f3d0a1836140",
-    "review_date": "2026-11-28",
-    "scope": "Checked features, training masks, inner and outer group isolation, metrics and saved predictions.",
-    "notes": "rgb/CALIBRATION_2026-11-28.md"
+    "sha256": "700ce4a8e0414bb84dfcef7f45f0f083e970211d24ba27f5c95260811e2cab94",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
   },
   "dataset/review_rgb_failures.py": {
     "status": "source_reviewed",
-    "sha256": "d4a5c74442e23662037efb2d5990bf870ee4dfce2bfce1c3d956387f1f6a8ebf",
-    "review_date": "2026-11-28",
-    "scope": "Reviewed generation of visual sheets, expansion of readings and masked assignment to sender candidates.",
-    "notes": "rgb/CALIBRATION_2026-11-28.md"
+    "sha256": "db4f98383f0cb8c12b6599bc6f377fbde2721da51eefada3274a827f19f3e2ec",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
   },
   "sim/rgb_calibration_20261128/evaluation/evaluation.json": {
     "status": "source_reviewed",
@@ -4942,5 +4943,54 @@
     "review_date": "2026-11-28",
     "scope": "November documentation checked against recorded review, simulation and calibration evidence; local note targets checked.",
     "notes": "CubeOCC_Obsidian_Vault/18_NOVEMBER_REVIEW.md"
+  },
+  "dataset/README.md": {
+    "status": "document_reviewed",
+    "sha256": "8c469c153947c891f98764f9550f30a361dcdd45aed9284fe868f6aa5efb8887",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/dataset_io.py": {
+    "status": "source_reviewed",
+    "sha256": "d10dc3bf47dd50cbc03e73cfa5a4f2b41bcc5b818cdcd92f1b7d005a43c0c193",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rgb/__init__.py": {
+    "status": "source_reviewed",
+    "sha256": "9ff3038c788d3a4f905729b88547a483607ed169f1b08f3fe1748d3014945a84",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rgb/evaluate_calibration.py": {
+    "status": "source_reviewed",
+    "sha256": "720cb60a61355292c799275049edb9d587f605196164902f8161b96480633cf7",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/rgb/paths.py": {
+    "status": "source_reviewed",
+    "sha256": "4c60606e7953c7b35bc3fd1b850bc84acfaeeb04cbcb4270cf6bc801828e1d5b",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/tests/__init__.py": {
+    "status": "source_reviewed",
+    "sha256": "9b30b2f52a7d0f021400bd5fd51b2c52aa4a27c232428acec68be5d6d70c4535",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
+  },
+  "dataset/tests/test_rgb_calibration_entry.py": {
+    "status": "source_reviewed",
+    "sha256": "4151bda03865686e5646c49b3958a417238774ad3324093a219e9fd02ed07091",
+    "review_date": "2026-11-29",
+    "scope": "Dataset organization, calibration CLI compatibility and regression against saved evaluation.",
+    "notes": "dataset/README.md"
   }
 }
